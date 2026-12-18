@@ -1,0 +1,4 @@
+*.apkg
+*.py
+extracted_anki/
+.DS_Store

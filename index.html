@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>본초 · 포제 · 방제 총괄 개념서</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand" id="brandHome" title="홈으로">
+        <span class="brand-badge">韓醫</span>
+        <div class="brand-text">
+          <h1>본초 · 포제 · 방제 총괄 개념서</h1>
+          <span class="brand-sub" id="statsSubtitle">데이터 로딩 중...</span>
+        </div>
+      </div>
+
+      <!-- Main Section Tabs -->
+      <nav class="main-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="herbs">
+          <span class="tab-icon">🌿</span>
+          <span>본초 + 포제 약재관</span>
+          <span class="tab-count" id="countHerbs">0</span>
+        </button>
+        <button class="tab-btn" data-tab="formulas">
+          <span class="tab-icon">📜</span>
+          <span>방제 통합관</span>
+          <span class="tab-count" id="countFormulas">0</span>
+        </button>
+        <button class="tab-btn" data-tab="theory">
+          <span class="tab-icon">📐</span>
+          <span>본초 · 포제 총론사전</span>
+          <span class="tab-count" id="countTheory">0</span>
+        </button>
+        <button class="tab-btn" data-tab="checked">
+          <span class="tab-icon">🔖</span>
+          <span>체크 1·2·3 모아보기</span>
+          <span class="tab-count" id="countChecked">0</span>
+        </button>
+      </nav>
+
+      <!-- Global Search & Study Controls -->
+      <div class="topbar-actions">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input
+            type="text"
+            id="globalSearch"
+            placeholder="약재, 처방, 효능, 주치, 포제법, 암기법 검색 (⌘K)"
+            autocomplete="off"
+          />
+          <button class="search-clear hidden" id="clearSearch" title="검색어 지우기">✕</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sub-toolbar: Check 1/2/3 Filter + Study Blur Toggles + Backup -->
+    <div class="subtoolbar">
+      <div class="check-filter-group">
+        <span class="filter-label">체크 필터:</span>
+        <button class="chk-filter-btn active" data-chk="all">전체</button>
+        <button class="chk-filter-btn chk-1" data-chk="1">
+          <span class="dot dot-1">1</span>
+          <span class="chk-name" data-label-for="1">체크 1</span>
+          <span class="chk-cnt" id="filterCnt1">0</span>
+        </button>
+        <button class="chk-filter-btn chk-2" data-chk="2">
+          <span class="dot dot-2">2</span>
+          <span class="chk-name" data-label-for="2">체크 2</span>
+          <span class="chk-cnt" id="filterCnt2">0</span>
+        </button>
+        <button class="chk-filter-btn chk-3" data-chk="3">
+          <span class="dot dot-3">3</span>
+          <span class="chk-name" data-label-for="3">체크 3</span>
+          <span class="chk-cnt" id="filterCnt3">0</span>
+        </button>
+        <button class="chk-filter-btn" data-chk="any">체크됨(전체)</button>
+        <button class="chk-filter-btn" data-chk="none">미체크</button>
+        <button class="icon-action-btn" id="editCheckLabelsBtn" title="체크 1·2·3번 이름 설정">⚙️ 라벨설정</button>
+      </div>
+
+      <div class="study-toggles">
+        <span class="filter-label">암기 보조:</span>
+        <button class="toggle-pill" id="toggleBlindEfficacy" title="효능·주치 내용을 가리고 마우스를 올리거나 클릭할 때만 표시">
+          👁️ 효능·주치 가리기
+        </button>
+        <button class="toggle-pill" id="toggleBlindMnemonic" title="암기법 박스를 가리고 마우스를 올리거나 클릭할 때만 표시">
+          💡 암기법 가리기
+        </button>
+        <button class="toggle-pill" id="toggleBlindTitle" title="약재명/처방명을 가리고 내용만 보고 떠올리기">
+          🏷️ 이름 가리기
+        </button>
+        <div class="divider-v"></div>
+        <button class="icon-action-btn" id="exportStateBtn" title="체크 1·2·3 및 내 메모 백업 저장">💾 백업저장</button>
+        <label class="icon-action-btn" title="백업 JSON 불러오기">
+          📂 불러오기
+          <input type="file" id="importStateInput" accept=".json" class="hidden" />
+        </label>
+      </div>
+    </div>
+
+    <!-- Workspace Body -->
+    <div class="workspace">
+      <!-- Left Category Sidebar -->
+      <aside class="sidebar" id="categorySidebar">
+        <div class="sidebar-header">
+          <span id="sidebarTitle">분류 목차</span>
+          <button class="sidebar-collapse-btn" id="toggleSidebarBtn" title="목차 접기/펼치기">◀</button>
+        </div>
+        <div class="sidebar-filters" id="sidebarExtraFilters"></div>
+        <div class="category-list" id="categoryList"></div>
+      </aside>
+
+      <!-- Main Content Scroll Area -->
+      <main class="content-area" id="contentArea">
+        <div class="content-toolbar">
+          <div class="breadcrumb" id="currentViewHeading">전체 목록</div>
+          <div class="view-controls">
+            <select id="sortSelect" class="sort-select">
+              <option value="order">교과서 목차순</option>
+              <option value="name">가나다순</option>
+              <option value="formulas_desc">출전 방제 많은순</option>
+              <option value="checked_first">체크 항목 우선</option>
+            </select>
+            <button class="icon-action-btn" id="expandAllImgsBtn" title="현재 화면의 원본 이미지 모두 펼치기/접기">🖼️ 원본이미지 일괄토글</button>
+          </div>
+        </div>
+
+        <div id="cardsContainer" class="cards-container"></div>
+      </main>
+
+      <!-- Right Quick-Peek Drawer (양방향 연결 미니 상세창: 화면 이동 없이 약재/방제/포제법 즉시 확인!) -->
+      <aside class="peek-drawer hidden" id="peekDrawer">
+        <div class="peek-header">
+          <div class="peek-nav">
+            <button class="peek-back-btn hidden" id="peekBackBtn" title="이전 미리보기로">← 뒤로</button>
+            <span class="peek-badge" id="peekTypeBadge">약재 연결</span>
+          </div>
+          <div class="peek-header-actions">
+            <button class="peek-jump-btn" id="peekJumpBtn">전체 카드로 이동 ↗</button>
+            <button class="peek-close-btn" id="peekCloseBtn" title="닫기 (Esc)">✕</button>
+          </div>
+        </div>
+        <div class="peek-body" id="peekBody"></div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Modal for Customizing Check 1/2/3 Labels -->
+  <div class="modal-backdrop hidden" id="labelModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>체크 1 · 2 · 3번 이름 커스텀</h3>
+        <button class="peek-close-btn" id="closeLabelModal">✕</button>
+      </div>
+      <p class="modal-desc">복습 목적에 맞게 1, 2, 3번 체크 버튼의 의미를 설정할 수 있습니다. (예: 1=헷갈림, 2=빈출중요, 3=시험직전)</p>
+      <div class="modal-form">
+        <label>
+          <span class="dot dot-1">1</span> 1번 라벨
+          <input type="text" id="inputLabel1" maxlength="12" placeholder="체크 1" />
+        </label>
+        <label>
+          <span class="dot dot-2">2</span> 2번 라벨
+          <input type="text" id="inputLabel2" maxlength="12" placeholder="체크 2" />
+        </label>
+        <label>
+          <span class="dot dot-3">3</span> 3번 라벨
+          <input type="text" id="inputLabel3" maxlength="12" placeholder="체크 3" />
+        </label>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary" id="resetLabelsBtn">기본값 초기화</button>
+        <button class="btn-primary" id="saveLabelsBtn">저장하기</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/master_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
