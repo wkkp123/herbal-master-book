@@ -1,10 +1,16 @@
 (() => {
-  const DATA = window.MASTER_DATA || { herbs: [], formulas: [], theory: [] };
-  const STORAGE_KEY = "hanui_master_state_v1";
+  const RAW_MASTER = window.MASTER_DATA || {};
+  const DATA = {
+    herbs: Array.isArray(RAW_MASTER.herbs) ? RAW_MASTER.herbs : [],
+    formulas: Array.isArray(RAW_MASTER.formulas) ? RAW_MASTER.formulas : [],
+    poje: Array.isArray(RAW_MASTER.poje) ? RAW_MASTER.poje : [],
+    theory: Array.isArray(RAW_MASTER.theory) ? RAW_MASTER.theory : [],
+  };
 
+  const STORAGE_KEY = "hanui_master_state_v1";
   const defaultState = {
-    checks: {},       // { itemId: [1, 2] }
-    memos: {},        // { itemId: "메모" }
+    checks: {}, // { itemId: [1, 2] }
+    memos: {},  // { itemId: "메모" }
     labels: { 1: "체크 1", 2: "체크 2", 3: "체크 3" },
   };
 
@@ -18,72 +24,119 @@
 
   const $ = (id) => document.getElementById(id);
 
+  function cloneDefaultState() {
+    return {
+      checks: {},
+      memos: {},
+      labels: { ...defaultState.labels },
+    };
+  }
+
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return structuredClone(defaultState);
+      if (!raw) return cloneDefaultState();
       const parsed = JSON.parse(raw);
       return {
-        checks: parsed.checks || {},
-        memos: parsed.memos || {},
-        labels: { ...defaultState.labels, ...(parsed.labels || {}) },
+        checks: parsed && typeof parsed.checks === "object" ? parsed.checks : {},
+        memos: parsed && typeof parsed.memos === "object" ? parsed.memos : {},
+        labels: {
+          ...defaultState.labels,
+          ...((parsed && parsed.labels) || {}),
+        },
       };
     } catch {
-      return structuredClone(defaultState);
+      return cloneDefaultState();
     }
   }
 
   function saveState() {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+    } catch {
+      // 저장소 용량 초과 등 예외 무시
+    }
     updateCounts();
   }
 
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function stripTags(html) {
+    return String(html || "")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function getItemTitle(item) {
+    return (item && (item.name || item.title)) || "이름 없음";
+  }
+
   function getAllItems() {
-    return [...DATA.herbs, ...DATA.formulas, ...DATA.theory];
+    return [...DATA.herbs, ...DATA.formulas, ...DATA.poje, ...DATA.theory];
   }
 
   function findItemById(id) {
-    return getAllItems().find((x) => x.id === id);
+    return getAllItems().find((x) => x.id === id) || null;
   }
 
   function findHerbByName(name) {
-    return DATA.herbs.find((h) => h.name === name) ||
-           DATA.herbs.find((h) => h.name && name.endsWith(h.name));
+    if (!name) return null;
+    return (
+      DATA.herbs.find((h) => h.name === name) ||
+      DATA.herbs.find((h) => h.name && name.endsWith(h.name)) ||
+      null
+    );
   }
 
   function getChecks(id) {
-    return saved.checks[id] || [];
+    const arr = saved.checks[id];
+    return Array.isArray(arr) ? arr : [];
   }
 
   function toggleCheck(id, num) {
-    const arr = new Set(getChecks(id));
-    if (arr.has(num)) arr.delete(num);
-    else arr.add(num);
-    saved.checks[id] = [...arr].sort();
-    if (saved.checks[id].length === 0) delete saved.checks[id];
+    const set = new Set(getChecks(id));
+    if (set.has(num)) set.delete(num);
+    else set.add(num);
+    const next = [...set].sort((a, b) => a - b);
+    if (next.length) saved.checks[id] = next;
+    else delete saved.checks[id];
     saveState();
     render();
   }
 
   function updateCounts() {
-    $("countHerbs").textContent = DATA.herbs.length;
-    $("countFormulas").textContent = DATA.formulas.length;
-    $("countTheory").textContent = DATA.theory.length;
+    if ($("countHerbs")) $("countHerbs").textContent = DATA.herbs.length;
+    if ($("countFormulas")) $("countFormulas").textContent = DATA.formulas.length;
+    if ($("countTheory")) $("countTheory").textContent = DATA.poje.length + DATA.theory.length;
 
-    let c1 = 0, c2 = 0, c3 = 0, any = 0;
-    for (const id of Object.keys(saved.checks)) {
-      const arr = saved.checks[id];
-      if (arr.length) any++;
+    let c1 = 0,
+      c2 = 0,
+      c3 = 0,
+      any = 0;
+    for (const arr of Object.values(saved.checks)) {
+      if (!Array.isArray(arr) || !arr.length) continue;
+      any++;
       if (arr.includes(1)) c1++;
       if (arr.includes(2)) c2++;
       if (arr.includes(3)) c3++;
     }
-    $("countChecked").textContent = any;
-    $("filterCnt1").textContent = c1;
-    $("filterCnt2").textContent = c2;
-    $("filterCnt3").textContent = c3;
-    $("statsSubtitle").textContent =
-      `본초 ${DATA.herbs.length} · 방제 ${DATA.formulas.length} · 총론·포제 ${DATA.theory.length}`;
+
+    if ($("countChecked")) $("countChecked").textContent = any;
+    if ($("filterCnt1")) $("filterCnt1").textContent = c1;
+    if ($("filterCnt2")) $("filterCnt2").textContent = c2;
+    if ($("filterCnt3")) $("filterCnt3").textContent = c3;
+
+    if ($("statsSubtitle")) {
+      $("statsSubtitle").textContent =
+        `본초 ${DATA.herbs.length} · 방제 ${DATA.formulas.length} · 포제 ${DATA.poje.length} · 총론 ${DATA.theory.length}`;
+    }
 
     [1, 2, 3].forEach((n) => {
       document.querySelectorAll(`[data-label-for="${n}"]`).forEach((el) => {
@@ -95,21 +148,25 @@
   function getBaseList() {
     if (currentTab === "herbs") return DATA.herbs;
     if (currentTab === "formulas") return DATA.formulas;
-    if (currentTab === "theory") return DATA.theory;
-    if (currentTab === "checked") return getAllItems().filter((x) => getChecks(x.id).length > 0);
+    if (currentTab === "theory") return [...DATA.poje, ...DATA.theory];
+    if (currentTab === "checked") {
+      return getAllItems().filter((x) => getChecks(x.id).length > 0);
+    }
     return [];
   }
 
   function renderSidebar() {
     const listEl = $("categoryList");
+    if (!listEl) return;
     const base = getBaseList();
     const catCounts = new Map();
+
     base.forEach((item) => {
       const cat = item.category || "기타";
       catCounts.set(cat, (catCounts.get(cat) || 0) + 1);
     });
 
-    const html = [
+    const rows = [
       `<button class="cat-item ${currentCat === "ALL" ? "active" : ""}" data-cat="ALL">
         <span>전체 보기</span><span class="cat-badge">${base.length}</span>
       </button>`,
@@ -119,9 +176,9 @@
           <span>${escapeHtml(cat)}</span><span class="cat-badge">${cnt}</span>
         </button>`
       ),
-    ].join("");
+    ];
 
-    listEl.innerHTML = html;
+    listEl.innerHTML = rows.join("");
     listEl.querySelectorAll(".cat-item").forEach((btn) => {
       btn.addEventListener("click", () => {
         currentCat = btn.dataset.cat;
@@ -131,8 +188,10 @@
   }
 
   function filterAndSort(items) {
+    const q = currentQuery.toLowerCase();
     let out = items.filter((item) => {
       if (currentCat !== "ALL" && (item.category || "기타") !== currentCat) return false;
+
       const chks = getChecks(item.id);
       if (currentChkFilter === "1" && !chks.includes(1)) return false;
       if (currentChkFilter === "2" && !chks.includes(2)) return false;
@@ -140,15 +199,25 @@
       if (currentChkFilter === "any" && chks.length === 0) return false;
       if (currentChkFilter === "none" && chks.length > 0) return false;
 
-      if (currentQuery) {
-        const hay = JSON.stringify(item).toLowerCase();
-        if (!hay.includes(currentQuery.toLowerCase())) return false;
+      if (q) {
+        const hay = [
+          getItemTitle(item),
+          item.hanja || "",
+          item.category || "",
+          item.subcat || "",
+          (item.mnemonics || []).map((m) => m.text).join(" "),
+          stripTags(item.contentHtml || ""),
+          saved.memos[item.id] || "",
+        ]
+          .join(" ")
+          .toLowerCase();
+        if (!hay.includes(q)) return false;
       }
       return true;
     });
 
     if (currentSort === "name") {
-      out = [...out].sort((a, b) => (a.name || a.title || "").localeCompare(b.name || b.title || "", "ko"));
+      out = [...out].sort((a, b) => getItemTitle(a).localeCompare(getItemTitle(b), "ko"));
     } else if (currentSort === "formulas_desc") {
       out = [...out].sort((a, b) => ((b.formulas || []).length) - ((a.formulas || []).length));
     } else if (currentSort === "checked_first") {
@@ -157,37 +226,79 @@
     return out;
   }
 
-  function escapeHtml(str) {
-    return String(str || "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+  function renderImagesAccordion(images) {
+    if (!Array.isArray(images) || !images.length) return "";
+    return `
+      <details class="orig-img-details">
+        <summary>원본 이미지 (${images.length}장)</summary>
+        <div class="orig-img-grid">
+          ${images
+            .map((src) => `<img src="${escapeHtml(src)}" alt="원본 카드 이미지" loading="lazy" />`)
+            .join("")}
+        </div>
+      </details>
+    `;
   }
 
   function renderCard(item) {
     const chks = getChecks(item.id);
     const memo = saved.memos[item.id] || "";
-    const title = item.name || item.title || "";
-    const typeClass = `card-type-${item.type}`;
+    const title = getItemTitle(item);
+    const typeClass = `card-type-${item.type || "btheory"}`;
     const badgeClass =
-      item.type === "herb" ? "badge-herb" :
-      item.type === "formula" ? "badge-formula" :
-      item.type === "poje" ? "badge-poje" : "badge-theory";
+      item.type === "herb"
+        ? "badge-herb"
+        : item.type === "formula"
+        ? "badge-formula"
+        : item.type === "poje"
+        ? "badge-poje"
+        : "badge-theory";
 
-    const mnemHtml = (item.mnemonics && item.mnemonics.length)
-      ? `<div class="mnemonic-box blindable-mnemonic">
-          ${item.mnemonics.map((m) => `
-            <div class="mnemonic-item">
-              <span class="mnemonic-tag ${item.type === "formula" ? "tag-formula" : ""}">${escapeHtml(m.tag)}</span>
-              <div class="mnemonic-content">${escapeHtml(m.text)}</div>
-            </div>
-          `).join("")}
-        </div>`
-      : "";
+    const mnemHtml =
+      item.mnemonics && item.mnemonics.length
+        ? `<div class="mnemonic-box blindable-mnemonic">
+            ${item.mnemonics
+              .map(
+                (m) => `
+              <div class="mnemonic-item">
+                <span class="mnemonic-tag ${
+                  item.type === "formula" ? "tag-formula" : item.type === "poje" ? "tag-poje" : ""
+                }">${escapeHtml(m.tag || "암기법")}</span>
+                <div class="mnemonic-content">${escapeHtml(m.text || "")}</div>
+              </div>
+            `
+              )
+              .join("")}
+          </div>`
+        : "";
 
     let bodyHtml = "";
+
     if (item.type === "herb") {
+      // 1. 관련 포제 개념 박스
+      const matchedPoje = DATA.poje.filter(
+        (p) =>
+          (p.title && p.title.includes(item.name)) ||
+          (p.contentHtml && p.contentHtml.includes(item.name))
+      );
+      if (matchedPoje.length) {
+        bodyHtml += `<div class="poje-box">
+          <div class="section-label">🔥 관련 포제 개념</div>
+          <div class="chip-grid">
+            ${matchedPoje
+              .map(
+                (p) => `
+              <button class="entity-chip chip-poje" data-peek-id="${escapeHtml(p.id)}">
+                ${escapeHtml(p.title || "포제 항목")}
+              </button>
+            `
+              )
+              .join("")}
+          </div>
+        </div>`;
+      }
+
+      // 2. 출전 방제 그룹 박스 (포제 형태별)
       const grouped = new Map();
       (item.formulas || []).forEach((f) => {
         const key = f.isProcessed ? `${f.usedAs} (포제)` : `${f.usedAs} (생용/기본)`;
@@ -197,32 +308,48 @@
       if (grouped.size) {
         bodyHtml += `<div class="formula-link-box">
           <div class="section-label">🔗 이 약재가 들어가는 처방 (포제 형태별)</div>
-          ${[...grouped.entries()].map(([k, list]) => `
+          ${[...grouped.entries()]
+            .map(
+              ([k, list]) => `
             <div class="form-group-row">
               <span class="form-type-label ${k.includes("포제") ? "processed" : ""}">${escapeHtml(k)}</span>
               <div class="chip-grid">
-                ${list.map((f) => `
-                  <button class="entity-chip chip-formula" data-peek-id="${f.id}">
+                ${list
+                  .map(
+                    (f) => `
+                  <button class="entity-chip chip-formula" data-peek-id="${escapeHtml(f.id)}">
                     ${escapeHtml(f.name)}
                   </button>
-                `).join("")}
+                `
+                  )
+                  .join("")}
               </div>
             </div>
-          `).join("")}
+          `
+            )
+            .join("")}
         </div>`;
+      }
+
+      if (item.rawHtml) {
+        bodyHtml += `<div class="section-block rich-html blindable-efficacy">${item.rawHtml}</div>`;
       }
     } else if (item.type === "formula") {
       if (item.herbs && item.herbs.length) {
         bodyHtml += `<div class="section-block">
           <div class="section-label">🌿 구성약재 (클릭하면 미니 카드 열림)</div>
           <div class="chip-grid">
-            ${item.herbs.map((h) => `
+            ${item.herbs
+              .map(
+                (h) => `
               <button class="entity-chip chip-herb ${h.isProcessed ? "is-processed" : ""}"
                 data-peek-herb="${escapeHtml(h.baseName)}"
                 data-used-as="${escapeHtml(h.name)}">
-                ${escapeHtml(h.name)} <span class="chip-sub">${escapeHtml(h.hanja)}</span>
+                ${escapeHtml(h.name)} <span class="chip-sub">${escapeHtml(h.hanja || "")}</span>
               </button>
-            `).join("")}
+            `
+              )
+              .join("")}
           </div>
         </div>`;
       }
@@ -231,71 +358,102 @@
       bodyHtml += `<div class="section-block rich-html blindable-efficacy">${item.contentHtml || ""}</div>`;
     }
 
+    bodyHtml += renderImagesAccordion(item.images);
+
     return `
-      <article class="concept-card ${typeClass}" id="card-${item.id}">
+      <article class="concept-card ${typeClass}" id="card-${escapeHtml(item.id)}">
         <div class="card-header">
           <div class="card-title-group">
             <h2 class="card-title blindable-title">${escapeHtml(title)}</h2>
             ${item.hanja ? `<span class="card-hanja blindable-title">${escapeHtml(item.hanja)}</span>` : ""}
-            <span class="badge ${badgeClass}">${escapeHtml(item.category || "")}${item.subcat ? " · " + escapeHtml(item.subcat) : ""}</span>
+            <span class="badge ${badgeClass}">
+              ${escapeHtml(item.category || "")}${item.subcat ? " · " + escapeHtml(item.subcat) : ""}
+            </span>
           </div>
           <div class="card-check-group">
-            ${[1, 2, 3].map((n) => `
-              <button class="chk-btn ${chks.includes(n) ? "checked" : ""}" data-chk-id="${item.id}" data-num="${n}" title="${escapeHtml(saved.labels[n])}">${n}</button>
-            `).join("")}
-            <button class="memo-toggle-btn ${memo ? "has-memo" : ""}" data-memo-toggle="${item.id}">📝 메모</button>
+            ${[1, 2, 3]
+              .map(
+                (n) => `
+              <button class="chk-btn ${chks.includes(n) ? "checked" : ""}"
+                data-chk-id="${escapeHtml(item.id)}"
+                data-num="${n}"
+                title="${escapeHtml(saved.labels[n] || `체크 ${n}`)}">${n}</button>
+            `
+              )
+              .join("")}
+            <button class="memo-toggle-btn ${memo ? "has-memo" : ""}" data-memo-toggle="${escapeHtml(item.id)}">
+              📝 메모
+            </button>
           </div>
         </div>
         ${mnemHtml}
         ${bodyHtml}
-        <div class="memo-box hidden" id="memo-box-${item.id}">
-          <textarea class="memo-textarea" data-memo-input="${item.id}" placeholder="나만의 메모를 입력하세요...">${escapeHtml(memo)}</textarea>
+        <div class="memo-box hidden" id="memo-box-${escapeHtml(item.id)}">
+          <textarea class="memo-textarea" data-memo-input="${escapeHtml(item.id)}" placeholder="나만의 메모를 입력하세요...">${escapeHtml(memo)}</textarea>
         </div>
       </article>
     `;
   }
 
-  function render() {
-    renderSidebar();
-    const items = filterAndSort(getBaseList());
-    $("currentViewHeading").textContent =
-      `${currentCat === "ALL" ? "전체" : currentCat} (${items.length}개)`;
-
-    const container = $("cardsContainer");
-    if (!items.length) {
-      container.innerHTML = `<div class="empty-state">조건에 맞는 항목이 없습니다.</div>`;
-      return;
-    }
-    container.innerHTML = items.map(renderCard).join("");
-
-    container.querySelectorAll(".chk-btn").forEach((btn) => {
+  function bindCardEvents(rootEl) {
+    rootEl.querySelectorAll(".chk-btn").forEach((btn) => {
       btn.addEventListener("click", () => toggleCheck(btn.dataset.chkId, Number(btn.dataset.num)));
     });
-    container.querySelectorAll("[data-memo-toggle]").forEach((btn) => {
+
+    rootEl.querySelectorAll("[data-memo-toggle]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        document.getElementById(`memo-box-${btn.dataset.memoToggle}`).classList.toggle("hidden");
+        const box = document.getElementById(`memo-box-${btn.dataset.memoToggle}`);
+        if (box) box.classList.toggle("hidden");
       });
     });
-    container.querySelectorAll("[data-memo-input]").forEach((ta) => {
+
+    rootEl.querySelectorAll("[data-memo-input]").forEach((ta) => {
       ta.addEventListener("input", () => {
+        const id = ta.dataset.memoInput;
         const val = ta.value.trim();
-        if (val) saved.memos[ta.dataset.memoInput] = val;
-        else delete saved.memos[ta.dataset.memoInput];
+        if (val) saved.memos[id] = val;
+        else delete saved.memos[id];
         saveState();
       });
     });
-    container.querySelectorAll("[data-peek-id]").forEach((btn) => {
-      btn.addEventListener("click", () => openPeek(findItemById(btn.dataset.peekId)));
+
+    rootEl.querySelectorAll("[data-peek-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = findItemById(btn.dataset.peekId);
+        if (target) openPeek(target);
+      });
     });
-    container.querySelectorAll("[data-peek-herb]").forEach((btn) => {
+
+    rootEl.querySelectorAll("[data-peek-herb]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const h = findHerbByName(btn.dataset.peekHerb);
         if (h) openPeek(h, `처방 내 사용 형태: ${btn.dataset.usedAs}`);
       });
     });
-    container.querySelectorAll(".blindable-efficacy, .blindable-mnemonic, .blindable-title").forEach((el) => {
+
+    rootEl.querySelectorAll(".blindable-efficacy, .blindable-mnemonic, .blindable-title").forEach((el) => {
       el.addEventListener("click", () => el.classList.toggle("revealed"));
     });
+  }
+
+  function render() {
+    renderSidebar();
+    const items = filterAndSort(getBaseList());
+    if ($("currentViewHeading")) {
+      $("currentViewHeading").textContent =
+        `${currentCat === "ALL" ? "전체" : currentCat} (${items.length}개)`;
+    }
+
+    const container = $("cardsContainer");
+    if (!container) return;
+
+    if (!items.length) {
+      container.innerHTML = `<div class="empty-state">조건에 맞는 항목이 없습니다.</div>`;
+      return;
+    }
+
+    container.innerHTML = items.map(renderCard).join("");
+    bindCardEvents(container);
   }
 
   function openPeek(item, contextBanner = "") {
@@ -305,36 +463,43 @@
   }
 
   function drawPeek(item, contextBanner) {
-    $("peekDrawer").classList.remove("hidden");
-    $("peekBackBtn").classList.toggle("hidden", peekHistory.length <= 1);
-    $("peekTypeBadge").textContent = item.type === "herb" ? "약재 연결" : "방제 연결";
-    $("peekJumpBtn").onclick = () => {
-      currentTab = item.type === "herb" ? "herbs" : item.type === "formula" ? "formulas" : "theory";
-      currentCat = "ALL";
-      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === currentTab));
-      render();
-      const card = document.getElementById(`card-${item.id}`);
-      if (card) {
-        card.scrollIntoView({ behavior: "smooth", block: "center" });
-        card.classList.add("highlight-flash");
-        setTimeout(() => card.classList.remove("highlight-flash"), 1800);
-      }
-    };
-    $("peekBody").innerHTML =
+    const drawer = $("peekDrawer");
+    if (!drawer) return;
+    drawer.classList.remove("hidden");
+    if ($("peekBackBtn")) {
+      $("peekBackBtn").classList.toggle("hidden", peekHistory.length <= 1);
+    }
+    if ($("peekTypeBadge")) {
+      $("peekTypeBadge").textContent =
+        item.type === "herb" ? "약재 연결" : item.type === "poje" ? "포제 연결" : "방제 연결";
+    }
+    if ($("peekJumpBtn")) {
+      $("peekJumpBtn").onclick = () => {
+        currentTab =
+          item.type === "herb" ? "herbs" : item.type === "formula" ? "formulas" : "theory";
+        currentCat = "ALL";
+        document
+          .querySelectorAll(".tab-btn")
+          .forEach((b) => b.classList.toggle("active", b.dataset.tab === currentTab));
+        render();
+        const card = document.getElementById(`card-${item.id}`);
+        if (card) {
+          card.scrollIntoView({ behavior: "smooth", block: "center" });
+          card.classList.add("highlight-flash");
+          setTimeout(() => card.classList.remove("highlight-flash"), 1800);
+        }
+      };
+    }
+
+    const body = $("peekBody");
+    if (!body) return;
+    body.innerHTML =
       (contextBanner ? `<div class="peek-context-banner">${escapeHtml(contextBanner)}</div>` : "") +
       renderCard(item);
-    $("peekBody").querySelectorAll("[data-peek-id]").forEach((btn) => {
-      btn.addEventListener("click", () => openPeek(findItemById(btn.dataset.peekId)));
-    });
-    $("peekBody").querySelectorAll("[data-peek-herb]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const h = findHerbByName(btn.dataset.peekHerb);
-        if (h) openPeek(h, `처방 내 사용 형태: ${btn.dataset.usedAs}`);
-      });
-    });
+    bindCardEvents(body);
   }
 
-  // Event bindings
+  // Tabs
   document.querySelectorAll(".tab-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
@@ -345,6 +510,22 @@
     });
   });
 
+  // Home brand click
+  if ($("brandHome")) {
+    $("brandHome").addEventListener("click", () => {
+      currentTab = "herbs";
+      currentCat = "ALL";
+      currentChkFilter = "all";
+      currentQuery = "";
+      if ($("globalSearch")) $("globalSearch").value = "";
+      if ($("clearSearch")) $("clearSearch").classList.add("hidden");
+      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === "herbs"));
+      document.querySelectorAll(".chk-filter-btn").forEach((b) => b.classList.toggle("active", b.dataset.chk === "all"));
+      render();
+    });
+  }
+
+  // Check filters
   document.querySelectorAll(".chk-filter-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".chk-filter-btn").forEach((b) => b.classList.remove("active"));
@@ -354,110 +535,153 @@
     });
   });
 
-  $("globalSearch").addEventListener("input", (e) => {
-    currentQuery = e.target.value.trim();
-    $("clearSearch").classList.toggle("hidden", !currentQuery);
-    render();
-  });
+  // Search
+  if ($("globalSearch")) {
+    $("globalSearch").addEventListener("input", (e) => {
+      currentQuery = e.target.value.trim();
+      if ($("clearSearch")) $("clearSearch").classList.toggle("hidden", !currentQuery);
+      render();
+    });
+  }
+  if ($("clearSearch")) {
+    $("clearSearch").addEventListener("click", () => {
+      if ($("globalSearch")) $("globalSearch").value = "";
+      currentQuery = "";
+      $("clearSearch").classList.add("hidden");
+      render();
+    });
+  }
 
-  $("clearSearch").addEventListener("click", () => {
-    $("globalSearch").value = "";
-    currentQuery = "";
-    $("clearSearch").classList.add("hidden");
-    render();
-  });
+  // Sort & Image toggle
+  if ($("sortSelect")) {
+    $("sortSelect").addEventListener("change", (e) => {
+      currentSort = e.target.value;
+      render();
+    });
+  }
+  if ($("expandAllImgsBtn")) {
+    $("expandAllImgsBtn").addEventListener("click", () => {
+      const details = [...document.querySelectorAll("#cardsContainer .orig-img-details")];
+      if (!details.length) return;
+      const shouldOpen = details.some((d) => !d.open);
+      details.forEach((d) => {
+        d.open = shouldOpen;
+      });
+    });
+  }
 
-  $("sortSelect").addEventListener("change", (e) => {
-    currentSort = e.target.value;
-    render();
-  });
+  // Sidebar collapse
+  if ($("toggleSidebarBtn")) {
+    $("toggleSidebarBtn").addEventListener("click", () => {
+      const sb = $("categorySidebar");
+      if (!sb) return;
+      sb.classList.toggle("collapsed");
+      $("toggleSidebarBtn").textContent = sb.classList.contains("collapsed") ? "▶" : "◀";
+    });
+  }
 
-  $("toggleSidebarBtn").addEventListener("click", () => {
-    const sb = $("categorySidebar");
-    sb.classList.toggle("collapsed");
-    $("toggleSidebarBtn").textContent = sb.classList.contains("collapsed") ? "▶" : "◀";
-  });
+  // Peek drawer
+  if ($("peekCloseBtn")) {
+    $("peekCloseBtn").addEventListener("click", () => {
+      $("peekDrawer").classList.add("hidden");
+      peekHistory = [];
+    });
+  }
+  if ($("peekBackBtn")) {
+    $("peekBackBtn").addEventListener("click", () => {
+      peekHistory.pop();
+      const prev = peekHistory[peekHistory.length - 1];
+      if (prev) drawPeek(prev.item, prev.contextBanner);
+    });
+  }
 
-  $("peekCloseBtn").addEventListener("click", () => {
-    $("peekDrawer").classList.add("hidden");
-    peekHistory = [];
-  });
-
-  $("peekBackBtn").addEventListener("click", () => {
-    peekHistory.pop();
-    const prev = peekHistory[peekHistory.length - 1];
-    if (prev) drawPeek(prev.item, prev.contextBanner);
-  });
-
-  $("toggleBlindEfficacy").addEventListener("click", (e) => {
-    document.body.classList.toggle("blind-efficacy");
-    e.currentTarget.classList.toggle("active");
-  });
-  $("toggleBlindMnemonic").addEventListener("click", (e) => {
-    document.body.classList.toggle("blind-mnemonic");
-    e.currentTarget.classList.toggle("active");
-  });
-  $("toggleBlindTitle").addEventListener("click", (e) => {
-    document.body.classList.toggle("blind-title");
-    e.currentTarget.classList.toggle("active");
+  // Blind toggles
+  [
+    ["toggleBlindEfficacy", "blind-efficacy"],
+    ["toggleBlindMnemonic", "blind-mnemonic"],
+    ["toggleBlindTitle", "blind-title"],
+  ].forEach(([btnId, cls]) => {
+    const el = $(btnId);
+    if (!el) return;
+    el.addEventListener("click", () => {
+      document.body.classList.toggle(cls);
+      el.classList.toggle("active");
+    });
   });
 
   // Label modal
-  $("editCheckLabelsBtn").addEventListener("click", () => {
-    $("inputLabel1").value = saved.labels[1];
-    $("inputLabel2").value = saved.labels[2];
-    $("inputLabel3").value = saved.labels[3];
-    $("labelModal").classList.remove("hidden");
-  });
-  $("closeLabelModal").addEventListener("click", () => $("labelModal").classList.add("hidden"));
-  $("saveLabelsBtn").addEventListener("click", () => {
-    saved.labels[1] = $("inputLabel1").value.trim() || "체크 1";
-    saved.labels[2] = $("inputLabel2").value.trim() || "체크 2";
-    saved.labels[3] = $("inputLabel3").value.trim() || "체크 3";
-    saveState();
-    $("labelModal").classList.add("hidden");
-    render();
-  });
-  $("resetLabelsBtn").addEventListener("click", () => {
-    saved.labels = { ...defaultState.labels };
-    saveState();
-    $("labelModal").classList.add("hidden");
-    render();
-  });
+  if ($("editCheckLabelsBtn")) {
+    $("editCheckLabelsBtn").addEventListener("click", () => {
+      $("inputLabel1").value = saved.labels[1] || "체크 1";
+      $("inputLabel2").value = saved.labels[2] || "체크 2";
+      $("inputLabel3").value = saved.labels[3] || "체크 3";
+      $("labelModal").classList.remove("hidden");
+    });
+  }
+  if ($("closeLabelModal")) {
+    $("closeLabelModal").addEventListener("click", () => $("labelModal").classList.add("hidden"));
+  }
+  if ($("saveLabelsBtn")) {
+    $("saveLabelsBtn").addEventListener("click", () => {
+      saved.labels[1] = $("inputLabel1").value.trim() || "체크 1";
+      saved.labels[2] = $("inputLabel2").value.trim() || "체크 2";
+      saved.labels[3] = $("inputLabel3").value.trim() || "체크 3";
+      saveState();
+      $("labelModal").classList.add("hidden");
+      render();
+    });
+  }
+  if ($("resetLabelsBtn")) {
+    $("resetLabelsBtn").addEventListener("click", () => {
+      saved.labels = { ...defaultState.labels };
+      saveState();
+      $("labelModal").classList.add("hidden");
+      render();
+    });
+  }
 
   // Backup Export / Import
-  $("exportStateBtn").addEventListener("click", () => {
-    const blob = new Blob([JSON.stringify(saved, null, 2)], { type: "application/json" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "hanui_study_backup.json";
-    a.click();
-  });
-  $("importStateInput").addEventListener("change", (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      try {
-        const parsed = JSON.parse(reader.result);
-        saved = { ...defaultState, ...parsed };
-        saveState();
-        render();
-      } catch {
-        alert("올바른 JSON 백업 파일이 아닙니다.");
-      }
-    };
-    reader.readAsText(file);
-  });
+  if ($("exportStateBtn")) {
+    $("exportStateBtn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(saved, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "hanui_study_backup.json";
+      a.click();
+    });
+  }
+  if ($("importStateInput")) {
+    $("importStateInput").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          saved = {
+            checks: parsed && typeof parsed.checks === "object" ? parsed.checks : {},
+            memos: parsed && typeof parsed.memos === "object" ? parsed.memos : {},
+            labels: { ...defaultState.labels, ...((parsed && parsed.labels) || {}) },
+          };
+          saveState();
+          render();
+        } catch {
+          alert("올바른 JSON 백업 파일이 아닙니다.");
+        }
+      };
+      reader.readAsText(file);
+    });
+  }
 
-  // Shortcuts: Cmd+K / Esc
+  // Shortcuts
   document.addEventListener("keydown", (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
-      $("globalSearch").focus();
+      if ($("globalSearch")) $("globalSearch").focus();
     } else if (e.key === "Escape") {
-      $("peekDrawer").classList.add("hidden");
-      $("labelModal").classList.add("hidden");
+      if ($("peekDrawer")) $("peekDrawer").classList.add("hidden");
+      if ($("labelModal")) $("labelModal").classList.add("hidden");
+      peekHistory = [];
     }
   });
 

@@ -24287,7 +24287,7 @@ window.MASTER_DATA = {
       "contentHtml": "지황음자(地黃飲子) — 치풍제(治風劑), 평식내풍제(平息內風劑)<br><br>음양량허 소치음비<br><u><b>자신음 보신양</b></u><br><br>지황 - 숙지황<br>산수유 육종용<br>산에서 수유하려면 육류를 종용<br><br>파극천 석곡<br><br>부자는 육계장이랑 맥문동 오미자(맥주 오백)<br><br>석창포 원지 복령<br>창석이는 멀리까지 보고옴(육계장집)<img src=\"스크린샷 2026-12-01 오전 11.16.59.png\">",
       "extraHtml": "[기존 해설 · 문항 592] 地黃飮子(지황음자) _ 고혈압으로 인한 중풍으로 인후와 신체 의 일부가 마비 혈압을 하강하고 인후를 부드럽게 하며 혈액순환을 촉진 하고 부신을 강화하여 마비감을 개선 (지황음자)<br>[주치] 陰陽兩虛所致(음양양허소치음비) [ (음비) : 중풍]<br>[효능] 滋腎陰(자신음), 補腎陽(보신양), 開竅化痰(개규화담)등의 증 상 숙지황,산수유,육종용,파극천/ 부자,육계(보신양),맥문동,석곡,오미자/ 창포,원지, 복신/ 박하,생강,대조",
       "images": [
-        "스크린샷 2026-12-01 오전 11.16.59.png"
+        "extracted_anki/images/방제 구성약재로 맞추기/스크린샷 2026-12-01 오전 11.16.59.png"
       ]
     },
     {
@@ -26388,1023 +26388,7 @@ window.MASTER_DATA = {
       "images": []
     }
   ],
-  "theory": [
-    {
-      "id": "theory_1767065570890",
-      "type": "btheory",
-      "title": "효능이 아닌것은? 청열",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>薑黃 강황</div><div><br></div><div>활혈거어 - <span style=\"background-color: rgb(255, 170, 127);\">통경 행기</span></div><div><br></div><div>강한 놈이랑 싸우는데</div><div>팍 피나게하니까 행복한 기분</div>",
-      "images": [
-        "paste-5b88813caffe2f62410da7bfd84044f79d6dc704.jpg",
-        "paste-4fc7cafef550c2ae583360699730573856da3021.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767065801797",
-      "type": "btheory",
-      "title": "어혈 제거 및 통증 완화 (활혈거어, 활혈지통):효능: 혈액순환을 돕고 뭉친 피(어혈)를 풀어줍니다.\n주치: 무월경(경폐), 산후의 오로 체류,",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>虎杖根 호장근</div><div>활혈거어약 중</div><div>리습열 하고 장군앞에 있으니까 기침하지마라</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767066156948",
-      "type": "btheory",
-      "title": "인혈인화하행작용으로 치료할 수 있는 적응증이 아닌 것은?",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>牛膝 우슬</div><div><br></div><div>인혈인화하행</div><div>하체에 힘이 없어 오줌을 지렸더니 웃음거리가 됐다</div>",
-      "images": [
-        "paste-ba70c1ce0f50d478789d1302f566c2608466c592.jpg",
-        "paste-16e4f4cf1dd32e7f4ccc9b8db615e5a3a4dd8d24.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767066285957",
-      "type": "btheory",
-      "title": "행 하므로 정지하지않음\n행혈맥 통유즙\n활혈소옹\n이뇨통림",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>王不留行 왕불류행</div><div><br></div><div>왕이 불륜하러 활발하게 걸어가는 이유는 하유 하러</div>",
-      "images": [
-        "paste-e1c3b8034756d73fc43722e7e1ab342014536662.jpg",
-        "paste-effb9899e2949e0fb604547c720c33ac46a91a52.jpg",
-        "paste-77aecf01d9caeaf7dfc694aafc533bdc437a8673.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074615804",
-      "type": "btheory",
-      "title": "咳逆喘滿 치료咳喘痰多色黃 치료폐경에 작용하여 하강을 주관",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>前胡 전호</div><div><br></div><div>청화열담 중에</div><div>선산풍열 - 선생님이 담넘어갔다고 전해듣고 열냄</div>",
-      "images": [
-        "paste-dd343eb011948c4b1dec301d2dc4932f63ab049a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074871055",
-      "type": "btheory",
-      "title": "대나무 마디 사이에 분비액이 고여 응결된 덩어리",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>天竺黃 천축황</div>",
-      "images": [
-        "paste-9fd985d30ba8b68c33c64852747a89ecd3b3d5af.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074915514",
-      "type": "btheory",
-      "title": "감초와 배합했을 때 상반 작용 일으킴",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>海藻 해조</div><div>담에서 연경누나 뽀뽀해줘</div><div>리수소종</div>",
-      "images": [
-        "paste-f57a0c8613702517a1766727c72bd86a9e327b6f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767075415377",
-      "type": "btheory",
-      "title": "폐 대장에 작용",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>杏仁 행인</div><div><br></div><div>화담지해평천약 중에 윤장통편은 소자랑 행인</div><div>근데 소자는 강기화담있음</div><div><br></div>",
-      "images": [
-        "paste-95d68a7746e252edf3d966cdaf57b78221ddaee4.jpg",
-        "paste-78f05d771aa27db64c3d6d7196c53396d685347a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767076170905",
-      "type": "btheory",
-      "title": "강기(降氣): '기를 아래로 내린다'는 뜻입니다. 소자는 기가 위로 치밀어 올라 발생하는 기침, 가래, 숨 가쁨(천식)을 진정시키기 위해 기운을",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>蘇子 소자</div><div><br></div><div>화담지해평천약?</div><div><br></div><div>기를내려서 지해평천하게해줌</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767078350658",
-      "type": "btheory",
-      "title": "자귀나무의 줄기껍질\n해울안신 (解鬱安神):효능: 가슴속에 뭉쳐 있는 우울한 기운을 풀어주고 정신을 안정시킵니다.\n주치: 정서적인 억압으로 인한 ",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>合歡皮 합환피</div><div><br></div><div>합격한거 환영해</div><div>안신약 중에 속에 뭉친거 합격했으니까 이제 풀어</div><div>같은 개념으로 소종까지</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767083395968",
-      "type": "btheory",
-      "title": "평간식풍 (平肝熄風):효능: 간의 양기가 지나치게 치솟는 것을 누르고, 간의 열로 인해 발생하는 풍(風)을 잠재웁니다.\n주치: 고열로 인한 경련",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>羚羊角 영양각</div><div><br></div><div>평간식풍 중에 청간명목 청열해독</div><div>명목 해독?</div><div><br></div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767084482225",
-      "type": "btheory",
-      "title": "전복 껍데기",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>石決明 석결명</div><div><br></div><div>잠양약 중에 명목 - 결명</div>",
-      "images": [
-        "paste-15d6f17f195c90886ede2ef23672db2886dd328b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767098332379",
-      "type": "btheory",
-      "title": "신산온통 (辛散溫通): * 의미: 맛이 맵고(辛) 성질이 따뜻하여(溫), 뭉친 것을 흩어버리고(散) 막힌 곳을 시원하게 소통시킨다(通)는 뜻입니",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "蘇合香 소합향<br><br>개규약 중<br>방향 - 소나무향으로<br>",
-      "images": []
-    },
-    {
-      "id": "theory_1767098843828",
-      "type": "btheory",
-      "title": "비폐신 보익",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<img src=\"paste-5df1f1dbe4633458c80539d534926ddcfafbee8d.jpg\"><br>산약",
-      "images": [
-        "paste-95b176666d968fdbf5d755d442fb20d6d1fd575f.jpg",
-        "paste-155eb15eef258a800a2ff3f48c92218b3667e770.jpg",
-        "paste-5df1f1dbe4633458c80539d534926ddcfafbee8d.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099079105",
-      "type": "btheory",
-      "title": "보중익기 (補中益氣):의미: '중초(中焦, 소화기관)'를 보하고 '기(氣)'를 더해준다는 뜻입니다.\n작용: 비장과 위장의 기능을 튼튼하게 하여 ",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>大棗 대조</div><div><br></div><div>보기약중에</div><div>안신까지...</div><div>돈대줘 걱정마</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767099449305",
-      "type": "btheory",
-      "title": "小更淋痙 소경림경 치료",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>淫羊藿 음양곽</div>",
-      "images": [
-        "paste-37ef0e96870bd5d5dc4775e21c6d6154c55a963b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099572401",
-      "type": "btheory",
-      "title": "평천하는 효능",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>補骨脂 보골지</div><div><br></div><div>보신장양 - 보양</div><div>보고올지 왔다갔다 바쁘다</div>",
-      "images": [
-        "paste-02486bbe53c3549aa911a58f938dcd52572fc3dc.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099783842",
-      "type": "btheory",
-      "title": "육두구와 효능 유사",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>鎖陽 쇄양</div><div><br></div><div>보신 저양 쇠로 된 양이에요</div><div>쇠로 된 장이라 윤장</div>",
-      "images": [
-        "paste-a4bede0456592fcc369729d6c06b04222f894158.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099982665",
-      "type": "btheory",
-      "title": "간신경 보익하는 요약",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>熟地黃 숙지황</div>",
-      "images": [
-        "paste-2b7f776871d7ca6868443994c726a0db140f1cc4.jpg",
-        "paste-6a49de8be53465f7e4664e59d66fe43c9f4a26a7.jpg",
-        "paste-ac1f0f35088069389c7abf3c3b43c0c890a11321.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100117550",
-      "type": "btheory",
-      "title": "藜蘆와 배합금기肝脾不和간비불화로 인한 腹痛에 사용",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>白芍藥 백작약</div><div><br></div><div>보혈약 중</div><div>자갸 평화같냥</div>",
-      "images": [
-        "paste-aee690d7d610149fc83cfbe46f2a830dab700f93.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100545901",
-      "type": "btheory",
-      "title": "초롱꽃과 잔대의 뿌리이다\n양음청폐 거담의 효능이있다\n익위생진의 효능으로 위음허증을 주치한다\n폐위상음으로 인한 열이 있는 경우에 적당하며 허한에 ",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>沙參 사삼</div><div>사막에서 인삼을 캠 - 생진 (촉촉하게 해줌)</div><div>양음 - 보음</div><div>청폐 거담 (사막이라 목이 캑캑)</div><div><br></div><div>익위생진</div>",
-      "images": [
-        "paste-7cee9718703c68c0ece6ef27dfcd41da9e540c3d.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100849172",
-      "type": "btheory",
-      "title": "자음윤폐\n폐의 진액을 보충함마른기침, 폐결핵성 기침, 구강 건조\n보비익기\n소화기 기운을 북돋움비위허약, 전신 무력감, 식욕 부진\n윤폐익신\n신장의",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "黃精 황정",
-      "images": []
-    },
-    {
-      "id": "theory_1767100886343",
-      "type": "btheory",
-      "title": "두충과 배합\n자보간신 익정명목 (눈을 뜨게해줌)",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>枸杞子 구기자</div><div>시험지를 구기자 교수가 눈을 뜨게 도와줌</div><div><br></div><div>자음윤폐 - 자음 보음</div><div>생진양위 - 진액을 생성하고 위를 보호</div><div><br></div>",
-      "images": [
-        "paste-f77ed31485b4cecd44b1a36ff6518f27a4480c29.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101356090",
-      "type": "btheory",
-      "title": "골증노열(骨蒸勞熱)\n\n수렴지한(收斂止汗), 익기(益氣), 청열(淸熱)",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>浮小麥 부소맥</div><div><br></div><div>지한약 + 익기 기운보충 소맥</div>",
-      "images": [
-        "paste-d44c1c02fd24e3e30a212d47e4e511a21c9d2d1f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101379735",
-      "type": "btheory",
-      "title": "止汗\n수렴 지한",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>麻黃根 마황근</div>",
-      "images": [
-        "paste-46615982919848c0e6369507f688bd3ce71fa6dd.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101405732",
-      "type": "btheory",
-      "title": "청허열 작용을 가진 지한약익위생진",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>糯稻根 나도근(벼뿌리)</div><div><br></div><div>허열 + 익위생진</div><div><br></div><div>허열 -&gt; 허언증 자꾸 자기도 그랬다는 구라쟁이</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767101584854",
-      "type": "btheory",
-      "title": "수렴지혈",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>赤石脂 적석지</div><div><br></div><div>삽장지사도 하면서 지혈까지?</div><div>똥 막기 - 피도 나서 빨간색 똥 돌로 막기</div><div><br></div><div><br></div>",
-      "images": [
-        "paste-9369d5db1c66ae54e5728e934f008372dd9f8b57.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101603965",
-      "type": "btheory",
-      "title": "지사약 중 살충작용",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>石榴皮 석류피</div><div><br></div><div>석류먹고 피똥싸는거 막자</div><div>석류에는 벌레가 안꼬인다</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767101765786",
-      "type": "btheory",
-      "title": "유정에 익신고정 - 성욕이 없음에도 정액이 저절로 나옴",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>蓮子肉 연자육</div><div><br></div><div>보비지사 익신고정 거습지대면 검실인데</div><div>보비지사 익신고정 양심안신이면 연자육?</div><div><br>고기가 연하니까 안심해?<br></div>",
-      "images": [
-        "paste-2dbc6bf22f8077ecc42451e4728e429fec72c9b6.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101822912",
-      "type": "btheory",
-      "title": "습열로 인한 소변불리에는 사용금지",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>山茱萸 산수유</div><div><br></div><div>수렴 고삽 - 삽장</div><div>보익간신 - 양위 유정 활정 유뇨 허한 치료</div><div><br></div>",
-      "images": [
-        "paste-6da75e59ef2e35fc307dc9ee527b2e8740e29fad.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102115944",
-      "type": "btheory",
-      "title": "解毒殺蟲 補火助陽 通便보화조양 통변",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>硫黃 유황</div><div><br></div><div>살충을 지양해서 유황을 몸에 발라 벌레가 안꼬이게 하는걸 선택함</div><div><br></div><div>유황 장을 유하게 함</div>",
-      "images": [
-        "paste-2c6121b8fbb96ccefab3d3db3801f563e9c3961a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102202365",
-      "type": "btheory",
-      "title": "蝕瘡을 치료",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>斑猫 반묘</div><div><br></div><div>파혈산결 - 반말모드에 빡쳐 술자리 산걸 파하게 함</div>",
-      "images": [
-        "paste-9da716fb88d7b92bf0ef0a9c7a1c1ae714f8ffad.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766584233393",
-      "type": "btheory",
-      "title": "腎火를 瀉한다. 腎火를 淸泄한다.相火偏旺으로 발생하는 遺精 치료",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div><br></div><div>澤瀉 택사 효능 주치<br></div><div><br></div><div>이수소종약 중</div><div>이수 삼습 청신화</div><div>삼습억(30억) 택스로 냈다는 신화</div>",
-      "images": [
-        "paste-f3465701e5ed635611f85ce95b2697ad979d42ca.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766584298289",
-      "type": "btheory",
-      "title": "止瀉",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<br><div>의이인</div><div>이수소종 - 이습</div><div>의인 중 청소년의 비율이 열배농</div>",
-      "images": [
-        "paste-1752c0410f9528d248c5b65eef52a27fa738a6a2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766585317593",
-      "type": "btheory",
-      "title": "이소변, 하초로 들어가 습열을 청리",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "지부자<br><br>이뇨통림약 중 청열<br>하초로 들어가 - 바닥부터 시작한<br>청소년부터 열심히 하면 땅부자가 될 수 있다",
-      "images": []
-    },
-    {
-      "id": "theory_1766586198092",
-      "type": "btheory",
-      "title": "2번빼고 이 약물의 특징\n거한의 요약\n회양구역의 약효가 강하여 오직 하초에 작용하며 겸하여 온중하는 효능\n비신양허라서 비는 가능하지만 폐는 아님",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "부자附子<br><br>회양구역 - 온리약에서 부자 뿐<br>회양구역 자체가 온리약 효능 - 이 구역을 꽉 잡고 있는 부자<br>보화조양 - 조화보양 - 좋아보여",
-      "images": [
-        "paste-e26a2e5485ae5b68db057557cc07e2ab95e069fc.jpg",
-        "paste-29e7a6c4b84f215d1612253c9ec8e50c1e427bd9.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766586224911",
-      "type": "btheory",
-      "title": "온리약 중 거풍, 산풍습, 습음이 상역한 두통이나 구토",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "천오두川烏頭<br><br>온리약 중 - 온경지통<br>천국의 오두막은 습해선 절대 안돼<br><br>",
-      "images": []
-    },
-    {
-      "id": "theory_1766586847654",
-      "type": "btheory",
-      "title": "아이스크림 설사 치료",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "오수유 吳茱萸<br><br><br>온리약 중 소간하기 온중지사<br>추운 겨울에 수능치느라 <span style=\"color: rgb(85, 170, 255);\">한사</span> 온거 <span style=\"color: rgb(85, 170, 255);\">산한</span><br>오수하느라<span style=\"background-color: rgb(255, 170, 127);\"> 속안</span>이 시꺼멓게 고생했다",
-      "images": [
-        "스크린샷 2025-12-24 오후 11.33.39.png"
-      ]
-    },
-    {
-      "id": "theory_1766586909862",
-      "type": "btheory",
-      "title": "위한구토애역",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>丁香 정향</div><div><br></div><div>온중지통 - 온리약</div><div><br></div><div>강력한 선배의 중지 뻐큐</div>",
-      "images": [
-        "paste-77eda0e244bdf56b26ce851bc7f5ec0735f4e053.jpg",
-        "paste-a212af769b6fcbef40459a6f0f52f9ba61a21c20.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766587652802",
-      "type": "btheory",
-      "title": "溫中散寒 止痛\n脾胃虛寒으로 인한 증상\n\n\n위완냉통, 복통\n\n\n\n구토, 설사\n\n\n\n식욕부진\n\n\n\n\n\n\n寒凝氣滯로 인한 통증\n\n\n냉한성 위통\n\n\n\n",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>高良薑 고량강</div><div><br></div><div>온중 - 온리약</div><div>비위허한</div><div>한@기체</div><div><br></div><div>고량주를 잘마시는게 비위가 좋다</div><div>고량주마시고 지통</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766588717657",
-      "type": "btheory",
-      "title": "진피 vs 청피",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "성숙과실의 과피 vs 미성국 과실의 과피",
-      "images": [
-        "paste-725c46a4863f39b33e5660583bf79a6f7e158351.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766589035864",
-      "type": "btheory",
-      "title": "운향과 탱자나무의 유과",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>枳實 지실</div><div><br></div><div>이기약 중 화담제비</div><div><br></div><div>제비였던 지 실체를 파기함</div>",
-      "images": [
-        "스크린샷 2025-12-25 오전 12.09.53.png",
-        "paste-fe529bb25e5fa4d98b4a16f0f56d24a6135c38e5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766589113200",
-      "type": "btheory",
-      "title": "理氣寬中, 行痰, 消積리기관중 행담 소적",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>枳殼 지각</div><div><br></div><div>이기약 중</div><div>이기적으로 관중도 무시하고 지각</div><div>행창</div>",
-      "images": [
-        "스크린샷 2025-12-25 오전 12.11.20.png"
-      ]
-    },
-    {
-      "id": "theory_1766670322463",
-      "type": "btheory",
-      "title": "기병 - 기가 막혀서 생긴 병",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>香附子 향부자</div><div><br></div><div>이기약의 대표격</div><div><br></div><div>조경지통 - 1조원 1경원이 지통장에 있는 향 부자</div><div>향부자한테 향수뭐쓰냐 물어도 이기적으로 말안해줌</div>",
-      "images": [
-        "스크린샷 2025-12-25 오후 10.43.07.png",
-        "paste-4b66e6dd9b5ce2015060e4fe15d80b82af21434c.jpg",
-        "paste-0e94d3730eef1488f5f0bd471b918c18090005e8.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766670393402",
-      "type": "btheory",
-      "title": "성은 온하고 미는 신하다.",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>烏藥 오약</div><div>행기 - 이기</div><div>오늘 약속이 있어서 <span style=\"color: rgb(85, 170, 255);\">온 신</span>경이 산만한</div>",
-      "images": [
-        "스크린샷 2025-12-25 오후 10.46.12.png"
-      ]
-    },
-    {
-      "id": "theory_1766670500922",
-      "type": "btheory",
-      "title": "降氣止呃 이기약 중 강기지애 하는 약 •  • 降氣止呃",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>柿蒂 시체</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766671012615",
-      "type": "btheory",
-      "title": "조비건위하고 소화를 촉진한다",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>山楂子 산사자</div><div><br></div><div>산사는 소도약중에 고기때문에 막힌거</div><div>활발하게 고기</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>활발한 산에 사는 어린이</b></u></span></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>고기를 너무 오랜만에 먹어서 육적</b></u></span></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>소식화적</b></u></span></div>",
-      "images": [
-        "paste-7bdab565b1067b3f895b184f1b2ed0658939425d.jpg",
-        "paste-1987915020391c01c3ad6d0ca41eb03b3a6e5aba.jpg",
-        "paste-e4cce8dd76d402b6e9ea43cd3dbf32e0d103aab6.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766673160326",
-      "type": "btheory",
-      "title": "驅蟲消積(구충소적)하여 충적복통·소아감적을 치료하고, 潤肺止咳(윤폐지해)하여 폐조해수에 쓴다.",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "榧子(비자)<br><br><span style=\"color: rgb(255, 0, 0);\"><u><b>구충약 중에 윤폐지해 </b></u></span>비자안나옴<br>윤폐지해 - 윤석열 탄핵 시위 전과 있는 사람들",
-      "images": []
-    },
-    {
-      "id": "theory_1766673210275",
-      "type": "btheory",
-      "title": "구충작용을 하고 清熱解毒(청열해독)·涼血止血(량혈지혈)하여 혈열로 인한 토혈·뉵혈·붕루와 온병·역독에 쓴다.",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "貫衆(관중)<br><br>구충약 중 해독 지혈<br>콘서트 보던 관중 벌레물린거 해독 하고 지혈",
-      "images": []
-    },
-    {
-      "id": "theory_1766673446890",
-      "type": "btheory",
-      "title": "광범위하게 적용되는 수렴지혈약은?",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>仙鶴草 선학초</div><div><br></div><div>선생님이 학생의 다양한 출혈을 지혈</div>",
-      "images": [
-        "paste-b2f8b72dd97a79e55bf969a623f658a9ceb89bac.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766673587458",
-      "type": "btheory",
-      "title": "收斂止血(수렴지혈)하여 토혈·뉵혈·혈변·붕루 등 각종 출혈증에 쓴다.",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<strong>棕櫚皮(종려피)<br></strong><br>수렴지혈 약 중 각종 출혈증<br>출혈 종료 지혈 완료 종려피",
-      "images": []
-    },
-    {
-      "id": "theory_1766673629674",
-      "type": "btheory",
-      "title": "연꽃의 뿌리",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>藕節 우절</div><div><br></div><div>수렴지혈이 메인이면서 화어도 하는</div><div>수렴지혈약 중 <span style=\"color: rgb(255, 0, 0);\"><u><b>화이어(fire)</b></u></span>로 지혈 오른팔 절단</div>",
-      "images": [
-        "paste-15688a2ce710af6a86ee9acc15344a0b58468dc4.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766675150783",
-      "type": "btheory",
-      "title": "性凉 味甘苦로 心·肝經에 들어가 혈열로 인한 각종 출혈을 凉血止血하고, 양혈지혈\n\n解毒消癰하여 옹종창독을 치료하며 생용은 양혈, 초탄하면 지혈력",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>大薊 대계</div><div><br></div><div>양혈지혈에 황달</div><div><span style=\"background-color: rgb(0, 170, 0);\">대</span><span style=\"background-color: rgb(255, 0, 0);\">황</span>제&nbsp;</div>",
-      "images": [
-        "paste-c506e2b407a884bde863c6942d5d857a099649cc.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766675241287",
-      "type": "btheory",
-      "title": "性凉 味甘으로 心·肝經에 들어가 혈열로 인한 소량·만성 출혈을 凉血止血하고,\n\n解毒消癰하여 혈뇨·비출혈 등에 쓰이며 생용은 양혈, 초탄하면 지혈",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "小薊 소계<br><br>양혈지혈 중 <span style=\"background-color: rgb(0, 170, 0);\">소</span>옹 <span style=\"background-color: rgb(0, 170, 0);\">소</span>종 뭉친거 푸는거<br>",
-      "images": []
-    },
-    {
-      "id": "theory_1766675685697",
-      "type": "btheory",
-      "title": "생용시 자궁 수축\n性平味甘으로 心·肝經에 들어가 化瘀止血하여 각종 출혈을 치료하고,\n\n行血止痛하여 어혈로 인한 복통·흉복통·산후통을 치료하며 생",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>蒲黃 포황</div><div><br></div><div>화어지혈 + 복통 흉복통 산후통 등 배아픈거 치료</div><div><br></div><div>포황 뿌황 뿡 - 방귀 뿡 시원하게 껴서 배안아파</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766458873371",
-      "type": "btheory",
-      "title": "귀경법의 종류 중\n병증 치료 위한 병인과 상관된 장부경락을 표기",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 12.00.53.png\">",
-      "images": [
-        "스크린샷 2025-12-23 오후 12.00.53.png"
-      ]
-    },
-    {
-      "id": "theory_1766477169864",
-      "type": "btheory",
-      "title": "약물 채취 계절\n- 근 근경류",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "이른 봄이나 늦가을에 캐는 것이 적당",
-      "images": []
-    },
-    {
-      "id": "theory_1766478212075",
-      "type": "btheory",
-      "title": "선폐평천 리수소종",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "마황 효능<br><br>발한해표 + 선폐 +리수소종",
-      "images": [
-        "스크린샷 2025-12-23 오후 5.23.27.png"
-      ]
-    },
-    {
-      "id": "theory_1766478343288",
-      "type": "btheory",
-      "title": "형개 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.25.36.png\">",
-      "images": [
-        "스크린샷 2025-12-23 오후 5.25.36.png"
-      ]
-    },
-    {
-      "id": "theory_1766478524147",
-      "type": "btheory",
-      "title": "강활 vs 독활",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<br><img src=\"스크린샷 2025-12-23 오후 5.27.32.png\"><br>",
-      "images": [
-        "스크린샷 2025-12-23 오후 5.27.32.png"
-      ]
-    },
-    {
-      "id": "theory_1766478548755",
-      "type": "btheory",
-      "title": "미릉골통",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "백지 효능<br><br>꼴통이라 머릿속이 백지다<br><br>백지 만드는 법<br>1. 산에서 제습<br>2. 구멍뚫리나 테스트<br>3. 소중한 백지 완성",
-      "images": [
-        "스크린샷 2025-12-23 오후 5.29.04.png"
-      ]
-    },
-    {
-      "id": "theory_1766478787086",
-      "type": "btheory",
-      "title": "방풍 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.32.02.png\"><br><br>외감풍한으로 인해 야기되는 오한 발열 무한 두통 치료<br><br>풍약 중에 윤제라 칭하게 된 약제",
-      "images": [
-        "스크린샷 2025-12-23 오후 5.32.02.png"
-      ]
-    },
-    {
-      "id": "theory_1766478833985",
-      "type": "btheory",
-      "title": "전정두통(정수리 부근 통증) 치료 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "고본<br><br>발표를 산 한가운데 정상에서 한다 (높을 고)<br>발표 산한 고본밖에 없음<br><br>승습 - 높은곳은 습기도 없음",
-      "images": [
-        "스크린샷 2025-12-23 오후 5.33.21.png"
-      ]
-    },
-    {
-      "id": "theory_1766478884474",
-      "type": "btheory",
-      "title": "구가의 성약",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "생강 효능",
-      "images": [
-        "스크린샷 2025-12-23 오후 5.34.41.png"
-      ]
-    },
-    {
-      "id": "theory_1766479738795",
-      "type": "btheory",
-      "title": "향유 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.48.00.png\"><br>하계에 이것을 응용하는 것은 동계에 마황을 사용하는 것과 같다고 하였다.<br><br>방향성이 있고 중초에 습열을 제거함.",
-      "images": [
-        "스크린샷 2025-12-23 오후 5.48.00.png"
-      ]
-    },
-    {
-      "id": "theory_1766479770842",
-      "type": "btheory",
-      "title": "이명. 서하유: 西河柳",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "정류 효능",
-      "images": []
-    },
-    {
-      "id": "theory_1766487746184",
-      "type": "btheory",
-      "title": "發熱(발열) : 열이 난다.\n微惡風寒(미오풍한) : 바람과 추위를 약간 싫어한다.\n咽乾口渴(인건구갈) : 목이 건조하고 갈증이 난다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "국화 주치",
-      "images": []
-    },
-    {
-      "id": "theory_1766487989206",
-      "type": "btheory",
-      "title": "이것을 시호와 배합하면 昇提(승제)하고 갈근과 배합하면 透疹(투진)하는 효능이 증강된다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "승마 효능<br><br>",
-      "images": [
-        "스크린샷 2025-12-23 오후 8.05.19.png"
-      ]
-    },
-    {
-      "id": "theory_1766542067274",
-      "type": "btheory",
-      "title": "氣分實熱로 인한 고열번갈에 석고와 배합시 상수작용을 한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "지모<br><br>지모 - 쿨한느낌<br>기분실열 기분이 열받아도 쿨한걸 유지<br>청열사화약 중 자음 - 음의 기운 보충 - 쿨한걸 유지&nbsp;",
-      "images": [
-        "스크린샷 2025-12-24 오전 11.06.56.png"
-      ]
-    },
-    {
-      "id": "theory_1766542444277",
-      "type": "btheory",
-      "title": "번열구갈, 구설생창, 소편부리, 림삽동통 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>담죽엽 효능 주치<br></div>",
-      "images": [
-        "스크린샷 2025-12-24 오전 11.12.47.png",
-        "스크린샷 2025-12-24 오전 11.13.52.png"
-      ]
-    },
-    {
-      "id": "theory_1766542621590",
-      "type": "btheory",
-      "title": "苦寒한 성미로 淸降하여 삼초의 화 제거 - 량혈지혈 고열황달 혈열출혈을 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>梔子치자 효능 주치</div><div><br></div><div>사와라는 쟤 뻔뻔한 습관을 해독해주자</div><div><br></div>",
-      "images": [
-        "스크린샷 2025-12-24 오전 11.16.23.png"
-      ]
-    },
-    {
-      "id": "theory_1766542766658",
-      "type": "btheory",
-      "title": "淸肝瀉火청간사화, 明目退翳명목퇴예\n거풍열, 청간명목의 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>靑葙子 청상자 효능 주치</div><div>저 상자만 치우면 명목상 퇴근 예</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766542870583",
-      "type": "btheory",
-      "title": "淸熱燥濕 瀉火解毒, 지혈 안태",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>黃芩황금 효능 주치<br></div>",
-      "images": [
-        "스크린샷 2025-12-24 오전 11.21.00.png"
-      ]
-    },
-    {
-      "id": "theory_1766543021908",
-      "type": "btheory",
-      "title": "淸熱燥濕 瀉火解毒",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>黃連황련 효능<br></div><div>오늘 수유했는데 탄산구토하는 황당한련</div><div><br></div><div>너무 황당한 련때문에 심장이 뜨겁다</div>",
-      "images": [
-        "스크린샷 2025-12-24 오전 11.23.37.png"
-      ]
-    },
-    {
-      "id": "theory_1766543074318",
-      "type": "btheory",
-      "title": "知母와 相須상수 하는 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "黃柏황백 효능",
-      "images": [
-        "스크린샷 2026-10-01 오후 8.37.41.png",
-        "스크린샷 2026-10-01 오후 8.37.52.png"
-      ]
-    },
-    {
-      "id": "theory_1766543149795",
-      "type": "btheory",
-      "title": "肝經의 熱盛 ,下焦濕熱 을 치료하는 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "용담초<br>용감한 초딩 싹안정형",
-      "images": [
-        "스크린샷 2025-12-24 오전 11.25.13.png"
-      ]
-    },
-    {
-      "id": "theory_1766543196645",
-      "type": "btheory",
-      "title": "청열조습, 거풍살충, 이뇨",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "苦參 고삼의 효능&nbsp;<br>조급한 고삼이 독서실 벌레보고 오줌쌈",
-      "images": []
-    },
-    {
-      "id": "theory_1766543302097",
-      "type": "btheory",
-      "title": "우황청심환에 가하여眩暈煩鬱 현훈번울, 痰涎壅塞 담연옹색 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "大豆黃卷 대두황권 효능<br><br>청열이습 - 청열조습",
-      "images": [
-        "스크린샷 2025-12-24 오전 11.26.57.png"
-      ]
-    },
-    {
-      "id": "theory_1766543950461",
-      "type": "btheory",
-      "title": "현삼과 조합할 때\n열사가 혈분에 들어가 생긴 발반, 발진, 토혈뉵을 치료한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "生地黃 생지황 乾地黃 건지황 효능",
-      "images": [
-        "paste-178ebe32940e0fa07ea7edbc8647757c2bb9de4c.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766544110537",
-      "type": "btheory",
-      "title": "血滯經閉, 痛經 치료熱入血分열입혈분, 發斑疹발반진,  吐衄토뉵,  熱淋 열림 치료목단피와 상수치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "赤芍藥 적작약 효능",
-      "images": [
-        "paste-22d609992045ea83083ad316941b6648f5a39488.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766544195275",
-      "type": "btheory",
-      "title": "량혈활혈(凉血活血), 청열량혈(淸熱凉血), 해독투진(解毒透疹)",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>紫草 자초 효능</div><div><br></div><div>노동조합 투쟁은 자기들이 자초한것이야</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766544802451",
-      "type": "btheory",
-      "title": "성미는 감 한 하고 청열하여 위를 상하지않게함.\n맑은 향기가 있어 폐경풍열을 선산하고\n심위의 열독을 풀어 산열해독의 요약으로 쓰임.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "金銀花 금은화 효능 주치<br><br>차가운 피 지리는 실력으로<br>소풍가서 청소년끼리 돈땀<br>도박 중독은 해독",
-      "images": [
-        "스크린샷 2026-10-01 오후 8.53.29.png"
-      ]
-    },
-    {
-      "id": "theory_1766544880576",
-      "type": "btheory",
-      "title": "瘡家의 聖藥이라 불림.외상내옹, 라력을 치료.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div><div>連翹 연교 효능 주치</div><div>창가의 성약 창문을 연교</div><div>소옹산결 소 오늘 산걸 배를 연교 해독하려</div></div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>외상내옹 왜 샀냐옹</b></u></span></div>",
-      "images": [
-        "스크린샷 2025-12-24 오전 11.53.42.png"
-      ]
-    },
-    {
-      "id": "theory_1766544952341",
-      "type": "btheory",
-      "title": "乳癰의 초기에 적합한 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "포공영 의 효능",
-      "images": [
-        "paste-630d132e7da91120ab4074cc698ba86acfbc7fe4.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766545052589",
-      "type": "btheory",
-      "title": "이것과 백렴의 공통된 효능 - 소종\n열증과 부종의 증상 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "반변련 半邊蓮<br><br>청열해독인데 병신련이 돼 퉁퉁부은 퉁퉁이",
-      "images": []
-    },
-    {
-      "id": "theory_1766553903394",
-      "type": "btheory",
-      "title": "화어배농(化瘀排膿)\n장옹(腸癰) → 급·만성 충수염, 복강 농양\n폐옹(肺癰) → 폐농양, 화농성 폐질환\n\n\n •  •  • 排膿祛瘀 清熱解毒",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "패장초<br><br>폐옹 장옹 폐장옹 패장초",
-      "images": []
-    },
-    {
-      "id": "theory_1766554290222",
-      "type": "btheory",
-      "title": "肝腎虛熱을 淸退하는 退熱除蒸에 상용하는 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "地骨皮 지골피<br>량혈퇴증 청설폐열 - 청허열약<br><br>땅에 뼈랑 피가 있는지 청소년들이 살펴요(설폐열)",
-      "images": [
-        "스크린샷 2025-12-24 오후 2.29.34.png"
-      ]
-    },
-    {
-      "id": "theory_1766554506254",
-      "type": "btheory",
-      "title": "성미는 고 한 무독하다.\n오래 끓이면 사하력이 감소한다.\n우리나라에서는 장군풀을 사용한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "大黃 대황 효능 주치",
-      "images": [
-        "paste-6d706ba19010af2088fd6afacfbd6dc5c16c6d15.jpg",
-        "paste-bd820c5d0891c0021165ad3f22893f81f01baa82.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766554744218",
-      "type": "btheory",
-      "title": "성미가 감 평 하고 기름기가 많아 장을 윤활한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "火麻仁 화마인 효능<br><br>윤하약 먹고 똥 쌀 준비하고 있는데<br>노인이와서 자네가 양보좀 혀 (자양보허) 해서 화 마이 난다",
-      "images": [
-        "스크린샷 2025-12-24 오후 2.37.49.png",
-        "스크린샷 2025-12-24 오후 2.38.28.png"
-      ]
-    },
-    {
-      "id": "theory_1766554888234",
-      "type": "btheory",
-      "title": "윤장통변 하기행기 이수소종",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<h3><span style=\"font-weight: 400;\">郁李仁 욱리인 효능</span><br></h3><div><u><b>오줌싸개라 놀리니까 욱했어</b></u></div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766555028906",
-      "type": "btheory",
-      "title": "기원식물은 팥꽃나뭇과에 속한다.\n감초와 상반하므로 같이 쓰지않는다.\n(사하작용이 억제되나 독성이 증가한다.)",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "芫花 원화 효능<br><br>푸른주스 원샷 화장실 직행<br><br>사와줄수있어? 살충해도 안시드는 꽃으로 -&gt; 원화",
-      "images": [
-        "paste-3f4972b283c972eb078f327cdcbb298e8fcb9d05.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766555142713",
-      "type": "btheory",
-      "title": "성미는 신 열 유독 하고 한사로 인한 장도 폐새 - 완복창통에 사용.\n장원소가 참관탈문斬關奪門의 효능이 있다고 함.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "巴豆 파두 효능<br><br>사한적 - 차갑게 막힌것을 싸게함<br>+ 거담<br>파도파도 이야기(담)가 나온다&nbsp;",
-      "images": [
-        "paste-93cbff7b4ac89d56ae7a8025cbab01387eb78770.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766555357871",
-      "type": "btheory",
-      "title": "두릅나무과 땅두릅의 뿌리",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>獨活 독활 효능</div><div>독하게 싸운뒤 거풍습지비통</div><div>독하기론 해군 대표</div>",
-      "images": [
-        "스크린샷 2025-12-24 오후 2.49.06.png"
-      ]
-    },
-    {
-      "id": "theory_1766555501553",
-      "type": "btheory",
-      "title": "족소음경에 작용하여 복풍두통 치료\n요부이하의 비통 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "독활 주치",
-      "images": [
-        "paste-95dc73c6e9a412e34afe2c5b79e62d032c9e987c.jpg",
-        "paste-800bd54b3ca31a57d7ba4f4b31fd895952889b8a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766555625395",
-      "type": "btheory",
-      "title": "走竄性(약효가 머물지 않고 돌아다님)이 강하여 기혈을 모상하는 부작용이 있어 과다하게 사용하지않음.통락락 x 통경락 o",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "威靈仙 위령선<br>&nbsp;소담축음 소 담와서 죽음 (유령선보고깜짝놀래서)<br><br>위령선 (배타고)<br>치골경 (골프 치고올경)",
-      "images": [
-        "paste-c3dd04f114eb23475f39ec75407f2f22045a9b84.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766556138036",
-      "type": "btheory",
-      "title": "풍습을 제거하는 약물들은 대개 신 조 하여 상음傷陰하는데 오직 이 약물은 질 윤 하여 조 하지 않음.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "秦艽 진교 효능 주치<br><br>거풍습서근활락약 인듯하지만 거풍습지비통약<br>청허열약인듯하지만 거풍습지비통약<br>너 싸움 진교?<br><span style=\"background-color: rgb(255, 170, 127);\">열빼고 황제 퇴출</span>이다<br><br>풍약중의 윤제",
-      "images": [
-        "paste-5801ffb68c102e37f622f3263ba70ae1b6a499ff.jpg",
-        "paste-5d0408c157dd65f7c455274f45d7f257f360731d.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766556233046",
-      "type": "btheory",
-      "title": "風濕痒痛 (가렵고 아픈 풍습)\n四肢拘攣 (사지 구련)\n腰膝疼痛 요슬동통\n濕疹 치료\n두릅나무과 엄나무 수피이고 외용불가하다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "海桐皮 해동피 효능",
-      "images": [
-        "paste-66aa4e3452ba19940806175c975170cc37fbbd39.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766556296720",
-      "type": "btheory",
-      "title": "독성이 강하여 사용 시 주의해야함.\n놋젓가락나물_괴근이 기원.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "草烏 초오 효능 주치<br><br>거풍습지비통약 중 아프다고 초딩 5학년이<br>온거야 지통장들고 온경지통",
-      "images": [
-        "paste-fe4281e723334e5021e25859d7b75216e8c0deac.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766556941305",
-      "type": "btheory",
-      "title": "中焦濕邪로 인해 식사가 힘들 때 사용.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "木瓜 모과 효능 주치<br><br>모과 뭐가 문젤까 화살이 습 위로가네",
-      "images": [
-        "paste-ca966a00a06587ce8de2430b61aaac91576a73a3.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766557892524",
-      "type": "btheory",
-      "title": "희렴과 배합하면 상수작용을 한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>臭梧桐 취오등 효능 주치</div><div><br></div><div><div>취해서 떨어져 반신불수됨 / 취했을땐 진통제먹는걸 지양해라</div></div>",
-      "images": [
-        "paste-ea14a43521724b8b660541f91855b35d30a30c0e.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766558106000",
-      "type": "btheory",
-      "title": "간 신에 작용.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>桑寄生 상기생 효능</div><div><br></div><div>기생 임신 시킴</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>거풍습강근골약 중 안태</b></u></span></div>",
-      "images": [
-        "paste-9775b8dc6618281e679c97a7eabb7b1c15666ca5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766582651924",
-      "type": "btheory",
-      "title": "방향화습하면서 안과질환 치료\n음액을 모손 耗損 하기 쉬우므로 음허내열, 다한 인 경우에는 복용을 금한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "蒼朮 창출 효능",
-      "images": [
-        "paste-681d54221f5a0cda6311d92eefd2bcc127b9cdf0.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766582825645",
-      "type": "btheory",
-      "title": "瀉實滿, 降逆平喘, 平胃調中, 消痰化食行氣, 導滯, 燥濕",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "厚朴 후박 효능 주치<br><br>행기조습 - 방향화습<br>하기(기를 내리는게 밖으로 나와서 환기하는)",
-      "images": [
-        "paste-0a0f92288330339b3709f0f6b60b1cbb53537f59.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766583004976",
-      "type": "btheory",
-      "title": "化濕醒脾, 醒脾開胃 화습성비, 성비개위",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "藿香 곽향 효능 주치<br><div><br></div>",
-      "images": [
-        "paste-ccb21d8730115a983a510e0c9148f43924683114.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766583154743",
-      "type": "btheory",
-      "title": "조습행기 온중지구",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "초두구<br><br>조습행기 - 방향화습<br><br>온 지구에서 가장 행복한 기분 인 초딩 두마리",
-      "images": []
-    },
+  "poje": [
     {
       "id": "poje_1792048058401",
       "type": "poje",
@@ -29483,6 +28467,1024 @@ window.MASTER_DATA = {
       "title": "【역방향】\n豨薟草(희렴초)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
       "category": "포제학 개념",
       "contentHtml": "• 酒蒸(주증).<br>희희 취했어<br><br><br><ul><li>시험 대비 포인트 (주증 목적): 생희렴초는 한성(寒性)과 자극성(구토·위장 자극 유발 등)이 있어, 주증을 거치면 성질이 온화해지고 독성·부작용이 줄어들며, 거풍습(祛風濕)·통경락(通經絡)·강근골 작용이 한층 부드럽고 효과적으로 발휘됩니다.</li></ul>",
+      "images": []
+    }
+  ],
+  "theory": [
+    {
+      "id": "theory_1767065570890",
+      "type": "btheory",
+      "title": "효능이 아닌것은? 청열",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>薑黃 강황</div><div><br></div><div>활혈거어 - <span style=\"background-color: rgb(255, 170, 127);\">통경 행기</span></div><div><br></div><div>강한 놈이랑 싸우는데</div><div>팍 피나게하니까 행복한 기분</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-5b88813caffe2f62410da7bfd84044f79d6dc704.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-4fc7cafef550c2ae583360699730573856da3021.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767065801797",
+      "type": "btheory",
+      "title": "어혈 제거 및 통증 완화 (활혈거어, 활혈지통):효능: 혈액순환을 돕고 뭉친 피(어혈)를 풀어줍니다.\n주치: 무월경(경폐), 산후의 오로 체류,",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>虎杖根 호장근</div><div>활혈거어약 중</div><div>리습열 하고 장군앞에 있으니까 기침하지마라</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1767066156948",
+      "type": "btheory",
+      "title": "인혈인화하행작용으로 치료할 수 있는 적응증이 아닌 것은?",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>牛膝 우슬</div><div><br></div><div>인혈인화하행</div><div>하체에 힘이 없어 오줌을 지렸더니 웃음거리가 됐다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-ba70c1ce0f50d478789d1302f566c2608466c592.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-16e4f4cf1dd32e7f4ccc9b8db615e5a3a4dd8d24.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767066285957",
+      "type": "btheory",
+      "title": "행 하므로 정지하지않음\n행혈맥 통유즙\n활혈소옹\n이뇨통림",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>王不留行 왕불류행</div><div><br></div><div>왕이 불륜하러 활발하게 걸어가는 이유는 하유 하러</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e1c3b8034756d73fc43722e7e1ab342014536662.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-effb9899e2949e0fb604547c720c33ac46a91a52.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-77aecf01d9caeaf7dfc694aafc533bdc437a8673.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074615804",
+      "type": "btheory",
+      "title": "咳逆喘滿 치료咳喘痰多色黃 치료폐경에 작용하여 하강을 주관",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>前胡 전호</div><div><br></div><div>청화열담 중에</div><div>선산풍열 - 선생님이 담넘어갔다고 전해듣고 열냄</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-dd343eb011948c4b1dec301d2dc4932f63ab049a.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074871055",
+      "type": "btheory",
+      "title": "대나무 마디 사이에 분비액이 고여 응결된 덩어리",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>天竺黃 천축황</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-9fd985d30ba8b68c33c64852747a89ecd3b3d5af.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074915514",
+      "type": "btheory",
+      "title": "감초와 배합했을 때 상반 작용 일으킴",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>海藻 해조</div><div>담에서 연경누나 뽀뽀해줘</div><div>리수소종</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f57a0c8613702517a1766727c72bd86a9e327b6f.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767075415377",
+      "type": "btheory",
+      "title": "폐 대장에 작용",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>杏仁 행인</div><div><br></div><div>화담지해평천약 중에 윤장통편은 소자랑 행인</div><div>근데 소자는 강기화담있음</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-95d68a7746e252edf3d966cdaf57b78221ddaee4.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-78f05d771aa27db64c3d6d7196c53396d685347a.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767076170905",
+      "type": "btheory",
+      "title": "강기(降氣): '기를 아래로 내린다'는 뜻입니다. 소자는 기가 위로 치밀어 올라 발생하는 기침, 가래, 숨 가쁨(천식)을 진정시키기 위해 기운을",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>蘇子 소자</div><div><br></div><div>화담지해평천약?</div><div><br></div><div>기를내려서 지해평천하게해줌</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1767078350658",
+      "type": "btheory",
+      "title": "자귀나무의 줄기껍질\n해울안신 (解鬱安神):효능: 가슴속에 뭉쳐 있는 우울한 기운을 풀어주고 정신을 안정시킵니다.\n주치: 정서적인 억압으로 인한 ",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>合歡皮 합환피</div><div><br></div><div>합격한거 환영해</div><div>안신약 중에 속에 뭉친거 합격했으니까 이제 풀어</div><div>같은 개념으로 소종까지</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1767083395968",
+      "type": "btheory",
+      "title": "평간식풍 (平肝熄風):효능: 간의 양기가 지나치게 치솟는 것을 누르고, 간의 열로 인해 발생하는 풍(風)을 잠재웁니다.\n주치: 고열로 인한 경련",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>羚羊角 영양각</div><div><br></div><div>평간식풍 중에 청간명목 청열해독</div><div>명목 해독?</div><div><br></div>",
+      "images": []
+    },
+    {
+      "id": "theory_1767084482225",
+      "type": "btheory",
+      "title": "전복 껍데기",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>石決明 석결명</div><div><br></div><div>잠양약 중에 명목 - 결명</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-15d6f17f195c90886ede2ef23672db2886dd328b.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767098332379",
+      "type": "btheory",
+      "title": "신산온통 (辛散溫通): * 의미: 맛이 맵고(辛) 성질이 따뜻하여(溫), 뭉친 것을 흩어버리고(散) 막힌 곳을 시원하게 소통시킨다(通)는 뜻입니",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "蘇合香 소합향<br><br>개규약 중<br>방향 - 소나무향으로<br>",
+      "images": []
+    },
+    {
+      "id": "theory_1767098843828",
+      "type": "btheory",
+      "title": "비폐신 보익",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<img src=\"paste-5df1f1dbe4633458c80539d534926ddcfafbee8d.jpg\"><br>산약",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-95b176666d968fdbf5d755d442fb20d6d1fd575f.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-155eb15eef258a800a2ff3f48c92218b3667e770.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-5df1f1dbe4633458c80539d534926ddcfafbee8d.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099079105",
+      "type": "btheory",
+      "title": "보중익기 (補中益氣):의미: '중초(中焦, 소화기관)'를 보하고 '기(氣)'를 더해준다는 뜻입니다.\n작용: 비장과 위장의 기능을 튼튼하게 하여 ",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>大棗 대조</div><div><br></div><div>보기약중에</div><div>안신까지...</div><div>돈대줘 걱정마</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1767099449305",
+      "type": "btheory",
+      "title": "小更淋痙 소경림경 치료",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>淫羊藿 음양곽</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-37ef0e96870bd5d5dc4775e21c6d6154c55a963b.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099572401",
+      "type": "btheory",
+      "title": "평천하는 효능",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>補骨脂 보골지</div><div><br></div><div>보신장양 - 보양</div><div>보고올지 왔다갔다 바쁘다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-02486bbe53c3549aa911a58f938dcd52572fc3dc.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099783842",
+      "type": "btheory",
+      "title": "육두구와 효능 유사",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>鎖陽 쇄양</div><div><br></div><div>보신 저양 쇠로 된 양이에요</div><div>쇠로 된 장이라 윤장</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-a4bede0456592fcc369729d6c06b04222f894158.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099982665",
+      "type": "btheory",
+      "title": "간신경 보익하는 요약",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>熟地黃 숙지황</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-2b7f776871d7ca6868443994c726a0db140f1cc4.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-6a49de8be53465f7e4664e59d66fe43c9f4a26a7.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ac1f0f35088069389c7abf3c3b43c0c890a11321.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100117550",
+      "type": "btheory",
+      "title": "藜蘆와 배합금기肝脾不和간비불화로 인한 腹痛에 사용",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>白芍藥 백작약</div><div><br></div><div>보혈약 중</div><div>자갸 평화같냥</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-aee690d7d610149fc83cfbe46f2a830dab700f93.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100545901",
+      "type": "btheory",
+      "title": "초롱꽃과 잔대의 뿌리이다\n양음청폐 거담의 효능이있다\n익위생진의 효능으로 위음허증을 주치한다\n폐위상음으로 인한 열이 있는 경우에 적당하며 허한에 ",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>沙參 사삼</div><div>사막에서 인삼을 캠 - 생진 (촉촉하게 해줌)</div><div>양음 - 보음</div><div>청폐 거담 (사막이라 목이 캑캑)</div><div><br></div><div>익위생진</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-7cee9718703c68c0ece6ef27dfcd41da9e540c3d.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100849172",
+      "type": "btheory",
+      "title": "자음윤폐\n폐의 진액을 보충함마른기침, 폐결핵성 기침, 구강 건조\n보비익기\n소화기 기운을 북돋움비위허약, 전신 무력감, 식욕 부진\n윤폐익신\n신장의",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "黃精 황정",
+      "images": []
+    },
+    {
+      "id": "theory_1767100886343",
+      "type": "btheory",
+      "title": "두충과 배합\n자보간신 익정명목 (눈을 뜨게해줌)",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>枸杞子 구기자</div><div>시험지를 구기자 교수가 눈을 뜨게 도와줌</div><div><br></div><div>자음윤폐 - 자음 보음</div><div>생진양위 - 진액을 생성하고 위를 보호</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f77ed31485b4cecd44b1a36ff6518f27a4480c29.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101356090",
+      "type": "btheory",
+      "title": "골증노열(骨蒸勞熱)\n\n수렴지한(收斂止汗), 익기(益氣), 청열(淸熱)",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>浮小麥 부소맥</div><div><br></div><div>지한약 + 익기 기운보충 소맥</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-d44c1c02fd24e3e30a212d47e4e511a21c9d2d1f.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101379735",
+      "type": "btheory",
+      "title": "止汗\n수렴 지한",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>麻黃根 마황근</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-46615982919848c0e6369507f688bd3ce71fa6dd.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101405732",
+      "type": "btheory",
+      "title": "청허열 작용을 가진 지한약익위생진",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>糯稻根 나도근(벼뿌리)</div><div><br></div><div>허열 + 익위생진</div><div><br></div><div>허열 -&gt; 허언증 자꾸 자기도 그랬다는 구라쟁이</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1767101584854",
+      "type": "btheory",
+      "title": "수렴지혈",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>赤石脂 적석지</div><div><br></div><div>삽장지사도 하면서 지혈까지?</div><div>똥 막기 - 피도 나서 빨간색 똥 돌로 막기</div><div><br></div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-9369d5db1c66ae54e5728e934f008372dd9f8b57.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101603965",
+      "type": "btheory",
+      "title": "지사약 중 살충작용",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>石榴皮 석류피</div><div><br></div><div>석류먹고 피똥싸는거 막자</div><div>석류에는 벌레가 안꼬인다</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1767101765786",
+      "type": "btheory",
+      "title": "유정에 익신고정 - 성욕이 없음에도 정액이 저절로 나옴",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>蓮子肉 연자육</div><div><br></div><div>보비지사 익신고정 거습지대면 검실인데</div><div>보비지사 익신고정 양심안신이면 연자육?</div><div><br>고기가 연하니까 안심해?<br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-2dbc6bf22f8077ecc42451e4728e429fec72c9b6.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101822912",
+      "type": "btheory",
+      "title": "습열로 인한 소변불리에는 사용금지",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>山茱萸 산수유</div><div><br></div><div>수렴 고삽 - 삽장</div><div>보익간신 - 양위 유정 활정 유뇨 허한 치료</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-6da75e59ef2e35fc307dc9ee527b2e8740e29fad.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767102115944",
+      "type": "btheory",
+      "title": "解毒殺蟲 補火助陽 通便보화조양 통변",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>硫黃 유황</div><div><br></div><div>살충을 지양해서 유황을 몸에 발라 벌레가 안꼬이게 하는걸 선택함</div><div><br></div><div>유황 장을 유하게 함</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-2c6121b8fbb96ccefab3d3db3801f563e9c3961a.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767102202365",
+      "type": "btheory",
+      "title": "蝕瘡을 치료",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>斑猫 반묘</div><div><br></div><div>파혈산결 - 반말모드에 빡쳐 술자리 산걸 파하게 함</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-9da716fb88d7b92bf0ef0a9c7a1c1ae714f8ffad.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766584233393",
+      "type": "btheory",
+      "title": "腎火를 瀉한다. 腎火를 淸泄한다.相火偏旺으로 발생하는 遺精 치료",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div><br></div><div>澤瀉 택사 효능 주치<br></div><div><br></div><div>이수소종약 중</div><div>이수 삼습 청신화</div><div>삼습억(30억) 택스로 냈다는 신화</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-f3465701e5ed635611f85ce95b2697ad979d42ca.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766584298289",
+      "type": "btheory",
+      "title": "止瀉",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<br><div>의이인</div><div>이수소종 - 이습</div><div>의인 중 청소년의 비율이 열배농</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-1752c0410f9528d248c5b65eef52a27fa738a6a2.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766585317593",
+      "type": "btheory",
+      "title": "이소변, 하초로 들어가 습열을 청리",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "지부자<br><br>이뇨통림약 중 청열<br>하초로 들어가 - 바닥부터 시작한<br>청소년부터 열심히 하면 땅부자가 될 수 있다",
+      "images": []
+    },
+    {
+      "id": "theory_1766586198092",
+      "type": "btheory",
+      "title": "2번빼고 이 약물의 특징\n거한의 요약\n회양구역의 약효가 강하여 오직 하초에 작용하며 겸하여 온중하는 효능\n비신양허라서 비는 가능하지만 폐는 아님",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "부자附子<br><br>회양구역 - 온리약에서 부자 뿐<br>회양구역 자체가 온리약 효능 - 이 구역을 꽉 잡고 있는 부자<br>보화조양 - 조화보양 - 좋아보여",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-e26a2e5485ae5b68db057557cc07e2ab95e069fc.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-29e7a6c4b84f215d1612253c9ec8e50c1e427bd9.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766586224911",
+      "type": "btheory",
+      "title": "온리약 중 거풍, 산풍습, 습음이 상역한 두통이나 구토",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "천오두川烏頭<br><br>온리약 중 - 온경지통<br>천국의 오두막은 습해선 절대 안돼<br><br>",
+      "images": []
+    },
+    {
+      "id": "theory_1766586847654",
+      "type": "btheory",
+      "title": "아이스크림 설사 치료",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "오수유 吳茱萸<br><br><br>온리약 중 소간하기 온중지사<br>추운 겨울에 수능치느라 <span style=\"color: rgb(85, 170, 255);\">한사</span> 온거 <span style=\"color: rgb(85, 170, 255);\">산한</span><br>오수하느라<span style=\"background-color: rgb(255, 170, 127);\"> 속안</span>이 시꺼멓게 고생했다",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.33.39.png"
+      ]
+    },
+    {
+      "id": "theory_1766586909862",
+      "type": "btheory",
+      "title": "위한구토애역",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>丁香 정향</div><div><br></div><div>온중지통 - 온리약</div><div><br></div><div>강력한 선배의 중지 뻐큐</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-77eda0e244bdf56b26ce851bc7f5ec0735f4e053.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-a212af769b6fcbef40459a6f0f52f9ba61a21c20.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766587652802",
+      "type": "btheory",
+      "title": "溫中散寒 止痛\n脾胃虛寒으로 인한 증상\n\n\n위완냉통, 복통\n\n\n\n구토, 설사\n\n\n\n식욕부진\n\n\n\n\n\n\n寒凝氣滯로 인한 통증\n\n\n냉한성 위통\n\n\n\n",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>高良薑 고량강</div><div><br></div><div>온중 - 온리약</div><div>비위허한</div><div>한@기체</div><div><br></div><div>고량주를 잘마시는게 비위가 좋다</div><div>고량주마시고 지통</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1766588717657",
+      "type": "btheory",
+      "title": "진피 vs 청피",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "성숙과실의 과피 vs 미성국 과실의 과피",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-725c46a4863f39b33e5660583bf79a6f7e158351.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766589035864",
+      "type": "btheory",
+      "title": "운향과 탱자나무의 유과",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>枳實 지실</div><div><br></div><div>이기약 중 화담제비</div><div><br></div><div>제비였던 지 실체를 파기함</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오전 12.09.53.png",
+        "extracted_anki/images/본초_국시_6~11장/paste-fe529bb25e5fa4d98b4a16f0f56d24a6135c38e5.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766589113200",
+      "type": "btheory",
+      "title": "理氣寬中, 行痰, 消積리기관중 행담 소적",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>枳殼 지각</div><div><br></div><div>이기약 중</div><div>이기적으로 관중도 무시하고 지각</div><div>행창</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오전 12.11.20.png"
+      ]
+    },
+    {
+      "id": "theory_1766670322463",
+      "type": "btheory",
+      "title": "기병 - 기가 막혀서 생긴 병",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>香附子 향부자</div><div><br></div><div>이기약의 대표격</div><div><br></div><div>조경지통 - 1조원 1경원이 지통장에 있는 향 부자</div><div>향부자한테 향수뭐쓰냐 물어도 이기적으로 말안해줌</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 10.43.07.png",
+        "extracted_anki/images/본초_국시_6~11장/paste-4b66e6dd9b5ce2015060e4fe15d80b82af21434c.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-0e94d3730eef1488f5f0bd471b918c18090005e8.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766670393402",
+      "type": "btheory",
+      "title": "성은 온하고 미는 신하다.",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>烏藥 오약</div><div>행기 - 이기</div><div>오늘 약속이 있어서 <span style=\"color: rgb(85, 170, 255);\">온 신</span>경이 산만한</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 10.46.12.png"
+      ]
+    },
+    {
+      "id": "theory_1766670500922",
+      "type": "btheory",
+      "title": "降氣止呃 이기약 중 강기지애 하는 약 •  • 降氣止呃",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>柿蒂 시체</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1766671012615",
+      "type": "btheory",
+      "title": "조비건위하고 소화를 촉진한다",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>山楂子 산사자</div><div><br></div><div>산사는 소도약중에 고기때문에 막힌거</div><div>활발하게 고기</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>활발한 산에 사는 어린이</b></u></span></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>고기를 너무 오랜만에 먹어서 육적</b></u></span></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>소식화적</b></u></span></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-7bdab565b1067b3f895b184f1b2ed0658939425d.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-1987915020391c01c3ad6d0ca41eb03b3a6e5aba.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-e4cce8dd76d402b6e9ea43cd3dbf32e0d103aab6.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766673160326",
+      "type": "btheory",
+      "title": "驅蟲消積(구충소적)하여 충적복통·소아감적을 치료하고, 潤肺止咳(윤폐지해)하여 폐조해수에 쓴다.",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "榧子(비자)<br><br><span style=\"color: rgb(255, 0, 0);\"><u><b>구충약 중에 윤폐지해 </b></u></span>비자안나옴<br>윤폐지해 - 윤석열 탄핵 시위 전과 있는 사람들",
+      "images": []
+    },
+    {
+      "id": "theory_1766673210275",
+      "type": "btheory",
+      "title": "구충작용을 하고 清熱解毒(청열해독)·涼血止血(량혈지혈)하여 혈열로 인한 토혈·뉵혈·붕루와 온병·역독에 쓴다.",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "貫衆(관중)<br><br>구충약 중 해독 지혈<br>콘서트 보던 관중 벌레물린거 해독 하고 지혈",
+      "images": []
+    },
+    {
+      "id": "theory_1766673446890",
+      "type": "btheory",
+      "title": "광범위하게 적용되는 수렴지혈약은?",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>仙鶴草 선학초</div><div><br></div><div>선생님이 학생의 다양한 출혈을 지혈</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-b2f8b72dd97a79e55bf969a623f658a9ceb89bac.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766673587458",
+      "type": "btheory",
+      "title": "收斂止血(수렴지혈)하여 토혈·뉵혈·혈변·붕루 등 각종 출혈증에 쓴다.",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<strong>棕櫚皮(종려피)<br></strong><br>수렴지혈 약 중 각종 출혈증<br>출혈 종료 지혈 완료 종려피",
+      "images": []
+    },
+    {
+      "id": "theory_1766673629674",
+      "type": "btheory",
+      "title": "연꽃의 뿌리",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>藕節 우절</div><div><br></div><div>수렴지혈이 메인이면서 화어도 하는</div><div>수렴지혈약 중 <span style=\"color: rgb(255, 0, 0);\"><u><b>화이어(fire)</b></u></span>로 지혈 오른팔 절단</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-15688a2ce710af6a86ee9acc15344a0b58468dc4.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766675150783",
+      "type": "btheory",
+      "title": "性凉 味甘苦로 心·肝經에 들어가 혈열로 인한 각종 출혈을 凉血止血하고, 양혈지혈\n\n解毒消癰하여 옹종창독을 치료하며 생용은 양혈, 초탄하면 지혈력",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>大薊 대계</div><div><br></div><div>양혈지혈에 황달</div><div><span style=\"background-color: rgb(0, 170, 0);\">대</span><span style=\"background-color: rgb(255, 0, 0);\">황</span>제&nbsp;</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-c506e2b407a884bde863c6942d5d857a099649cc.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766675241287",
+      "type": "btheory",
+      "title": "性凉 味甘으로 心·肝經에 들어가 혈열로 인한 소량·만성 출혈을 凉血止血하고,\n\n解毒消癰하여 혈뇨·비출혈 등에 쓰이며 생용은 양혈, 초탄하면 지혈",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "小薊 소계<br><br>양혈지혈 중 <span style=\"background-color: rgb(0, 170, 0);\">소</span>옹 <span style=\"background-color: rgb(0, 170, 0);\">소</span>종 뭉친거 푸는거<br>",
+      "images": []
+    },
+    {
+      "id": "theory_1766675685697",
+      "type": "btheory",
+      "title": "생용시 자궁 수축\n性平味甘으로 心·肝經에 들어가 化瘀止血하여 각종 출혈을 치료하고,\n\n行血止痛하여 어혈로 인한 복통·흉복통·산후통을 치료하며 생",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>蒲黃 포황</div><div><br></div><div>화어지혈 + 복통 흉복통 산후통 등 배아픈거 치료</div><div><br></div><div>포황 뿌황 뿡 - 방귀 뿡 시원하게 껴서 배안아파</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1766458873371",
+      "type": "btheory",
+      "title": "귀경법의 종류 중\n병증 치료 위한 병인과 상관된 장부경락을 표기",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 12.00.53.png\">",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.00.53.png"
+      ]
+    },
+    {
+      "id": "theory_1766477169864",
+      "type": "btheory",
+      "title": "약물 채취 계절\n- 근 근경류",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "이른 봄이나 늦가을에 캐는 것이 적당",
+      "images": []
+    },
+    {
+      "id": "theory_1766478212075",
+      "type": "btheory",
+      "title": "선폐평천 리수소종",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "마황 효능<br><br>발한해표 + 선폐 +리수소종",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.23.27.png"
+      ]
+    },
+    {
+      "id": "theory_1766478343288",
+      "type": "btheory",
+      "title": "형개 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.25.36.png\">",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.25.36.png"
+      ]
+    },
+    {
+      "id": "theory_1766478524147",
+      "type": "btheory",
+      "title": "강활 vs 독활",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<br><img src=\"스크린샷 2025-12-23 오후 5.27.32.png\"><br>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.27.32.png"
+      ]
+    },
+    {
+      "id": "theory_1766478548755",
+      "type": "btheory",
+      "title": "미릉골통",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "백지 효능<br><br>꼴통이라 머릿속이 백지다<br><br>백지 만드는 법<br>1. 산에서 제습<br>2. 구멍뚫리나 테스트<br>3. 소중한 백지 완성",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.29.04.png"
+      ]
+    },
+    {
+      "id": "theory_1766478787086",
+      "type": "btheory",
+      "title": "방풍 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.32.02.png\"><br><br>외감풍한으로 인해 야기되는 오한 발열 무한 두통 치료<br><br>풍약 중에 윤제라 칭하게 된 약제",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.32.02.png"
+      ]
+    },
+    {
+      "id": "theory_1766478833985",
+      "type": "btheory",
+      "title": "전정두통(정수리 부근 통증) 치료 약물",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "고본<br><br>발표를 산 한가운데 정상에서 한다 (높을 고)<br>발표 산한 고본밖에 없음<br><br>승습 - 높은곳은 습기도 없음",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.33.21.png"
+      ]
+    },
+    {
+      "id": "theory_1766478884474",
+      "type": "btheory",
+      "title": "구가의 성약",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "생강 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.41.png"
+      ]
+    },
+    {
+      "id": "theory_1766479738795",
+      "type": "btheory",
+      "title": "향유 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.48.00.png\"><br>하계에 이것을 응용하는 것은 동계에 마황을 사용하는 것과 같다고 하였다.<br><br>방향성이 있고 중초에 습열을 제거함.",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.48.00.png"
+      ]
+    },
+    {
+      "id": "theory_1766479770842",
+      "type": "btheory",
+      "title": "이명. 서하유: 西河柳",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "정류 효능",
+      "images": []
+    },
+    {
+      "id": "theory_1766487746184",
+      "type": "btheory",
+      "title": "發熱(발열) : 열이 난다.\n微惡風寒(미오풍한) : 바람과 추위를 약간 싫어한다.\n咽乾口渴(인건구갈) : 목이 건조하고 갈증이 난다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "국화 주치",
+      "images": []
+    },
+    {
+      "id": "theory_1766487989206",
+      "type": "btheory",
+      "title": "이것을 시호와 배합하면 昇提(승제)하고 갈근과 배합하면 透疹(투진)하는 효능이 증강된다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "승마 효능<br><br>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.05.19.png"
+      ]
+    },
+    {
+      "id": "theory_1766542067274",
+      "type": "btheory",
+      "title": "氣分實熱로 인한 고열번갈에 석고와 배합시 상수작용을 한다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "지모<br><br>지모 - 쿨한느낌<br>기분실열 기분이 열받아도 쿨한걸 유지<br>청열사화약 중 자음 - 음의 기운 보충 - 쿨한걸 유지&nbsp;",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.06.56.png"
+      ]
+    },
+    {
+      "id": "theory_1766542444277",
+      "type": "btheory",
+      "title": "번열구갈, 구설생창, 소편부리, 림삽동통 치료",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>담죽엽 효능 주치<br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.12.47.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.13.52.png"
+      ]
+    },
+    {
+      "id": "theory_1766542621590",
+      "type": "btheory",
+      "title": "苦寒한 성미로 淸降하여 삼초의 화 제거 - 량혈지혈 고열황달 혈열출혈을 치료",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>梔子치자 효능 주치</div><div><br></div><div>사와라는 쟤 뻔뻔한 습관을 해독해주자</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.16.23.png"
+      ]
+    },
+    {
+      "id": "theory_1766542766658",
+      "type": "btheory",
+      "title": "淸肝瀉火청간사화, 明目退翳명목퇴예\n거풍열, 청간명목의 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>靑葙子 청상자 효능 주치</div><div>저 상자만 치우면 명목상 퇴근 예</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1766542870583",
+      "type": "btheory",
+      "title": "淸熱燥濕 瀉火解毒, 지혈 안태",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>黃芩황금 효능 주치<br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.21.00.png"
+      ]
+    },
+    {
+      "id": "theory_1766543021908",
+      "type": "btheory",
+      "title": "淸熱燥濕 瀉火解毒",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>黃連황련 효능<br></div><div>오늘 수유했는데 탄산구토하는 황당한련</div><div><br></div><div>너무 황당한 련때문에 심장이 뜨겁다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.23.37.png"
+      ]
+    },
+    {
+      "id": "theory_1766543074318",
+      "type": "btheory",
+      "title": "知母와 相須상수 하는 약물",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "黃柏황백 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.37.41.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.37.52.png"
+      ]
+    },
+    {
+      "id": "theory_1766543149795",
+      "type": "btheory",
+      "title": "肝經의 熱盛 ,下焦濕熱 을 치료하는 약물",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "용담초<br>용감한 초딩 싹안정형",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.25.13.png"
+      ]
+    },
+    {
+      "id": "theory_1766543196645",
+      "type": "btheory",
+      "title": "청열조습, 거풍살충, 이뇨",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "苦參 고삼의 효능&nbsp;<br>조급한 고삼이 독서실 벌레보고 오줌쌈",
+      "images": []
+    },
+    {
+      "id": "theory_1766543302097",
+      "type": "btheory",
+      "title": "우황청심환에 가하여眩暈煩鬱 현훈번울, 痰涎壅塞 담연옹색 치료",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "大豆黃卷 대두황권 효능<br><br>청열이습 - 청열조습",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.26.57.png"
+      ]
+    },
+    {
+      "id": "theory_1766543950461",
+      "type": "btheory",
+      "title": "현삼과 조합할 때\n열사가 혈분에 들어가 생긴 발반, 발진, 토혈뉵을 치료한다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "生地黃 생지황 乾地黃 건지황 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-178ebe32940e0fa07ea7edbc8647757c2bb9de4c.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766544110537",
+      "type": "btheory",
+      "title": "血滯經閉, 痛經 치료熱入血分열입혈분, 發斑疹발반진,  吐衄토뉵,  熱淋 열림 치료목단피와 상수치료",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "赤芍藥 적작약 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-22d609992045ea83083ad316941b6648f5a39488.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766544195275",
+      "type": "btheory",
+      "title": "량혈활혈(凉血活血), 청열량혈(淸熱凉血), 해독투진(解毒透疹)",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>紫草 자초 효능</div><div><br></div><div>노동조합 투쟁은 자기들이 자초한것이야</div>",
+      "images": []
+    },
+    {
+      "id": "theory_1766544802451",
+      "type": "btheory",
+      "title": "성미는 감 한 하고 청열하여 위를 상하지않게함.\n맑은 향기가 있어 폐경풍열을 선산하고\n심위의 열독을 풀어 산열해독의 요약으로 쓰임.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "金銀花 금은화 효능 주치<br><br>차가운 피 지리는 실력으로<br>소풍가서 청소년끼리 돈땀<br>도박 중독은 해독",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.53.29.png"
+      ]
+    },
+    {
+      "id": "theory_1766544880576",
+      "type": "btheory",
+      "title": "瘡家의 聖藥이라 불림.외상내옹, 라력을 치료.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div><div>連翹 연교 효능 주치</div><div>창가의 성약 창문을 연교</div><div>소옹산결 소 오늘 산걸 배를 연교 해독하려</div></div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>외상내옹 왜 샀냐옹</b></u></span></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.53.42.png"
+      ]
+    },
+    {
+      "id": "theory_1766544952341",
+      "type": "btheory",
+      "title": "乳癰의 초기에 적합한 약물",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "포공영 의 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-630d132e7da91120ab4074cc698ba86acfbc7fe4.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766545052589",
+      "type": "btheory",
+      "title": "이것과 백렴의 공통된 효능 - 소종\n열증과 부종의 증상 치료",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "반변련 半邊蓮<br><br>청열해독인데 병신련이 돼 퉁퉁부은 퉁퉁이",
+      "images": []
+    },
+    {
+      "id": "theory_1766553903394",
+      "type": "btheory",
+      "title": "화어배농(化瘀排膿)\n장옹(腸癰) → 급·만성 충수염, 복강 농양\n폐옹(肺癰) → 폐농양, 화농성 폐질환\n\n\n •  •  • 排膿祛瘀 清熱解毒",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "패장초<br><br>폐옹 장옹 폐장옹 패장초",
+      "images": []
+    },
+    {
+      "id": "theory_1766554290222",
+      "type": "btheory",
+      "title": "肝腎虛熱을 淸退하는 退熱除蒸에 상용하는 약물",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "地骨皮 지골피<br>량혈퇴증 청설폐열 - 청허열약<br><br>땅에 뼈랑 피가 있는지 청소년들이 살펴요(설폐열)",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.29.34.png"
+      ]
+    },
+    {
+      "id": "theory_1766554506254",
+      "type": "btheory",
+      "title": "성미는 고 한 무독하다.\n오래 끓이면 사하력이 감소한다.\n우리나라에서는 장군풀을 사용한다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "大黃 대황 효능 주치",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-6d706ba19010af2088fd6afacfbd6dc5c16c6d15.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-bd820c5d0891c0021165ad3f22893f81f01baa82.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766554744218",
+      "type": "btheory",
+      "title": "성미가 감 평 하고 기름기가 많아 장을 윤활한다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "火麻仁 화마인 효능<br><br>윤하약 먹고 똥 쌀 준비하고 있는데<br>노인이와서 자네가 양보좀 혀 (자양보허) 해서 화 마이 난다",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.37.49.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.38.28.png"
+      ]
+    },
+    {
+      "id": "theory_1766554888234",
+      "type": "btheory",
+      "title": "윤장통변 하기행기 이수소종",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<h3><span style=\"font-weight: 400;\">郁李仁 욱리인 효능</span><br></h3><div><u><b>오줌싸개라 놀리니까 욱했어</b></u></div>",
+      "images": []
+    },
+    {
+      "id": "theory_1766555028906",
+      "type": "btheory",
+      "title": "기원식물은 팥꽃나뭇과에 속한다.\n감초와 상반하므로 같이 쓰지않는다.\n(사하작용이 억제되나 독성이 증가한다.)",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "芫花 원화 효능<br><br>푸른주스 원샷 화장실 직행<br><br>사와줄수있어? 살충해도 안시드는 꽃으로 -&gt; 원화",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-3f4972b283c972eb078f327cdcbb298e8fcb9d05.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766555142713",
+      "type": "btheory",
+      "title": "성미는 신 열 유독 하고 한사로 인한 장도 폐새 - 완복창통에 사용.\n장원소가 참관탈문斬關奪門의 효능이 있다고 함.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "巴豆 파두 효능<br><br>사한적 - 차갑게 막힌것을 싸게함<br>+ 거담<br>파도파도 이야기(담)가 나온다&nbsp;",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-93cbff7b4ac89d56ae7a8025cbab01387eb78770.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766555357871",
+      "type": "btheory",
+      "title": "두릅나무과 땅두릅의 뿌리",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>獨活 독활 효능</div><div>독하게 싸운뒤 거풍습지비통</div><div>독하기론 해군 대표</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.49.06.png"
+      ]
+    },
+    {
+      "id": "theory_1766555501553",
+      "type": "btheory",
+      "title": "족소음경에 작용하여 복풍두통 치료\n요부이하의 비통 치료",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "독활 주치",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-95dc73c6e9a412e34afe2c5b79e62d032c9e987c.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-800bd54b3ca31a57d7ba4f4b31fd895952889b8a.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766555625395",
+      "type": "btheory",
+      "title": "走竄性(약효가 머물지 않고 돌아다님)이 강하여 기혈을 모상하는 부작용이 있어 과다하게 사용하지않음.통락락 x 통경락 o",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "威靈仙 위령선<br>&nbsp;소담축음 소 담와서 죽음 (유령선보고깜짝놀래서)<br><br>위령선 (배타고)<br>치골경 (골프 치고올경)",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-c3dd04f114eb23475f39ec75407f2f22045a9b84.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766556138036",
+      "type": "btheory",
+      "title": "풍습을 제거하는 약물들은 대개 신 조 하여 상음傷陰하는데 오직 이 약물은 질 윤 하여 조 하지 않음.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "秦艽 진교 효능 주치<br><br>거풍습서근활락약 인듯하지만 거풍습지비통약<br>청허열약인듯하지만 거풍습지비통약<br>너 싸움 진교?<br><span style=\"background-color: rgb(255, 170, 127);\">열빼고 황제 퇴출</span>이다<br><br>풍약중의 윤제",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-5801ffb68c102e37f622f3263ba70ae1b6a499ff.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-5d0408c157dd65f7c455274f45d7f257f360731d.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766556233046",
+      "type": "btheory",
+      "title": "風濕痒痛 (가렵고 아픈 풍습)\n四肢拘攣 (사지 구련)\n腰膝疼痛 요슬동통\n濕疹 치료\n두릅나무과 엄나무 수피이고 외용불가하다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "海桐皮 해동피 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-66aa4e3452ba19940806175c975170cc37fbbd39.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766556296720",
+      "type": "btheory",
+      "title": "독성이 강하여 사용 시 주의해야함.\n놋젓가락나물_괴근이 기원.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "草烏 초오 효능 주치<br><br>거풍습지비통약 중 아프다고 초딩 5학년이<br>온거야 지통장들고 온경지통",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-fe4281e723334e5021e25859d7b75216e8c0deac.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766556941305",
+      "type": "btheory",
+      "title": "中焦濕邪로 인해 식사가 힘들 때 사용.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "木瓜 모과 효능 주치<br><br>모과 뭐가 문젤까 화살이 습 위로가네",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-ca966a00a06587ce8de2430b61aaac91576a73a3.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766557892524",
+      "type": "btheory",
+      "title": "희렴과 배합하면 상수작용을 한다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>臭梧桐 취오등 효능 주치</div><div><br></div><div><div>취해서 떨어져 반신불수됨 / 취했을땐 진통제먹는걸 지양해라</div></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-ea14a43521724b8b660541f91855b35d30a30c0e.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766558106000",
+      "type": "btheory",
+      "title": "간 신에 작용.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>桑寄生 상기생 효능</div><div><br></div><div>기생 임신 시킴</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>거풍습강근골약 중 안태</b></u></span></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-9775b8dc6618281e679c97a7eabb7b1c15666ca5.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766582651924",
+      "type": "btheory",
+      "title": "방향화습하면서 안과질환 치료\n음액을 모손 耗損 하기 쉬우므로 음허내열, 다한 인 경우에는 복용을 금한다.",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "蒼朮 창출 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-681d54221f5a0cda6311d92eefd2bcc127b9cdf0.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766582825645",
+      "type": "btheory",
+      "title": "瀉實滿, 降逆平喘, 平胃調中, 消痰化食行氣, 導滯, 燥濕",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "厚朴 후박 효능 주치<br><br>행기조습 - 방향화습<br>하기(기를 내리는게 밖으로 나와서 환기하는)",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-0a0f92288330339b3709f0f6b60b1cbb53537f59.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766583004976",
+      "type": "btheory",
+      "title": "化濕醒脾, 醒脾開胃 화습성비, 성비개위",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "藿香 곽향 효능 주치<br><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-ccb21d8730115a983a510e0c9148f43924683114.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766583154743",
+      "type": "btheory",
+      "title": "조습행기 온중지구",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "초두구<br><br>조습행기 - 방향화습<br><br>온 지구에서 가장 행복한 기분 인 초딩 두마리",
       "images": []
     }
   ]
