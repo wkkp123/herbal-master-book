@@ -61,6 +61,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386274",
+          "name": "갈근탕",
+          "usedAs": "마황",
+          "hanja": "麻黃",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386278",
           "name": "마황부자세신탕",
           "usedAs": "마황",
@@ -152,6 +159,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386274",
+          "name": "갈근탕",
+          "usedAs": "계지",
+          "hanja": "桂枝",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386318",
           "name": "소건중탕",
           "usedAs": "계지",
@@ -220,6 +234,13 @@ window.MASTER_DATA = {
           "usedAs": "계지",
           "hanja": "桂枝",
           "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
+          "usedAs": "계지",
+          "hanja": "桂枝",
+          "isProcessed": false
         }
       ],
       "subcat": "발한해표 신온해표약",
@@ -246,21 +267,21 @@ window.MASTER_DATA = {
           "name": "삼소음",
           "usedAs": "자소엽",
           "hanja": "紫蘇葉",
-          "isProcessed": false
+          "isProcessed": true
         },
         {
           "id": "formula_1795324386369",
           "name": "반하후박탕",
           "usedAs": "자소엽",
           "hanja": "紫蘇葉",
-          "isProcessed": false
+          "isProcessed": true
         },
         {
           "id": "formula_1795324386405",
           "name": "곽향정기산",
           "usedAs": "자소엽",
           "hanja": "紫蘇葉",
-          "isProcessed": false
+          "isProcessed": true
         }
       ],
       "subcat": "발한해표 신온해표약",
@@ -281,6 +302,13 @@ window.MASTER_DATA = {
       "images": [],
       "formulas": [
         {
+          "id": "formula_1795324386271",
+          "name": "은교산",
+          "usedAs": "형개수",
+          "hanja": "荊芥穗",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386279",
           "name": "청상방풍탕",
           "usedAs": "형개",
@@ -299,6 +327,20 @@ window.MASTER_DATA = {
           "name": "방풍통성산",
           "usedAs": "형개",
           "hanja": "荊芥",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386366",
+          "name": "완대탕",
+          "usedAs": "흑개수",
+          "hanja": "黑芥穗",
+          "isProcessed": true
+        },
+        {
+          "id": "formula_1795324386386",
+          "name": "괴화산",
+          "usedAs": "형개수",
+          "hanja": "荊芥穗",
           "isProcessed": false
         },
         {
@@ -510,6 +552,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386297",
+          "name": "백출작약산",
+          "usedAs": "방풍",
+          "hanja": "防風",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386325",
           "name": "방풍통성산",
           "usedAs": "방풍",
@@ -651,6 +700,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386273",
           "name": "월비탕",
+          "usedAs": "생강",
+          "hanja": "生薑",
+          "isProcessed": true
+        },
+        {
+          "id": "formula_1795324386274",
+          "name": "갈근탕",
           "usedAs": "생강",
           "hanja": "生薑",
           "isProcessed": true
@@ -847,6 +903,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386421",
           "name": "이진탕",
+          "usedAs": "생강",
+          "hanja": "生薑",
+          "isProcessed": true
+        },
+        {
+          "id": "formula_1795324386422",
+          "name": "금수육군전",
           "usedAs": "생강",
           "hanja": "生薑",
           "isProcessed": true
@@ -1224,6 +1287,13 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.08.png"
       ],
       "formulas": [
+        {
+          "id": "formula_1795324386274",
+          "name": "갈근탕",
+          "usedAs": "갈근",
+          "hanja": "葛根",
+          "isProcessed": false
+        },
         {
           "id": "formula_1795324386275",
           "name": "승마갈근탕",
@@ -1763,7 +1833,15 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.27.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.43.png"
       ],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386434",
+          "name": "선방활명음",
+          "usedAs": "천화분",
+          "hanja": "天花粉",
+          "isProcessed": false
+        }
+      ],
       "subcat": "청열사화약",
       "efficacyKo": "청열생진 소종배농",
       "efficacyMnem": "청소년 열명이 생즙이 나오는 소중한 배노 하면서 괄호를 침 / 본초회언에 오장울열을 쫓아낸다고 함, 치갈의 요약 (이를 갈며 키운 소중한 배)"
@@ -1802,6 +1880,13 @@ window.MASTER_DATA = {
           "name": "단치소요산",
           "usedAs": "치자",
           "hanja": "梔子",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386296",
+          "name": "청간해울탕(淸肝解鬱湯)은 화해제(和解",
+          "usedAs": "산치자",
+          "hanja": "山梔子",
           "isProcessed": false
         },
         {
@@ -2818,6 +2903,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386351",
+          "name": "신기환",
+          "usedAs": "목단피",
+          "hanja": "牡丹皮",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386378",
           "name": "계지복령환",
           "usedAs": "목단피",
@@ -2829,6 +2921,13 @@ window.MASTER_DATA = {
           "name": "온경탕",
           "usedAs": "목단피",
           "hanja": "牡丹皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386383",
+          "name": "조경종옥탕",
+          "usedAs": "단피",
+          "hanja": "丹皮",
           "isProcessed": false
         },
         {
@@ -3203,6 +3302,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386297",
+          "name": "백출작약산",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386311",
           "name": "백두옹탕",
           "usedAs": "진피",
@@ -3280,6 +3386,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386403",
+          "name": "불환금정기산",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386404",
           "name": "시평탕",
           "usedAs": "진피",
@@ -3294,8 +3407,29 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386421",
           "name": "이진탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386422",
+          "name": "금수육군전",
           "usedAs": "진피",
           "hanja": "陳皮",
           "isProcessed": false
@@ -3305,6 +3439,13 @@ window.MASTER_DATA = {
           "name": "온담탕",
           "usedAs": "진피",
           "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386428",
+          "name": "반하백출천마탕",
+          "usedAs": "귤홍",
+          "hanja": "橘紅",
           "isProcessed": false
         },
         {
@@ -3969,6 +4110,13 @@ window.MASTER_DATA = {
           "name": "마자인환",
           "usedAs": "화마인",
           "hanja": "火麻仁",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386341",
+          "name": "자감초탕",
+          "usedAs": "마인",
+          "hanja": "麻仁",
           "isProcessed": false
         }
       ],
@@ -4662,8 +4810,22 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386403",
+          "name": "불환금정기산",
+          "usedAs": "창출",
+          "hanja": "蒼朮",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386404",
           "name": "시평탕",
+          "usedAs": "창출",
+          "hanja": "蒼朮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
           "usedAs": "창출",
           "hanja": "蒼朮",
           "isProcessed": false
@@ -4766,6 +4928,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386403",
+          "name": "불환금정기산",
+          "usedAs": "후박",
+          "hanja": "厚朴",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386404",
           "name": "시평탕",
           "usedAs": "후박",
@@ -4775,6 +4944,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386405",
           "name": "곽향정기산",
+          "usedAs": "후박",
+          "hanja": "厚朴",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
           "usedAs": "후박",
           "hanja": "厚朴",
           "isProcessed": false
@@ -4806,6 +4982,13 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_이론~5장/paste-ccb21d8730115a983a510e0c9148f43924683114.jpg"
       ],
       "formulas": [
+        {
+          "id": "formula_1795324386403",
+          "name": "불환금정기산",
+          "usedAs": "곽향",
+          "hanja": "藿香",
+          "isProcessed": false
+        },
         {
           "id": "formula_1795324386405",
           "name": "곽향정기산",
@@ -4921,7 +5104,7 @@ window.MASTER_DATA = {
           "name": "후박온중탕",
           "usedAs": "초두구",
           "hanja": "草豆蔻",
-          "isProcessed": false
+          "isProcessed": true
         }
       ],
       "subcat": "방향화습약",
@@ -5054,6 +5237,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386336",
+          "name": "귀비탕",
+          "usedAs": "복신",
+          "hanja": "茯神",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386337",
           "name": "팔진탕",
           "usedAs": "복령",
@@ -5103,6 +5293,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386351",
+          "name": "신기환",
+          "usedAs": "복령",
+          "hanja": "白茯苓",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386352",
           "name": "녹용대보탕",
           "usedAs": "복령",
@@ -5121,6 +5318,13 @@ window.MASTER_DATA = {
           "name": "천왕보심단",
           "usedAs": "복령",
           "hanja": "茯苓",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386362",
+          "name": "상표소산",
+          "usedAs": "복신",
+          "hanja": "茯神",
           "isProcessed": false
         },
         {
@@ -5166,6 +5370,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386396",
+          "name": "천마구등음",
+          "usedAs": "복신",
+          "hanja": "茯神",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386397",
           "name": "지황음자",
           "usedAs": "복령",
@@ -5194,6 +5405,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
+          "usedAs": "복령",
+          "hanja": "茯苓",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386410",
           "name": "저령탕",
           "usedAs": "복령",
@@ -5215,6 +5433,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
+          "usedAs": "복령",
+          "hanja": "茯苓",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386417",
           "name": "대강활탕",
           "usedAs": "복령",
@@ -5231,6 +5456,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386421",
           "name": "이진탕",
+          "usedAs": "복령",
+          "hanja": "茯苓",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386422",
+          "name": "금수육군전",
           "usedAs": "복령",
           "hanja": "茯苓",
           "isProcessed": false
@@ -5306,6 +5538,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
+          "usedAs": "저령",
+          "hanja": "豬苓",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386410",
           "name": "저령탕",
           "usedAs": "저령",
@@ -5375,8 +5614,22 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386351",
+          "name": "신기환",
+          "usedAs": "택사",
+          "hanja": "澤瀉",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386408",
           "name": "오령산",
+          "usedAs": "택사",
+          "hanja": "澤瀉",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
           "usedAs": "택사",
           "hanja": "澤瀉",
           "isProcessed": false
@@ -5836,6 +6089,13 @@ window.MASTER_DATA = {
       ],
       "formulas": [
         {
+          "id": "formula_1795324386395",
+          "name": "진간식풍탕",
+          "usedAs": "인진",
+          "hanja": "茵陳",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386406",
           "name": "인진호탕",
           "usedAs": "인진호",
@@ -5915,6 +6175,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386320",
           "name": "사역탕",
+          "usedAs": "부자",
+          "hanja": "附子",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386351",
+          "name": "신기환",
           "usedAs": "부자",
           "hanja": "附子",
           "isProcessed": false
@@ -6049,6 +6316,13 @@ window.MASTER_DATA = {
           "isProcessed": true
         },
         {
+          "id": "formula_1795324386316",
+          "name": "이중탕",
+          "usedAs": "건강",
+          "hanja": "乾薑",
+          "isProcessed": true
+        },
+        {
           "id": "formula_1795324386319",
           "name": "대건중탕",
           "usedAs": "건강",
@@ -6151,6 +6425,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386351",
+          "name": "신기환",
+          "usedAs": "육계",
+          "hanja": "肉桂",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386352",
           "name": "녹용대보탕",
           "usedAs": "육계",
@@ -6190,6 +6471,13 @@ window.MASTER_DATA = {
           "name": "지황음자",
           "usedAs": "육계",
           "hanja": "肉桂",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386418",
+          "name": "독활기생탕",
+          "usedAs": "계심",
+          "hanja": "桂心",
           "isProcessed": false
         }
       ],
@@ -6316,6 +6604,13 @@ window.MASTER_DATA = {
           "usedAs": "정향",
           "hanja": "丁香",
           "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
+          "usedAs": "정향",
+          "hanja": "丁香",
+          "isProcessed": false
         }
       ],
       "subcat": "온리약",
@@ -6334,7 +6629,15 @@ window.MASTER_DATA = {
       "poje": [],
       "rawHtml": "고량강 온리약 - 고량주에 강한놈은 너밖에 없다",
       "images": [],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386323",
+          "name": "안중산",
+          "usedAs": "양강",
+          "hanja": "良薑",
+          "isProcessed": true
+        }
+      ],
       "subcat": "온리약",
       "efficacyKo": "온중산한 지통",
       "efficacyMnem": "고량주 강한 놈 유일 배 차가울 때 토함"
@@ -6646,6 +6949,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386359",
+          "name": "소합향환",
+          "usedAs": "청목향",
+          "hanja": "青木香",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386364",
           "name": "진인양장탕",
           "usedAs": "목향",
@@ -6662,6 +6972,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386412",
           "name": "실비산",
+          "usedAs": "목향",
+          "hanja": "木香",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
           "usedAs": "목향",
           "hanja": "木香",
           "isProcessed": false
@@ -6722,6 +7039,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386385",
           "name": "당귀수산",
+          "usedAs": "향부자",
+          "hanja": "香附子",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
           "usedAs": "향부자",
           "hanja": "香附子",
           "isProcessed": false
@@ -6932,6 +7256,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386405",
           "name": "곽향정기산",
+          "usedAs": "대복피",
+          "hanja": "大腹皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
           "usedAs": "대복피",
           "hanja": "大腹皮",
           "isProcessed": false
@@ -7277,7 +7608,15 @@ window.MASTER_DATA = {
       "poje": [],
       "rawHtml": "복룡간 온경지혈약 - 용의 배에서 간을 빼고 뜨겁게 지혈해줌",
       "images": [],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386387",
+          "name": "황토탕",
+          "usedAs": "조심황토",
+          "hanja": "竈心黃土",
+          "isProcessed": false
+        }
+      ],
       "subcat": "온경지혈약",
       "efficacyKo": "온경지혈 온중지구 지사",
       "efficacyMnem": "용 간 빼고 뜨겁게 지혈"
@@ -7592,6 +7931,13 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_12~17장/paste-2f0e418870254512ed193573879813aba7646c0e.jpg"
       ],
       "formulas": [
+        {
+          "id": "formula_1795324386323",
+          "name": "안중산",
+          "usedAs": "연호색",
+          "hanja": "延胡索",
+          "isProcessed": false
+        },
         {
           "id": "formula_1795324386383",
           "name": "조경종옥탕",
@@ -8382,6 +8728,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386403",
+          "name": "불환금정기산",
+          "usedAs": "반하",
+          "hanja": "半夏",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386404",
           "name": "시평탕",
           "usedAs": "반하",
@@ -8389,8 +8742,29 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386405",
+          "name": "곽향정기산",
+          "usedAs": "반하곡",
+          "hanja": "半夏曲",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
+          "usedAs": "반하",
+          "hanja": "半夏",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386421",
           "name": "이진탕",
+          "usedAs": "반하",
+          "hanja": "半夏",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386422",
+          "name": "금수육군전",
           "usedAs": "반하",
           "hanja": "半夏",
           "isProcessed": false
@@ -8758,7 +9132,15 @@ window.MASTER_DATA = {
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-ff2c65624cb886375c26f385dd2e5f2737b35f5a.jpg"
       ],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386424",
+          "name": "소함흉탕",
+          "usedAs": "과루인",
+          "hanja": "瓜蔞仁",
+          "isProcessed": false
+        }
+      ],
       "subcat": "청화열담약",
       "efficacyKo": "화담지해 청열산결",
       "efficacyMnem": "확담지 헤헤 청바지 열개 산더미 결제 (비싸다고 괄호 누락)"
@@ -8775,7 +9157,29 @@ window.MASTER_DATA = {
       "poje": [],
       "rawHtml": "천패모 청화열담약 - 청소년 천 명이 패딩 입고 모여서 학교 담 밑에 쪼그려 앉음(",
       "images": [],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386296",
+          "name": "청간해울탕(淸肝解鬱湯)은 화해제(和解",
+          "usedAs": "패모",
+          "hanja": "貝母",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386398",
+          "name": "양음청폐탕",
+          "usedAs": "패모",
+          "hanja": "貝母",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386434",
+          "name": "선방활명음",
+          "usedAs": "패모",
+          "hanja": "貝母",
+          "isProcessed": false
+        }
+      ],
       "subcat": "청화열담약",
       "efficacyKo": "청열화담 윤폐지해 산결소종",
       "efficacyMnem": "청소년 1000명 패딩 입고 담 밑에 앉음"
@@ -8971,7 +9375,15 @@ window.MASTER_DATA = {
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-ade401c6449aa4803f1b34903e08dc277809b6eb.jpg"
       ],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386436",
+          "name": "대황모단탕",
+          "usedAs": "동과인",
+          "hanja": "冬瓜仁",
+          "isProcessed": false
+        }
+      ],
       "subcat": "청화열담약",
       "efficacyKo": "청폐화담 이습배농",
       "efficacyMnem": "청소년을 팼다는 소식에 화가난 담임쌤이 찾아보니 이사람 수배노 전과자였다"
@@ -9157,7 +9569,7 @@ window.MASTER_DATA = {
           "name": "소자강기탕",
           "usedAs": "자소자",
           "hanja": "紫蘇子",
-          "isProcessed": false
+          "isProcessed": true
         },
         {
           "id": "formula_1795324386373",
@@ -9171,7 +9583,7 @@ window.MASTER_DATA = {
           "name": "삼자양친탕",
           "usedAs": "자소자",
           "hanja": "紫蘇子",
-          "isProcessed": false
+          "isProcessed": true
         }
       ],
       "subcat": "지해평천약",
@@ -9196,6 +9608,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386373",
           "name": "정천탕",
+          "usedAs": "상백피",
+          "hanja": "桑白皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
           "usedAs": "상백피",
           "hanja": "桑白皮",
           "isProcessed": false
@@ -9567,7 +9986,15 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_12~17장/paste-b9df96f057777a351cb931bad7b5881a4c5ab09c.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-680d9a25fcd3e1ba382f810194b30a5b7152285d.jpg"
       ],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386396",
+          "name": "천마구등음",
+          "usedAs": "구등",
+          "hanja": "鉤藤",
+          "isProcessed": false
+        }
+      ],
       "subcat": "평간식풍약",
       "efficacyKo": "식풍지경 청열평간",
       "efficacyMnem": "조기축구등번호 7번 선수가 식겁할 풍채로 지고 있는 경기를 캐리한다. 총열골넣었는데 평가는? / 열성동풍, 소아경풍, 간열상항 고혈압"
@@ -9690,7 +10117,22 @@ window.MASTER_DATA = {
       "poje": [],
       "rawHtml": "구인 평간식풍약 - 구인 광고를 보고 갔더니 평양 식품마트였다",
       "images": [],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386380",
+          "name": "보양환오탕",
+          "usedAs": "지룡",
+          "hanja": "地龍",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386394",
+          "name": "소활락단",
+          "usedAs": "지룡",
+          "hanja": "地龍",
+          "isProcessed": false
+        }
+      ],
       "subcat": "평간식풍약",
       "efficacyKo": "청열식풍 통락 평천 이뇨",
       "efficacyMnem": "구인 광고 평양 식품마트"
@@ -9881,7 +10323,22 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_12~17장/paste-86768313c3d67c22f28fecbe778de887a093b226.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-668a4cabe3c3848196f75a26cbce45b9f262430b.jpg"
       ],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386362",
+          "name": "상표소산",
+          "usedAs": "창포",
+          "hanja": "菖蒲",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386397",
+          "name": "지황음자",
+          "usedAs": "창포",
+          "hanja": "菖蒲",
+          "isProcessed": false
+        }
+      ],
       "subcat": "개규약",
       "efficacyKo": "개규영신 화습화위",
       "efficacyMnem": "개그맨 어린 신입 창석이(영신) 하.. 습 … 하… 위로 올릴까?(1군) / 담습몽폐 신지혼미, 습탁중조 완비부기 금구하리"
@@ -9950,6 +10407,20 @@ window.MASTER_DATA = {
           "name": "안궁우황환",
           "usedAs": "빙편",
           "hanja": "冰片",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386358",
+          "name": "우황청심환",
+          "usedAs": "용뇌",
+          "hanja": "龍腦",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386359",
+          "name": "소합향환",
+          "usedAs": "용뇌",
+          "hanja": "龍腦",
           "isProcessed": false
         }
       ],
@@ -10127,6 +10598,13 @@ window.MASTER_DATA = {
           "name": "청심연자음",
           "usedAs": "인삼",
           "hanja": "人參",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386316",
+          "name": "이중탕",
+          "usedAs": "인삼",
+          "hanja": "人蔘",
           "isProcessed": false
         },
         {
@@ -10360,6 +10838,20 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386297",
+          "name": "백출작약산",
+          "usedAs": "백출",
+          "hanja": "白朮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386316",
+          "name": "이중탕",
+          "usedAs": "백출",
+          "hanja": "白朮",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386325",
           "name": "방풍통성산",
           "usedAs": "백출",
@@ -10502,6 +10994,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386408",
           "name": "오령산",
+          "usedAs": "백출",
+          "hanja": "白朮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
           "usedAs": "백출",
           "hanja": "白朮",
           "isProcessed": false
@@ -10720,6 +11219,13 @@ window.MASTER_DATA = {
       ],
       "formulas": [
         {
+          "id": "formula_1795324386314",
+          "name": "신가향유음",
+          "usedAs": "편두화",
+          "hanja": "扁豆花",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386330",
           "name": "삼령백출산",
           "usedAs": "백편두",
@@ -10822,6 +11328,13 @@ window.MASTER_DATA = {
           "usedAs": "감초",
           "hanja": "甘草",
           "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386274",
+          "name": "갈근탕",
+          "usedAs": "자감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
         },
         {
           "id": "formula_1795324386275",
@@ -10950,6 +11463,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386305",
+          "name": "도적산",
+          "usedAs": "감초초",
+          "hanja": "甘草梢",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386306",
           "name": "청심연자음",
           "usedAs": "감초",
@@ -10976,6 +11496,13 @@ window.MASTER_DATA = {
           "usedAs": "감초",
           "hanja": "甘草",
           "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386316",
+          "name": "이중탕",
+          "usedAs": "자감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
         },
         {
           "id": "formula_1795324386318",
@@ -11286,6 +11813,20 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386403",
+          "name": "불환금정기산",
+          "usedAs": "자감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
+        },
+        {
+          "id": "formula_1795324386404",
+          "name": "시평탕",
+          "usedAs": "자감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
+        },
+        {
           "id": "formula_1795324386404",
           "name": "시평탕",
           "usedAs": "감초",
@@ -11305,6 +11846,13 @@ window.MASTER_DATA = {
           "usedAs": "감초",
           "hanja": "甘草",
           "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
+          "usedAs": "자감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
         },
         {
           "id": "formula_1795324386411",
@@ -11354,6 +11902,13 @@ window.MASTER_DATA = {
           "usedAs": "감초",
           "hanja": "甘草",
           "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386422",
+          "name": "금수육군전",
+          "usedAs": "자감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
         },
         {
           "id": "formula_1795324386423",
@@ -11446,6 +12001,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386273",
           "name": "월비탕",
+          "usedAs": "대조",
+          "hanja": "大棗",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386274",
+          "name": "갈근탕",
           "usedAs": "대조",
           "hanja": "大棗",
           "isProcessed": false
@@ -11933,7 +12495,15 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_12~17장/paste-c67c02c7ff74f25374b6adccaff24fdddb7cc51a.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-802cccc8e92e78ec9c2d24fe0aa7b01843ead664.jpg"
       ],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386363",
+          "name": "축천환",
+          "usedAs": "익지인",
+          "hanja": "益智仁",
+          "isProcessed": false
+        }
+      ],
       "subcat": "보양약",
       "efficacyKo": "온비개위섭연 온신고정 축뇨",
       "efficacyMnem": "익산 지인이 온통 비계만 위에 있는걸 보고 섭섭해연 이라고 함. 온통 신고정신이 투철 … 지인 손절한거 축하요 / 비위허한 설사 완복랭통 구다타연, 신서 유닉유정 붕중루혈"
@@ -12497,6 +13067,13 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386380",
+          "name": "보양환오탕",
+          "usedAs": "당귀미",
+          "hanja": "當歸尾",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386381",
           "name": "온경탕",
           "usedAs": "당귀",
@@ -12515,6 +13092,13 @@ window.MASTER_DATA = {
           "name": "생화탕",
           "usedAs": "당귀",
           "hanja": "當歸",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386385",
+          "name": "당귀수산",
+          "usedAs": "당귀미",
+          "hanja": "當歸尾",
           "isProcessed": false
         },
         {
@@ -12560,10 +13144,24 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386422",
+          "name": "금수육군전",
+          "usedAs": "당귀",
+          "hanja": "當歸",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386429",
           "name": "자음건비탕",
           "usedAs": "당귀",
           "hanja": "當歸",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386434",
+          "name": "선방활명음",
+          "usedAs": "당귀미",
+          "hanja": "當歸尾",
           "isProcessed": false
         }
       ],
@@ -12694,6 +13292,13 @@ window.MASTER_DATA = {
           "isProcessed": true
         },
         {
+          "id": "formula_1795324386351",
+          "name": "신기환",
+          "usedAs": "숙지황",
+          "hanja": "熟地黃",
+          "isProcessed": true
+        },
+        {
           "id": "formula_1795324386352",
           "name": "녹용대보탕",
           "usedAs": "숙지황",
@@ -12731,6 +13336,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386419",
           "name": "대방풍탕",
+          "usedAs": "숙지황",
+          "hanja": "熟地黃",
+          "isProcessed": true
+        },
+        {
+          "id": "formula_1795324386422",
+          "name": "금수육군전",
           "usedAs": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
@@ -12879,7 +13491,15 @@ window.MASTER_DATA = {
       "poje": [],
       "rawHtml": "사삼 보음약 - 사막의 모래(사) 속에서 인삼 캐는 걸 진짜 내가 봄!",
       "images": [],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386346",
+          "name": "일관전",
+          "usedAs": "북사삼",
+          "hanja": "北沙參",
+          "isProcessed": false
+        }
+      ],
       "subcat": "보음약",
       "efficacyKo": "양음청폐 거담 익위생진",
       "efficacyMnem": "양심 음청 폐급이다. 거 다음에는 이거 위생 진짜 좋은거 사삼"
@@ -13363,6 +13983,13 @@ window.MASTER_DATA = {
       ],
       "formulas": [
         {
+          "id": "formula_1795324386356",
+          "name": "감맥대조탕",
+          "usedAs": "소맥",
+          "hanja": "小麥",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386360",
           "name": "모려산",
           "usedAs": "부소맥",
@@ -13698,6 +14325,13 @@ window.MASTER_DATA = {
       ],
       "formulas": [
         {
+          "id": "formula_1795324386306",
+          "name": "청심연자음",
+          "usedAs": "석련육",
+          "hanja": "石蓮肉",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386330",
           "name": "삼령백출산",
           "usedAs": "연자육",
@@ -13748,6 +14382,13 @@ window.MASTER_DATA = {
         {
           "id": "formula_1795324386347",
           "name": "좌귀음",
+          "usedAs": "산수유",
+          "hanja": "山茱萸",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386351",
+          "name": "신기환",
           "usedAs": "산수유",
           "hanja": "山茱萸",
           "isProcessed": false
@@ -14102,7 +14743,29 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_6~11장/paste-66a784ab19d9e98050285925daa0f0a73afee349.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-7a1ba5367bac238fe5a3ca8b00109de93305703c.jpg"
       ],
-      "formulas": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386310",
+          "name": "작약탕",
+          "usedAs": "빈랑",
+          "hanja": "檳榔",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386412",
+          "name": "실비산",
+          "usedAs": "대복자",
+          "hanja": "大腹子",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
+          "usedAs": "빈랑",
+          "hanja": "檳榔",
+          "isProcessed": false
+        }
+      ],
       "subcat": "구충약",
       "efficacyKo": "살충 소적행기 리수",
       "efficacyMnem": "부랑자의 소싯적여행기 바다갈땐 꼭 살충제를 챙겼다 / 조충 장기생충병 식적기체 복창편비 수종 각기종통"
@@ -14460,12 +15123,12 @@ window.MASTER_DATA = {
       "efficacyMnem": "풍습 몰아내고 나병 옴 다스림 외용"
     },
     {
-      "id": "herb_auto_작약",
+      "id": "herb_auto_백작약",
       "type": "herb",
-      "name": "작약",
+      "name": "백작약",
       "hanja": "芍藥",
       "category": "처방 등장 약재",
-      "efficacy": "",
+      "efficacy": "養血斂陰 平抑肝陽 柔肝止痛",
       "indication": "",
       "mnemonics": [],
       "poje": [],
@@ -14491,6 +15154,13 @@ window.MASTER_DATA = {
           "name": "소청룡탕",
           "usedAs": "작약",
           "hanja": "芍藥",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386274",
+          "name": "갈근탕",
+          "usedAs": "백작약",
+          "hanja": "白芍藥",
           "isProcessed": false
         },
         {
@@ -14540,6 +15210,13 @@ window.MASTER_DATA = {
           "name": "청간해울탕(淸肝解鬱湯)은 화해제(和解",
           "usedAs": "백작약",
           "hanja": "白芍藥",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386297",
+          "name": "백출작약산",
+          "usedAs": "작약",
+          "hanja": "芍藥",
           "isProcessed": false
         },
         {
@@ -14780,94 +15457,10 @@ window.MASTER_DATA = {
           "hanja": "芍藥",
           "isProcessed": false
         }
-      ]
-    },
-    {
-      "id": "herb_auto_형개수",
-      "type": "herb",
-      "name": "형개수",
-      "hanja": "荊芥穗",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386271",
-          "name": "은교산",
-          "usedAs": "형개수",
-          "hanja": "荊芥穗",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386386",
-          "name": "괴화산",
-          "usedAs": "형개수",
-          "hanja": "荊芥穗",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_패모",
-      "type": "herb",
-      "name": "패모",
-      "hanja": "貝母",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386296",
-          "name": "청간해울탕(淸肝解鬱湯)은 화해제(和解",
-          "usedAs": "패모",
-          "hanja": "貝母",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386398",
-          "name": "양음청폐탕",
-          "usedAs": "패모",
-          "hanja": "貝母",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386434",
-          "name": "선방활명음",
-          "usedAs": "패모",
-          "hanja": "貝母",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_산치자",
-      "type": "herb",
-      "name": "산치자",
-      "hanja": "山梔子",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386296",
-          "name": "청간해울탕(淸肝解鬱湯)은 화해제(和解",
-          "usedAs": "산치자",
-          "hanja": "山梔子",
-          "isProcessed": false
-        }
-      ]
+      ],
+      "subcat": "보혈약",
+      "efficacyKo": "양혈렴음 평화간양 유간지통",
+      "efficacyMnem": "백수자기야 지금 이게 평화같냐 너 간지통채로 사라졌어 양손에 피묻히기 싫으면 일하렴 음"
     },
     {
       "id": "herb_auto_신곡",
@@ -14944,94 +15537,6 @@ window.MASTER_DATA = {
           "name": "맥문동탕",
           "usedAs": "갱미",
           "hanja": "粳米",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_감초초",
-      "type": "herb",
-      "name": "감초초",
-      "hanja": "甘草梢",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386305",
-          "name": "도적산",
-          "usedAs": "감초초",
-          "hanja": "甘草梢",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_석련육",
-      "type": "herb",
-      "name": "석련육",
-      "hanja": "石蓮肉",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386306",
-          "name": "청심연자음",
-          "usedAs": "석련육",
-          "hanja": "石蓮肉",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_빈랑",
-      "type": "herb",
-      "name": "빈랑",
-      "hanja": "檳榔",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386310",
-          "name": "작약탕",
-          "usedAs": "빈랑",
-          "hanja": "檳榔",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_편두화",
-      "type": "herb",
-      "name": "편두화",
-      "hanja": "扁豆花",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386314",
-          "name": "신가향유음",
-          "usedAs": "편두화",
-          "hanja": "扁豆花",
           "isProcessed": false
         }
       ]
@@ -15132,50 +15637,6 @@ window.MASTER_DATA = {
       ]
     },
     {
-      "id": "herb_auto_연호색",
-      "type": "herb",
-      "name": "연호색",
-      "hanja": "延胡索",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386323",
-          "name": "안중산",
-          "usedAs": "연호색",
-          "hanja": "延胡索",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_양강",
-      "type": "herb",
-      "name": "양강",
-      "hanja": "良薑",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386323",
-          "name": "안중산",
-          "usedAs": "양강",
-          "hanja": "良薑",
-          "isProcessed": true
-        }
-      ]
-    },
-    {
       "id": "herb_auto_산약",
       "type": "herb",
       "name": "산약",
@@ -15224,6 +15685,20 @@ window.MASTER_DATA = {
           "isProcessed": false
         },
         {
+          "id": "formula_1795324386351",
+          "name": "신기환",
+          "usedAs": "산약",
+          "hanja": "山藥",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386363",
+          "name": "축천환",
+          "usedAs": "산약",
+          "hanja": "山藥",
+          "isProcessed": false
+        },
+        {
           "id": "formula_1795324386366",
           "name": "완대탕",
           "usedAs": "산약",
@@ -15234,108 +15709,6 @@ window.MASTER_DATA = {
       "subcat": "보기약",
       "efficacyKo": "익기양음 보비폐신 고정지대",
       "efficacyMnem": "산에 약국차리려고 익산가는 기차에서 양손에 음료수 들고 보리밥 비빔밥집 폐업 신고(새로운사업도모) / 수삽 효능, 비위허약 폐허 유정 빈뇨"
-    },
-    {
-      "id": "herb_auto_복신",
-      "type": "herb",
-      "name": "복신",
-      "hanja": "茯神",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386336",
-          "name": "귀비탕",
-          "usedAs": "복신",
-          "hanja": "茯神",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386362",
-          "name": "상표소산",
-          "usedAs": "복신",
-          "hanja": "茯神",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386396",
-          "name": "천마구등음",
-          "usedAs": "복신",
-          "hanja": "茯神",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_마인",
-      "type": "herb",
-      "name": "마인",
-      "hanja": "麻仁",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386341",
-          "name": "자감초탕",
-          "usedAs": "마인",
-          "hanja": "麻仁",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_북사삼",
-      "type": "herb",
-      "name": "북사삼",
-      "hanja": "北沙參",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386346",
-          "name": "일관전",
-          "usedAs": "북사삼",
-          "hanja": "北沙參",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_소맥",
-      "type": "herb",
-      "name": "소맥",
-      "hanja": "小麥",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386356",
-          "name": "감맥대조탕",
-          "usedAs": "소맥",
-          "hanja": "小麥",
-          "isProcessed": false
-        }
-      ]
     },
     {
       "id": "herb_auto_수우각",
@@ -15389,108 +15762,6 @@ window.MASTER_DATA = {
       ]
     },
     {
-      "id": "herb_auto_용뇌",
-      "type": "herb",
-      "name": "용뇌",
-      "hanja": "龍腦",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386358",
-          "name": "우황청심환",
-          "usedAs": "용뇌",
-          "hanja": "龍腦",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386359",
-          "name": "소합향환",
-          "usedAs": "용뇌",
-          "hanja": "龍腦",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_청목향",
-      "type": "herb",
-      "name": "청목향",
-      "hanja": "青木香",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386359",
-          "name": "소합향환",
-          "usedAs": "청목향",
-          "hanja": "青木香",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_창포",
-      "type": "herb",
-      "name": "창포",
-      "hanja": "菖蒲",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386362",
-          "name": "상표소산",
-          "usedAs": "창포",
-          "hanja": "菖蒲",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386397",
-          "name": "지황음자",
-          "usedAs": "창포",
-          "hanja": "菖蒲",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_개수",
-      "type": "herb",
-      "name": "개수",
-      "hanja": "黑芥穗",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386366",
-          "name": "완대탕",
-          "usedAs": "흑개수",
-          "hanja": "黑芥穗",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
       "id": "herb_auto_오약",
       "type": "herb",
       "name": "오약",
@@ -15528,115 +15799,6 @@ window.MASTER_DATA = {
       "subcat": "이기약",
       "efficacyKo": "행기지통 온신산한",
       "efficacyMnem": "썸녀와 오후에 약속으로 행복한 기분에 온신경이 산만한"
-    },
-    {
-      "id": "herb_auto_당귀미",
-      "type": "herb",
-      "name": "당귀미",
-      "hanja": "當歸尾",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386380",
-          "name": "보양환오탕",
-          "usedAs": "당귀미",
-          "hanja": "當歸尾",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386385",
-          "name": "당귀수산",
-          "usedAs": "당귀미",
-          "hanja": "當歸尾",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386434",
-          "name": "선방활명음",
-          "usedAs": "당귀미",
-          "hanja": "當歸尾",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_지룡",
-      "type": "herb",
-      "name": "지룡",
-      "hanja": "地龍",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386380",
-          "name": "보양환오탕",
-          "usedAs": "지룡",
-          "hanja": "地龍",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386394",
-          "name": "소활락단",
-          "usedAs": "지룡",
-          "hanja": "地龍",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_단피",
-      "type": "herb",
-      "name": "단피",
-      "hanja": "丹皮",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386383",
-          "name": "조경종옥탕",
-          "usedAs": "단피",
-          "hanja": "丹皮",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_조심황토",
-      "type": "herb",
-      "name": "조심황토",
-      "hanja": "竈心黃土",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386387",
-          "name": "황토탕",
-          "usedAs": "조심황토",
-          "hanja": "竈心黃土",
-          "isProcessed": false
-        }
-      ]
     },
     {
       "id": "herb_auto_호마인",
@@ -15715,50 +15877,6 @@ window.MASTER_DATA = {
       "efficacyMnem": "몰래 가는 약속 활발히 걸어가기"
     },
     {
-      "id": "herb_auto_인진",
-      "type": "herb",
-      "name": "인진",
-      "hanja": "茵陳",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386395",
-          "name": "진간식풍탕",
-          "usedAs": "인진",
-          "hanja": "茵陳",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_구등",
-      "type": "herb",
-      "name": "구등",
-      "hanja": "鉤藤",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386396",
-          "name": "천마구등음",
-          "usedAs": "구등",
-          "hanja": "鉤藤",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
       "id": "herb_auto_백밀",
       "type": "herb",
       "name": "백밀",
@@ -15777,94 +15895,6 @@ window.MASTER_DATA = {
           "usedAs": "백밀",
           "hanja": "白蜜",
           "isProcessed": true
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_반하곡",
-      "type": "herb",
-      "name": "반하곡",
-      "hanja": "半夏曲",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386405",
-          "name": "곽향정기산",
-          "usedAs": "반하곡",
-          "hanja": "半夏曲",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_평위산",
-      "type": "herb",
-      "name": "평위산",
-      "hanja": "平胃散",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386409",
-          "name": "위령탕",
-          "usedAs": "평위산",
-          "hanja": "平胃散",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_오령산",
-      "type": "herb",
-      "name": "오령산",
-      "hanja": "五苓散",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386409",
-          "name": "위령탕",
-          "usedAs": "오령산",
-          "hanja": "五苓散",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_대복자",
-      "type": "herb",
-      "name": "대복자",
-      "hanja": "大腹子",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386412",
-          "name": "실비산",
-          "usedAs": "대복자",
-          "hanja": "大腹子",
-          "isProcessed": false
         }
       ]
     },
@@ -15889,116 +15919,6 @@ window.MASTER_DATA = {
           "isProcessed": false
         }
       ]
-    },
-    {
-      "id": "herb_auto_계심",
-      "type": "herb",
-      "name": "계심",
-      "hanja": "桂心",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386418",
-          "name": "독활기생탕",
-          "usedAs": "계심",
-          "hanja": "桂心",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_과루인",
-      "type": "herb",
-      "name": "과루인",
-      "hanja": "瓜蔞仁",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386424",
-          "name": "소함흉탕",
-          "usedAs": "과루인",
-          "hanja": "瓜蔞仁",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_귤홍",
-      "type": "herb",
-      "name": "귤홍",
-      "hanja": "橘紅",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386428",
-          "name": "반하백출천마탕",
-          "usedAs": "귤홍",
-          "hanja": "橘紅",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_천화분",
-      "type": "herb",
-      "name": "천화분",
-      "hanja": "天花粉",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386434",
-          "name": "선방활명음",
-          "usedAs": "천화분",
-          "hanja": "天花粉",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_동과인",
-      "type": "herb",
-      "name": "동과인",
-      "hanja": "冬瓜仁",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386436",
-          "name": "대황모단탕",
-          "usedAs": "동과인",
-          "hanja": "冬瓜仁",
-          "isProcessed": false
-        }
-      ]
     }
   ],
   "formulas": [
@@ -16009,6 +15929,7 @@ window.MASTER_DATA = {
       "hanja": "麻黃湯",
       "category": "해표제(解表劑)",
       "subcat": "신온해표제(辛溫解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "마황",
@@ -16052,6 +15973,7 @@ window.MASTER_DATA = {
       "hanja": "大靑龍湯",
       "category": "해표제(解表劑)",
       "subcat": "신온해표제(辛溫解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "마황",
@@ -16113,6 +16035,7 @@ window.MASTER_DATA = {
       "hanja": "三拗湯",
       "category": "해표제(解表劑)",
       "subcat": "신온해표제(辛溫解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "마황",
@@ -16150,6 +16073,7 @@ window.MASTER_DATA = {
       "hanja": "桂枝湯",
       "category": "해표제(解表劑)",
       "subcat": "신온해표제(辛溫解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "계지",
@@ -16159,7 +16083,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -16199,6 +16123,7 @@ window.MASTER_DATA = {
       "hanja": "桂枝加龍骨牡蠣湯",
       "category": "해표제(解表劑)",
       "subcat": "신온해표제(辛溫解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "계지",
@@ -16208,7 +16133,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -16260,6 +16185,7 @@ window.MASTER_DATA = {
       "hanja": "九味羌活湯",
       "category": "해표제(解表劑)",
       "subcat": "신온해표제(辛溫解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "강활",
@@ -16305,7 +16231,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -16333,6 +16259,7 @@ window.MASTER_DATA = {
       "hanja": "小靑龍湯",
       "category": "해표제(解表劑)",
       "subcat": "신온해표제(辛溫解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "마황",
@@ -16348,7 +16275,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -16400,6 +16327,7 @@ window.MASTER_DATA = {
       "hanja": "桑菊飲",
       "category": "해표제(解表劑)",
       "subcat": "신량해표제(辛涼解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "상엽",
@@ -16467,6 +16395,7 @@ window.MASTER_DATA = {
       "hanja": "銀翹散",
       "category": "해표제(解表劑)",
       "subcat": "신량해표제(辛涼解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "금은화",
@@ -16494,7 +16423,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "형개수",
-          "baseName": "형개수",
+          "baseName": "형개",
           "hanja": "荊芥穗",
           "isProcessed": false
         },
@@ -16546,6 +16475,7 @@ window.MASTER_DATA = {
       "hanja": "麻杏甘石湯",
       "category": "해표제(解表劑)",
       "subcat": "신량해표제(辛涼解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "마황",
@@ -16589,6 +16519,7 @@ window.MASTER_DATA = {
       "hanja": "越婢湯",
       "category": "해표제(解表劑)",
       "subcat": "신량해표제(辛涼解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "마황",
@@ -16638,7 +16569,51 @@ window.MASTER_DATA = {
       "hanja": "",
       "category": "해표제(解表劑)",
       "subcat": "신량해표제(辛涼解表劑)",
-      "herbs": [],
+      "is100": false,
+      "herbs": [
+        {
+          "name": "갈근",
+          "baseName": "갈근",
+          "hanja": "葛根",
+          "isProcessed": false
+        },
+        {
+          "name": "마황",
+          "baseName": "마황",
+          "hanja": "麻黃",
+          "isProcessed": false
+        },
+        {
+          "name": "계지",
+          "baseName": "계지",
+          "hanja": "桂枝",
+          "isProcessed": false
+        },
+        {
+          "name": "백작약",
+          "baseName": "백작약",
+          "hanja": "白芍藥",
+          "isProcessed": false
+        },
+        {
+          "name": "자감초",
+          "baseName": "감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
+        },
+        {
+          "name": "생강",
+          "baseName": "생강",
+          "hanja": "生薑",
+          "isProcessed": true
+        },
+        {
+          "name": "대조",
+          "baseName": "대조",
+          "hanja": "大棗",
+          "isProcessed": false
+        }
+      ],
       "mnemonics": [],
       "contentHtml": "갈근탕 — 해표제(解表劑), 신량해표제(辛涼解表劑)<br><br><ul><li>효능: <u><b>발한해표, 승진서근</b></u> — 땀을 내어 표사를 흩어내고 진액을 올려 경항부의 굳은 근육을 풀어줍니다.<br></li><li>주치: <u><b>외감풍한표실증(外感風寒表實證)에 항배강통(項背强痛)</b></u>이 동반된 경우 — 발열·오한·무한·두통과 함께 목덜미와 등 뒤가 뻣뻣하고 당기며 아프고(項背强幾幾), 설태박백·맥부긴이 나타나는 증상 (초기 감모, 목·어깨 결림 및 근골격계 긴장에도 응용).</li></ul><div>갈근 마황 계지 백작약</div><div>생대감</div><div><br></div><div>땀난다 승진하려면 발표해야되는데 갈증이난다&nbsp;</div>",
       "extraHtml": "",
@@ -16651,6 +16626,7 @@ window.MASTER_DATA = {
       "hanja": "升麻葛根湯",
       "category": "해표제(解表劑)",
       "subcat": "신량해표제(辛涼解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "승마",
@@ -16666,7 +16642,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -16694,6 +16670,7 @@ window.MASTER_DATA = {
       "hanja": "敗毒散",
       "category": "해표제(解表劑)",
       "subcat": "부정해표제(扶正解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "강활",
@@ -16785,12 +16762,13 @@ window.MASTER_DATA = {
       "hanja": "參蘇飲",
       "category": "해표제(解表劑)",
       "subcat": "부정해표제(扶正解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "자소엽",
-          "baseName": "소엽",
+          "baseName": "자소엽",
           "hanja": "紫蘇葉",
-          "isProcessed": false
+          "isProcessed": true
         },
         {
           "name": "갈근",
@@ -16882,6 +16860,7 @@ window.MASTER_DATA = {
       "hanja": "麻黃附子細辛湯",
       "category": "해표제(解表劑)",
       "subcat": "부정해표제(扶正解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "마황",
@@ -16919,6 +16898,7 @@ window.MASTER_DATA = {
       "hanja": "清上防風湯",
       "category": "해표제(解表劑)",
       "subcat": "부정해표제(扶正解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "방풍",
@@ -17010,6 +16990,7 @@ window.MASTER_DATA = {
       "hanja": "荊芥連翹湯",
       "category": "해표제(解表劑)",
       "subcat": "부정해표제(扶正解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "형개",
@@ -17085,7 +17066,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -17113,6 +17094,7 @@ window.MASTER_DATA = {
       "hanja": "大承氣湯",
       "category": "사하제(瀉下劑)",
       "subcat": "한하제(寒下劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "대황",
@@ -17156,6 +17138,7 @@ window.MASTER_DATA = {
       "hanja": "小承氣湯",
       "category": "사하제(瀉下劑)",
       "subcat": "한하제(寒下劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "대황",
@@ -17193,6 +17176,7 @@ window.MASTER_DATA = {
       "hanja": "大陷胸湯",
       "category": "사하제(瀉下劑)",
       "subcat": "한하제(寒下劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "대황",
@@ -17230,6 +17214,7 @@ window.MASTER_DATA = {
       "hanja": "大黃附子湯",
       "category": "사하제(瀉下劑)",
       "subcat": "온하제(溫下劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "대황",
@@ -17267,6 +17252,7 @@ window.MASTER_DATA = {
       "hanja": "三物備急丸",
       "category": "사하제(瀉下劑)",
       "subcat": "온하제(溫下劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "파두",
@@ -17304,6 +17290,7 @@ window.MASTER_DATA = {
       "hanja": "溫白元",
       "category": "사하제(瀉下劑)",
       "subcat": "온하제(溫下劑)",
+      "is100": true,
       "herbs": [
         {
           "name": "파두",
@@ -17383,6 +17370,7 @@ window.MASTER_DATA = {
       "hanja": "麻子仁丸",
       "category": "사하제(瀉下劑)",
       "subcat": "윤하제(潤下劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "화마인",
@@ -17398,7 +17386,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -17438,6 +17426,7 @@ window.MASTER_DATA = {
       "hanja": "濟川煎",
       "category": "사하제(瀉下劑)",
       "subcat": "윤하제(潤下劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -17493,6 +17482,7 @@ window.MASTER_DATA = {
       "hanja": "十棗湯",
       "category": "사하제(瀉下劑)",
       "subcat": "축수제(逐水劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "감수",
@@ -17536,6 +17526,7 @@ window.MASTER_DATA = {
       "hanja": "增液承氣湯",
       "category": "사하제(瀉下劑)",
       "subcat": "공보겸시제(攻補兼施劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "현삼",
@@ -17551,7 +17542,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -17591,6 +17582,7 @@ window.MASTER_DATA = {
       "hanja": "溫脾湯",
       "category": "사하제(瀉下劑)",
       "subcat": "공보겸시제(攻補兼施劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "부자",
@@ -17640,6 +17632,7 @@ window.MASTER_DATA = {
       "hanja": "小柴胡湯",
       "category": "화해제(和解劑)",
       "subcat": "화해소양제(和解少陽劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "시호",
@@ -17701,6 +17694,7 @@ window.MASTER_DATA = {
       "hanja": "四逆散",
       "category": "화해제(和解劑)",
       "subcat": "조화간비제(調和肝脾劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "시호",
@@ -17716,7 +17710,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -17744,6 +17738,7 @@ window.MASTER_DATA = {
       "hanja": "逍遙散",
       "category": "화해제(和解劑)",
       "subcat": "조화간비제(調和肝脾劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "시호",
@@ -17759,7 +17754,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -17811,6 +17806,7 @@ window.MASTER_DATA = {
       "hanja": "",
       "category": "화해제(和解劑)",
       "subcat": "조화간비제(調和肝脾劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "시호",
@@ -17826,7 +17822,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -17890,6 +17886,7 @@ window.MASTER_DATA = {
       "hanja": "",
       "category": "방제",
       "subcat": "",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -17905,7 +17902,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "패모",
-          "baseName": "패모",
+          "baseName": "천패모",
           "hanja": "貝母",
           "isProcessed": false
         },
@@ -17917,19 +17914,19 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
         {
           "name": "산치자",
-          "baseName": "산치자",
+          "baseName": "치자",
           "hanja": "山梔子",
           "isProcessed": false
         },
@@ -17982,7 +17979,33 @@ window.MASTER_DATA = {
       "hanja": "",
       "category": "화해제(和解劑)",
       "subcat": "조화간비제(調和肝脾劑)",
-      "herbs": [],
+      "is100": false,
+      "herbs": [
+        {
+          "name": "방풍",
+          "baseName": "방풍",
+          "hanja": "防風",
+          "isProcessed": false
+        },
+        {
+          "name": "백출",
+          "baseName": "백출",
+          "hanja": "白朮",
+          "isProcessed": false
+        },
+        {
+          "name": "작약",
+          "baseName": "백작약",
+          "hanja": "芍藥",
+          "isProcessed": false
+        },
+        {
+          "name": "진피",
+          "baseName": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        }
+      ],
       "mnemonics": [
         {
           "tag": "분류암기",
@@ -18000,6 +18023,7 @@ window.MASTER_DATA = {
       "hanja": "柴胡抑肝湯",
       "category": "화해제(和解劑)",
       "subcat": "조화간비제(調和肝脾劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "시호",
@@ -18015,7 +18039,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "적작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "赤芍藥",
           "isProcessed": false
         },
@@ -18063,7 +18087,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -18097,6 +18121,7 @@ window.MASTER_DATA = {
       "hanja": "柴胡清肝湯",
       "category": "화해제(和解劑)",
       "subcat": "조화간비제(調和肝脾劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "시호",
@@ -18158,6 +18183,7 @@ window.MASTER_DATA = {
       "hanja": "半夏瀉心湯",
       "category": "화해제(和解劑)",
       "subcat": "조화비위제(調和脾胃劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "반하",
@@ -18219,6 +18245,7 @@ window.MASTER_DATA = {
       "hanja": "生薑瀉心湯",
       "category": "화해제(和解劑)",
       "subcat": "조화비위제(調和脾胃劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "반하",
@@ -18286,6 +18313,7 @@ window.MASTER_DATA = {
       "hanja": "白虎湯",
       "category": "청열제(清熱劑)",
       "subcat": "청기분열제(清氣分熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "석고",
@@ -18329,6 +18357,7 @@ window.MASTER_DATA = {
       "hanja": "黃連解毒湯",
       "category": "청열제(清熱劑)",
       "subcat": "청열해독제(清熱解毒劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "황련",
@@ -18372,6 +18401,7 @@ window.MASTER_DATA = {
       "hanja": "涼膈散",
       "category": "청열제(清熱劑)",
       "subcat": "청열해독제(清熱解毒劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "연교",
@@ -18445,10 +18475,11 @@ window.MASTER_DATA = {
       "hanja": "導赤散",
       "category": "청열제(清熱劑)",
       "subcat": "청장부열제(清臟腑熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -18466,7 +18497,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "감초초",
-          "baseName": "감초초",
+          "baseName": "감초",
           "hanja": "甘草梢",
           "isProcessed": false
         }
@@ -18488,6 +18519,7 @@ window.MASTER_DATA = {
       "hanja": "清心蓮子飲",
       "category": "청열제(清熱劑)",
       "subcat": "청장부열제(清臟腑熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "황금",
@@ -18527,7 +18559,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "석련육",
-          "baseName": "석련육",
+          "baseName": "연자육",
           "hanja": "石蓮肉",
           "isProcessed": false
         },
@@ -18561,6 +18593,7 @@ window.MASTER_DATA = {
       "hanja": "龍膽瀉肝湯",
       "category": "청열제(清熱劑)",
       "subcat": "청장부열제(清臟腑熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "용담초",
@@ -18606,7 +18639,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -18640,6 +18673,7 @@ window.MASTER_DATA = {
       "hanja": "清胃散",
       "category": "청열제(清熱劑)",
       "subcat": "청장부열제(清臟腑熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "황련",
@@ -18667,7 +18701,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         }
@@ -18689,6 +18723,7 @@ window.MASTER_DATA = {
       "hanja": "玉女煎",
       "category": "청열제(清熱劑)",
       "subcat": "청장부열제(清臟腑熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "석고",
@@ -18698,7 +18733,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -18738,10 +18773,11 @@ window.MASTER_DATA = {
       "hanja": "芍藥湯",
       "category": "청열제(清熱劑)",
       "subcat": "청장부열제(清臟腑熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -18771,7 +18807,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "빈랑",
-          "baseName": "빈랑",
+          "baseName": "빈랑자",
           "hanja": "檳榔",
           "isProcessed": false
         },
@@ -18811,10 +18847,11 @@ window.MASTER_DATA = {
       "hanja": "白頭翁湯",
       "category": "청열제(清熱劑)",
       "subcat": "청장부열제(清臟腑熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "백두옹",
-          "baseName": "두옹",
+          "baseName": "백두옹",
           "hanja": "白頭翁",
           "isProcessed": false
         },
@@ -18854,6 +18891,7 @@ window.MASTER_DATA = {
       "hanja": "當歸六黃湯",
       "category": "청열제(清熱劑)",
       "subcat": "청허열제(清虛熱劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -18863,13 +18901,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -18915,6 +18953,7 @@ window.MASTER_DATA = {
       "hanja": "新加香薷飲",
       "category": "거서제(祛暑劑)",
       "subcat": "거서해표제(祛暑解表劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "향유",
@@ -18930,7 +18969,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "편두화",
-          "baseName": "편두화",
+          "baseName": "백편두",
           "hanja": "扁豆花",
           "isProcessed": false
         },
@@ -18964,6 +19003,7 @@ window.MASTER_DATA = {
       "hanja": "清暑益氣湯",
       "category": "거서제(祛暑劑)",
       "subcat": "청서익기제(清暑益氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "서양삼",
@@ -19043,10 +19083,41 @@ window.MASTER_DATA = {
       "hanja": "",
       "category": "온리제(溫裏劑)",
       "subcat": "온중거한제(溫中祛寒劑)",
-      "herbs": [],
-      "mnemonics": [],
+      "is100": false,
+      "herbs": [
+        {
+          "name": "건강",
+          "baseName": "건강",
+          "hanja": "乾薑",
+          "isProcessed": true
+        },
+        {
+          "name": "인삼",
+          "baseName": "인삼",
+          "hanja": "人蔘",
+          "isProcessed": false
+        },
+        {
+          "name": "백출",
+          "baseName": "백출",
+          "hanja": "白朮",
+          "isProcessed": false
+        },
+        {
+          "name": "자감초",
+          "baseName": "감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
+        }
+      ],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "이중에 오직 너만 사랑해"
+        }
+      ],
       "contentHtml": "이중탕 — 온리제(溫裏劑), 온중거한제(溫中祛寒劑)<br><br><ul><li>이중탕(理中湯, 일명 이중환 理中丸)은 온리제(溫裏劑) &gt; 온중거한제(溫中祛寒劑) 대표 처방으로, 비위(중초)의 양기가 허약해져 한기가 속을 점령한 중초허한(中焦虛寒)을 따뜻하게 데우고 보하는 처방입니다. <br></li><li>기본 보기제인 사군자탕(인삼·백출·복령·감초)에서 물 빼는 복령(茯苓)을 빼고, <span style=\"color: rgb(85, 170, 255);\">뱃속을 뜨겁게 지지는 건강</span>(乾薑)을 넣은 4미 구성이 핵심입니다.</li></ul><div><br></div><div><ul><li>문제 지문 1초 키워드: <u><b><code>중초허한(中焦虛寒)</code> + </b></u><code><b><u>자리지불갈(<span style=\"color: rgb(85, 170, 255);\">自利不渴</span>, 물설사를 하는데 입이 마르지 않음)</u></b>·구토복통(嘔吐腹痛, 토하고 배가 아픔)·희온희안(喜溫喜按)·불욕음식(不欲飲食, 입맛이 없음)·양허불섭혈(陽虛不攝血, 비위가 차고 약해 피를 붙잡지 못해 코피·토혈·변혈 발생)·소아만경(小兒慢驚)·<u><b>병후희타연말(病後喜唾涎沫</b></u>, 병을 앓고 난 뒤 맑은 침을 자꾸 뱉음)</code> — 지문에 \"설사하는데 갈증이 없다(自利不渴)\" 또는 \"중초허한 + 복통구토설사\"가 보이면 1초 컷으로 이중탕(이중환)입니다!<br></li><li>약재 구성 1초 판별: 사군자탕(<code>인삼·백출·복령·감초</code>)에서 <code>복령</code> 빠지고 <code>건강</code> 들어간 <code>건강 · 인삼 · 백출 · 자감초</code> 4미면 100% 이중탕입니다! *(※ 여기에 부자(附子)*<em>까지 추가되면 부자이중탕(附子理中湯)!)</em></li></ul></div>",
-      "extraHtml": "",
+      "extraHtml": "[기존 해설 · 문항 237] 理中丸(중환)[=理中湯(중탕)] 위장 기능 저하로 음식물 소화 흡수가 방해 받고, 에너지인 氣(기)가 원활하지 않아 냉증이 발생한 경우 이중탕 이중 환:건강 인삼 백출 가초<br>[특징] 위장 기능 저하로 음식물 소화 흡수가 방해 받고, 에너 지인 氣(기)가 원활하지 않아 냉증이 발생한 경우<br>[주치] ① 中焦(중초)[脾胃(비위)]虛 寒證(허한증) ② 陽虛失血證(양허실혈증) ③ 小兒慢驚病證(소아만경병증)<br>[효능] 溫 中散寒(온중산한), 補氣健脾(보기건비)<br><br>[기존 해설 · 문항 242] ④ 小兒(소아)의 慢驚病(만경병) 후에 喜唾涎沫(희타연말)하 는 증상 -&gt;[이중환]",
       "images": []
     },
     {
@@ -19056,6 +19127,7 @@ window.MASTER_DATA = {
       "hanja": "吳茱萸湯",
       "category": "온리제(溫裏劑)",
       "subcat": "온중거한제(溫中祛寒劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "오수유",
@@ -19099,6 +19171,7 @@ window.MASTER_DATA = {
       "hanja": "小建中湯",
       "category": "온리제(溫裏劑)",
       "subcat": "온중거한제(溫中祛寒劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "계지",
@@ -19108,7 +19181,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -19154,6 +19227,7 @@ window.MASTER_DATA = {
       "hanja": "大建中湯",
       "category": "온리제(溫裏劑)",
       "subcat": "온중거한제(溫中祛寒劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "촉초",
@@ -19197,6 +19271,7 @@ window.MASTER_DATA = {
       "hanja": "四逆湯",
       "category": "온리제(溫裏劑)",
       "subcat": "회양구역제(回陽救逆劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "부자",
@@ -19234,6 +19309,7 @@ window.MASTER_DATA = {
       "hanja": "當歸四逆湯",
       "category": "온리제(溫裏劑)",
       "subcat": "온경산한제(溫經散寒劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -19249,7 +19325,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -19295,6 +19371,7 @@ window.MASTER_DATA = {
       "hanja": "當歸四逆加吳茱萸生薑湯",
       "category": "온리제(溫裏劑)",
       "subcat": "온경산한제(溫經散寒劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -19310,7 +19387,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -19368,6 +19445,7 @@ window.MASTER_DATA = {
       "hanja": "安中散",
       "category": "온리제(溫裏劑)",
       "subcat": "온경산한제(溫經散寒劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "계지",
@@ -19377,7 +19455,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "연호색",
-          "baseName": "연호색",
+          "baseName": "현호색",
           "hanja": "延胡索",
           "isProcessed": false
         },
@@ -19395,7 +19473,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "양강",
-          "baseName": "양강",
+          "baseName": "고량강",
           "hanja": "良薑",
           "isProcessed": true
         },
@@ -19435,6 +19513,7 @@ window.MASTER_DATA = {
       "hanja": "大柴胡湯",
       "category": "표리쌍해제(表裏雙解劑)",
       "subcat": "해표공리제(解表攻裏劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "시호",
@@ -19468,7 +19547,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -19502,6 +19581,7 @@ window.MASTER_DATA = {
       "hanja": "防風通聖散",
       "category": "표리쌍해제(表裏雙解劑)",
       "subcat": "해표공리제(解表攻裏劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "방풍",
@@ -19589,7 +19669,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -19623,6 +19703,7 @@ window.MASTER_DATA = {
       "hanja": "五積散",
       "category": "표리쌍해제(表裏雙解劑)",
       "subcat": "해표온리제(解表溫裏劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "창출",
@@ -19674,7 +19755,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -19732,6 +19813,7 @@ window.MASTER_DATA = {
       "hanja": "四君子湯",
       "category": "보익제(補益劑)",
       "subcat": "보기제(補氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -19775,6 +19857,7 @@ window.MASTER_DATA = {
       "hanja": "六君子湯",
       "category": "보익제(補益劑)",
       "subcat": "보기제(補氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -19830,6 +19913,7 @@ window.MASTER_DATA = {
       "hanja": "香砂六君子湯",
       "category": "보익제(補益劑)",
       "subcat": "보기제(補氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -19897,6 +19981,7 @@ window.MASTER_DATA = {
       "hanja": "參苓白朮散",
       "category": "보익제(補益劑)",
       "subcat": "보기제(補氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -19936,7 +20021,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백편두",
-          "baseName": "편두",
+          "baseName": "백편두",
           "hanja": "白扁豆",
           "isProcessed": false
         },
@@ -19976,6 +20061,7 @@ window.MASTER_DATA = {
       "hanja": "補中益氣湯",
       "category": "보익제(補益劑)",
       "subcat": "보기제(補氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "황기",
@@ -20043,6 +20129,7 @@ window.MASTER_DATA = {
       "hanja": "生脈散",
       "category": "보익제(補益劑)",
       "subcat": "보기제(補氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -20080,10 +20167,11 @@ window.MASTER_DATA = {
       "hanja": "四物湯",
       "category": "보익제(補益劑)",
       "subcat": "보혈제(補血劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20095,7 +20183,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -20123,10 +20211,11 @@ window.MASTER_DATA = {
       "hanja": "桃紅四物湯",
       "category": "보익제(補益劑)",
       "subcat": "보혈제(補血劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20138,7 +20227,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -20178,6 +20267,7 @@ window.MASTER_DATA = {
       "hanja": "當歸補血湯",
       "category": "보익제(補益劑)",
       "subcat": "보혈제(補血劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "황기",
@@ -20209,6 +20299,7 @@ window.MASTER_DATA = {
       "hanja": "歸脾湯",
       "category": "보익제(補益劑)",
       "subcat": "보혈제(補血劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -20224,7 +20315,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "복신",
-          "baseName": "복신",
+          "baseName": "복령",
           "hanja": "茯神",
           "isProcessed": false
         },
@@ -20300,6 +20391,7 @@ window.MASTER_DATA = {
       "hanja": "八珍湯",
       "category": "보익제(補益劑)",
       "subcat": "기혈쌍보제(氣血雙補劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -20327,7 +20419,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20339,7 +20431,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -20362,6 +20454,7 @@ window.MASTER_DATA = {
       "hanja": "十全大補湯",
       "category": "보익제(補益劑)",
       "subcat": "기혈쌍보제(氣血雙補劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -20389,7 +20482,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20401,7 +20494,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -20441,6 +20534,7 @@ window.MASTER_DATA = {
       "hanja": "當歸芍藥散",
       "category": "보익제(補益劑)",
       "subcat": "기혈쌍보제(氣血雙補劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -20450,7 +20544,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -20496,6 +20590,7 @@ window.MASTER_DATA = {
       "hanja": "生血潤膚飲",
       "category": "보익제(補益劑)",
       "subcat": "기혈쌍보제(氣血雙補劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "천문동",
@@ -20505,13 +20600,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20576,6 +20671,7 @@ window.MASTER_DATA = {
       "hanja": "炙甘草湯",
       "category": "보익제(補益劑)",
       "subcat": "기혈쌍보제(氣血雙補劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "자감초",
@@ -20597,7 +20693,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -20621,7 +20717,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "마인",
-          "baseName": "마인",
+          "baseName": "화마인",
           "hanja": "麻仁",
           "isProcessed": false
         },
@@ -20644,16 +20740,17 @@ window.MASTER_DATA = {
       "hanja": "雙和湯",
       "category": "보익제(補益劑)",
       "subcat": "기혈쌍보제(氣血雙補劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20712,10 +20809,11 @@ window.MASTER_DATA = {
       "hanja": "六味地黃丸",
       "category": "보익제(補益劑)",
       "subcat": "보음제(補陰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20767,10 +20865,11 @@ window.MASTER_DATA = {
       "hanja": "杞菊地黃丸",
       "category": "보익제(補益劑)",
       "subcat": "보음제(補陰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20834,10 +20933,11 @@ window.MASTER_DATA = {
       "hanja": "知柏地黃丸",
       "category": "보익제(補益劑)",
       "subcat": "보음제(補陰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -20901,10 +21001,11 @@ window.MASTER_DATA = {
       "hanja": "一貫煎",
       "category": "보익제(補益劑)",
       "subcat": "보음제(補陰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "북사삼",
-          "baseName": "북사삼",
+          "baseName": "사삼",
           "hanja": "北沙參",
           "isProcessed": false
         },
@@ -20922,7 +21023,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -20956,10 +21057,11 @@ window.MASTER_DATA = {
       "hanja": "左歸飲",
       "category": "보익제(補益劑)",
       "subcat": "보음제(補陰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -21011,6 +21113,7 @@ window.MASTER_DATA = {
       "hanja": "大補陰丸",
       "category": "보익제(補益劑)",
       "subcat": "보음제(補陰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "황백",
@@ -21026,7 +21129,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -21054,10 +21157,11 @@ window.MASTER_DATA = {
       "hanja": "滋陰降火湯",
       "category": "보익제(補益劑)",
       "subcat": "보음제(補陰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -21069,7 +21173,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -21111,7 +21215,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -21139,7 +21243,57 @@ window.MASTER_DATA = {
       "hanja": "",
       "category": "보익제(補益劑)",
       "subcat": "보양제(補陽劑)",
-      "herbs": [],
+      "is100": false,
+      "herbs": [
+        {
+          "name": "숙지황",
+          "baseName": "숙지황",
+          "hanja": "熟地黃",
+          "isProcessed": true
+        },
+        {
+          "name": "산수유",
+          "baseName": "산수유",
+          "hanja": "山茱萸",
+          "isProcessed": false
+        },
+        {
+          "name": "산약",
+          "baseName": "산약",
+          "hanja": "山藥",
+          "isProcessed": false
+        },
+        {
+          "name": "복령",
+          "baseName": "복령",
+          "hanja": "白茯苓",
+          "isProcessed": false
+        },
+        {
+          "name": "목단피",
+          "baseName": "목단피",
+          "hanja": "牡丹皮",
+          "isProcessed": false
+        },
+        {
+          "name": "택사",
+          "baseName": "택사",
+          "hanja": "澤瀉",
+          "isProcessed": false
+        },
+        {
+          "name": "육계",
+          "baseName": "육계",
+          "hanja": "肉桂",
+          "isProcessed": false
+        },
+        {
+          "name": "부자",
+          "baseName": "부자",
+          "hanja": "附子",
+          "isProcessed": false
+        }
+      ],
       "mnemonics": [
         {
           "tag": "분류암기",
@@ -21157,6 +21311,7 @@ window.MASTER_DATA = {
       "hanja": "鹿茸大補湯",
       "category": "보익제(補益劑)",
       "subcat": "보양제(補陽劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "녹용",
@@ -21184,13 +21339,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -21272,6 +21427,7 @@ window.MASTER_DATA = {
       "hanja": "延齡固本丹",
       "category": "보익제(補益劑)",
       "subcat": "보양제(補陽劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "파극천",
@@ -21315,6 +21471,7 @@ window.MASTER_DATA = {
       "hanja": "酸棗仁湯",
       "category": "안신제(安神劑)",
       "subcat": "자양안신제(滋養安神劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "산조인",
@@ -21364,10 +21521,11 @@ window.MASTER_DATA = {
       "hanja": "天王補心丹",
       "category": "안신제(安神劑)",
       "subcat": "자양안신제(滋養安神劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -21415,7 +21573,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백자인",
-          "baseName": "자인",
+          "baseName": "백자인",
           "hanja": "柏子仁",
           "isProcessed": false
         },
@@ -21461,6 +21619,7 @@ window.MASTER_DATA = {
       "hanja": "甘麥大棗湯",
       "category": "안신제(安神劑)",
       "subcat": "자양안신제(滋養安神劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "감초",
@@ -21470,7 +21629,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "소맥",
-          "baseName": "소맥",
+          "baseName": "부소맥",
           "hanja": "小麥",
           "isProcessed": false
         },
@@ -21498,6 +21657,7 @@ window.MASTER_DATA = {
       "hanja": "安宮牛黃丸",
       "category": "개규제(開竅劑)",
       "subcat": "양개제(涼開劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "우황",
@@ -21583,6 +21743,7 @@ window.MASTER_DATA = {
       "hanja": "牛黃清心丸",
       "category": "개규제(開竅劑)",
       "subcat": "양개제(涼開劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "우황",
@@ -21634,7 +21795,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "용뇌",
-          "baseName": "용뇌",
+          "baseName": "빙편",
           "hanja": "龍腦",
           "isProcessed": false
         }
@@ -21656,6 +21817,7 @@ window.MASTER_DATA = {
       "hanja": "蘇合香丸",
       "category": "개규제(開竅劑)",
       "subcat": "온개제(溫開劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "소합향",
@@ -21677,13 +21839,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "용뇌",
-          "baseName": "용뇌",
+          "baseName": "빙편",
           "hanja": "龍腦",
           "isProcessed": false
         },
         {
           "name": "청목향",
-          "baseName": "청목향",
+          "baseName": "목향",
           "hanja": "青木香",
           "isProcessed": false
         },
@@ -21765,6 +21927,7 @@ window.MASTER_DATA = {
       "hanja": "牡蠣散",
       "category": "고삽제(固澀劑)",
       "subcat": "고표지한제(固表止汗劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "모려",
@@ -21808,6 +21971,7 @@ window.MASTER_DATA = {
       "hanja": "玉屛風散",
       "category": "고삽제(固澀劑)",
       "subcat": "고표지한제(固表止汗劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "황기",
@@ -21845,6 +22009,7 @@ window.MASTER_DATA = {
       "hanja": "桑螵蛸散",
       "category": "고삽제(固澀劑)",
       "subcat": "삽정지유제(澀精止遺劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "상표초",
@@ -21860,7 +22025,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "창포",
-          "baseName": "창포",
+          "baseName": "석창포",
           "hanja": "菖蒲",
           "isProcessed": false
         },
@@ -21878,7 +22043,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "복신",
-          "baseName": "복신",
+          "baseName": "복령",
           "hanja": "茯神",
           "isProcessed": false
         },
@@ -21912,7 +22077,21 @@ window.MASTER_DATA = {
       "hanja": "縮泉丸",
       "category": "고삽제(固澀劑)",
       "subcat": "삽정지유제(澀精止遺劑)",
-      "herbs": [],
+      "is100": false,
+      "herbs": [
+        {
+          "name": "익지인",
+          "baseName": "익지인",
+          "hanja": "益智仁",
+          "isProcessed": false
+        },
+        {
+          "name": "산약",
+          "baseName": "산약",
+          "hanja": "山藥",
+          "isProcessed": false
+        }
+      ],
       "mnemonics": [
         {
           "tag": "분류암기",
@@ -21930,6 +22109,7 @@ window.MASTER_DATA = {
       "hanja": "真人養臟湯",
       "category": "고삽제(固澀劑)",
       "subcat": "삽장고탈제(澀腸固脫劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -21981,7 +22161,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -22009,6 +22189,7 @@ window.MASTER_DATA = {
       "hanja": "四神丸",
       "category": "고삽제(固澀劑)",
       "subcat": "삽장고탈제(澀腸固脫劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "보골지",
@@ -22064,6 +22245,7 @@ window.MASTER_DATA = {
       "hanja": "完帶湯",
       "category": "고삽제(固澀劑)",
       "subcat": "고붕지대제(固崩止帶劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "백출",
@@ -22085,7 +22267,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -22121,9 +22303,9 @@ window.MASTER_DATA = {
         },
         {
           "name": "흑개수",
-          "baseName": "개수",
+          "baseName": "형개",
           "hanja": "黑芥穗",
-          "isProcessed": false
+          "isProcessed": true
         }
       ],
       "mnemonics": [
@@ -22143,6 +22325,7 @@ window.MASTER_DATA = {
       "hanja": "越鞠丸",
       "category": "이기제(理氣劑)",
       "subcat": "행기제(行氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "향부자",
@@ -22192,6 +22375,7 @@ window.MASTER_DATA = {
       "hanja": "半夏厚朴湯",
       "category": "이기제(理氣劑)",
       "subcat": "행기제(行氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "반하",
@@ -22219,9 +22403,9 @@ window.MASTER_DATA = {
         },
         {
           "name": "자소엽",
-          "baseName": "소엽",
+          "baseName": "자소엽",
           "hanja": "紫蘇葉",
-          "isProcessed": false
+          "isProcessed": true
         }
       ],
       "mnemonics": [
@@ -22241,6 +22425,7 @@ window.MASTER_DATA = {
       "hanja": "暖肝煎",
       "category": "이기제(理氣劑)",
       "subcat": "행기제(行氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -22308,6 +22493,7 @@ window.MASTER_DATA = {
       "hanja": "厚朴溫中湯",
       "category": "이기제(理氣劑)",
       "subcat": "행기제(行氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "후박",
@@ -22341,9 +22527,9 @@ window.MASTER_DATA = {
         },
         {
           "name": "초두구",
-          "baseName": "두구",
+          "baseName": "초두구",
           "hanja": "草豆蔻",
-          "isProcessed": false
+          "isProcessed": true
         },
         {
           "name": "목향",
@@ -22369,12 +22555,13 @@ window.MASTER_DATA = {
       "hanja": "蘇子降氣湯",
       "category": "이기제(理氣劑)",
       "subcat": "강기제(降氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "자소자",
           "baseName": "소자",
           "hanja": "紫蘇子",
-          "isProcessed": false
+          "isProcessed": true
         },
         {
           "name": "반하",
@@ -22448,6 +22635,7 @@ window.MASTER_DATA = {
       "hanja": "定喘湯",
       "category": "이기제(理氣劑)",
       "subcat": "강기제(降氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "백과",
@@ -22481,7 +22669,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "소자",
-          "baseName": "소자",
+          "baseName": "자소자",
           "hanja": "蘇子",
           "isProcessed": false
         },
@@ -22521,6 +22709,7 @@ window.MASTER_DATA = {
       "hanja": "旋覆代赭湯",
       "category": "이기제(理氣劑)",
       "subcat": "강기제(降氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "선복화",
@@ -22582,6 +22771,7 @@ window.MASTER_DATA = {
       "hanja": "烏藥順氣散",
       "category": "이기제(理氣劑)",
       "subcat": "강기제(降氣劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "오약",
@@ -22661,6 +22851,7 @@ window.MASTER_DATA = {
       "hanja": "桃核承氣湯",
       "category": "이혈제(理血劑)",
       "subcat": "활혈거어제(活血祛瘀劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "도인",
@@ -22710,6 +22901,7 @@ window.MASTER_DATA = {
       "hanja": "桂枝茯苓丸",
       "category": "이혈제(理血劑)",
       "subcat": "활혈거어제(活血祛瘀劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "계지",
@@ -22737,7 +22929,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         }
@@ -22759,6 +22951,7 @@ window.MASTER_DATA = {
       "hanja": "血府逐瘀湯",
       "category": "이혈제(理血劑)",
       "subcat": "활혈거어제(活血祛瘀劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "도인",
@@ -22780,7 +22973,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -22798,7 +22991,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "적작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "赤芍藥",
           "isProcessed": false
         },
@@ -22844,6 +23037,7 @@ window.MASTER_DATA = {
       "hanja": "補陽還五湯",
       "category": "이혈제(理血劑)",
       "subcat": "활혈거어제(活血祛瘀劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "황기",
@@ -22853,19 +23047,19 @@ window.MASTER_DATA = {
         },
         {
           "name": "당귀미",
-          "baseName": "당귀미",
+          "baseName": "당귀",
           "hanja": "當歸尾",
           "isProcessed": false
         },
         {
           "name": "적작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "赤芍藥",
           "isProcessed": false
         },
         {
           "name": "지룡",
-          "baseName": "지룡",
+          "baseName": "구인",
           "hanja": "地龍",
           "isProcessed": false
         },
@@ -22905,6 +23099,7 @@ window.MASTER_DATA = {
       "hanja": "溫經湯",
       "category": "이혈제(理血劑)",
       "subcat": "활혈거어제(活血祛瘀劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "오수유",
@@ -22932,7 +23127,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -22996,6 +23191,7 @@ window.MASTER_DATA = {
       "hanja": "調經種玉湯",
       "category": "이혈제(理血劑)",
       "subcat": "활혈거어제(活血祛瘀劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -23011,13 +23207,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -23041,7 +23237,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "단피",
-          "baseName": "단피",
+          "baseName": "목단피",
           "hanja": "丹皮",
           "isProcessed": false
         },
@@ -23069,6 +23265,7 @@ window.MASTER_DATA = {
       "hanja": "生化湯",
       "category": "이혈제(理血劑)",
       "subcat": "활혈거어제(活血祛瘀劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀",
@@ -23118,16 +23315,17 @@ window.MASTER_DATA = {
       "hanja": "當歸鬚散",
       "category": "이혈제(理血劑)",
       "subcat": "활혈거어제(活血祛瘀劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "당귀미",
-          "baseName": "당귀미",
+          "baseName": "당귀",
           "hanja": "當歸尾",
           "isProcessed": false
         },
         {
           "name": "적작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "赤芍藥",
           "isProcessed": false
         },
@@ -23191,6 +23389,7 @@ window.MASTER_DATA = {
       "hanja": "槐花散",
       "category": "이혈제(理血劑)",
       "subcat": "지혈제(止血劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "괴화",
@@ -23206,7 +23405,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "형개수",
-          "baseName": "형개수",
+          "baseName": "형개",
           "hanja": "荊芥穗",
           "isProcessed": false
         },
@@ -23234,10 +23433,11 @@ window.MASTER_DATA = {
       "hanja": "黃土湯",
       "category": "이혈제(理血劑)",
       "subcat": "지혈제(止血劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "조심황토",
-          "baseName": "조심황토",
+          "baseName": "복룡간",
           "hanja": "竈心黃土",
           "isProcessed": false
         },
@@ -23249,7 +23449,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "건지황",
-          "baseName": "지황",
+          "baseName": "건지황",
           "hanja": "乾地黃",
           "isProcessed": false
         },
@@ -23295,6 +23495,7 @@ window.MASTER_DATA = {
       "hanja": "小薊飲子",
       "category": "이혈제(理血劑)",
       "subcat": "지혈제(止血劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "소계",
@@ -23304,7 +23505,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -23374,6 +23575,7 @@ window.MASTER_DATA = {
       "hanja": "膠艾湯",
       "category": "이혈제(理血劑)",
       "subcat": "지혈제(止血劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "애엽",
@@ -23401,13 +23603,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
         {
           "name": "건지황",
-          "baseName": "지황",
+          "baseName": "건지황",
           "hanja": "乾地黃",
           "isProcessed": false
         },
@@ -23435,6 +23637,7 @@ window.MASTER_DATA = {
       "hanja": "消風散",
       "category": "치풍제(治風劑)",
       "subcat": "소산외풍제(疏散外風劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "형개",
@@ -23498,7 +23701,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -23532,6 +23735,7 @@ window.MASTER_DATA = {
       "hanja": "大秦艽湯",
       "category": "치풍제(治風劑)",
       "subcat": "소산외풍제(疏散外風劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "진교",
@@ -23583,13 +23787,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -23619,7 +23823,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -23647,6 +23851,7 @@ window.MASTER_DATA = {
       "hanja": "川芎茶調散",
       "category": "치풍제(治風劑)",
       "subcat": "소산외풍제(疏散外風劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "천궁",
@@ -23714,16 +23919,17 @@ window.MASTER_DATA = {
       "hanja": "牽正散",
       "category": "치풍제(治風劑)",
       "subcat": "소산외풍제(疏散外風劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "백부자",
-          "baseName": "부자",
+          "baseName": "백부자",
           "hanja": "白附子",
           "isProcessed": false
         },
         {
           "name": "백강잠",
-          "baseName": "강잠",
+          "baseName": "백강잠",
           "hanja": "白殭蠶",
           "isProcessed": false
         },
@@ -23751,6 +23957,7 @@ window.MASTER_DATA = {
       "hanja": "小活絡丹",
       "category": "치풍제(治風劑)",
       "subcat": "소산외풍제(疏散外風劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "천오",
@@ -23784,7 +23991,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "지룡",
-          "baseName": "지룡",
+          "baseName": "구인",
           "hanja": "地龍",
           "isProcessed": false
         }
@@ -23806,6 +24013,7 @@ window.MASTER_DATA = {
       "hanja": "鎭肝熄風湯",
       "category": "치풍제(治風劑)",
       "subcat": "평식내풍제(平息內風劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "우슬",
@@ -23851,7 +24059,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -23869,7 +24077,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "인진",
-          "baseName": "인진",
+          "baseName": "인진호",
           "hanja": "茵陳",
           "isProcessed": false
         },
@@ -23897,6 +24105,7 @@ window.MASTER_DATA = {
       "hanja": "天麻鉤藤飲",
       "category": "치풍제(治風劑)",
       "subcat": "평식내풍제(平息內風劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "천마",
@@ -23906,7 +24115,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "구등",
-          "baseName": "구등",
+          "baseName": "조구등",
           "hanja": "鉤藤",
           "isProcessed": false
         },
@@ -23960,7 +24169,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "복신",
-          "baseName": "복신",
+          "baseName": "복령",
           "hanja": "茯神",
           "isProcessed": false
         }
@@ -23982,10 +24191,11 @@ window.MASTER_DATA = {
       "hanja": "地黃飲子",
       "category": "치풍제(治風劑)",
       "subcat": "평식내풍제(平息內風劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -24039,7 +24249,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "창포",
-          "baseName": "창포",
+          "baseName": "석창포",
           "hanja": "菖蒲",
           "isProcessed": false
         },
@@ -24075,10 +24285,11 @@ window.MASTER_DATA = {
       "hanja": "養陰清肺湯",
       "category": "치조제(治燥劑)",
       "subcat": "자음윤조제(滋陰潤燥劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -24096,7 +24307,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -24108,7 +24319,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "패모",
-          "baseName": "패모",
+          "baseName": "천패모",
           "hanja": "貝母",
           "isProcessed": false
         },
@@ -24142,6 +24353,7 @@ window.MASTER_DATA = {
       "hanja": "麥門冬湯",
       "category": "치조제(治燥劑)",
       "subcat": "자음윤조제(滋陰潤燥劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "맥문동",
@@ -24197,10 +24409,11 @@ window.MASTER_DATA = {
       "hanja": "瓊玉膏",
       "category": "치조제(治燥劑)",
       "subcat": "자음윤조제(滋陰潤燥劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         },
@@ -24240,6 +24453,7 @@ window.MASTER_DATA = {
       "hanja": "增液湯",
       "category": "치조제(治燥劑)",
       "subcat": "자음윤조제(滋陰潤燥劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "현삼",
@@ -24255,7 +24469,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         }
@@ -24277,6 +24491,7 @@ window.MASTER_DATA = {
       "hanja": "平胃散",
       "category": "거습제(祛濕劑)",
       "subcat": "방향화습제(芳香化濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "창출",
@@ -24332,24 +24547,7 @@ window.MASTER_DATA = {
       "hanja": "不換金正氣散",
       "category": "거습제(祛濕劑)",
       "subcat": "방향화습제(芳香化濕劑)",
-      "herbs": [],
-      "mnemonics": [
-        {
-          "tag": "분류암기",
-          "text": "불알 냄새가 너무 심하다 방향제좀 뿌려야겠다"
-        }
-      ],
-      "contentHtml": "불환금정기산(不換金正氣散) — 거습제(祛濕劑), 방향화습제(芳香化濕劑)",
-      "extraHtml": "[기존 해설 · 문항 626] 不換(환)金正氣散(정기산)불환금정기산 불환금정기산:평위산 +곽향, 반하 참고:대금음자=평위산과 구성은 동일 용량이 다름(진피가 군약) 평위산 은 창출이 군약",
-      "images": []
-    },
-    {
-      "id": "formula_1795324386404",
-      "type": "formula",
-      "name": "시평탕",
-      "hanja": "柴平湯",
-      "category": "거습제(祛濕劑)",
-      "subcat": "방향화습제(芳香化濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "창출",
@@ -24368,6 +24566,68 @@ window.MASTER_DATA = {
           "baseName": "진피",
           "hanja": "陳皮",
           "isProcessed": false
+        },
+        {
+          "name": "자감초",
+          "baseName": "감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
+        },
+        {
+          "name": "곽향",
+          "baseName": "곽향",
+          "hanja": "藿香",
+          "isProcessed": false
+        },
+        {
+          "name": "반하",
+          "baseName": "반하",
+          "hanja": "半夏",
+          "isProcessed": false
+        }
+      ],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "불알 냄새가 너무 심하다 방향제좀 뿌려야겠다"
+        }
+      ],
+      "contentHtml": "불환금정기산(不換金正氣散) — 거습제(祛濕劑), 방향화습제(芳香化濕劑)",
+      "extraHtml": "[기존 해설 · 문항 626] 不換(환)金正氣散(정기산)불환금정기산 불환금정기산:평위산 +곽향, 반하 참고:대금음자=평위산과 구성은 동일 용량이 다름(진피가 군약) 평위산 은 창출이 군약",
+      "images": []
+    },
+    {
+      "id": "formula_1795324386404",
+      "type": "formula",
+      "name": "시평탕",
+      "hanja": "柴平湯",
+      "category": "거습제(祛濕劑)",
+      "subcat": "방향화습제(芳香化濕劑)",
+      "is100": false,
+      "herbs": [
+        {
+          "name": "창출",
+          "baseName": "창출",
+          "hanja": "蒼朮",
+          "isProcessed": false
+        },
+        {
+          "name": "후박",
+          "baseName": "후박",
+          "hanja": "厚朴",
+          "isProcessed": false
+        },
+        {
+          "name": "진피",
+          "baseName": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "name": "자감초",
+          "baseName": "감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
         },
         {
           "name": "감초",
@@ -24429,6 +24689,7 @@ window.MASTER_DATA = {
       "hanja": "藿香正氣散",
       "category": "거습제(祛濕劑)",
       "subcat": "방향화습제(芳香化濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "곽향",
@@ -24438,9 +24699,9 @@ window.MASTER_DATA = {
         },
         {
           "name": "자소엽",
-          "baseName": "소엽",
+          "baseName": "자소엽",
           "hanja": "紫蘇葉",
-          "isProcessed": false
+          "isProcessed": true
         },
         {
           "name": "백지",
@@ -24450,7 +24711,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "반하곡",
-          "baseName": "반하곡",
+          "baseName": "반하",
           "hanja": "半夏曲",
           "isProcessed": false
         },
@@ -24526,6 +24787,7 @@ window.MASTER_DATA = {
       "hanja": "茵陳蒿湯",
       "category": "거습제(祛濕劑)",
       "subcat": "청열거습제(清熱祛濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인진호",
@@ -24563,6 +24825,7 @@ window.MASTER_DATA = {
       "hanja": "八正散",
       "category": "거습제(祛濕劑)",
       "subcat": "청열거습제(清熱祛濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "구맥",
@@ -24630,6 +24893,7 @@ window.MASTER_DATA = {
       "hanja": "五苓散",
       "category": "거습제(祛濕劑)",
       "subcat": "이수삼습제(利水滲濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "택사",
@@ -24679,17 +24943,60 @@ window.MASTER_DATA = {
       "hanja": "胃苓湯",
       "category": "거습제(祛濕劑)",
       "subcat": "이수삼습제(利水滲濕劑)",
+      "is100": false,
       "herbs": [
         {
-          "name": "평위산",
-          "baseName": "평위산",
-          "hanja": "平胃散",
+          "name": "창출",
+          "baseName": "창출",
+          "hanja": "蒼朮",
           "isProcessed": false
         },
         {
-          "name": "오령산",
-          "baseName": "오령산",
-          "hanja": "五苓散",
+          "name": "후박",
+          "baseName": "후박",
+          "hanja": "厚朴",
+          "isProcessed": false
+        },
+        {
+          "name": "진피",
+          "baseName": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "name": "자감초",
+          "baseName": "감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
+        },
+        {
+          "name": "택사",
+          "baseName": "택사",
+          "hanja": "澤瀉",
+          "isProcessed": false
+        },
+        {
+          "name": "복령",
+          "baseName": "복령",
+          "hanja": "茯苓",
+          "isProcessed": false
+        },
+        {
+          "name": "저령",
+          "baseName": "저령",
+          "hanja": "豬苓",
+          "isProcessed": false
+        },
+        {
+          "name": "백출",
+          "baseName": "백출",
+          "hanja": "白朮",
+          "isProcessed": false
+        },
+        {
+          "name": "계지",
+          "baseName": "계지",
+          "hanja": "桂枝",
           "isProcessed": false
         }
       ],
@@ -24710,6 +25017,7 @@ window.MASTER_DATA = {
       "hanja": "豬苓湯",
       "category": "거습제(祛濕劑)",
       "subcat": "이수삼습제(利水滲濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "저령",
@@ -24759,6 +25067,7 @@ window.MASTER_DATA = {
       "hanja": "防己黃芪湯",
       "category": "거습제(祛濕劑)",
       "subcat": "이수삼습제(利水滲濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "방기",
@@ -24814,6 +25123,7 @@ window.MASTER_DATA = {
       "hanja": "實脾散",
       "category": "거습제(祛濕劑)",
       "subcat": "온화수습제(溫化水濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "부자",
@@ -24853,7 +25163,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "대복자",
-          "baseName": "대복자",
+          "baseName": "빈랑자",
           "hanja": "大腹子",
           "isProcessed": false
         },
@@ -24905,6 +25215,7 @@ window.MASTER_DATA = {
       "hanja": "真武湯",
       "category": "거습제(祛濕劑)",
       "subcat": "온화수습제(溫化水濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "복령",
@@ -24914,7 +25225,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -24954,7 +25265,63 @@ window.MASTER_DATA = {
       "hanja": "分心氣飲",
       "category": "거습제(祛濕劑)",
       "subcat": "온화수습제(溫化水濕劑)",
-      "herbs": [],
+      "is100": false,
+      "herbs": [
+        {
+          "name": "목향",
+          "baseName": "목향",
+          "hanja": "木香",
+          "isProcessed": false
+        },
+        {
+          "name": "정향",
+          "baseName": "정향",
+          "hanja": "丁香",
+          "isProcessed": false
+        },
+        {
+          "name": "빈랑",
+          "baseName": "빈랑자",
+          "hanja": "檳榔",
+          "isProcessed": false
+        },
+        {
+          "name": "향부자",
+          "baseName": "향부자",
+          "hanja": "香附子",
+          "isProcessed": false
+        },
+        {
+          "name": "상백피",
+          "baseName": "상백피",
+          "hanja": "桑白皮",
+          "isProcessed": false
+        },
+        {
+          "name": "대복피",
+          "baseName": "대복피",
+          "hanja": "大腹皮",
+          "isProcessed": false
+        },
+        {
+          "name": "복령",
+          "baseName": "복령",
+          "hanja": "茯苓",
+          "isProcessed": false
+        },
+        {
+          "name": "진피",
+          "baseName": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "name": "반하",
+          "baseName": "반하",
+          "hanja": "半夏",
+          "isProcessed": false
+        }
+      ],
       "mnemonics": [
         {
           "tag": "분류암기",
@@ -24972,6 +25339,7 @@ window.MASTER_DATA = {
       "hanja": "羌活勝濕湯",
       "category": "거습제(祛濕劑)",
       "subcat": "거풍승습제(祛風勝濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "강활",
@@ -25033,6 +25401,7 @@ window.MASTER_DATA = {
       "hanja": "大羌活湯",
       "category": "거습제(祛濕劑)",
       "subcat": "거풍승습제(祛風勝濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "강활",
@@ -25096,7 +25465,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "생지황",
-          "baseName": "지황",
+          "baseName": "생지황",
           "hanja": "生地黃",
           "isProcessed": false
         }
@@ -25118,6 +25487,7 @@ window.MASTER_DATA = {
       "hanja": "獨活寄生湯",
       "category": "거습제(祛濕劑)",
       "subcat": "거풍승습제(祛風勝濕劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "독활",
@@ -25157,7 +25527,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -25169,7 +25539,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -25199,7 +25569,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "계심",
-          "baseName": "계심",
+          "baseName": "육계",
           "hanja": "桂心",
           "isProcessed": false
         },
@@ -25227,6 +25597,7 @@ window.MASTER_DATA = {
       "hanja": "大防風湯",
       "category": "거습제(祛濕劑)",
       "subcat": "거풍승습제(祛風勝濕劑)",
+      "is100": true,
       "herbs": [
         {
           "name": "방풍",
@@ -25242,7 +25613,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -25260,7 +25631,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
@@ -25324,6 +25695,7 @@ window.MASTER_DATA = {
       "hanja": "二陳湯",
       "category": "거담제(祛痰劑)",
       "subcat": "조습화담제(燥濕化痰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "반하",
@@ -25379,7 +25751,51 @@ window.MASTER_DATA = {
       "hanja": "金水六君煎",
       "category": "거담제(祛痰劑)",
       "subcat": "조습화담제(燥濕化痰劑)",
-      "herbs": [],
+      "is100": false,
+      "herbs": [
+        {
+          "name": "숙지황",
+          "baseName": "숙지황",
+          "hanja": "熟地黃",
+          "isProcessed": true
+        },
+        {
+          "name": "반하",
+          "baseName": "반하",
+          "hanja": "半夏",
+          "isProcessed": false
+        },
+        {
+          "name": "당귀",
+          "baseName": "당귀",
+          "hanja": "當歸",
+          "isProcessed": false
+        },
+        {
+          "name": "진피",
+          "baseName": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "name": "복령",
+          "baseName": "복령",
+          "hanja": "茯苓",
+          "isProcessed": false
+        },
+        {
+          "name": "생강",
+          "baseName": "생강",
+          "hanja": "生薑",
+          "isProcessed": true
+        },
+        {
+          "name": "자감초",
+          "baseName": "감초",
+          "hanja": "炙甘草",
+          "isProcessed": true
+        }
+      ],
       "mnemonics": [
         {
           "tag": "분류암기",
@@ -25397,6 +25813,7 @@ window.MASTER_DATA = {
       "hanja": "溫膽湯",
       "category": "거담제(祛痰劑)",
       "subcat": "조습화담제(燥濕化痰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "반하",
@@ -25464,10 +25881,11 @@ window.MASTER_DATA = {
       "hanja": "小陷胸湯",
       "category": "거담제(祛痰劑)",
       "subcat": "청열화담제(清熱化痰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "과루인",
-          "baseName": "과루인",
+          "baseName": "괄루",
           "hanja": "瓜蔞仁",
           "isProcessed": false
         },
@@ -25501,6 +25919,7 @@ window.MASTER_DATA = {
       "hanja": "滾痰丸",
       "category": "거담제(祛痰劑)",
       "subcat": "청열화담제(清熱化痰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "청몽석",
@@ -25544,6 +25963,7 @@ window.MASTER_DATA = {
       "hanja": "苓甘五味薑辛湯",
       "category": "거담제(祛痰劑)",
       "subcat": "온화한담제(溫化寒痰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "복령",
@@ -25593,10 +26013,11 @@ window.MASTER_DATA = {
       "hanja": "三子養親湯",
       "category": "거담제(祛痰劑)",
       "subcat": "온화한담제(溫化寒痰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "백개자",
-          "baseName": "개자",
+          "baseName": "백개자",
           "hanja": "白芥子",
           "isProcessed": false
         },
@@ -25604,7 +26025,7 @@ window.MASTER_DATA = {
           "name": "자소자",
           "baseName": "소자",
           "hanja": "紫蘇子",
-          "isProcessed": false
+          "isProcessed": true
         },
         {
           "name": "내복자",
@@ -25630,6 +26051,7 @@ window.MASTER_DATA = {
       "hanja": "半夏白朮天麻湯",
       "category": "거담제(祛痰劑)",
       "subcat": "치풍화담제(治風化痰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "반하",
@@ -25657,7 +26079,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "귤홍",
-          "baseName": "귤홍",
+          "baseName": "진피",
           "hanja": "橘紅",
           "isProcessed": false
         },
@@ -25697,6 +26119,7 @@ window.MASTER_DATA = {
       "hanja": "滋陰健脾湯",
       "category": "거담제(祛痰劑)",
       "subcat": "치풍화담제(治風化痰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -25730,13 +26153,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "백작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "白芍藥",
           "isProcessed": false
         },
         {
           "name": "숙지황",
-          "baseName": "지황",
+          "baseName": "숙지황",
           "hanja": "熟地黃",
           "isProcessed": true
         },
@@ -25788,6 +26211,7 @@ window.MASTER_DATA = {
       "hanja": "保和丸",
       "category": "소도제(消導劑)",
       "subcat": "소식도체제(消食導滯劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "산사",
@@ -25849,6 +26273,7 @@ window.MASTER_DATA = {
       "hanja": "健脾丸",
       "category": "소도제(消導劑)",
       "subcat": "소식도체제(消食導滯劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "인삼",
@@ -25934,6 +26359,7 @@ window.MASTER_DATA = {
       "hanja": "仙方活命飲",
       "category": "옹양제(癰瘍劑)",
       "subcat": "치양증옹양제(治陽證癰瘍劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "금은화",
@@ -25949,13 +26375,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "당귀미",
-          "baseName": "당귀미",
+          "baseName": "당귀",
           "hanja": "當歸尾",
           "isProcessed": false
         },
         {
           "name": "적작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "赤芍藥",
           "isProcessed": false
         },
@@ -25991,13 +26417,13 @@ window.MASTER_DATA = {
         },
         {
           "name": "패모",
-          "baseName": "패모",
+          "baseName": "천패모",
           "hanja": "貝母",
           "isProcessed": false
         },
         {
           "name": "천화분",
-          "baseName": "천화분",
+          "baseName": "괄루근",
           "hanja": "天花粉",
           "isProcessed": false
         },
@@ -26031,6 +26457,7 @@ window.MASTER_DATA = {
       "hanja": "排膿散及湯",
       "category": "옹양제(癰瘍劑)",
       "subcat": "치음증옹양제(治陰證癰瘍劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "길경",
@@ -26040,7 +26467,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "작약",
-          "baseName": "작약",
+          "baseName": "백작약",
           "hanja": "芍藥",
           "isProcessed": false
         },
@@ -26086,6 +26513,7 @@ window.MASTER_DATA = {
       "hanja": "大黃牡丹湯",
       "category": "옹양제(癰瘍劑)",
       "subcat": "치내옹제(治內癰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "대황",
@@ -26107,7 +26535,7 @@ window.MASTER_DATA = {
         },
         {
           "name": "동과인",
-          "baseName": "동과인",
+          "baseName": "동과자",
           "hanja": "冬瓜仁",
           "isProcessed": false
         },
@@ -26135,6 +26563,7 @@ window.MASTER_DATA = {
       "hanja": "薏苡附子敗醬散",
       "category": "옹양제(癰瘍劑)",
       "subcat": "치내옹제(治內癰劑)",
+      "is100": false,
       "herbs": [
         {
           "name": "의이인",
@@ -26164,2086 +26593,2536 @@ window.MASTER_DATA = {
       "contentHtml": "의이부자패장산(薏苡附子敗醬散) — 옹양제(癰瘍劑), <span style=\"color: rgb(85, 170, 255);\">치내옹제(治內癰劑)</span><br><br><ul><li>의이부자패장산(薏苡附子敗醬散)은 옹양제(癰瘍劑) &gt; 치내옹제(治內癰劑)의 대표 처방으로, 장옹(腸癰, 맹장염·충수염 등)이 오래되어 뱃속에 고름이 이미 형성되었으나 정기가 허약하고 한습이 엉켜 화농이 잘 배출되지 않는<span style=\"color: rgb(85, 170, 255);\"> 장옹성농(腸癰成膿) · 양허한응(陽虛寒凝)을 다스립니다.&nbsp;</span></li></ul><div><br></div><div><ul><li>문제 지문 1초 키워드: <code>장옹성농(腸癰成膿)</code> + <code>신무열(身無熱, 몸에 열이 나지 않음) · 기피갑착(肌膚甲錯, 피부가 물고기 비늘처럼 거칠거칠함) · 복피급(腹皮急, 배 겉껍질은 팽팽하나 누르면 물렁물렁함 · 안지유여종상) · 맥삭(脈數)</code> — 시험 지문에 《금궤요략》 조문 핵심인 \"장옹(腸癰) + 몸에 열이 없음(신무열) + 기피갑착(肌膚甲錯)\"이 보이면 무조건 1초 컷으로 의이부자패장산입니다!</li></ul></div>",
       "extraHtml": "[기존 해설 · 문항 762] 薏苡附子敗醬散(의이부자패장산)(의이부자패장산) 대황목단 탕=&gt;장옹 초기 의이부자패장산-&gt;장옹이 이미 오래돼 음증에 가까움(열X)<br>[특징] 內 癰(내옹)을 치료<br>[주치] 腸癰(장옹)이 이미 黃膿(황농)하여 身熱(신열)이 없고, 皮膚( 피부)가 甲錯(갑착)하며, 腹皮(복피)가 緊張(긴장)하여 腫脹(종창)한 것과 같고, 누르 면 濡軟(유연)하며, 脈狀(맥상)이 數(수)한 증상을 치료 의이인(30)/ 부자(6)/ 패장초 (15)",
       "images": []
+    },
+    {
+      "id": "formula_01_1793769089781",
+      "type": "formula",
+      "name": "시갈해기탕(갈근탕)",
+      "hanja": "",
+      "category": "신량해표제",
+      "subcat": "2. 신량해표제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "야 이 시발새기야 시원하게 욕해버리기"
+        }
+      ],
+      "contentHtml": "[기존 해설 · 문항 79] 柴葛解肌湯(시갈해기탕)(葛根湯(갈근탕)) _ 감기 시갈해기탕 갈근탕(상한육서, 명나라 15세기)-&gt;시호 들어감 갈근탕(상한론, 3세기)-&gt;시호 안들어 감<br>[특징] 감기<br>[주치] 惡寒(한)은 점점 經(경)하고 身熱(신열)은 盛(성)하며 無汗頭痛( 무한두통), 目痛鼻乾(목통비건), 心煩(심번)不眠(면), 眼痛(안광통), 舌苔薄白(설태 박백) ☞ 傷寒陽明經症(상한양명경증)<br>[구성] 葛根(갈근) 麻黃(마황) 桂枝(계지) 芍藥( 작약) 甘草(감초) 大棗(대조) 生薑(생강)<br>[배합] 시호를 ( 重用(중용) 12~18g )하면 발표해열하고, 시호를 ( 中等量(중등양) 6~9g )하고 黃(황기)를 배합하면 升陽擧陷 (승양거함)하며, ( 輕用(경용) 2~4g )에서는 疏肝解鬱(소간해울)한다",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089803",
+      "type": "formula",
+      "name": "청간해울탕",
+      "hanja": "",
+      "category": "조화간비제",
+      "subcat": "10. 조화간비제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "청담동 가서 울체됐던거 푼 간 큰 놈과 비실이"
+        }
+      ],
+      "contentHtml": "[기존 해설 · 문항 505] 淸肝解鬱湯(청간해울탕)[100처방](청간해울탕) 肝(간)의 鬱 火(울화)로 인해 血(혈)이 손상 ⇒ 유방에 덩어리 만져지는 증상",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089819",
+      "type": "formula",
+      "name": "황금탕",
+      "hanja": "",
+      "category": "청장부열제",
+      "subcat": "16. 청장부열제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "황금(돈)을 펑펑 쓰는 요즘 청소년들"
+        }
+      ],
+      "contentHtml": "이 방제는 기존 해설집에서 해당 항목을 찾지 못했어. 원본 해설집에 근거한 내용을 추가 확인해야 해.",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089855",
+      "type": "formula",
+      "name": "좌귀환",
+      "hanja": "",
+      "category": "보음제",
+      "subcat": "30. 보음제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "자기를 봄"
+        }
+      ],
+      "contentHtml": "[기존 해설 · 문항 374] 左歸飮(좌귀음)좌귀음<br>[주치] 眞陰不足(진음부족)으로 인한 腰酸無力(요산무역), 頭暈目眩(두훈목현), 遺精夢泄(유정몽설), 盜汗(도한), 口燥咽乾 (구조열건), 口渴欲飮(구갈욕음)한 증상 치료 육미(-)택사, 목단피 (+)구기자, 자감초 *참고 좌귀환 특징] 左歸飮(좌귀음)보다 滋補力(자보역)이 더욱 강하고 肝腎(간신)의 眞陰(진음)을 점진적으로 滋陰(자음)하면서 완만하게 補(보)<br>[주치] 腎水(신수)(眞陰( 진음))의 不足(부족)으로 營衛(영위)를 滋養(자양)하지 못하여 점차 衰弱(쇠약)해지거 나 또는 虛熱(허열)의 往來(왕내)로 自汗(자한), 盜汗(도한) 혹은 神(신)을 守舍(수사) 하지 못하여 血(혈)이 歸源(귀원)하지 못한다든가 虛損傷陰(허손상음), 遺淋不禁(유임 부금), 氣虛昏暈(기허혼훈), 眼花耳聾(안화이농), 口燥舌乾(구조설건), 腰腿酸軟(요퇴 산연) 등 증상을 치료 육미 (-)三瀉(삼사)(택사,복령,목단피)⇒陰虛(음허) 甚(심), 補( 보)에 치중 (+)구기자,귀판교,녹각교,토사자,천우슬",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089874",
+      "type": "formula",
+      "name": "고충탕",
+      "hanja": "",
+      "category": "고붕지대제",
+      "subcat": "38. 고붕지대제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "고충이 많은 고삼"
+        }
+      ],
+      "contentHtml": "이 방제는 기존 해설집에서 해당 항목을 찾지 못했어. 원본 해설집에 근거한 내용을 추가 확인해야 해.",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089889",
+      "type": "formula",
+      "name": "귀출파징탕",
+      "hanja": "",
+      "category": "활혈거어제",
+      "subcat": "41. 활혈거어제",
+      "is100": true,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "귀신이 출연했대 활발히 걸어"
+        }
+      ],
+      "contentHtml": "[기존 해설 · 문항 765] 歸朮破湯(귀출파징탕)[100처방] 귀출파징탕 향부자 천피 오약 삼릉 봉출 적작약 당귀미 홍화 소목 백작약 육계<br>[주치] 월경 폐지와 뱃속에 적괴 가 있고 담이 있어서 동통하는 증을 다스리는 방제",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089920",
+      "type": "formula",
+      "name": "복령계지백출감초탕",
+      "hanja": "",
+      "category": "온화수습제",
+      "subcat": "50. 온화수습제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "기출에서 0개 나와서 수습이 안 된다"
+        }
+      ],
+      "contentHtml": "영계출감탕 쌍화탕<br><br>[기존 해설 · 문항 656] 茯 桂枝白朮甘草湯(복령계지백출감초탕) _ 수분대사 정상화<br><br>[기존 해설 · 문항 259] 黃 建中湯(황기건중탕)황기건중탕 쌍화탕=사물탕+황기건 효능 ⇒ 어 지러움, 기립성 어지러움, 이석증, 메니에르 치료에 응용 영계출감탕 [특 중탕(황기 육계 감초 대조 생강) 陰陽氣血俱虛(음양기혈구허) 虛勞病(허노병) 虛(허) 징] 수분대사 정상화 효능 ⇒ 어지러움, 기립성 어지러움, 이석증, 메니에르 치료에 응 勞裏急(급) 腹痛(복통) 용<br>[효능] 溫陽化 (온양화음), 健脾利濕(건비이습) ⇒ 溫陽(온양)利水(수) 복령,건강, 백출,감초 방제학 문제은행 전면 추출 해설집 | 10 오령산 옥병풍산<br><br>[기존 해설 · 문항 638] 五 散(오령산) _ 부종 등 수의 정체를 치료하는 방 오령산:복<br><br>[기존 해설 · 문항 433] 玉屛風散(옥병풍산) _ 가만히 있어도 땀이 계속 흐르는 것을 령 저령 택사 백출 육계(계지)<br>[주치] ① 外(외)로는 表證(표증)이 있고 內(내)로는 水 치료 옥병풍산:황기(군) 백출(신) 방풍(좌사) 表虛(표허)로 衛陽(위양)이 不固(부고)하 濕(수습)이 內停(내정)되어 頭痛發熱(두통발열)하고 煩渴引飮(번갈인음)하며, 飮水( 여 나타나는 惡風自汗(풍자한)-&gt;옥병풍산(자한느낌)<br>[주치] 表虛(표허)로 衛陽(위양) 음수)하면 즉시 吐(토)수분 대사가 안 되어서 한쪽으로 몰림 하거나 小(소)便不利(부 이 不固(부고)하여 나타나는 惡風自汗(풍자한)하고, ⇒ 自汗(자한)증의 원인 ⇒ 表虛 이)하고, 舌苔(설태)가 白(백)하고, 脈(맥)이 浮(부)한 증상 ② 水濕(수습)의 內停(내정) 白汗證(표허백한증), 汗出惡風(한출악풍) 面色晄白(면색황백) 舌談治薄白(설담치박 으로 인한 水腫(수종), 泄瀉(설사), 小(소)便不利(부",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089927",
+      "type": "formula",
+      "name": "소풍활혈탕",
+      "hanja": "",
+      "category": "거풍승습제",
+      "subcat": "51. 거풍승습제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "승리하는 습관을 가지고 승리하고 소풍활발하게 가는 습관까지 가짐"
+        }
+      ],
+      "contentHtml": "[기존 해설 · 문항 670] 疎風活血湯(소풍활혈탕)[100처방] 소풍활혈탕 효능:疏風活 血(소풍활혈) 당귀 위령선 방기 남성 강활 홍화 천궁 백지 황백 창출 계지",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089933",
+      "type": "formula",
+      "name": "패모과루산",
+      "hanja": "",
+      "category": "윤조화담제",
+      "subcat": "54. 윤조화담제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "패모과루산"
+        }
+      ],
+      "contentHtml": "[기존 해설 · 문항 706] 貝母瓜蔞散(패모과루산) _ 肺火(폐화)가 치성한 것을 치료하 는 처방 패모과루산:패모 과루 복령 진피 천화분 길경<br>[특징] 肺火(폐화)가 치성한 것 을 치료하는 처방<br>[주치] 肺陰不足(폐음부족)으로 虛火(허화)가 灼肺(작폐)한 痰證(담 증)에 痰(담)이 粘稠(점조)하여 喀出(객출)이 시원하지 않고 上氣喘急(상기천급)하며 咽喉乾燥(열후건조)한 경우 ⇒ 咳痰不爽(해담부상), 而難出(삽이난출), 咽喉幹燥者( 열후간조자)를 治療(치요)<br>[효능] 潤肺淸熱(윤폐청열), 理氣化痰(이기화담)<br>[구성] 貝 母(패모) 瓜蔞(과루)근 茯(복령) 陳皮(진피) 花粉(화분) 桔梗(길경)",
+      "extraHtml": "",
+      "images": []
+    },
+    {
+      "id": "formula_01_1793769089939",
+      "type": "formula",
+      "name": "청금강화탕",
+      "hanja": "",
+      "category": "치풍화담제",
+      "subcat": "56. 치풍화담제",
+      "is100": false,
+      "herbs": [],
+      "mnemonics": [
+        {
+          "tag": "분류암기",
+          "text": "청금강화탕"
+        }
+      ],
+      "contentHtml": "이 방제는 기존 해설집에서 해당 항목을 찾지 못했어. 원본 해설집에 근거한 내용을 추가 확인해야 해.",
+      "extraHtml": "",
+      "images": []
     }
   ],
   "poje": [
     {
       "id": "poje_1792048058401",
       "type": "poje",
-      "title": "【정방향】\n炮製(포제) 역사: 煏法(비법)에 대한 언급이 있는 가장 오래된 서적은?",
-      "category": "포제학 개념",
+      "title": "炮製(포제) 역사: 煏法(비법)에 대한 언급이 있는 가장 오래된 서적은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "五十二病方(오십이병방) — 春秋戰國時代(춘추전국시대) 서적.<br>煏法(비법)은 약물을 약 300~700℃에서 급격히 가열해 분쇄·파쇄를 쉽게 하는 방법으로 정리되어 있음.<br><br><br><ul><li>煅法(비법) 설명: 광물·동물성 등 단단한 약물을 고온 가열해 질감을 부서지기 쉽게 만들고 분쇄·파쇄를 돕거나 유효성분 용출·독성 조절을 도모하는 방법이라는 큰 틀은 맞습니다</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058402",
       "type": "poje",
-      "title": "【정방향】\n炮製(포제) 역사: 「炮炙(포자)」라는 용어를 최초로 사용한 서적은?",
-      "category": "포제학 개념",
+      "title": "炮製(포제) 역사: 「炮炙(포자)」라는 용어를 최초로 사용한 서적은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "金匱玉函經(금궤옥함경) — 漢代(한대) 서적.",
       "images": []
     },
     {
       "id": "poje_1792048058403",
       "type": "poje",
-      "title": "【정방향】\n炮製(포제) 역사: 최초의 炮製(포제) 전문서는?",
-      "category": "포제학 개념",
+      "title": "炮製(포제) 역사: 최초의 炮製(포제) 전문서는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "雷公炮炙論(뇌공포자론) — 南北朝時代(남북조시대) 서적.<br><br><br><ul><li>雷公炮炙論(뇌공포자론): 현존하는 최초의 포제 전문서로 꼽히는 가장 대표적인 역사 문헌이 맞습니다. <br></li><li>南北朝時代(남북조시대): 유송(劉宋) 대의 뇌효(雷斅)가 지은 것으로 전해지는 남북조시대 서적으로 정리하시는 게 시험에서도 가장 표준적입니다. <br></li><li>시험 대비 참고:<br></li><li>포제학 역사 파트에서 오십이병방이 \"가장 오래된 방의서 중 포제 기록이 보이는 문헌\"이라면, 뇌공포자론은 \"최초의 포제 전문서\"라는 키워드 차이로 구분해 두시면 헷갈리지 않습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058404",
       "type": "poje",
-      "title": "【정방향】\n炮製(포제) 역사: 민간 방제를 국가가 정리·간행한 최초의 서적은?",
-      "category": "포제학 개념",
+      "title": "炮製(포제) 역사: 민간 방제를 국가가 정리·간행한 최초의 서적은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "太平惠民和劑局方(태평혜민화제국방) — 宋代(송대) 서적.<br><br><br><ul><li>太平惠民和劑局方(태평혜민화제국방) — 宋代(송대): 송대 관약국(화제국)에서 성약(成藥) 제제와 조제·포제 규범을 정리해 간행한 대표 의서라는 점은 정확합니다.&nbsp;</li></ul><div><br></div><div>태진아 송대관</div>",
       "images": []
     },
     {
       "id": "poje_1792048058405",
       "type": "poje",
-      "title": "【정방향】\n炮製(포제) 역사: 炮製(포제) 법칙의 중요성을 강조하고 水火共製(수화공제)를 분류한 明代(명대) 서적은?",
-      "category": "포제학 개념",
+      "title": "炮製(포제) 역사: 炮製(포제) 법칙의 중요성을 강조하고 水火共製(수화공제)를 분류한 明代(명대) 서적은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "本草蒙筌(본초몽전).<br><br><b>水火共製(수화공제)의 예:</b> 蒸(증)<br>• 煮(자)<br>• 淬(체)<br>• 煇(휘).",
       "images": []
     },
     {
       "id": "poje_1792048058406",
       "type": "poje",
-      "title": "【정방향】\n水火共製(수화공제)의 네 가지 예를 쓰시오.",
-      "category": "포제학 개념",
+      "title": "水火共製(수화공제)의 네 가지 예를 쓰시오.",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "蒸(증)<br>• 煮(자)<br>• 淬(체)<br>• 煇(휘).",
       "images": []
     },
     {
       "id": "poje_1792048058407",
       "type": "poje",
-      "title": "【정방향】\n淸代(청대)의 炮製(포제) 전문서는?",
-      "category": "포제학 개념",
+      "title": "淸代(청대)의 炮製(포제) 전문서는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "修事指南(수사지남).<br><br>청소년때 수싸움할때 지났다",
       "images": []
     },
     {
       "id": "poje_1792048058408",
       "type": "poje",
-      "title": "【정방향】\n炮製(포제) 역사 순서: 五十二病方(오십이병방) → 金匱玉函經(금궤옥함경) → 雷公炮炙論(뇌공포자론) → 太平惠民和劑局方(태평혜민화제",
-      "category": "포제학 개념",
+      "title": "炮製(포제) 역사 순서: 五十二病方(오십이병방) → 金匱玉函經(금궤옥함경) → 雷公炮炙論(뇌공포자론) → 太平惠民和劑局方(태평혜민화제국방) → 本草蒙筌(본초몽전)",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "<b>五十二病方(오십이병방):</b> 春秋戰國時代(춘추전국시대)<br><b>金匱玉函經(금궤옥함경):</b> 漢代(한대)<br><b>雷公炮炙論(뇌공포자론):</b> 南北朝時代(남북조시대)<br><b>太平惠民和劑局方(태평혜민화제국방):</b> 宋代(송대)<br><b>本草蒙筌(본초몽전):</b> 明代(명대)<br><b>修事指南(수사지남):</b> 淸代(청대).",
       "images": []
     },
     {
       "id": "poje_1792048058409",
       "type": "poje",
-      "title": "【정방향】\n反製(반제)란?",
-      "category": "포제학 개념",
+      "title": "反製(반제)란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재 본래 성질과 반대되는 성질의 보료를 사용해 藥性(약성)을 조절하는 것.<br><br><b>예:</b> 苦寒(고한)한 黃連(황련)을 辛溫(신온)한 生薑汁(생강즙)으로 炮製(포제)해 性味(성미)를 완화한 薑黃連(강황련).",
       "images": []
     },
     {
       "id": "poje_1792048058410",
       "type": "poje",
-      "title": "【정방향】\n從製(종제)란?",
-      "category": "포제학 개념",
+      "title": "從製(종제)란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재 고유의 성질과 같은 방향의 보료를 사용해 藥性(약성)을 강화하는 것.<br><br><b>예:</b> 黃連(황련)을 苦寒(고한)한 苦膽汁(고담즙)으로 炮製(포제)해 藥性(약성)을 강화.<br><br><br><ul><li>정의: 약재 고유의 성질과 같은 성질의 보료를 써서 약성을 강화하는 것(상자위제, 相資爲製) — 정확합니다.&nbsp;</li></ul>*(참고로 시험에 같이 잘 나오는 반대 개념인 반제(反製, 상외위제)*<em>는 고한한 황련을 신열한 </em><em>술·생강즙·오수유즙</em><em>으로 포제해 찬 성질을 완화하는 것입니다. 둘이 세트로 묶어두시면 완벽합니다!)</em><br>다음 카드도 있으면 올려주세요!<br>",
       "images": []
     },
     {
       "id": "poje_1792048058411",
       "type": "poje",
-      "title": "【정방향】\n沸焯(비작) / 汆法(천법)의 방법·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "沸焯(비작) / 汆法(천법)의 방법·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "끓는 물에 살짝 데쳐 표면 외피를 제거하거나 효소를 불활성화한다.<br><br><b>대표 약재:</b> 杏仁(행인)<br>• 桃仁(도인)<br>• 扁豆(편두).<br>黃芩(황금)은 baicalinase에 의한 성분 분해와 녹색 변화를 막기 위해 끓는 물에 살짝 데쳐 연화한 뒤 절편한다.",
       "images": []
     },
     {
       "id": "poje_1792048058412",
       "type": "poje",
-      "title": "【정방향】\n提淨(제정)의 방법·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "提淨(제정)의 방법·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "광물성 약물을 용해·여과·재결정해 잡질을 제거한다.<br><br><b>대표 약재:</b> 芒硝(망초)<br>• 硇砂(노사).<br><br><br>芒硝(망초)는 朴硝(박초)를 萊菔汁(내복즙; 무 끓인 물)에 용해·여과한 뒤 재결정해 얻는다.",
       "images": []
     },
     {
       "id": "poje_1792048058413",
       "type": "poje",
-      "title": "【정방향】\n玄明粉(현명분)이란?",
-      "category": "포제학 개념",
+      "title": "玄明粉(현명분)이란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "결정화된 芒硝(망초)에서 풍화작용으로 결정수를 제거해 얻는 약재.",
       "images": []
     },
     {
       "id": "poje_1792048058414",
       "type": "poje",
-      "title": "【정방향】\n火燎(화료)의 방법·목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "火燎(화료)의 방법·목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "불에 그을려 표면의 毛(모; 털)·가시 등을 제거한다.<br><br><b>대표 약재:</b> 蒼耳子(창이자)<br>• 骨碎補(골쇄보)<br>• 狗脊(구척)<br>• 鹿茸(녹용)<br>• 香附子(향부자).",
       "images": []
     },
     {
       "id": "poje_1792048058415",
       "type": "poje",
-      "title": "【정방향】\n刷淨(쇄정)의 방법·목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "刷淨(쇄정)의 방법·목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "솔이나 브러시로 잎 뒷면의 미세 융모를 제거한다.<br><br><b>대표 약재:</b> 枇杷葉(비파엽).",
       "images": []
     },
     {
       "id": "poje_1792048058416",
       "type": "poje",
-      "title": "【정방향】\n刮除(괄제)의 방법·목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "刮除(괄제)의 방법·목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "칼로 약재의 코르크층을 긁어낸다.<br><br><b>대표 약재:</b> 厚朴(후박)<br>• 黃柏(황백)<br>• 桂皮(계피)<br>• 杜仲(두충).<br><br>황올 후라이드 두개",
       "images": []
     },
     {
       "id": "poje_1792048058417",
       "type": "poje",
-      "title": "【정방향】\n水飛(수비)의 방법과 목적별 대표 약재를 쓰시오.",
-      "category": "포제학 개념",
+      "title": "水飛(수비)의 방법과 목적별 대표 약재를 쓰시오.",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "물과 함께 갈아 미세 분말을 얻는다.<br><br><b>연마 시 소실 방지:</b> 淸代(청대)<br><b>잡질 제거:</b> 滑石(활석)<br>• 珍珠(진주)<br><b>불용성 毒性(독성) 중금속 등 제거:</b> 朱砂(주사)<br>• 雄黃(웅황)<br>• 爐甘石(노감석).<br><br><b>주의:</b> 白礬(백반)<br>• 砒石(비석)<br>• 硼砂(붕사)에는 水飛法(수비법)을 사용하지 않는다.<br><br>청소년 대표 수비수<br>활로 돌쏘는거 수비<br>진주목걸이 사달라는 여친 수비<br>주사 놓는 간호사 수비<br>웅황 웅축구의황제야 막아봐<br>노감석 no감독이니까 수비가안되네",
       "images": []
     },
     {
       "id": "poje_1792048058418",
       "type": "poje",
-      "title": "【정방향】\n水飛法(수비법)을 사용하지 않는 약재는?",
-      "category": "포제학 개념",
+      "title": "水飛法(수비법)을 사용하지 않는 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "白礬(백반)<br>• 砒石(비석)<br>• 硼砂(붕사).<br><br>셋 다 물 닿으면 안되는 느낌<br><br><br>백반 ㅂㅅㅂㅅ",
       "images": []
     },
     {
       "id": "poje_1792048058419",
       "type": "poje",
-      "title": "【정방향】\n篩選(사선)이란?",
-      "category": "포제학 개념",
+      "title": "篩選(사선)이란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "篩(사, 체)를 이용해 흙이나 약분 등 작은 잡질을 걸러내는 방법.",
       "images": []
     },
     {
       "id": "poje_1792048058420",
       "type": "poje",
-      "title": "【정방향】\n壓研(압연)이란? 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "壓研(압연)이란? 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "가시 등을 눌러서 갈아내는 방법.<br><br><b>대표 약재:</b> 蒺藜子(질려자)·白蒺藜(백질려).",
       "images": []
     },
     {
       "id": "poje_1792048058421",
       "type": "poje",
-      "title": "【정방향】\n風選(풍선)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "風選(풍선)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "바람을 이용해 가벼운 잡질을 날려 제거한다.<br><br><b>대표 약재:</b> 萊菔子(나복자)<br>• 車前子(차전자)<br>• 浮小麥(부소맥).",
       "images": []
     },
     {
       "id": "poje_1792048058422",
       "type": "poje",
-      "title": "【정방향】\n挑選(도선)이란?",
-      "category": "포제학 개념",
+      "title": "挑選(도선)이란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "비약용 부위를 골라내거나 크기·굵기별로 선별해 분류하는 방법.",
       "images": []
     },
     {
       "id": "poje_1792048058423",
       "type": "poje",
-      "title": "【정방향】\n洗漂(세표)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "洗漂(세표)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재를 물로 씻어 세척한다.<br><br><b>대표 약재:</b> 海藻(해조)<br>• 昆布(곤포)<br>• 鹽附子(염부자)<br>• 全蠍(전갈).",
       "images": []
     },
     {
       "id": "poje_1792048058424",
       "type": "poje",
-      "title": "【정방향】\n漂淨(표정)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "漂淨(표정)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "물로 염분·毒性(독성)·비린내 등을 우려내는 방법.<br><br><b>대표 약재:</b> 天南星(천남성).<br><br>온천 간 남성<br>",
       "images": []
     },
     {
       "id": "poje_1792048058425",
       "type": "poje",
-      "title": "【정방향】\n去殘肉(거잔육)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去殘肉(거잔육)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재에 붙어 있는 잔여 살점을 제거한다.<br><br><b>대표 약재:</b> 虎骨(호골)<br>• 龜板(귀판)<br>• 鱉甲(별갑).",
       "images": []
     },
     {
       "id": "poje_1792048058426",
       "type": "poje",
-      "title": "【정방향】\n去木心(거목심)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去木心(거목심)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "목질부를 제거한다.<br><br><b>대표 약재:</b> 地骨皮(지골피)<br>• 五加皮(오가피)<br>• 牡丹皮(목단피)<br>• 白鮮皮(백선피)<br>• 巴戟天(파극천).<br><br>목백오지 파국",
       "images": []
     },
     {
       "id": "poje_1792048058427",
       "type": "poje",
-      "title": "【정방향】\n去心(거심)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去心(거심)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "종자의 배아 등 심부를 제거한다.<br><br><b>대표 약재:</b> 麥門冬(맥문동)<br>• 蓮子肉(연자육)<br>• 遠志(원지).<br><br>맥주먹고 마음을 뺏김<br>연자육에 마음을뺏김<br>몸멀맘멀로 마음을 뺏김",
       "images": []
     },
     {
       "id": "poje_1792048058428",
       "type": "poje",
-      "title": "【정방향】\n去柄蒂(거병체)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去柄蒂(거병체)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재의 꼭지나 과병을 제거한다.<br><br><b>대표 약재:</b> 女貞子(여정자)<br>• 小茴香(소회향)<br>• 梔子(치자)<br>• 辛夷(신이)<br>• 五味子(오미자)<br>• 連翹(연교).<br><br>정자 들이미는 병신 치워<br>못버티고 회향하는 병신 치워<br>병신 한대 치자 빵사와<br>신이나서 나대는 병신 치워<br>오 미친 자미새 병신 치워<br>연교",
       "images": []
     },
     {
       "id": "poje_1792048058429",
       "type": "poje",
-      "title": "【정방향】\n去核瓤(거핵양)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去核瓤(거핵양)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "씨·과핵·속 등을 제거한다.<br><br><b>대표 약재:</b> 山楂(산사)<br>• 枳殼(지각)<br>• 訶子(가자)<br>• 山茱萸(산수유)<br>• 絲瓜絡(사과락)<br>• 烏梅(오매)<br>• 金櫻子(금앵자)<br>• 石榴皮(석류피).",
       "images": []
     },
     {
       "id": "poje_1792048058430",
       "type": "poje",
-      "title": "【정방향】\n去蘆頭(거노두)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去蘆頭(거노두)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "뇌두(근경 상부)를 제거해 오심·구토 유발 등을 줄인다.<br><br><b>대표 약재:</b> 防風(방풍)<br>• 人參(인삼)<br>• 牛膝(우슬)<br>• 玄參(현삼)<br>• 白朮(백출).",
       "images": []
     },
     {
       "id": "poje_1792048058431",
       "type": "poje",
-      "title": "【정방향】\n去鹽分(거염분)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去鹽分(거염분)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "염분을 제거한다.<br><br><b>대표 약재:</b> 昆布(곤포)<br>• 海藻(해조)<br>• 鹽附子(염부자)<br>• 全蠍(전갈).",
       "images": []
     },
     {
       "id": "poje_1792048058432",
       "type": "poje",
-      "title": "【정방향】\n去毛刺(거모자)의 목적과 대표 약재를 쓰시오.",
-      "category": "포제학 개념",
+      "title": "去毛刺(거모자)의 목적과 대표 약재를 쓰시오.",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "인후를 자극할 수 있는 융모·가시 등을 제거한다.<br><br><b>火燎(화료) 대상:</b> 蒼耳子(창이자)<br>• 骨碎補(골쇄보)<br>• 狗脊(구척)<br><b>刷淨(쇄정) 대상:</b> 枇杷葉(비파엽)<br><b>기타:</b> 馬錢子(마전자)<br>• 香附子(향부자)<br>• 鹿茸(녹용).",
       "images": []
     },
     {
       "id": "poje_1792048058433",
       "type": "poje",
-      "title": "【정방향】\n去粗皮(거조피)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去粗皮(거조피)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "거친 코르크층을 제거한다.<br><br><b>대표 약재:</b> 厚朴(후박)<br>• 黃柏(황백)<br>• 桂皮(계피)<br>• 杜仲(두충)<br>• 燈心(등심)<br>• 竹茹(죽여)<br>• 絲瓜絡(사과락).",
       "images": []
     },
     {
       "id": "poje_1792048058434",
       "type": "poje",
-      "title": "【정방향】\n去殘根(거잔근)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去殘根(거잔근)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "잔뿌리를 제거한다.<br><br><b>대표 약재:</b> 荊芥(형개)<br>• 石斛(석곡)<br>• 麻黃(마황)<br>• 薄荷(박하)<br>• 黃連(황련).",
       "images": []
     },
     {
       "id": "poje_1792048058435",
       "type": "poje",
-      "title": "【정방향】\n水泡潤軟法(수포윤연화법; 수포윤연화)(수포윤연화)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "水泡潤軟法(수포윤연화법; 수포윤연화)(수포윤연화)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "단단한 근경·등목류 등을 물에 장시간 담가 무르게 한다.<br><br><b>대표 약재:</b> 何首烏(하수오)<br>• 鷄血藤(계혈등)<br>• 蘇木(소목)<br>• 檳榔(빈랑).<br><br>하수구<br>등에 피딱지 물에 불려<br>소나무 껍질 딱딱하니까 물에 불리기<br>빈대 있는 낭자 머리 물에 불리기",
       "images": []
     },
     {
       "id": "poje_1792048058436",
       "type": "poje",
-      "title": "【정방향】\n淋潤法(임윤법)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "淋潤法(임윤법)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "물을 가볍게 뿌려 스며들게 해 짧은 시간에 연화한다.<br><br><b>대표 약재:</b> 薄荷(박하)<br>• 荊芥(형개)<br>• 藿香(곽향)<br>• 茵陳蒿(인진호)<br>• 枇杷葉(비파엽).<br><br>임채윤 박하처럼 시원하게 고소<br>임채윤 형 개<br>임채윤 곽범 닮음<br>임채윤 빈지노 닮음<br>",
       "images": []
     },
     {
       "id": "poje_1792048058437",
       "type": "poje",
-      "title": "【정방향】\n洗潤法(세윤법)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "洗潤法(세윤법)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "물에 잠깐 씻은 뒤 세워 두어 수분이 스며들도록 한다.<br><br><b>대표 약재:</b> 紫菀(자완)<br>• 冬瓜皮(동과피)<br>• 瓜蔞皮(과루피).<br><br>자완투수 mvp물세례 후 잠시 세워놓음<br>돈(지폐) 피묻어서 씻고 잠시 세워 말림<br>과루피??",
       "images": []
     },
     {
       "id": "poje_1792048058438",
       "type": "poje",
-      "title": "【정방향】\n浸潤法(침윤법)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "浸潤法(침윤법)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재를 물에 일정 시간 담가 연화한다.<br><br><b>대표 약재:</b> 桔梗(길경)<br>• 柴胡(시호)<br>• 知母(지모)<br>• 當歸(당귀)<br>• 牡丹皮(목단피).<br><br>길가다 침<br>쑈를 하네 퉤<br>침뱉지마 침뱉지모<br>침있따 피해 당기기<br>목매다니까 피랑섞인 침이",
       "images": []
     },
     {
       "id": "poje_1792048058439",
       "type": "poje",
-      "title": "【정방향】\n漂法(표법)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "漂法(표법)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "물을 자주 갈아 주면서 약재를 우려내는 방법.<br><br><b>대표 약재:</b> 肉蓯蓉(육종용)<br>• 天南星(천남성)<br>• 昆布(곤포).<br><br>물을 갈아주면서 고기 삶기<br>온천에 남성 온탕 열탕 갈아주면서 우려냄<br>곤포 몰라",
       "images": []
     },
     {
       "id": "poje_1792048058440",
       "type": "poje",
-      "title": "【정방향】\n절제 시 連刀(연도)란?",
-      "category": "포제학 개념",
+      "title": "절제 시 連刀(연도)란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "음편이 서로 엉켜 완전히 절단되지 않는 현상.",
       "images": []
     },
     {
       "id": "poje_1792048058441",
       "type": "poje",
-      "title": "【정방향】\n절제 시 掉邊(도변)이란?",
-      "category": "포제학 개념",
+      "title": "절제 시 掉邊(도변)이란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재의 외층과 내층이 분리되는 현상.",
       "images": []
     },
     {
       "id": "poje_1792048058442",
       "type": "poje",
-      "title": "【정방향】\n연화 검사법 중 穿刺法(천자법)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "연화 검사법 중 穿刺法(천자법)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "날카로운 도구로 찔러 연화 정도를 확인한다.<br><br><b>대표 약재:</b> 大黃(대황).<br><br>대황을 창으로 찔러 배신",
       "images": []
     },
     {
       "id": "poje_1792048058443",
       "type": "poje",
-      "title": "【정방향】\n연화 검사법 중 指掐法(지함법)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "연화 검사법 중 指掐法(지함법)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "손톱으로 눌러 연화 정도를 확인한다.<br><br><b>대표 약재:</b> 澤瀉(택사)<br>• 천화분<br>• 白朮(백출).<br><br>택스<br>괄루<br>백출",
       "images": []
     },
     {
       "id": "poje_1792048058444",
       "type": "poje",
-      "title": "【정방향】\n極薄片(극박편) / 鎊片(방편)으로 절제하는 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "極薄片(극박편) / 鎊片(방편)으로 절제하는 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "<b>매우 단단한 각류 약재:</b> 犀角(서각)<br>• 鹿角(녹각)<br>• 水牛角(수우각).",
       "images": []
     },
     {
       "id": "poje_1792048058445",
       "type": "poje",
-      "title": "【정방향】\n厚片(후편)으로 절제하는 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "厚片(후편)으로 절제하는 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "甘草(감초)<br>• 澤瀉(택사)<br>• 蒼朮(창출)<br>• 升麻(승마)<br>• 山藥(산약)<br>• 桔梗(길경)<br>• 黨參(당삼)<br>• 商陸(상륙)<br>• 黃精(황정).",
       "images": []
     },
     {
       "id": "poje_1792048058446",
       "type": "poje",
-      "title": "【정방향】\n小段(소단)으로 절제하는 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "小段(소단)으로 절제하는 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "青蒿(청호)<br>• 麻黃(마황)<br>• 薄荷(박하)<br>• 香薷(향유).<br><br>청호 박하 향유 마황",
       "images": []
     },
     {
       "id": "poje_1792048058447",
       "type": "poje",
-      "title": "【정방향】\n細絲(세사)로 절제하는 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "細絲(세사)로 절제하는 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "黃柏(황백)<br>• 厚朴(후박).<br><br>후 불어도 날아가게 세사<br>ㅎㅂ황백 후~불어도<br>ㅎㅂ후박 후~불어도",
       "images": []
     },
     {
       "id": "poje_1792048058448",
       "type": "poje",
-      "title": "【정방향】\n약재 건조 온도 기준을 쓰시오.",
-      "category": "포제학 개념",
+      "title": "약재 건조 온도 기준을 쓰시오.",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "일반적으로 60℃ 이하(대한약전 기준으로 정리).<br>최대 80℃ 미만이며<br>• 휘발성 성분을 함유한 경우 50℃ 미만으로 건조한다.",
       "images": []
     },
     {
       "id": "poje_1792048058449",
       "type": "poje",
-      "title": "【정방향】\n清炒法(청초법)이란?",
-      "category": "포제학 개념",
+      "title": "清炒法(청초법)이란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "보료를 넣지 않고 약재 자체를 볶는 방법.",
       "images": []
     },
     {
       "id": "poje_1792048058450",
       "type": "poje",
-      "title": "【정방향】\n清炒法(청초법)의 炒黃(초황)/炒焦(초초) 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "清炒法(청초법)의 炒黃(초황)/炒焦(초초) 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "<b><u>효소를 불활성화하고 健胃(건위)·消導(소도) 기능을 강화한다.</u><br><br>대표 약재:</b> 山楂(산사)<br>• 神麴(신곡)<br>• 麥芽(맥아)<br>• 檳榔(빈랑).",
       "images": []
     },
     {
       "id": "poje_1792048058451",
       "type": "poje",
-      "title": "【정방향】\n점액질로 인해 추출이 잘 되지 않는 문제를 줄이기 위해 볶는 약재는?",
-      "category": "포제학 개념",
+      "title": "점액질로 인해 추출이 잘 되지 않는 문제를 줄이기 위해 볶는 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "車前子(차전자).<br>清炒法(청초법)으로 처리해 점액질로 인한 추출 문제를 줄인다.",
       "images": []
     },
     {
       "id": "poje_1792048058452",
       "type": "poje",
-      "title": "【정방향】\n清炒法(청초법)의 炒炭(초탄) 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "清炒法(청초법)의 炒炭(초탄) 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "止血(지혈) 작용을 증강한다.<br><br><b>대표 약재:</b> 蒲黃(포황)<br>• 荊芥(형개)<br>• 地榆(지유)<br>• 乾薑(건강)<br>• 艾葉(애엽)<br>• 乾漆(건칠).",
       "images": []
     },
     {
       "id": "poje_1792048058453",
       "type": "poje",
-      "title": "【정방향】\n麩炒(부초)의 보료·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "麩炒(부초)의 보료·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "<b><u>밀기울을 보료로 사용한다.<br>健脾止瀉(건비지사) 강화<br>• 矯味(교미)·矯臭(교취) 및 구역질 방지(精油(정유) 함량 저하 등)를 위해 사용한다.</u><br><br>대표 약재:</b> 山藥(산약)<br>• 薏苡仁(의이인)<br>• 白朮(백출)<br>• 蒼朮(창출)<br>• 白殭蠶(백강잠)<br>• 枳實(지실)<br>• 枳殼(지각).",
       "images": []
     },
     {
       "id": "poje_1792048058454",
       "type": "poje",
-      "title": "【정방향】\n米炒(미초)의 보료·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "米炒(미초)의 보료·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "쌀을 보료로 사용해 자극성·毒性(독성)을 완화하고 補中益氣(보중익기)를 돕는다.<br><br><b>대표 약재:</b> 斑蝥(반묘).<br><br>첫만남부터 반말모드 미쳐",
       "images": []
     },
     {
       "id": "poje_1792048058455",
       "type": "poje",
-      "title": "【정방향】\n土炒(토초)의 보료·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "土炒(토초)의 보료·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "흙(복룡간 등)을 보료로 사용해 健脾止瀉(건비지사) 작용을 강화한다.<br><br><b>대표 약재:</b> 當歸(당귀)<br>• 白朮(백출)<br>• 白扁豆(백편두)<br>• 山藥(산약).<br><br>당기면서 토피해<br>백번출제된 문제를 또 푸려니 토나와<br>영화 백편보니 토나와<br>등산약속 갔다오니 힘들어서 토나와",
       "images": []
     },
     {
       "id": "poje_1792048058456",
       "type": "poje",
-      "title": "【정방향】\n두부를 보료로 사용해 毒性(독성)을 완화하는 약재는?",
-      "category": "포제학 개념",
+      "title": "두부를 보료로 사용해 毒性(독성)을 완화하는 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "硫黃(유황)<br>• 珍珠(진주)<br>• 藤黃(등황).",
       "images": []
     },
     {
       "id": "poje_1792048058457",
       "type": "poje",
-      "title": "【정방향】\n蛤粉燙炒(합분탕초)의 대표 약재와 결과물은?",
-      "category": "포제학 개념",
+      "title": "蛤粉燙炒(합분탕초)의 대표 약재와 결과물은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "阿膠(아교)를 합분으로 탕초해 阿膠珠(아교주)를 만든다.",
       "images": []
     },
     {
       "id": "poje_1792048058458",
       "type": "poje",
-      "title": "【정방향】\n滑石粉燙炒(활석분탕초)의 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "滑石粉燙炒(활석분탕초)의 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "水蛭(수질)<br>• 魚鰾(어표)<br>• 刺蝟皮(자위피, 고슴도치 껍질)<br>• 海狗腎(해구신).",
       "images": []
     },
     {
       "id": "poje_1792048058459",
       "type": "poje",
-      "title": "【정방향】\n砂燙炒(사탕초)의 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "砂燙炒(사탕초)의 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "穿山甲(천산갑)<br>• 龜板(귀판)<br>• 鱉甲(별갑)<br>• 鷄內金(계내금)<br>• 骨碎補(골쇄보)<br>• 狗脊(구척)<br>• 虎骨(호골)<br>• 馬錢子(마전자).",
       "images": []
     },
     {
       "id": "poje_1792048058460",
       "type": "poje",
-      "title": "【정방향】\n燙炒法(탕초법)이란?",
-      "category": "포제학 개념",
+      "title": "燙炒法(탕초법)이란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "고체 보료를 고온으로 가열해 열전달 매개로 사용하는 炮製法(포제법).<br><br><b>대표 세부법:</b> 蛤粉燙炒(합분탕초)<br>• 滑石粉燙炒(활석분탕초)<br>• 砂燙炒(사탕초).",
       "images": []
     },
     {
       "id": "poje_1792048058461",
       "type": "poje",
-      "title": "【정방향】\n蜜炙(밀자)의 보료·효능 변화·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "蜜炙(밀자)의 보료·효능 변화·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "꿀을 보료로 사용한다.<br><br><b>補中益氣(보중익기):</b> 甘草(감초)<br>• 黃芪(황기)<br><b>潤肺止咳(윤폐지해):</b> 遠志(원지)<br>• 麻黃(마황)<br>• 紫菀(자완)<br>• 桑白皮(상백피).",
       "images": []
     },
     {
       "id": "poje_1792048058462",
       "type": "poje",
-      "title": "【정방향】\n鹽炙(염자)의 보료·주요 효능·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "鹽炙(염자)의 보료·주요 효능·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "<ul><li>보료(소금물) 및 총론 효능: 소금물을 쓰고, 짠맛(함미)이 신장으로 들어가 보신·자음강화·약효 하행(인약입신)을 돕는다는 설명은 정확합니다. <br></li><li>知母(지모)·黃柏(황백): 자음강화(자음강화·청상초허열) 목적으로 염자하는 대표 약재 맞습니다. (지모는 주로 폐·신 자음강화, 황백은 하초 습열 제거 및 자음강화) <br></li><li>杜仲(두충)·巴戟天(파극천)·補骨脂(보골지)·菟絲子(토사자): 보신·강근골·고정축뇨·약효 하행 목적으로 염자하는 대표 약재들이 맞습니다. <br></li><li>조정이 필요한 부분:<br></li><li>吳茱萸(오수유): 원래 성질이 위로 치솟거나 산만해지는 경향이 있어, 염오수유는 약성을 아래로 내려보내는 인약하행(引藥下行) 및 지토(止吐) 쪽으로 주로 씁니다. 카드에 <code>약효 하행</code>으로 묶여 있으니 맞긴 하지만, 두충·파극천처럼 신양·근골 위주라기보다 하행·지토 포인트로 구분해 두시면 좋습니다. <br></li><li>車前子(차전자): 염차전자는 이뇨통림·청열명목 쪽에 무게가 실리는 경우가 많고, 카드처럼 보간신으로 뭉뚱그려 외우면 헷갈릴 수 있습니다. <br></li><li>白蒺藜(백질려): 카드에 <code>소간·명목</code>으로 적혀 있는데, 염백질려는 주로 평간식풍(平肝熄風)·명목 쪽(두통·현훈·목적 등)으로 연결하는 편이 시험에서 더 자연스럽습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058463",
       "type": "poje",
-      "title": "【정방향】\n醋炙(초자)의 보료·주요 효능·毒性(독성) 완화 대상 약재는?",
-      "category": "포제학 개념",
+      "title": "醋炙(초자)의 보료·주요 효능·毒性(독성) 완화 대상 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "식초를 사용한다.<br>疏肝止痛(소간지통)을 강화하고 毒性(독성)을 경감한다.<br><br><b>疏肝止痛(소간지통) 강화:</b> 延胡索(현호색)<br>• 三稜(삼릉)<br>• 鬱金(울금)<br>• 乳香(유향)<br>• 沒藥(몰약)<br>• 柴胡(시호)<br>• 香附子(향부자)<br><b>毒性(독성) 완화:</b> 甘遂(감수)<br>• 大戟(대극)<br>• 芫花(원화)<br>• 商陸(상륙).",
       "images": []
     },
     {
       "id": "poje_1792048058464",
       "type": "poje",
-      "title": "【정방향】\n薑炙(강자)의 보료·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "薑炙(강자)의 보료·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "<b><u>生薑汁(생강즙)을 사용해 和胃止嘔(화위지구)를 돕고 毒性(독성)을 경감한다.</u><br><br>대표 약재:</b> 半夏(반하)<br>• 厚朴(후박)<br>• 竹茹(죽여).",
       "images": []
     },
     {
       "id": "poje_1792048058465",
       "type": "poje",
-      "title": "【정방향】\n米泔水炙(미감수자)의 보료·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "米泔水炙(미감수자)의 보료·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "<ul><li>보료 및 목적: 쌀뜨물(미감수)의 전분 성분이 약재의 정유(기름) 성분을 흡착해 빼내는 원리, 정확합니다. *(여기에 시험 단골 키워드인 '조성(燥性) 완화'*<em>까지 한 줄 덧붙여 두시면 더 완벽합니다.)</em></li></ul><br><b>대표 약재:</b> 射干(사간)<br>• 蒼朮(창출)<br>• 白朮(백출).<br><br>미감에 반해 사간거야<br>가격을 듣고 창백해진 얼굴<br>",
       "images": []
     },
     {
       "id": "poje_1792048058466",
       "type": "poje",
-      "title": "【정방향】\n酒炙(주자)의 보료·주요 효과·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "酒炙(주자)의 보료·주요 효과·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "<b><u>술을 사용해 藥性(약성)을 上行(상행)시키고 活血(활혈)을 강화하며 矯味(교미)·矯臭(교취)를 돕는다.</u><br><br>대표 약재:</b> 大黃(대황)(상초 열사 제거)<br>• 牛膝(우슬)<br>• 當歸(당귀)<br>• 白花蛇(백화사)<br>• 烏梢蛇(오초사)<br>• 山茱萸(산수유)<br>• 益母草(익모초).<br><br>술먹고 오초만에 사망<br>익산초등학교 달리기 주자",
       "images": []
     },
     {
       "id": "poje_1792048058467",
       "type": "poje",
-      "title": "【정방향】\n酒蒸(주증)의 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "酒蒸(주증)의 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "大黃(대황)<br>• 生地黃(생지황)<br>• 豨薟草(희렴초).<br><br><ul><li>시험 대비 포인트 (목적): 주사를 입혀 녕심안신(寧心安神) 작용을 더욱 강화합니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058468",
       "type": "poje",
-      "title": "【정방향】\n鹽蒸(염증)의 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "鹽蒸(염증)의 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "桑螵蛸(상표초).",
       "images": []
     },
     {
       "id": "poje_1792048058469",
       "type": "poje",
-      "title": "【정방향】\n黑豆汁蒸(흑두즙증)의 대표 약재와 목적은?",
-      "category": "포제학 개념",
+      "title": "黑豆汁蒸(흑두즙증)의 대표 약재와 목적은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "何首烏(하수오).<br><u><b>補肝腎(보간신)·익정혈 작용</b></u>을 돕는다.",
       "images": []
     },
     {
       "id": "poje_1792048058470",
       "type": "poje",
-      "title": "【정방향】\n膽汁蒸(담즙증)의 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "膽汁蒸(담즙증)의 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "天南星(천남성).<br><br><ul><li>膽汁蒸(담즙증) — 天南星(천남성): 천남성에 우담즙(牛膽汁) 등을 섞어 쪄서 만드는 담남성(膽南星)은 담즙증의 가장 대표적인 1순위 약재가 맞습니다. <br></li><li>시험 대비 포인트 (담즙증 목적): 생천남성은 독성(점막 자극·인후 가려움 등)과 강한 매운맛·열성이 있는데, 담즙과 함께 찌면 독성과 자극성이 크게 줄고, 원래의 조습화담·거풍경련 성질이 누그러지면서 청열화담(淸熱化痰)·식풍정경(熄風定驚) 쪽으로 쓰임새가 달라집니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058471",
       "type": "poje",
-      "title": "【정방향】\n기름을 사용한 蒸法(증법)의 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "기름을 사용한 蒸法(증법)의 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "淫羊藿(음양곽).<br><br><ul><li>수정: <code>기름을 사용한 蒸法(증법)</code> → <code>기름을 사용한 炙法(유자법, 油炙法)</code> <br></li><li>이유: 음양곽(淫羊藿)은 찌는(蒸) 약재가 아니라, 양지유(羊脂油, 양기름)를 녹인 솥에 넣고 볶아(炙) 기름을 스며들게 하는 유자법(양지유자)의 대표 약재입니다. (목적: 온신조양·보신장양 작용 증강)&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058472",
       "type": "poje",
-      "title": "【정방향】\n甘草汁煮(감초즙자)의 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "甘草汁煮(감초즙자)의 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "遠志(원지)<br>• 半夏(반하)<br>• 吳茱萸(오수유)<br>• 大腹皮(대복피).<br><br>멀리 감춰<br>반한 마음을 감춰<br>오늘 수유했다는거 감춰<br>대놓고 복근 꺼내지말고 감춰",
       "images": []
     },
     {
       "id": "poje_1792048058473",
       "type": "poje",
-      "title": "【정방향】\n明煅法(명단법)의 방법·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "明煅法(명단법)의 방법·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "보료 없이 직접 가열해 결정수를 제거하고 수렴 작용을 부여한다.<br><br><b>대표 약재:</b> 白礬(백반: 명반→고백반)<br>• 硼砂(붕사)<br>• 石決明(석결명)<br>• 牡蠣(모려)<br>• 瓦楞子(와릉자)<br>• 石膏(석고).",
       "images": []
     },
     {
       "id": "poje_1792048058474",
       "type": "poje",
-      "title": "【정방향】\n煅淬法(단쇄법)의 방법과 대표 약재·보료는?",
-      "category": "포제학 개념",
+      "title": "煅淬法(단쇄법)의 방법과 대표 약재·보료는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "고온으로 가열한 뒤 액체 보료에 담가 식힌다.<br><br><b>술:</b> 龜板(귀판)<br>• 鱉甲(별갑)<br><b>식초:</b> 自然銅(자연동)<br>• 磁石(자석)<br>• 대주석<br>• 爐甘石(노감석).<br>牡蠣(모려)<br>• 石決明(석결명)도 기재되어 있다.",
       "images": []
     },
     {
       "id": "poje_1792048058475",
       "type": "poje",
-      "title": "【정방향】\n密閉煅法(밀폐단법) / 煅炭法(단탄법)의 방법·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "密閉煅法(밀폐단법) / 煅炭法(단탄법)의 방법·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "공기를 차단한 밀폐 상태에서 가열해 탄화한다.<br>止血(지혈)·수렴·소촌성 등의 목적.<br><br><b>대표 약재:</b> 石膏(석고)<br>• 棕櫚皮(종려피)<br>• 乾漆(건칠).<br><br>석고를 굳히려 밀폐케이스에<br>종려피?<br>건칠한 남자와",
       "images": []
     },
     {
       "id": "poje_1792048058476",
       "type": "poje",
-      "title": "【정방향】\n煅法(단법)의 일반적인 가열 온도 범위는?",
-      "category": "포제학 개념",
+      "title": "煅法(단법)의 일반적인 가열 온도 범위는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약 300~700℃로 정리한다.",
       "images": []
     },
     {
       "id": "poje_1792048058477",
       "type": "poje",
-      "title": "【정방향】\n煨法(외법)의 방법·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "煨法(외법)의 방법·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재 표면을 젖은 종이·밀가루 반죽 등으로 싸서 잿불에 굽는다.<br>精油(정유) 성분으로 인한 활장(설사) 부작용을 줄이고 止瀉(지사) 효능을 강화한다.<br><br><b>대표 약재:</b> 訶子(가자)<br>• 葛根(갈근)<br>• 肉豆蔻(육두구).",
       "images": []
     },
     {
       "id": "poje_1792048058478",
       "type": "poje",
-      "title": "【정방향】\n去油製霜法(거유제상법)의 방법·목적·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "去油製霜法(거유제상법)의 방법·목적·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "압착해 기름을 제거하여 毒性(독성)이나 설사 부작용을 줄인다.<br><br><b>대표 약재:</b> 巴豆(파두)<br>• 千金子(천금자)·續隨子(속수자)<br>• 大風子(대풍자)<br>• 馬錢子(마전자)<br>• 柏子仁(백자인)<br>• 桃仁(도인)<br>• 瓜蔞子(과루자)<br>• 紫蘇子(자소자).<br><br>파두파두<br>속수무책<br>풍자<br>마 전자발찌 차고싶나<br>백인 자기<br>도인도 어쩔수없이...<br>과루자?<br>자기소개",
       "images": []
     },
     {
       "id": "poje_1792048058479",
       "type": "poje",
-      "title": "【정방향】\n滲析製霜法(삼석제상법)의 방법·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "滲析製霜法(삼석제상법)의 방법·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "미세한 결정을 석출하는 방법.<br><br><b>대표 약재·산물:</b> 西瓜霜(서과상): 芒硝(망초)+西瓜(수박)<br>• 芒硝(망초)<br>• 砒石(비석).",
       "images": []
     },
     {
       "id": "poje_1792048058480",
       "type": "poje",
-      "title": "【정방향】\n煎煮製霜法(전자제상법)의 방법·대표 약재는?",
-      "category": "포제학 개념",
+      "title": "煎煮製霜法(전자제상법)의 방법·대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "달인 뒤 남은 잔여물을 분말화한다.<br><br><b>대표 약재:</b> 鹿角霜(녹각상).<br><br><br><br><ul><li>煎煮製霜法(전자제상법) 방법: 약재를 물로 달여(전저, 煎煮) 젤라틴·유효성분(녹각교 등)을 추출한 뒤 남은 찌꺼기(잔여물)를 건조해 곱게 가루(분말/상, 霜)로 만드는 제상법(製霜法)의 한 형태가 맞습니다. <em>(참고: 제상법에는 약재를 달인 뒤 남은 찌꺼기를 쓰는 전자제상법 외에도, 기름기를 짜내거나 압착해 가루를 만드는 압착제상법 등이 함께 다뤄집니다.)</em></li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058481",
       "type": "poje",
-      "title": "【정방향】\n升華製霜法(승화제상법)의 방법과 예시는?",
-      "category": "포제학 개념",
+      "title": "升華製霜法(승화제상법)의 방법과 예시는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "승화시켜 미세한 가루를 얻는다.<br><br><b>예:</b> 砒石(비석) → 비상.<br><br>비석을 세워 영혼을 승화시킴",
       "images": []
     },
     {
       "id": "poje_1792048058482",
       "type": "poje",
-      "title": "【정방향】\n乾餾法(건류법)의 방법과 대표 산물·온도는?",
-      "category": "포제학 개념",
+      "title": "乾餾法(건류법)의 방법과 대표 산물·온도는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "밀폐 가열해 액즙을 얻는다.<br><br><b>단황유:</b> 약 280℃<br><b>죽력:</b> 약 350~400℃<br><b>두류:</b> 약 400~450℃.",
       "images": []
     },
     {
       "id": "poje_1792048058483",
       "type": "poje",
-      "title": "【정방향】\n烘焙法(홍배법)의 방법과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "烘焙法(홍배법)의 방법과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "文火(문화; 약한 불)(약한 불)로 물기만 날려 건조한다.<br><br><b>대표 약재:</b> 紫河車(자하거)<br>• 水蛭(수질).",
       "images": []
     },
     {
       "id": "poje_1792048058484",
       "type": "poje",
-      "title": "【정방향】\n醱酵法(발효법)의 대표 산물·약재를 쓰시오.",
-      "category": "포제학 개념",
+      "title": "醱酵法(발효법)의 대표 산물·약재를 쓰시오.",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "淡豆豉(담두시)(麻黃(마황)·蘇葉(소엽))<br>• 青豆豉(청두시)(青蒿(청호)·桑葉(상엽))<br>• 半夏麴(반하국)<br>• 六神麴(육신국)<br>• 膽汁(담즙)天南星(천남성).<br><br>반하 신국 천남성",
       "images": []
     },
     {
       "id": "poje_1792048058485",
       "type": "poje",
-      "title": "【정방향】\n拌法(반법)이란?",
-      "category": "포제학 개념",
+      "title": "拌法(반법)이란?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "약재 표면을 물로 적신 뒤 고체 또는 액체 보료를 버무리는 방법.",
       "images": []
     },
     {
       "id": "poje_1792048058486",
       "type": "poje",
-      "title": "【정방향】\n朱砂拌(주사반)의 목적과 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "朱砂拌(주사반)의 목적과 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "安神(안신) 작용을 강화한다.<br><br><b>대표 약재:</b> 燈心草(등심초)<br>• 茯苓(복령)<br>• 茯神(복신)<br>• 麥門冬(맥문동)<br>• 天門冬(천문동)<br>• 遠志(원지).",
       "images": []
     },
     {
       "id": "poje_1792048058487",
       "type": "poje",
-      "title": "【정방향】\n鱉血拌(별혈반)의 대표 약재는?",
-      "category": "포제학 개념",
+      "title": "鱉血拌(별혈반)의 대표 약재는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "柴胡(시호).<br><br>별쑈를 다하네",
       "images": []
     },
     {
       "id": "poje_1792048058488",
       "type": "poje",
-      "title": "【정방향】\n櫱法(벽법)의 대표 약재·산물은?",
-      "category": "포제학 개념",
+      "title": "櫱法(벽법)의 대표 약재·산물은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "穀芽(곡아)<br>• 麥芽(맥아)<br>• 大豆黃卷(대두황권).<br><br>대두는 벽이나 보고있어라",
       "images": []
     },
     {
       "id": "poje_1792048058489",
       "type": "poje",
-      "title": "【정방향】\n淨選法(정선법)의 대표적인 목적은?",
-      "category": "포제학 개념",
+      "title": "淨選法(정선법)의 대표적인 목적은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "잡질·비약용 부위를 제거하거나 세척·선별해 약재를 정리하는 것.<br><br><b>예:</b> 沸焯(비작)<br>• 提淨(제정)<br>• 火燎(화료)<br>• 刷淨(쇄정)<br>• 刮除(괄제)<br>• 水飛(수비)<br>• 篩選(사선)<br>• 壓研(압연)<br>• 風選(풍선)<br>• 挑選(도선)<br>• 洗漂(세표)<br>• 漂淨(표정).",
       "images": []
     },
     {
       "id": "poje_1792048058490",
       "type": "poje",
-      "title": "【정방향】\n軟化法(연화법)의 목적은?",
-      "category": "포제학 개념",
+      "title": "軟化法(연화법)의 목적은?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "절제(썰기) 전에 약재를 적절히 무르게 해 음편을 만들기 쉽게 하는 것.",
       "images": []
     },
     {
       "id": "poje_1792048058491",
       "type": "poje",
-      "title": "【정방향】\n炮炙法(포자법)에서 炒製法(초제법)과 炙製法(자제법)의 주요 차이는?",
-      "category": "포제학 개념",
+      "title": "炮炙法(포자법)에서 炒製法(초제법)과 炙製法(자제법)의 주요 차이는?",
+      "category": "포제 개념 (정방향)",
+      "targetHerb": "",
       "contentHtml": "炒製法(초제법)은 볶는 방식이며<br>• 청초나 고체 보료를 이용한 초법이 포함된다.<br>炙製法(자제법)은 꿀·소금물·식초·生薑汁(생강즙)·술 등 액체 보료를 이용한다.",
       "images": []
     },
     {
       "id": "poje_1792048058492",
       "type": "poje",
-      "title": "【역방향】\n訶子(가자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "가자 (訶子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "가자",
       "contentHtml": "• 去核瓤(거핵양)<br>• 煨法(외법).<br><br>가자 갈근데 왜<br><br><ul><li>去核瓢(거핵양): 가자(訶子)는 과육을 쓰는 약재라 안쪽의 씨앗(핵)을 제거하는 거핵(去核) 계열이 맞습니다. <em>(참고: </em><em><code>核瓢</code></em><em>는 과실 내부의 핵·씨방/양(瓤) 부분을 가리키는 표현으로, 시험에서는 주로 거핵(去核) 또는 과육 사용과 연결해 출제됩니다.)</em> <br></li><li><u><b>煨法(외법): 젖은 종이나 밀가루 반죽 등으로 싸서 뜨거운 재(열회)·모래 등에 묻어 굽는 외법(煨法)의 대표 1순위 약재가 맞습니다.&nbsp;</b></u></li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058493",
       "type": "poje",
-      "title": "【역방향】\n葛根(갈근)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "갈근 (葛根)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "갈근",
       "contentHtml": "• 煨法(외법).<br><br>갈건데 왜",
       "images": []
     },
     {
       "id": "poje_1792048058494",
       "type": "poje",
-      "title": "【역방향】\n甘遂(감수)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "감수 (甘遂)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "감수",
       "contentHtml": "• 醋炙(초자).<br><br>초짜라는거 감수해",
       "images": []
     },
     {
       "id": "poje_1792048058495",
       "type": "poje",
-      "title": "【역방향】\n甘草(감초)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "감초 (甘草)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "감초",
       "contentHtml": "• 厚片(후편) 절제<br>• 蜜炙(밀자).<br><br>시체를 몰래 감추고 난 후 편하게 잤다",
       "images": []
     },
     {
       "id": "poje_1792048058496",
       "type": "poje",
-      "title": "【역방향】\n乾薑(건강)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "건강 (乾薑)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "건강",
       "contentHtml": "• 清炒法(청초법)-炒炭(초탄).<br><br>건강해야 청초해보인다<br>",
       "images": []
     },
     {
       "id": "poje_1792048058497",
       "type": "poje",
-      "title": "【역방향】\n乾漆(건칠)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "건칠 (乾漆)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "건칠",
       "contentHtml": "• 清炒法(청초법)-炒炭(초탄)<br>• 密閉煅法(밀폐단법)·煅炭法(단탄법).<br><br>건강하고 훤칠한 남자와 청초한 여자가 밀폐된 공간에서...<br><br><ul><li>淸炒法(청초법) - 炒炭(초탄): 보조제 없이 볶아 검게 숯처럼 만드는 초탄(炒炭)이 적용되는 것이 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058498",
       "type": "poje",
-      "title": "【역방향】\n鷄內金(계내금)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "계내금 (鷄內金)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "계내금",
       "contentHtml": "• 砂燙炒(사탕초).<br><br>걔 내가 사탕줌",
       "images": []
     },
     {
       "id": "poje_1792048058499",
       "type": "poje",
-      "title": "【역방향】\n桂皮(계피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "계피 (桂皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "육계",
       "contentHtml": "• 刮除(괄제)·去粗皮(거조피) 제거.<br><br>걔 피 가죽벗겨져서 난거야",
       "images": []
     },
     {
       "id": "poje_1792048058500",
       "type": "poje",
-      "title": "【역방향】\n鷄血藤(계혈등)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "계혈등 (鷄血藤)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "계혈등",
       "contentHtml": "• 水泡潤軟法(수포윤연화법).<br><br><ul><li>鷄血藤(계혈등) — 水泡潤軟法(수포윤연화법): 계혈등은 단단하고 질긴 목질성 덩굴줄기(등경류) 약재라, 물에 담가 불리거나(수포) 적셔서 덥히는 방식으로 조직을 부드럽게 연화한 뒤 얇게 절제하는 수포윤연화법이 잘 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058501",
       "type": "poje",
-      "title": "【역방향】\n穀芽(곡아)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "곡아 (穀芽)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "곡아",
       "contentHtml": "• 櫱法(벽법·발아).",
       "images": []
     },
     {
       "id": "poje_1792048058502",
       "type": "poje",
-      "title": "【역방향】\n昆布(곤포)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "곤포 (昆布)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "곤포",
       "contentHtml": "• 洗漂(세표·세척)<br>• 去鹽分(거염분)<br>• 漂法(표법).",
       "images": []
     },
     {
       "id": "poje_1792048058503",
       "type": "poje",
-      "title": "【역방향】\n骨碎補(골쇄보)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "골쇄보 (骨碎補)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "골쇄보",
       "contentHtml": "• 火燎(화료)<br>• 去毛刺(거모자)<br>• 砂燙炒(사탕초).<br><br>쇄골에 반해 사탕을 건넸다",
       "images": []
     },
     {
       "id": "poje_1792048058504",
       "type": "poje",
-      "title": "【역방향】\n瓜蔞子(과루자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "과루자 (瓜蔞子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "괄루",
       "contentHtml": "• 去油製霜法(거유제상법).",
       "images": []
     },
     {
       "id": "poje_1792048058505",
       "type": "poje",
-      "title": "【역방향】\n瓜蔞皮(과루피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "과루피 (瓜蔞皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "괄루",
       "contentHtml": "• 洗潤法(세윤법).<br><br>동과피 과루피<br><br><ul><li>瓜蔞皮(과루피) — 洗潤法(세윤법): 아까 보신 동과피(冬瓜皮)처럼 과피류(껍질) 약재라서, 물에 빠르게 씻어 불순물을 제거한 뒤 물기를 스며들게 해 연화시키는 세윤법의 대표 약재가 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058506",
       "type": "poje",
-      "title": "【역방향】\n藿香(곽향)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "곽향 (藿香)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "곽향",
       "contentHtml": "• 淋潤法(임윤법).<br>임채윤 곽범 닮음?<br>모르겠다<br><br><br><ul><li>藿香(곽향) — 淋潤法(임윤법): 곽향은 방향성 휘발유 성분이 풍부한 지상부(잎·줄기) 약재라, 물에 오래 담그면 향기 성분이 날아가고 유효성분이 손실될 수 있으므로 물을 살짝 뿌려 적신 뒤 덮어 연화하는 임윤법이 적용되는 것이 맞습니다. <br></li><li>시험 대비 포인트:<br></li><li>방향성 초본(곽향·인진호·박하 등)은 임윤법과 잘 맞고, 잡초·모래·딱딱한 줄기 끝 등을 골라내는 간선(揀選) 및 절단(切段) 작업도 함께 연결해 두시면 자연스럽습니다. <br></li><li>화습(化濕)·해표·지구역할을 하며, 휘발성 정유(essential oil) 보존이 핵심이라는 결로 기억해 두시면 좋습니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058507",
       "type": "poje",
-      "title": "【역방향】\n狗脊(구척)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "구척 (狗脊)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "구척",
       "contentHtml": "• 火燎(화료)<br>• 去毛刺(거모자)<br>• 砂燙炒(사탕초).<br><br>귀척하는 여자애 한테 사탕 줌<br>사탕초가 결국 거모자 화료",
       "images": []
     },
     {
       "id": "poje_1792048058508",
       "type": "poje",
-      "title": "【역방향】\n龜板(귀판)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "귀판 (龜板)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "귀판",
       "contentHtml": "• 去殘肉(거잔육)<br>• 砂燙炒(사탕초)<br>• 煅淬法(단쇄법).<br><br><ul><li>포제법 구분 팁: 귀판·별갑 같은 갑각류는 자석·자연동 같은 광물류처럼 센 불에 직접 굽는 일반 단수법보다는, 모래에 볶은 뒤(사탕초) 식초에 담금질(초수)하는 <code>砂燙醋淬(사탕초수)</code>가 가장 대표적입니다. (교재에 따라 탕법이나 단수법 파트에 같이 묶여 있기도 하니, 사탕초 + 초수 흐름으로 기억해 두시면 완벽합니다.)</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058509",
       "type": "poje",
-      "title": "【역방향】\n金櫻子(금앵자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "금앵자 (金櫻子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "금앵자",
       "contentHtml": "• 去核瓤(거핵양).<br><br>앵두 씨앗 빼기",
       "images": []
     },
     {
       "id": "poje_1792048058510",
       "type": "poje",
-      "title": "【역방향】\n桔梗(길경)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "길경 (桔梗)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "길경",
       "contentHtml": "<u><b>• 浸潤法(침윤법)</b></u><br>• 厚片(후편) 절제.<br><br>길가다 침을 찍 뱉은 후 편의점<br><br><ul><li>浸潤法(침윤법): 길경은 뿌리 약재로, 물에 담가 속까지 부드럽게 연화시키는 침윤법 적용 약재가 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058511",
       "type": "poje",
-      "title": "【역방향】\n萊菔子(나복자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "나복자 (萊菔子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "나복자",
       "contentHtml": "• 風選(풍선).<br><br>내복 말리다 바람에 날아감",
       "images": []
     },
     {
       "id": "poje_1792048058512",
       "type": "poje",
-      "title": "【역방향】\n爐甘石(노감석)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "노감석 (爐甘石)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "노감석",
       "contentHtml": "• 水飛(수비)<br>• 煅淬法(단쇄법).<br>no감독이니까 수비 석나가네<br>단숨에 하부리그로 강등",
       "images": []
     },
     {
       "id": "poje_1792048058513",
       "type": "poje",
-      "title": "【역방향】\n硇砂(노사)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "노사 (硇砂)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "노사",
       "contentHtml": "• 提淨(제정).<br><br>",
       "images": []
     },
     {
       "id": "poje_1792048058514",
       "type": "poje",
-      "title": "【역방향】\n鹿角(녹각)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "녹각 (鹿角)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "녹각",
       "contentHtml": "• 極薄片(극박편)·鎊片(방편) 절제.",
       "images": []
     },
     {
       "id": "poje_1792048058515",
       "type": "poje",
-      "title": "【역방향】\n鹿角霜(녹각상)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "녹각상 (鹿角霜)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "녹각상",
       "contentHtml": "• 煎煮製霜法(전자제상법).",
       "images": []
     },
     {
       "id": "poje_1792048058516",
       "type": "poje",
-      "title": "【역방향】\n鹿茸(녹용)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "녹용 (鹿茸)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "녹용",
       "contentHtml": "• 火燎(화료)<br>• 去毛刺(거모자).<br><br>녹용 털",
       "images": []
     },
     {
       "id": "poje_1792048058517",
       "type": "poje",
-      "title": "【역방향】\n當歸(당귀)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "당귀 (當歸)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "당귀",
       "contentHtml": "• 浸潤法(침윤법)<br>• 土炒(토초)<br>• 酒炙(주자).<br><br>침 피해~ 당기기<br>토 피해~ 당기기<br>술먹자~&nbsp;<br><br><br><ul><li>浸潤法(침윤법): 뿌리 약재인 당귀를 연화해 절제하기 쉽게 만드는 침윤법 적용 약재가 맞습니다. <br></li><li>土炒(토초): <u><b>당귀의 기름기 </b></u>때문에 생기는 활장(설사 유발) 작용을 완화해, 혈허하면서 변이 묽은(혈허편당) 환자에게 안전하게 보혈 작용을 쓰기 위한 대표적인 토초 약재입니다. (아까 보신 백편두·백출·산약과 같은 그룹) <br></li><li>酒炙(주자): 술로 포제해 활혈통경(活血通經) 작용을 크게 강화하는 대표적인 주자 약재입니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058518",
       "type": "poje",
-      "title": "【역방향】\n黨參(당삼)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "당삼 (黨參)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "당삼",
       "contentHtml": "• 厚片(후편) 절제.<br><br>당장 사고싶었던거 사고 난 <span style=\"background-color: rgb(0, 170, 0);\">후 편</span>한 마음<br><br><br><ul><li>(같이 나오는 후편 대표 약재: 복령, 갈근, 산약, 천화분 등)</li></ul><div><br></div><div>미초당삼(米炒黨參)과 밀자당삼(蜜炙黨參) 도 있음<br></div>",
       "images": []
     },
     {
       "id": "poje_1792048058519",
       "type": "poje",
-      "title": "【역방향】\n大戟(대극)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "대극 (大戟)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "대극",
       "contentHtml": "• 醋炙(초자).<br><br>초딩자녀에게 극대노한 부모<br><br><ul><li>大戟(대극) — 醋炙(초자): 대극은 독성(위장 자극·구토·설사 등)과 준하(峻下) 작용이 매우 강한 약재라, 식초로 포제하는 초자(醋炙)가 적용되는 것이 맞습니다. <br></li><li>시험 대비 포인트 (초자 목적): 생대극(生大戟)은 독성과 준하축수 작용이 지나치게 세고 자극성이 큰데,<u><b> 초자를 거치면 독성이 줄어들고,</b></u> 약성이 완화되면서 준하축수(峻下逐水)·소종산결 작용을 보다 안전하게 활용할 수 있습니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058520",
       "type": "poje",
-      "title": "【역방향】\n大豆黃卷(대두황권)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "대두황권 (大豆黃卷)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "대두황권",
       "contentHtml": "• 櫱法(벽법·발아).",
       "images": []
     },
     {
       "id": "poje_1792048058521",
       "type": "poje",
-      "title": "【역방향】\n大腹皮(대복피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "대복피 (大腹皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "대복피",
       "contentHtml": "• 甘草汁煮(감초즙자).<br><br>감추라고 뭐라하니 즙짠다",
       "images": []
     },
     {
       "id": "poje_1792048058523",
       "type": "poje",
-      "title": "【역방향】\n大風子(대풍자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "대풍자 (大風子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "대풍자",
       "contentHtml": "• 去油製霜法(거유제상법).",
       "images": []
     },
     {
       "id": "poje_1792048058524",
       "type": "poje",
-      "title": "【역방향】\n大黃(대황)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "대황 (大黃)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "대황",
       "contentHtml": "• 酒炙(주자)<br>• 酒蒸(주증).<br><br>대황에게 술을 준비",
       "images": []
     },
     {
       "id": "poje_1792048058525",
       "type": "poje",
-      "title": "【역방향】\n桃仁(도인)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "도인 (桃仁)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "도인",
       "contentHtml": "• 沸焯(비작·천법)<br>씨니까 천법<br>• 去油製霜法(거유제상법).",
       "images": []
     },
     {
       "id": "poje_1792048058526",
       "type": "poje",
-      "title": "【역방향】\n冬瓜皮(동과피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "동과피 (冬瓜皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "동과피",
       "contentHtml": "• 洗潤法(세윤법).<br><br>세윤이는 돈과 피가 제일 소중한 사람이다<br><br><ul><li>冬瓜皮(동과피) — 洗潤法(세윤법): 물에 빠르게 씻어 먼지나 불순물을 제거한 뒤, 건져내어 물기가 스며들게 재어두어(윤) 연화시키는 세윤법의 대표 약재가 맞습니다. <br></li><li>함께 묶어두면 좋은 세윤법 대표 약재: 감초, 당귀, 황기, 진피, 백작약 등 (물에 오래 담그면 유효성분이 빠져나가거나 질이 너무 물러지는 약재들에 주로 씁니다.)</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058527",
       "type": "poje",
-      "title": "【역방향】\n杜仲(두충)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "두충 (杜仲)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "두충",
       "contentHtml": "• 刮除(괄제)·去粗皮(거조피) 제거<br>• 鹽炙(염자).<br><br><ul><li>刮除(괄제)·去粗皮(거조피) 제거: 두충은 수피(나무껍질) 약재라서 바깥쪽의 거친 코르크층(조피)을 긁어내거나 깎아내는 괄제·거조피 과정이 적용되는 것이 맞습니다. (거친 껍질을 남겨두면 유효성분 추출과 절제가 방해되고 이물감·자극이 생길 수 있습니다.) <br></li><li>鹽炙(염자): 소금물로 포제해 약성을 신장으로 이끌고(인약입신), 보간신(補肝腎)·강근골(强筋骨) 작용을 크게 높이는 염자법의 대표적인 1순위 약재입니다.</li></ul><div><br></div><div>벌레 먹으면 짜다</div>",
       "images": []
     },
     {
       "id": "poje_1792048058528",
       "type": "poje",
-      "title": "【역방향】\n燈心草(등심초, 등심)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "등심초, 등심 (燈心草)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "등심초",
       "contentHtml": "• 刮除(괄제)·去粗皮(거조피) 제거<br>• 朱砂拌(주사반).<br><br>주사가 개같은 등신<br><br>(안신·청심 작용 증강 — 주사등심)<br><ul><li>등심초는 탄화(민단/초탄 → 燈心炭)도 자주 나오는 포제법입니다. (지혈·청열·인후종통 완화 목적)</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058529",
       "type": "poje",
-      "title": "【역방향】\n藤黃(등황)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "등황 (藤黃)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "등황",
       "contentHtml": "• 두부 보료 炮製(포제)(毒性(독성) 완화).",
       "images": []
     },
     {
       "id": "poje_1792048058530",
       "type": "poje",
-      "title": "【역방향】\n馬錢子(마전자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "마전자 (馬錢子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "마전자",
       "contentHtml": "• 去毛刺(거모자)<br>• 砂燙炒(사탕초)<br>• 去油製霜法(거유제상법).<br><br>사탕으로 꼬시다니 전자발찌차고싶냐?<br><br><br><ul><li>去毛刺(거모자): 마전자 씨앗 표면에는 은회색·황갈색의 빽빽한 잔털(모용)이 붙어 있어 인후·점막 자극을 줄이기 위해 털을 제거하는 거모(去毛) 과정이 적용되는 것이 맞습니다. <br></li><li>砂燙炒(사탕초): 뜨거운 모래(사, 砂)에 볶아 팽화·연화시키는 사탕(砂燙)은 마전자의 대표 1순위 포제법입니다. (카드에 <code>砂燙炒(사탕초)</code>로 적어두셨는데, 시험에서는 보통 사탕법(砂燙法)으로 표기되니 두 명칭 모두 알아두시면 헷갈리지 않습니다.) <br></li><li>去油製霜法(거유제상법): 마전자(또는 파두·백두구 등 유성·독성 종자류)에서 기름기를 빼거나 압착·가공해 분말화하는 제상법(製霜法) 맥락으로 연결해 두신 것도 맞습니다. (특히 마전자는 사탕·유제 등으로 독성(스트리크닌 등 알칼로이드 변화·감소)을 낮추는 것이 포제의 최우선 목적입니다.)&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058531",
       "type": "poje",
-      "title": "【역방향】\n麻黃(마황)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "마황 (麻黃)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "마황",
       "contentHtml": "<u><b>• 去殘根(거잔근)</b></u><br>• 小段(소단) 절제<br>• 蜜炙(밀자)<br>• 醱酵法(발효법) 관련 제품·원료.<br><br><ul><li>去殘根(거잔근): 마황은 초경(풀줄기)을 쓰는데, 뿌리 부위(마황근)는 오히려 땀을 멈추게 하는(지한, 止汗) 작용을 하므로 잔근을 제거하는 거잔근의 대표적인 약재가 맞습니다. <br></li><li>小段(소단) 절제: 초경 약재라 짧게 썰어내는 소단 절제 대상이 맞습니다. <br></li><li><u><b>蜜炙(밀자): 생마황의 강한 발한(땀내기) 작용과 자극성을 완화하고, 윤폐지해·평천 작용을 높이는 밀자법의 대표적인 1순위 약재입니다.</b></u> <br></li><li>醱酵法(발효법) 관련 제품·원료: 아까 확인하신 담두시(淡豆豉) 발효 시 검은콩과 함께 들어가는 대표 보료(마황·소엽)로 연결되는 내용이라 정확합니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058532",
       "type": "poje",
-      "title": "【역방향】\n芒硝(망초)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "망초 (芒硝)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "망초",
       "contentHtml": "• 提淨(제정)<br>• 玄明粉(현명분) 제조 관련(풍화·결정수 제거)<br>• 滲析製霜法(삼석제상법).<br><br>시험 망치지말고 현명하게",
       "images": []
     },
     {
       "id": "poje_1792048058533",
       "type": "poje",
-      "title": "【역방향】\n麥門冬(맥문동)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "맥문동 (麥門冬)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "맥문동",
       "contentHtml": "• 去心(거심)<br><u><b>• 朱砂拌(주사반).</b></u><br><br>정신나간<br>주사 있는 맥주먹은아이<br><br><ul><li>去心(거심): 맥문동은 괴경 가운데 심지(목질부/중심부)가 있어 이를 빼내는 거심의 가장 대표적인 1순위 약재가 맞습니다. (맥문동 심지를 빼지 않으면 번조·심계 증상이 생길 수 있다는 점도 시험에 자주 나옵니다.) <br></li><li>朱砂拌(주사반): 주사 가루를 입혀 녕심안신(寧心安神) 작용을 높이는 주사반 대표 그룹(복신, 복령, 맥문동, 원지 등)에 들어가는 것도 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058534",
       "type": "poje",
-      "title": "【역방향】\n麥芽(맥아)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "맥아 (麥芽)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "맥아",
       "contentHtml": "• 清炒法(청초법)-炒黃(초황)·炒焦(초초)<br>• 櫱法(벽법·발아).<br><br>맥아가 발아할까 초조",
       "images": []
     },
     {
       "id": "poje_1792048058535",
       "type": "poje",
-      "title": "【역방향】\n牡蠣(모려)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "모려 (牡蠣)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "모려",
       "contentHtml": "• 明煅法(명단법)<br>• 煅淬法(단쇄법).<br><br>사람들이 몰려 명단을 작성",
       "images": []
     },
     {
       "id": "poje_1792048058536",
       "type": "poje",
-      "title": "【역방향】\n牡丹皮(목단피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "목단피 (牡丹皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "목단피",
       "contentHtml": "• 去木心(거목심)<br>• 浸潤法(침윤법).<br><br><br><ul><li>去木心(거목심): 목단피는 모란의 뿌리껍질(근피)을 쓰는 약재이므로, 가운데 딱딱하고 약효가 떨어지는 목질부(목심)를 제거하는 거목심의 대표 1순위 약재가 맞습니다. (앞서 확인한 백선피·파극천 등과 같은 근피 계열로 묶어두시면 딱 좋습니다.) <br></li><li>浸潤法(침윤법): 절제를 위해 연화할 때 수분을 스며들게 하는 침윤법 적용 약재로 정리해 두신 것도 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058537",
       "type": "poje",
-      "title": "【역방향】\n沒藥(몰약)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "몰약 (沒藥)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "몰약",
       "contentHtml": "• 醋炙(초자).<br><br>초딩자녀 포경수술 몰래예약",
       "images": []
     },
     {
       "id": "poje_1792048058538",
       "type": "poje",
-      "title": "【역방향】\n薄荷(박하)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "박하 (薄荷)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "박하",
       "contentHtml": "• 去殘根(거잔근)<br>• 淋潤法(임윤법)<br>• 小段(소단) 절제.",
       "images": []
     },
     {
       "id": "poje_1792048058539",
       "type": "poje",
-      "title": "【역방향】\n斑蝥(반묘)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "반묘 (斑蝥)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "반묘",
       "contentHtml": "• 米炒(미초).<br><br>첫 만남부터 반말모드 미쵸<br><br><br><ul><li>米炒(미초) 목적: 반묘의 맹독성 성분인 칸타리딘(cantharidin)은 열을 가하면 승화되어 일부 날아가고, 쌀이 독성과 기름기를 흡수해 독성을 완화하고 특유의 역한 냄새를 줄여줍니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058540",
       "type": "poje",
-      "title": "【역방향】\n半夏(반하)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "반하 (半夏)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "반하",
       "contentHtml": "• 薑炙(강자)<br>• 甘草汁煮(감초즙자)<br>• 醱酵法(발효법) 관련 제품·원료.<br><br>강자에게 반함<br>감춰뒀던 내 반한 마음을 들켜서 즙짜<br>반하 발효 ㅂㅎㅂㅎ",
       "images": []
     },
     {
       "id": "poje_1792048058541",
       "type": "poje",
-      "title": "【역방향】\n防風(방풍)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "방풍 (防風)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "방풍",
       "contentHtml": "• 去蘆頭(거노두).",
       "images": []
     },
     {
       "id": "poje_1792048058542",
       "type": "poje",
-      "title": "【역방향】\n白殭蠶(백강잠)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "백강잠 (白殭蠶)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "백강잠",
       "contentHtml": "• 麩炒(부초).<br><br>밀가루를 이렇게 많이 먹었으니 백프로 강한 잠에 들 예정",
       "images": []
     },
     {
       "id": "poje_1792048058543",
       "type": "poje",
-      "title": "【역방향】\n白礬(백반)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "백반 (白礬)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "백반",
       "contentHtml": "• 水飛法(수비법) 금기(사용하지 않음)<br>• 明煅法(명단법).<br><br>백반집 웨이팅 명단",
       "images": []
     },
     {
       "id": "poje_1792048058544",
       "type": "poje",
-      "title": "【역방향】\n白鮮皮(백선피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "백선피 (白鮮皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "백선피",
       "contentHtml": "• 去木心(거목심).<br><br><ul><li>白鮮皮(백선피) — 去木心(거목심): 백선피는 뿌리껍질(근피)을 쓰는 약재라서, 가운데 단단하고 약효가 떨어지는 목질부(목심)를 빼내는 거목심의 가장 대표적인 1순위 약재가 맞습니다.<br></li><li>함께 묶어두면 좋은 거목심(去木心) 대표 약재: 오가피(五加皮), 지골피(地骨皮), 원지(遠志), 파극천(巴戟天), 속단(續斷), 상백피(桑白皮) 등. <em>(뿌리껍질·뿌리에서 심지를 빼는 약재들로 묶어두시면 시험에서 한 번에 고르실 수 있습니다.)</em></li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058545",
       "type": "poje",
-      "title": "【역방향】\n柏子仁(백자인)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "백자인 (柏子仁)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "백자인",
       "contentHtml": "• 去油製霜法(거유제상법).",
       "images": []
     },
     {
       "id": "poje_1792048058546",
       "type": "poje",
-      "title": "【역방향】\n白蒺藜(백질려)(蒺藜子(질려자))\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "백질려 (白蒺藜)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "질려자",
       "contentHtml": "• 壓研(압연)<br>• 鹽炙(염자).<br><br>백사달라는거 <span style=\"background-color: rgb(0, 170, 0);\">압</span>박 질린 짠(<span style=\"background-color: rgb(0, 170, 0);\">염</span>)돌이<br><br><br><ul><li>壓硏(압연): 백질려(질려자)는 표면에 날카로운 가시(자극)가 있는 과실 약재라서, 볶거나 처리한 뒤 가시를 부수거나 눌러 무디게 만드는 압연(거자/거자첨 계열) 작업이 적용되는 것이 맞습니다. <br></li><li>鹽炙(염자): 소금물로 포제해 평간식풍(平肝熄風)·명목 쪽으로 작용을 돕는 염자 적용 약재로 묶어두신 것도 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058547",
       "type": "poje",
-      "title": "【역방향】\n白朮(백출)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "백출 (白朮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "백출",
       "contentHtml": "• 去蘆頭(거노두)<br>• 麩炒(부초)<br>• 土炒(토초)<br>• 米泔水炙(미감수자).<br><br>me 부터<br><br><br><ul><li>去蘆頭(거노두): 백출 근경 위쪽에 붙은 잔기·줄기 흔적(노두, 蘆頭)을 제거하는 과정이 적용되는 것이 맞습니다. (전통적으로 노두를 남기면 구토를 유발할 수 있다고 보아 제거하는 맥락으로 기억해 두시면 좋습니다.) <br></li><li>麩炒(부초): 밀기울과 함께 볶는 부초는 백출의 대표 1순위 포제법입니다. 생백출(生白朮)은 조습(燥濕) 성질이 강하고 다소 건조한 면이 있는데, 부초를 거치면 조조함을 누그러뜨리고 건비화습(健脾化濕)·화위 작용이 부드럽게 강화됩니다. <br></li><li>土炒(토초): 복룡간(竈心土) 등 황토와 함께 볶는 토초 역시 백출의 건비지사(健脾止瀉)·온중지사 작용을 높이기 위해 쓰이는 핵심 포제법으로 정확합니다. (토출(土朮)은 비허설사에 특히 초점이 맞춰집니다.) <br></li><li>米泔水炙(미감수자): 쌀뜨물(미감수)로 적셔 볶거나 자(炙)하는 법제 역시 백출의 자극·조조함을 줄이고 건비화습·안태 쪽으로 작용을 돕는 맥락으로 연결해 두신 것이 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058548",
       "type": "poje",
-      "title": "【역방향】\n白扁豆(백편두)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "백편두 (白扁豆)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "백편두",
       "contentHtml": "• 土炒(토초).<br><br>영화백편보고 힘들어서 토함",
       "images": []
     },
     {
       "id": "poje_1792048058549",
       "type": "poje",
-      "title": "【역방향】\n白花蛇(백화사)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "백화사 (白花蛇)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "백화사",
       "contentHtml": "• 酒炙(주자).<br><br><div>矯味矯臭</div><div><br></div><div>백화점에서사주자</div>",
       "images": []
     },
     {
       "id": "poje_1792048058550",
       "type": "poje",
-      "title": "【역방향】\n鱉甲(별갑)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "별갑 (鱉甲)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "별갑",
       "contentHtml": "• 去殘肉(거잔육)<br>• 砂燙炒(사탕초)<br>• 煅淬法(단쇄법).<br><br>사탕준다고 <span style=\"background-color: rgb(255, 0, 0);\">뜨겁(단쇄)</span>게 <span style=\"background-color: rgb(255, 0, 0);\">별 깝</span>치는놈 식힘<span style=\"background-color: rgb(255, 0, 0);\">(단쇄)</span>",
       "images": []
     },
     {
       "id": "poje_1792048058551",
       "type": "poje",
-      "title": "【역방향】\n補骨脂(보골지)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "보골지 (補骨脂)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "보골지",
       "contentHtml": "• 鹽炙(염자).<br><br>짜게 보간신",
       "images": []
     },
     {
       "id": "poje_1792048058552",
       "type": "poje",
-      "title": "【역방향】\n茯苓(복령)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "복령 (茯苓)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "복령",
       "contentHtml": "• 朱砂拌(주사반).<br>주사맞으라는 의사 명령에 복종<br><br><br>복령 복신",
       "images": []
     },
     {
       "id": "poje_1792048058553",
       "type": "poje",
-      "title": "【역방향】\n茯神(복신)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "복신 (茯神)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "복령",
       "contentHtml": "• 朱砂拌(주사반).<br><br>배에 주사",
       "images": []
     },
     {
       "id": "poje_1792048058554",
       "type": "poje",
-      "title": "【역방향】\n浮小麥(부소맥)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "부소맥 (浮小麥)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "부소맥",
       "contentHtml": "• 風選(풍선).<br><br>소맥한잔하니 기분이 풍선처럼 날아갈거같다",
       "images": []
     },
     {
       "id": "poje_1792048058555",
       "type": "poje",
-      "title": "【역방향】\n硼砂(붕사)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "붕사 (硼砂)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "붕사",
       "contentHtml": "• 水飛法(수비법) 금기(사용하지 않음)<br>• 明煅法(명단법).<br><br><ul><li>明煅法(명단법): 맞습니다. 붕사(결정수 함유)를 직접 불에 구워 결정수를 날려 보내는 명단법으로 단붕사(煅硼砂)를 만들며, 이를 통해 수렴·생기 작용을 높입니다. <em>(백반과 함께 결정수 제거용 명단법의 대표 약재입니다.)</em></li></ul><br>붕어빵사려면 명단에 이름 적으세요<br>",
       "images": []
     },
     {
       "id": "poje_1792048058556",
       "type": "poje",
-      "title": "【역방향】\n砒石(비석)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "비석 (砒石)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "비석",
       "contentHtml": "• 水飛法(수비법) 금기(사용하지 않음)<br>• 滲析製霜法(삼석제상법)<br>• 升華製霜法(승화제상법).",
       "images": []
     },
     {
       "id": "poje_1792048058557",
       "type": "poje",
-      "title": "【역방향】\n枇杷葉(비파엽)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "비파엽 (枇杷葉)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "비파엽",
       "contentHtml": "• 刷淨(쇄정)<br>• 去毛刺(거모자)<br>• 淋潤法(임윤법).<br><br><span style=\"background-color: rgb(255, 0, 0);\">비</span>와서 <span style=\"background-color: rgb(0, 170, 0);\">모자</span>살짝 젖어 <span style=\"background-color: rgb(255, 0, 0);\">파</span>토남<br><br><br><ul><li>刷淨(쇄정) · 去毛刺(거모자): 비파엽 뒷면에는 빽빽한 잔털(모용, 毛茸)이 붙어 있는데, 이 잔털을 제거하지 않으면 목(인후)을 자극해 기침을 유발할 수 있습니다. 솔질이나 닦아내는 과정(<code>刷淨</code>, <code>去毛</code>)을 거쳐 잔털을 없애는 것이 핵심이라 정확합니다. <em>(표현은 </em><em><code>去毛</code></em><em>로 기억해 두시면 시험에서 더 직관적입니다.)</em> <br></li><li>淋潤法(임윤법): 잎 약재라 물에 오래 담그면 유효성분이 씻겨 나가므로, 물을 살짝 뿌려 적신 뒤 연화해 자르는 임윤법 적용 약재가 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058558",
       "type": "poje",
-      "title": "【역방향】\n檳榔(빈랑)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "빈랑 (檳榔)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "빈랑자",
       "contentHtml": "• 水泡潤軟法(수포윤연화법)<br>• 清炒法(청초법)-炒黃(초황)·炒焦(초초).<br><br>청초한 빈대 드글드글한 낭자<br>머리감기기",
       "images": []
     },
     {
       "id": "poje_1792048058559",
       "type": "poje",
-      "title": "【역방향】\n射干(사간)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "사간 (射干)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "사간",
       "contentHtml": "• 米泔水炙(미감수자).<br><br>담배사간 미성년자<br><br><ul><li>시험 대비 포인트 (목적): 사간이 가진 소독(약한 독성)과 목을 자극하는 성질·건조한 성질(조성)을 완화하여 인후종통 등에 안전하게 쓰기 위함입니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058560",
       "type": "poje",
-      "title": "【역방향】\n絲瓜絡(사과락)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "사과락 (絲瓜絡)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "사과락",
       "contentHtml": "• 去核瓤(거핵양)<br>• 刮除(괄제)·去粗皮(거조피) 제거.<br><br>사과 씨랑 껍질<br><br><br><ul><li>去核瓤(거핵양): 사과락(絲瓜絡, 수세미 그물/섬유다발) 조제 과정에서 안쪽의 씨앗과 과육·핵양 부분을 털어내 정리하는 맥락과 맞습니다. <br></li><li>刮除(괄제)·去粗皮(거조피) 제거: 겉에 붙은 거친 껍질이나 불순물을 긁어내어 순수한 망상 섬유(과락)만 남기는 정선·비약용부위 제거 과정으로 정확합니다.&nbsp;</li></ul><div><br></div><div><ul><li>시험 대비 포인트: 사과락은 수세미의 성숙한 열매 안쪽 유관속 섬유다발(망상섬유)을 쓰는 약재라, 껍질·씨앗·과육 찌꺼기를 제거하고 절단(切段)해 통락·거풍·청열화담 작용을 쓰게 됩니다.&nbsp;</li></ul></div>",
       "images": []
     },
     {
       "id": "poje_1792048058561",
       "type": "poje",
-      "title": "【역방향】\n山楂(산사)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "산사 (山楂)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "산사",
       "contentHtml": "• 去核瓤(거핵양)<br>• 清炒法(청초법)-炒黃(초황)·炒焦(초초).<br><br>청초한 산에 사는 거핵양<br><br><br><ul><li>去核瓤(거핵양): 산사는 과육을 쓰는 과실 약재라, 안쪽의 딱딱한 씨앗(핵)을 제거하는 거핵(去核) 계열로 정리하신 것이 맞습니다. (앞서 본 가자·오매와 같은 과육 위주 핵과류 결로 묶어두시면 딱 좋습니다.) <br></li><li>淸炒法(청초법) - 炒黃(초황) · 炒焦(초초): 보조제 없이 볶는 청초법에서 초황(炒黃)과 초초(炒焦)가 모두 활용되는 점도 정확합니다. <br></li><li>초산사(炒山楂 / 초황): 산미(신맛)를 약간 누그러뜨리고 위장 자극을 줄이면서 소식건위(消食健胃) 작용을 부드럽게 발휘합니다.<br></li><li>초초산사(炒焦山楂 / 초초): 겉을 진하게/거무스름하게 볶아 소식도체(消食導滯)·삽장지사(澀腸止瀉) 쪽으로 작용을 강화합니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058562",
       "type": "poje",
-      "title": "【역방향】\n山茱萸(산수유)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "산수유 (山茱萸)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "산수유",
       "contentHtml": "• 去核瓤(거핵양)<br>• 酒炙(주자).<br><br>산에서 수유하려는 정신이면 술한잔은 해야...",
       "images": []
     },
     {
       "id": "poje_1792048058563",
       "type": "poje",
-      "title": "【역방향】\n山藥(산약)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "산약 (山藥)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "산약",
       "contentHtml": "• 厚片(후편) 절제<br>• 麩炒(부초)<br>• 土炒(토초).<br><br>부부의 등<span style=\"background-color: rgb(255, 0, 0);\">산약</span>속<br>힘들어서 토함<br>갔다온 <span style=\"background-color: rgb(255, 0, 0);\">후 편</span>하게 <span style=\"background-color: rgb(255, 0, 0);\">빵(밀가루)</span>집에서 쉼",
       "images": []
     },
     {
       "id": "poje_1792048058564",
       "type": "poje",
-      "title": "【역방향】\n三稜(삼릉)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "삼릉 (三稜)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "삼릉",
       "contentHtml": "• 醋炙(초자).<br><br>초딩 자녀 세명키울수있는 능력",
       "images": []
     },
     {
       "id": "poje_1792048058565",
       "type": "poje",
-      "title": "【역방향】\n商陸(상륙)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "상륙 (商陸)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "상륙",
       "contentHtml": "• 厚片(후편) 절제<br>• 醋炙(초자).<br><br>상륙작전 <span style=\"background-color: rgb(255, 0, 0);\">후 편</span>하게 쉬는 맥아더 장군<br>맥아더 장군 초딩 자녀 있음",
       "images": []
     },
     {
       "id": "poje_1792048058566",
       "type": "poje",
-      "title": "【역방향】\n桑白皮(상백피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "상백피 (桑白皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "상백피",
       "contentHtml": "• 蜜炙(밀자).<br><br>상대 백프로 피났는데 비밀로 하라고..",
       "images": []
     },
     {
       "id": "poje_1792048058567",
       "type": "poje",
-      "title": "【역방향】\n桑葉(상엽)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "상엽 (桑葉)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "상엽",
       "contentHtml": "• 醱酵法(발효법) 관련 제품·원료.<br><br>발효가 심해서 상했어<br><br><ul><li>醱酵法(발효법) 관련 제품·원료: 맞습니다. 대표적인 발효 약재인 담두시(淡豆豉)를 만들 때 상엽(桑葉)과 청호(靑蒿)를 달인 물에 흑두(검은콩)를 쪄서 발효시키므로, 발효법 파트에서 관련 원료(보료)로 등장합니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058568",
       "type": "poje",
-      "title": "【역방향】\n桑螵蛸(상표초)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "상표초 (桑螵蛸)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "상표초",
       "contentHtml": "• 鹽蒸(염증).<br><br>염증에 쓰는 약은 상표가 정해져있다<br><br><br><ul><li>桑螵蛸(상표초) — 鹽蒸(염증): 상표초(사마귀 알집)는 소금물을 뿌려 찌는 염증(鹽蒸)의 대표적인 약재가 맞습니다. <br></li><li>시험 대비 포인트 (염증 목적): 소금물이 약성을 신장으로 이끌어(인약입신) 상표초의 보신고정(補腎固精)·축뇨지유(縮尿止遺) 작용을 한층 끌어올려 줍니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058569",
       "type": "poje",
-      "title": "【역방향】\n生地黃(생지황)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "생지황 (生地黃)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "생지황",
       "contentHtml": "• 酒蒸(주증).",
       "images": []
     },
     {
       "id": "poje_1792048058570",
       "type": "poje",
-      "title": "【역방향】\n犀角(서각)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "서각 (犀角)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "서각",
       "contentHtml": "• 極薄片(극박편)·鎊片(방편) 절제.",
       "images": []
     },
     {
       "id": "poje_1792048058571",
       "type": "poje",
-      "title": "【역방향】\n西瓜霜(서과상)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "서과상 (西瓜霜)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "서과상",
       "contentHtml": "• 滲析製霜法(삼석제상법).",
       "images": []
     },
     {
       "id": "poje_1792048058572",
       "type": "poje",
-      "title": "【역방향】\n石決明(석결명)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "석결명 (石決明)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "석결명",
       "contentHtml": "• 明煅法(명단법)<br>• 煅淬法(단쇄법).<br><br>결석 명단",
       "images": []
     },
     {
       "id": "poje_1792048058573",
       "type": "poje",
-      "title": "【역방향】\n石膏(석고)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "석고 (石膏)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "석고",
       "contentHtml": "• 明煅法(명단법)<br>• 密閉煅法(밀폐단법)·煅炭法(단탄법).<br><br>석고로 밀폐함<br>",
       "images": []
     },
     {
       "id": "poje_1792048058574",
       "type": "poje",
-      "title": "【역방향】\n石斛(석곡)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "석곡 (石斛)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "석곡",
       "contentHtml": "• 去殘根(거잔근). - 청소하는 느낌<br><br>석회가루가 곡소리나게 많네",
       "images": []
     },
     {
       "id": "poje_1792048058575",
       "type": "poje",
-      "title": "【역방향】\n石榴皮(석류피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "석류피 (石榴皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "석류피",
       "contentHtml": "• 去核瓤(거핵양).<br><br>석류 씨 빼내기<br>",
       "images": []
     },
     {
       "id": "poje_1792048058576",
       "type": "poje",
-      "title": "【역방향】\n蘇木(소목)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "소목 (蘇木)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "소목",
       "contentHtml": "• 水泡潤軟法(수포윤연화법).",
       "images": []
     },
     {
       "id": "poje_1792048058577",
       "type": "poje",
-      "title": "【역방향】\n蘇葉(소엽)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "소엽 (蘇葉)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "자소엽",
       "contentHtml": "• 醱酵法(발효법) 관련 제품·원료.<br><br>소의 우유를 발효",
       "images": []
     },
     {
       "id": "poje_1792048058578",
       "type": "poje",
-      "title": "【역방향】\n小茴香(소회향)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "소회향 (小茴香)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "소회향",
       "contentHtml": "• 去柄蒂(거병체).<br><br>병든 소 회향",
       "images": []
     },
     {
       "id": "poje_1792048058579",
       "type": "poje",
-      "title": "【역방향】\n水牛角(수우각)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "수우각 (水牛角)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "수우각",
       "contentHtml": "• 極薄片(극박편)·鎊片(방편) 절제.",
       "images": []
     },
     {
       "id": "poje_1792048058580",
       "type": "poje",
-      "title": "【역방향】\n水蛭(수질)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "수질 (水蛭)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "수질",
       "contentHtml": "• 滑石粉燙炒(활석분탕초)<br>• 烘焙法(홍배법).<br><br>지렁이 활석분탕초",
       "images": []
     },
     {
       "id": "poje_1792048058581",
       "type": "poje",
-      "title": "【역방향】\n升麻(승마)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "승마 (升麻)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "승마",
       "contentHtml": "• 厚片(후편) 절제.<br><br>후~ 편한 승차감",
       "images": []
     },
     {
       "id": "poje_1792048058582",
       "type": "poje",
-      "title": "【역방향】\n柴胡(시호)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "시호 (柴胡)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "시호",
       "contentHtml": "• 浸潤法(침윤법)<br>• 醋炙(초자)<br>• 鱉血拌(별혈반).<br><br>쑈를하네 퉤<br>쑈하는 초딩 자녀<br>별 깝치는 쑈하는 초딩<br><br><br><ul><li>醋炙(초자): 시호 포제의 가장 대표적인 1순위입니다. 식초로 포제해 약성을 간경(肝經)으로 이끌고, 원래의 승산(升散)·해열 작용을 다소 눌러주면서 소간해울(疏肝解鬱)·이기지통(理氣止痛) 작용을 강화합니다.<br></li><li>鱉血拌(별혈반): 자라 피(별혈)를 섞어 볶거나 처리하는 별혈반은 퇴열제증(退熱除蒸)·자음청열(滋陰淸熱) 쪽으로 작용을 돌릴 때 쓰이는 시호의 특수 포제 맥락이라, 시험에서 변별 포인트로 나오기 좋습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058583",
       "type": "poje",
-      "title": "【역방향】\n神麴(신곡)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "신곡 (神麴)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "신곡",
       "contentHtml": "• 清炒法(청초법)-炒黃(초황)·炒焦(초초).<br><br>청초한 가수의 신곡",
       "images": []
     },
     {
       "id": "poje_1792048058584",
       "type": "poje",
-      "title": "【역방향】\n辛夷(신이)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "신이 (辛夷)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "신이",
       "contentHtml": "• 去柄蒂(거병체).<br><br>신이 난 거기 병신 치워",
       "images": []
     },
     {
       "id": "poje_1792048058585",
       "type": "poje",
-      "title": "【역방향】\n阿膠(아교)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "아교 (阿膠)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "아교",
       "contentHtml": "• 蛤粉燙炒(합분탕초).<br><br>도마뱀 애교 귀여어",
       "images": []
     },
     {
       "id": "poje_1792048058586",
       "type": "poje",
-      "title": "【역방향】\n艾葉(애엽)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "애엽 (艾葉)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "애엽",
       "contentHtml": "• 清炒法(청초법)-炒炭(초탄).<br><br>얼굴은 청초한애가 엽기적이다",
       "images": []
     },
     {
       "id": "poje_1792048058587",
       "type": "poje",
-      "title": "【역방향】\n魚鰾(어표)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "어표 (魚鰾)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "어표",
       "contentHtml": "• 滑石粉燙炒(활석분탕초).",
       "images": []
     },
     {
       "id": "poje_1792048058588",
       "type": "poje",
-      "title": "【역방향】\n女貞子(여정자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "여정자 (女貞子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "여정자",
       "contentHtml": "• 去柄蒂(거병체).",
       "images": []
     },
     {
       "id": "poje_1792048058589",
       "type": "poje",
-      "title": "【역방향】\n連翹(연교)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "연교 (連翹)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "연교",
       "contentHtml": "• 去柄蒂(거병체).<br><br>병자의 배를 연교<br><br><ul><li>連翹(연교) — 去柄蒂(거병체): 연교는 열매(과실) 약재라 끝에 붙은 열매자루(병체)와 가지를 제거하는 거병체의 대표적인 약재가 맞습니다. (아까 보신 신이, 치자와 같은 그룹으로 묶어서 외우시면 딱 좋습니다.)&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058590",
       "type": "poje",
-      "title": "【역방향】\n蓮子肉(연자육)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "연자육 (蓮子肉)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "연자육",
       "contentHtml": "• 去心(거심).<br><br>마음을뺏김",
       "images": []
     },
     {
       "id": "poje_1792048058591",
       "type": "poje",
-      "title": "【역방향】\n鹽附子(염부자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "염부자 (鹽附子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "부자",
       "contentHtml": "• 洗漂(세표·세척)<br>• 去鹽分(거염분).",
       "images": []
     },
     {
       "id": "poje_1792048058592",
       "type": "poje",
-      "title": "【역방향】\n五加皮(오가피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "오가피 (五加皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "오가피",
       "contentHtml": "• 去木心(거목심).",
       "images": []
     },
     {
       "id": "poje_1792048058593",
       "type": "poje",
-      "title": "【역방향】\n烏梅(오매)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "오매 (烏梅)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "오매",
       "contentHtml": "• 去核瓤(거핵양).<br><br><ul><li>去核瓤(거핵양): <u><b>오매(烏梅)는 매실의 미성숙 과실</b></u>을 훈증·건조해 만든 과육 약재라, 안쪽의 딱딱한 씨앗(핵)을 제거하는 거핵(去核) 계열로 정리하신 것이 맞습니다. (씨앗을 빼지 않으면 약효가 떨어지고 불필요한 부위가 섞이게 됩니다.)&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058594",
       "type": "poje",
-      "title": "【역방향】\n五味子(오미자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "오미자 (五味子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "오미자",
       "contentHtml": "• 去柄蒂(거병체).",
       "images": []
     },
     {
       "id": "poje_1792048058595",
       "type": "poje",
-      "title": "【역방향】\n吳茱萸(오수유)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "오수유 (吳茱萸)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "오수유",
       "contentHtml": "• 鹽炙(염자)<br>• 甘草汁煮(감초즙자).<br><br>젖꼭지가 왤케 짜<br>감춰뒀던 아기 수유<br><br><ul><li>鹽炙(염자): 오수유의 치솟고 산만해지는 기운을 가라앉혀 약효 하행(인약하행)과 지토(止吐) 쪽으로 이끌기 위해 소금물로 포제하는 것이 맞습니다. <br></li><li>甘草汁煮(감초즙자): 감초 달인 물(감초즙)로 삶아 오수유의 강한 열성·조성·독성 및 위장 자극을 완화하는 포제법도 오수유에서 아주 중요하게 다뤄지는 핵심 포인트입니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058596",
       "type": "poje",
-      "title": "【역방향】\n烏梢蛇(오초사)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "오초사 (烏梢蛇)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "오초사",
       "contentHtml": "• 酒炙(주자).<br><br><br>주자가 출발한지 오초만에 사망했다<br><br><br><ul><li>烏梢蛇(오초사) — 酒炙(주자): 오초사(검은뱀)는 술에 적셔 볶는 주자(酒炙)를 적용해 비린내를 없애고, 약성을 경락으로 이끌어 거풍통락(祛風通絡)·지경 작용을 높이는 대표적인 동물성 약재가 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058597",
       "type": "poje",
-      "title": "【역방향】\n瓦楞子(와릉자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "와릉자 (瓦楞子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "와릉자",
       "contentHtml": "• 明煅法(명단법).<br><br>와르르 쏟아지는 손님 명단 작성",
       "images": []
     },
     {
       "id": "poje_1792048058598",
       "type": "poje",
-      "title": "【역방향】\n牛膝(우슬)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "우슬 (牛膝)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "우슬",
       "contentHtml": "• 去蘆頭(거노두)<br>• 酒炙(주자).<br><br>술마시니 웃음이 절로 나와 건오두?<br><br><br><br><ul><li>去蘆頭(거노두): 우슬은 뿌리 약재라서 위쪽의 노두를 떼어내는 거노두 대표 그룹(인삼, 당삼, 길경, 현삼, 우슬, 단삼 등)에 들어가는 게 맞습니다. <br></li><li>酒炙(주자): 술로 포제해 활혈통경(活血通經) 작용을 강화하고, 원래 하초(허리·무릎)로 향하는 성질을 살리면서 어혈을 풀어주는 작용을 높이는 대표적인 주자 약재입니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058599",
       "type": "poje",
-      "title": "【역방향】\n鬱金(울금)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "울금 (鬱金)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "울금",
       "contentHtml": "• 醋炙(초자).<br><br>우는거 금지된 초딩 자녀<br><br><ul><li>식초로 볶아 약성을 간경으로 이끌고(인약입간)</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058600",
       "type": "poje",
-      "title": "【역방향】\n雄黃(웅황)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "웅황 (雄黃)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "웅황",
       "contentHtml": "• 水飛(수비).<br><br>웅 수비의 황제<br><br><ul><li>시험 단골 포인트: 웅황(As₂S₂)은 불에 닿으면 산화되어 맹독성인 삼산화비소(As₂O₃, 비상)가 생성되므로, 절대 불에 굽지 않고(기화, 忌火) 물에 갈아 미세 분말로 만드는 수비법만 적용합니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058601",
       "type": "poje",
-      "title": "【역방향】\n遠志(원지)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "원지 (遠志)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "원지",
       "contentHtml": "• 去心(거심)<br>• 蜜炙(밀자)<br>• 甘草汁煮(감초즙자)<br>• 朱砂拌(주사반).<br><br>멀리 갔다고 거짓말치고 감추니 즙짠다<br>안신약이라 주사반까지<br><br><br><ul><li>去心(거심): 원지 뿌리 한가운데 있는 목질의 심(木心)은 약효가 거의 없고 인후 자극·구토 등을 유발할 수 있으므로 심을 빼는 거심(去心)이 적용되는 것이 맞습니다. (연화 후 심을 뽑아내는 과정으로 함께 기억해 두시면 좋습니다.)<br></li><li>蜜炙(밀자): 꿀로 포제하는 밀자는 원지의 대표적인 포제법으로, 윤폐지해(潤肺止咳) 작용을 강화하고 인후 자극을 덜어주는 쪽으로 활용됩니다.<br></li><li>甘草汁煮(감초즙자): 감초 달인 물(감초즙)로 삶거나 조리하는 법제는 원지의 자극성과 독성·조조한 성질을 누그러뜨려 안신(安神)·익지(益智) 쪽으로 더 편하게 쓰기 위한 핵심 포제 맥락으로 정확합니다.<br></li><li>朱砂拌(주사반): 주사(朱砂) 가루를 섞어 묻히는 주사반은 진정·안신 목적의 특수 가공 맥락으로 카드에 정리해 두신 흐름과 맞습니다. (다만 현행 약전·실무에서는 주사(수은화합물) 중금속 이슈가 있으므로, 시험 문항이나 전통 포제학 이론 맥락으로 구분해 두시면 좋습니다.)</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058602",
       "type": "poje",
-      "title": "【역방향】\n芫花(원화)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "원화 (芫花)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "원화",
       "contentHtml": "• 醋炙(초자). - 독성완화<br><br>초딩 자녀를 키우려면 돈(원화)가 많이듦<br>식초에 절여진 원화<br><br><ul><li>芫花(원화) — 醋炙(초자), 독성 완화: 정확합니다. 원화는 독성과 준하(강한 설사·축수) 작용이 강한 약재라서, 식초에 볶아 <u><b>독성을 낮추고 사하 작용을 완화하는 초자법의 대표적인 약재</b></u>입니다. <br></li><li>함께 묶어두면 좋은 약재 (초자 - 독성 완화): 감수(甘遂), 경대극(京大戟), 상륙(商陸), 원화(芫花) (모두 준하축수약으로, 식초 포제를 통해 독성과 자극을 줄입니다.)</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058603",
       "type": "poje",
-      "title": "【역방향】\n乳香(유향)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "유향 (乳香)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "유향",
       "contentHtml": "• 醋炙(초자).<br><br>초딩 자녀한테 아직도 젖냄새가<br><br><br><ul><li>시험 단골 포인트 (초자 목적 및 방법):<br></li><li>목적: 자극적인 정유 성분을 일부 날려 보내 위장 자극(구토 유발)과 냄새를 줄이고, 분쇄를 쉽게 하며 <u><b>활혈지통(活血止痛)·소종생기(消腫生肌) 작용</b></u>을 높입니다.<br></li><li>방법: 수지류라 식초를 먼저 섞으면 떡처럼 뭉치므로, 먼저 볶아 표면이 살짝 녹아 번들거릴 때 식초를 뿌리는 <code>先炒後加醋(선초후가초)</code> 방식의 대표 약재(유향, 몰약, 오령지)로도 자주 출제됩니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058604",
       "type": "poje",
-      "title": "【역방향】\n硫黃(유황)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "유황 (硫黃)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "유황",
       "contentHtml": "• 두부 보료 炮製(포제)(毒性(독성) 완화).<br><br><br><ul><li>硫黃(유황) — 두부 보료 포제(독성 완화): 유황은 두부와 함께 삶는 두부자(豆腐煮)의 가장 대표적인 1순위 약재가 맞습니다. <br></li><li>시험 단골 포인트 (두부자 목적): 두부의 단백질과 다공성 구조가 유황 속의 유독 성분(비소 등 불순물)을 흡착해 독성을 완화하고, 내복 시 부작용을 줄여줍니다.<br></li><li>함께 묶어두면 좋은 두부자(豆腐煮) 대표 약재: 등황(藤黃), 진주(珍珠) (진주는 주로 잡질 제거·광택·청정 목적, 유황·등황은 독성 완화 목적).</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058605",
       "type": "poje",
-      "title": "【역방향】\n肉豆蔻(육두구)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "육두구 (肉豆蔻)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "육두구",
       "contentHtml": "• 煨法(외법).<br><br>왜 욕해",
       "images": []
     },
     {
       "id": "poje_1792048058606",
       "type": "poje",
-      "title": "【역방향】\n肉蓯蓉(육종용)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "육종용 (肉蓯蓉)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "육종용",
       "contentHtml": "• 漂法(표법).<br><br><ul><li>漂法(표법): 육종용은 염장(소금절임) 상태로 유통되는 경우가 많아서, 흐르는 물이나 자주 가는 물에 담가 과도한 염분(짠맛)과 비린내·불순물을 빼내는 표법(수표)이 적용되는 것이 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058607",
       "type": "poje",
-      "title": "【역방향】\n淫羊藿(음양곽)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "음양곽 (淫羊藿)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "음양곽",
       "contentHtml": "• 油蒸(유증; 기름증).",
       "images": []
     },
     {
       "id": "poje_1792048058608",
       "type": "poje",
-      "title": "【역방향】\n薏苡仁(의이인)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "의이인 (薏苡仁)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "의이인",
       "contentHtml": "• 麩炒(부초).<br><br>의외가 니가 빵을 좋아하는지",
       "images": []
     },
     {
       "id": "poje_1792048058609",
       "type": "poje",
-      "title": "【역방향】\n益母草(익모초)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "익모초 (益母草)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "익모초",
       "contentHtml": "• 酒炙(주자).<br><br><ul><li>益母草(익모초) — 酒炙(주자): 익모초는 술로 포제(주자)하는 약재가 맞습니다. 술의 온통(溫通)하는 성질을 빌려 익모초의 약간 서늘한 성질을 완화하고, 활혈조경(活血調經)·거어지통(祛瘀止痛) 작용을 더욱 강화해 줍니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058610",
       "type": "poje",
-      "title": "【역방향】\n人參(인삼)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "인삼 (人參)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "인삼",
       "contentHtml": "• 去蘆頭(거노두).",
       "images": []
     },
     {
       "id": "poje_1792048058611",
       "type": "poje",
-      "title": "【역방향】\n茵陳蒿(인진호)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "인진호 (茵陳蒿)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "인진호",
       "contentHtml": "• 淋潤法(임윤법).<br><br>빈지노 임채윤닮음<br><br><br><ul><li>茵陳蒿(인진호) — 淋潤法(임윤법): 인진호는 지상부 초본 약재라 물에 오래 담그면 휘발유·유효성분이 손실될 수 있으므로, 물을 뿌려 적신 뒤 덮어 연화하는 임윤법 적용 약재가 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058612",
       "type": "poje",
-      "title": "【역방향】\n磁石(자석)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "자석 (磁石)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "자석",
       "contentHtml": "• 煅淬法(단쇄법).",
       "images": []
     },
     {
       "id": "poje_1792048058613",
       "type": "poje",
-      "title": "【역방향】\n紫蘇子(자소자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "자소자 (紫蘇子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "소자",
       "contentHtml": "• 去油製霜法(거유제상법).<br><br>자기소개를",
       "images": []
     },
     {
       "id": "poje_1792048058614",
       "type": "poje",
-      "title": "【역방향】\n自然銅(자연동)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "자연동 (自然銅)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "자연동",
       "contentHtml": "• 煅淬法(단쇄법).<br><br>단숨에 자연속을 통과했다",
       "images": []
     },
     {
       "id": "poje_1792048058615",
       "type": "poje",
-      "title": "【역방향】\n紫菀(자완)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "자완 (紫菀)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "자완",
       "contentHtml": "• 洗潤法(세윤법)<br>• 蜜炙(밀자).<br>자완투수 볼넷 밀어서 득점<br><br><br><ul><li>洗潤法(세윤법): 자완은 뿌리줄기와 가는 수염뿌리를 쓰는 약재라 흙과 불순물을 빠르게 씻어낸 뒤 물기를 스며들게 해 연화시키는 세윤법 적용 약재가 맞습니다. <br></li><li>蜜炙(밀자): 자완은 꿀로 포제하여 윤폐지해(潤肺止咳) 작용을 크게 높이는 밀자법의 대표적인 약재입니다. <br></li><li>함께 묶어두면 좋은 밀자(윤폐지해) 그룹: 관동화(款冬花), 백부(百部), 비파엽(枇杷葉), 상백피(桑白皮), 마두령(馬兜鈴) 등.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058616",
       "type": "poje",
-      "title": "【역방향】\n刺蝟皮(자위피) 고슴도치 껍질\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "자위피 (刺蝟皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "자위피",
       "contentHtml": "• 滑石粉燙炒(활석분탕초).",
       "images": []
     },
     {
       "id": "poje_1792048058617",
       "type": "poje",
-      "title": "【역방향】\n紫河車(자하거)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "자하거 (紫河車)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "자하거",
       "contentHtml": "• 烘焙法(홍배법).<br><br>자동차 약한 불로 물기만 날려 건조<br><br><ul><li>紫河車(자하거) — 烘焙法(홍배법): 정확합니다. 자하거는 동물성(태반) 약재로 부패하기 쉽고 질겨서, 약한 불로 천천히 수분을 날려 건조해(홍배) 분쇄를 쉽게 하고 저장성을 높이며 비린내를 줄이는 대표적인 홍배법 약재입니다. <br></li><li>함께 묶어두면 좋은 홍배법 대표 약재: 오공(蜈蚣), 망충(虻蟲), 전갈(全蠍), 지룡(地龍) 등 (주로 곤충·동물성 약재)</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058618",
       "type": "poje",
-      "title": "【역방향】\n全蠍(전갈)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "전갈 (全蠍)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "전갈",
       "contentHtml": "• 洗漂(세표·세척)<br>• 去鹽分(거염분).",
       "images": []
     },
     {
       "id": "poje_1792048058619",
       "type": "poje",
-      "title": "【역방향】\n棕櫚皮(종려피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "종려피 (棕櫚皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "종려피",
       "contentHtml": "• 密閉煅法(밀폐단법)·煅炭法(단탄법).<br><br>밀폐된 냉동창고에서 내 인생이 종료됨",
       "images": []
     },
     {
       "id": "poje_1792048058620",
       "type": "poje",
-      "title": "【역방향】\n朱砂(주사)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "주사 (朱砂)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "주사",
       "contentHtml": "• 水飛(수비).",
       "images": []
     },
     {
       "id": "poje_1792048058621",
       "type": "poje",
-      "title": "【역방향】\n竹茹(죽여)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "죽여 (竹茹)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "죽여",
       "contentHtml": "• 刮除(괄제)·去粗皮(거조피) 제거<br>• 薑炙(강자).<br><br>강자는 죽여<br>괄괄괄 거리는놈 죽여<br>가죽 벗겨서 죽여",
       "images": []
     },
     {
       "id": "poje_1792048058622",
       "type": "poje",
-      "title": "【역방향】\n枳殼(지각)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "지각 (枳殼)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "지각",
       "contentHtml": "• 去核瓤(거핵양)<br>• 麩炒(부초).<br><br>부자 초딩들은 지각을 밥 먹듯이 한다<br><br><br><ul><li>去核瓤(거핵양): 지각(枳殼)은 미성숙 과실의 <u><b>과피(껍질)</b></u>를 쓰는 약재라, 안쪽의 과육·씨앗(핵양) 부분을 제거하는 과정이 적용되는 것이 맞습니다. <br></li><li>麩炒(부초): 밀기울(밀겨, 麩)과 함께 볶는 부초(麩炒)는 지각의 대표적인 1순위 포제법입니다. 생지각(生枳殼)은 파기(破氣)·소적 작용이 다소 강하고 건조·자극적인 면이 있는데, 부초를 거치면 파기(破氣)의 예리함이 누그러지고, 건비소식(健脾消食)·행기화체(行氣化滯) 작용이 한층 부드럽고 온화하게 발휘됩니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058623",
       "type": "poje",
-      "title": "【역방향】\n地骨皮(지골피)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "지골피 (地骨皮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "지골피",
       "contentHtml": "• 去木心(거목심).",
       "images": []
     },
     {
       "id": "poje_1792048058624",
       "type": "poje",
-      "title": "【역방향】\n知母(지모)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "지모 (知母)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "지모",
       "contentHtml": "• 浸潤法(침윤법)<br>• 鹽炙(<span style=\"background-color: rgb(255, 0, 0);\">염</span>자).<br><br>지 엄마한테 사랑표현이 짠 아들<br><br><ul><li>浸潤法(침윤법): 지모는 근경 약재라 절제를 위해 수분을 스며들게 연화하는 침윤법을 적용하는 것이 맞습니다. (유효성분 손실을 줄이면서 자르기 좋게 연화하는 결로 기억해 두시면 좋습니다.) <br></li><li>鹽炙(염자): 소금물로 포제해 약성을 신장으로 이끌고(인약입신), 본래의 한활(寒滑)한 성질을 다소 눌러주면서 자음강화(滋陰降火)·제골증 작용을 강화하는 염자법의 대표적인 1순위 약재입니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058625",
       "type": "poje",
-      "title": "【역방향】\n枳實(지실)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "지실 (枳實)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "지실",
       "contentHtml": "• 麩炒(부초).<br><br>지실... 밀가루...<br>지하실 밀가루 창고<br><br><br><ul><li>枳實(지실) — 麩炒(부초): 지실은 밀기울(맥부)과 함께 볶는 부초법의 가장 대표적인 약재가 맞습니다. <br></li><li>시험 단골 포인트 (부초 목적): 지실의 강한 파기(破氣) 작용과 건조한 성질(조성)을 완화하여 정기가 상하는 것을 막고, 건비화위·소식도체 작용을 높여줍니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058626",
       "type": "poje",
-      "title": "【역방향】\n地榆(지유)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "지유 (地榆)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "지유",
       "contentHtml": "• 清炒法(청초법)-炒炭(초탄).<br><br>지혈작용 증강",
       "images": []
     },
     {
       "id": "poje_1792048058627",
       "type": "poje",
-      "title": "【역방향】\n珍珠(진주)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "진주 (珍珠)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "진주",
       "contentHtml": "• 水飛(수비)<br>• 두부 보료 炮製(포제)(毒性(독성) 완화).<br><br>두부미녀 여친 진주목걸이 사달라는거 수비",
       "images": []
     },
     {
       "id": "poje_1792048058628",
       "type": "poje",
-      "title": "【역방향】\n車前子(차전자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "차전자 (車前子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "차전자",
       "contentHtml": "• 風選(풍선)<br>• 清炒法(청초법)-점액질 추출 개선<br>• 鹽炙(염자).<br><br>전기차 샀다&nbsp;<br>기분이 풍선처럼 날아갈거같아<br>전기차 청초하게 너무 이뻐<br>소금뿌려 무사고 기원<br><br><br><ul><li>風選(풍선): 작은 씨앗류라 바람으로 가벼운 잡질과 쭉정이를 날려 보내는 풍선의 대표 약재가 맞습니다. <br></li><li>清炒法(청초법) - 점액질 추출 개선: 볶아서 종피를 터뜨려 점액질과 유효성분이 잘 우러나오게 하고, 찬 성질을 완화합니다. <br></li><li>鹽炙(염자): <u><b>소금물로 포제해 신장으로 이끌어(인약입신)</b></u> 이수통림·청열명목 작용을 높입니다. <br></li><li><em>시험 단골 팁:</em> 차전자는 점액질이 많아 소금물을 먼저 섞으면 떡처럼 뭉치므로, 먼저 볶은 뒤 나중에 소금물을 뿌리는 <code>先炒後加鹽水(선초후가염수)</code> 방식의 대표 약재(차전자, 지모)라는 점도 함께 기억해 두시면 좋습니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058629",
       "type": "poje",
-      "title": "【역방향】\n蒼耳子(창이자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "창이자 (蒼耳子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "창이자",
       "contentHtml": "• 火燎(화료)<br>• 去毛刺(거모자).<br><br>창석이 모자 뺏어",
       "images": []
     },
     {
       "id": "poje_1792048058630",
       "type": "poje",
-      "title": "【역방향】\n蒼朮(창출)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "창출 (蒼朮)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "창출",
       "contentHtml": "• 厚片(후편) 절제<br>• 麩炒(부초)<br>• 米泔水炙(미감수자).<br><br><span style=\"background-color: rgb(255, 0, 0);\">쌀</span>과 <span style=\"background-color: rgb(255, 0, 0);\">밀</span>가루로 부를 창출 <span style=\"background-color: rgb(255, 0, 0);\">후 편</span>하게 지냄",
       "images": []
     },
     {
       "id": "poje_1792048058631",
       "type": "poje",
-      "title": "【역방향】\n千金子(천금자)·續隨子(속수자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "천금자 (千金子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "속수자",
       "contentHtml": "• 去油製霜法(거유제상법).<br><br><ul><li>같이 묶어두면 좋은 약재 (거유제상법): 파두(巴豆), 천금자(속수자), 백자인(柏子仁), 과루인(瓜蔞仁)</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058632",
       "type": "poje",
-      "title": "【역방향】\n天南星(천남성)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "천남성 (天南星)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "천남성",
       "contentHtml": "• 漂淨(표정)<br>• 漂法(표법)<br>• 膽汁蒸(담즙증)<br>• 醱酵法(발효법) 관련 제품·원료.<br><br><br><br><ul><li>膽汁蒸(담즙증): 천남성 포제의 가장 대표적인 1순위 핵심입니다. 담즙과 함께 쪄서 담남성(膽南星)을 만들면 독성·자극성이 줄고 청열화담·식풍정경 쪽으로 작용이 조절됩니다.<br></li><li>漂淨(표정) · 漂法(표법): 생천남성이나 백반·생강과 법제하는 제남성(製南星) 계열에서 물로 씻거나 수침·표(漂) 과정을 거치며 자극 성분·불순물을 씻어내는 맥락으로 연결하시면 이해하기 쉽습니다. (다만 표법(漂法)은 해조류·염분·자극성 물질을 물에 우려내거나 씻어내는 수제법 맥락이므로, 천남성에서는 주로 세정·수침/표 과정을 통해 자극을 줄이는 결로 기억해 두시면 좋습니다.)<br></li><li>醱酵法(발효법) 관련 제품·원료: 천남성 자체의 기본 포제법으로 <code>발효법</code>이 메인으로 출제되지는 않으므로, 특정 가공품·원료 노트에서 가져온 메모라면 담남성(膽汁蒸) 중심으로 축약해 두시는 것이 시험 대비에 깔끔합니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058633",
       "type": "poje",
-      "title": "【역방향】\n天門冬(천문동)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "천문동 (天門冬)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "천문동",
       "contentHtml": "• 朱砂拌(주사반).<br><br>문제아 주사맞추기 힘듦<br><br><ul><li>去心(거심): 천문동은 맥문동, 원지, 파극천, 목단피, 지골피 등과 함께 심(목심)을 제거하는 거심의 대표적인 약재입니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058634",
       "type": "poje",
-      "title": "【역방향】\n穿山甲(천산갑)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "천산갑 (穿山甲)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "천산갑",
       "contentHtml": "• 砂燙炒(사탕초).<br><br>사탕 주는 천사",
       "images": []
     },
     {
       "id": "poje_1792048058635",
       "type": "poje",
-      "title": "【역방향】\n靑黛(청대)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "청대 (靑黛)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "청대",
       "contentHtml": "• 水飛(수비).<br><br><br><ul><li>청대(靑黛): 쪽(대청·남람·마람 등)의 잎이나 줄기에서 얻은 색소(인디고·인디루빈 계열 포함)를 가공해 만든 짙은 푸른색/남색의 가루·괴상 약재로, 청열해독·양혈반진·사화경간 쪽으로 쓰이는 약재가 맞습니다. <br></li><li>水飛(수비) 연결: 청대(靑黛) 같은 미세 분말·불용성 색소/입자 계열 약재를 물과 함께 갈아 곱게 만들고 불순물·자극성을 줄이는 과정으로 수비(水飛)가 붙는 맥락이라면, 이 카드는 역방향 오류가 아니라 약재 청대(靑黛)에 수비(水飛)를 연결해 둔 카드로 보는 게 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058636",
       "type": "poje",
-      "title": "【역방향】\n青蒿(청호)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "청호 (青蒿)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "청호",
       "contentHtml": "• 小段(소단) 절제<br><span style=\"color: rgb(85, 170, 255);\">• <span style=\"background-color: rgb(255, 255, 255);\">醱酵法(발효법) 관련 제품·원료.</span></span><br><br>청색 호랑이 덜 익어서 파란색<br>익히면 황색 호랑이 됨",
       "images": []
     },
     {
       "id": "poje_1792048058637",
       "type": "poje",
-      "title": "【역방향】\n梔子(치자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "치자 (梔子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "치자",
       "contentHtml": "• 去柄蒂(거병체).<br>거기 병신 한대 치자 청열사화 ( 빵사옴)",
       "images": []
     },
     {
       "id": "poje_1792048058638",
       "type": "poje",
-      "title": "【역방향】\n澤瀉(택사)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "택사 (澤瀉)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "택사",
       "contentHtml": "<span style=\"color: rgb(85, 170, 255);\">• 厚片(후편) 절제.</span><br><br>택스 좀 줄여주세요..<br><br>택스 낸<u><b> 후 편</b></u>하게 지내기",
       "images": []
     },
     {
       "id": "poje_1792048058639",
       "type": "poje",
-      "title": "【역방향】\n菟絲子(토사자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "토사자 (菟絲子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "토사자",
       "contentHtml": "• 鹽炙(염자).<br><br>또사자 귀염(cuscute)지니까<br><br><br><ul><li>菟絲子(토사자) — 鹽炙(염자): 토사자는 소금물로 포제하여 신장으로 이끌고(인약입신), <u><b>보신고정(補腎固精)·축뇨지유(縮尿止遺) 작용을 강화</b></u>하는 대표적인 염자 약재가 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058640",
       "type": "poje",
-      "title": "【역방향】\n巴戟天(파극천)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "파극천 (巴戟天)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "파극천",
       "contentHtml": "• 去木心(거목심)<br>• 鹽炙(염자).<br><br>파극이다 엄<br><br><br><ul><li>去木心(거목심): 파극천은 뿌리껍질(근피)을 쓰는 약재라 한가운데 딱딱한 목질부(목심)를 빼내는 거목심의 대표적인 1순위 약재가 맞습니다. (아까 보신 백선피 등과 같은 결로 묶어두시면 딱 좋습니다.) <br></li><li>鹽炙(염자): 소금물로 포제하여 신장으로 이끌고(인약입신), 보신양(補腎陽)·강근골(强筋骨)·거풍습 작용을 높이는 염자 대표 그룹에 들어가는 것도 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058641",
       "type": "poje",
-      "title": "【역방향】\n巴豆(파두)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "파두 (巴豆)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "파두",
       "contentHtml": "• 去油製霜法(거유제상법).",
       "images": []
     },
     {
       "id": "poje_1792048058642",
       "type": "poje",
-      "title": "【역방향】\n扁豆(편두)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "편두 (扁豆)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "백편두",
       "contentHtml": "• 沸焯(비작·천법).<br>토초<br><br><ul><li>沸焯(비작·천법): 백편두(편두)는 끓는 물에 잠깐 데쳐서 껍질(종피)을 쉽게 벗겨내는 천법(燀法)의 대표적인 약재가 맞습니다. <u><b>(행인·도인·백편두 = 천법 거피 3대장)</b></u> <br></li><li>토초(土炒): 복룡간(조심토)과 함께 볶아 건비지사(健脾止瀉) 작용을 강화하는 토초법의 대표 약재도 맞습니다. (함께 묶어두면 좋은 토초 약재: 백출, 산약, 당귀)&nbsp;</li></ul><div><br></div><div>뜨거운물에 데쳐서 벗기기 백편두</div><div>영화백편 보니까 토할거같다&nbsp;</div><div><br></div>",
       "images": []
     },
     {
       "id": "poje_1792048058643",
       "type": "poje",
-      "title": "【역방향】\n蒲黃(포황)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "포황 (蒲黃)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "포황",
       "contentHtml": "• 清炒法(청초법)-炒炭(초탄).<br><br>청초하기로 유명한 4황제<br>f4",
       "images": []
     },
     {
       "id": "poje_1792048058644",
       "type": "poje",
-      "title": "【역방향】\n何首烏(하수오)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "하수오 (何首烏)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "하수오",
       "contentHtml": "• 水泡潤軟法(수포윤연화법)<br>• 黑豆汁蒸(흑두즙증).<br><br>하수구 수포<br>하수구 물이 검은콩물처럼 까매<br><br><ul><li>水泡潤軟法(수포윤연화법): 하수오는 질이 단단하고 크기가 커서 물에 담가 속까지 부드럽게 만드는 수포윤연화법(포윤법) 적용 약재가 맞습니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058645",
       "type": "poje",
-      "title": "【역방향】\n海狗腎(해구신)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "해구신 (海狗腎)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "해구신",
       "contentHtml": "• 滑石粉燙炒(활석분탕초).",
       "images": []
     },
     {
       "id": "poje_1792048058646",
       "type": "poje",
-      "title": "【역방향】\n海藻(해조)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "해조 (海藻)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "해조",
       "contentHtml": "• 洗漂(세표·세척)<br>• 去鹽分(거염분).",
       "images": []
     },
     {
       "id": "poje_1792048058647",
       "type": "poje",
-      "title": "【역방향】\n杏仁(행인)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "행인 (杏仁)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "행인",
       "contentHtml": "• 沸焯(비작·천법).<br><br><br><ul><li>沸焯(비작·천법): 행인(杏仁)은 끓는 물에 잠깐 데쳐서 껍질을 벗기는 천법(燀法, 비작)의 가장 대표적인 1순위 약재입니다. (함께 나오는 약재: 도인, 백편두) <br></li><li>시험 단골 포인트 (천법 목적 2가지):<br></li></ul><ol><li>비약용부위 제거(去皮尖, 거피첨): 껍질과 뾰족한 끝부분을 쉽게 제거하기 위함.<br></li><li>살효소 보배당체(殺酵素 保配糖體): 열로 효소(에멀신)를 파괴해, 유효성분인 아미그달린(amygdalin)이 분해되어 유독한 청산(HCN)이 생기는 것을 막아줍니다.</li></ol>행인이 잠시 뜨거운 하수구에 빠졌다 나옴",
       "images": []
     },
     {
       "id": "poje_1792048058648",
       "type": "poje",
-      "title": "【역방향】\n香附子(향부자)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "향부자 (香附子)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "향부자",
       "contentHtml": "• 火燎(화료)<br>• 去毛刺(거모자)<br>• 醋炙(초자).<br><br>초딩자녀있는 향수부자 부장님 털이나깎으시길<br><br><br><ul><li>醋炙(초자): 향부자 포제에서 가장 중요한 1순위 핵심이 바로 초자(醋炙)입니다. 식초로 포제해 약성을 간경(肝經)으로 이끌고(인약입간), 소간해울(疏肝解鬱)·이기지통(理氣止痛) 작용을 크게 강화하며 조조(燥燥)한 성질을 완화합니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058649",
       "type": "poje",
-      "title": "【역방향】\n香薷(향유)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "향유 (香薷)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "향유",
       "contentHtml": "• 小段(소단) 절제.<br><br>향유고래고기 작게절제",
       "images": []
     },
     {
       "id": "poje_1792048058650",
       "type": "poje",
-      "title": "【역방향】\n玄參(현삼)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "현삼 (玄參)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "현삼",
       "contentHtml": "• 去蘆頭(거노두).<br><br>건오두 현대 차 삼",
       "images": []
     },
     {
       "id": "poje_1792048058651",
       "type": "poje",
-      "title": "【역방향】\n延胡索(현호색)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "현호색 (延胡索)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "현호색",
       "contentHtml": "• 醋炙(초자).<br><br>초딩자녀 화려하게 꾸미기<br><br><ul><li>시험 단골 포인트 (초자 목적):<br></li><li>현호색의 유효성분인 알칼로이드(테트라하이드로<u><b>팔마틴</b></u> 등)는 물에 잘 녹지 않는데, 식초(초산)로 포제하면 물에 잘 녹는 수용성 염(초산염) 형태로 바뀌어 전출률이 높아지고 <b><u>진통(행기지통)</u></b> 작용이 크게 증강됩니다.<br></li><li>한의학적으로는 식초가 간경으로 들어가(인약입간) <u><b>행기활혈·지통 효능</b></u>을 높여줍니다.</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058652",
       "type": "poje",
-      "title": "【역방향】\n荊芥(형개)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "형개 (荊芥)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "형개",
       "contentHtml": "• 去殘根(거잔근)<br>• 淋潤法(임윤법)<br>• 清炒法(청초법)-炒炭(초탄).<br><br>형의 개를 씻으려 물을 가볍게 뿌려 스며들게함<br>초탄하면 지혈<br><br><ul><li>去殘根(거잔근): 지상부(전초)를 쓰는 약재라 남아 있는 뿌리(잔근)를 제거하는 대표 약재가 맞습니다. (같이 나오는 약재: 마황, 박하, 익모초 등) <br></li><li><u><b>淋潤法(임윤법): 형개는 방향성 정유 성분이 많고 질이 가벼워 물에 담그면 성분이 빠져나가므로, 물을 가볍게 뿌려 스며들게 하는 임윤법의 대표 약재가 맞습니다</b></u>. <br></li><li>清炒法(청초법)-炒炭(초탄): 형개를 초탄(형개탄)하면 본래의 해표·발산 작용이 줄어들고 지혈 작용이 생기는 대표적인 초탄 약재입니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058653",
       "type": "poje",
-      "title": "【역방향】\n虎骨(호골)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "호골 (虎骨)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "호골",
       "contentHtml": "• 去殘肉(거잔육)<br>• 砂燙炒(사탕초).<br><br>호곡 쟤가 왜 나한테 사탕을",
       "images": []
     },
     {
       "id": "poje_1792048058654",
       "type": "poje",
-      "title": "【역방향】\n滑石(활석)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "활석 (滑石)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "활석",
       "contentHtml": "• 水飛(수비).<br><br>활로 돌을 쏘니 수비해야함<br><br><ul><li>滑石(활석) — 水飛(수비): 활석은 물에 녹지 않는 광물성 약재로, 수비법을 통해 잡질을 제거하고 아주 고운 분말(활석분)로 만드는 대표적인 수비 약재가 맞습니다. <br></li><li>시험 대비 추가 포인트: 활석분(滑石粉)은 그 자체가 보료로도 쓰여서, 질기거나 끈적한 동물성 약재(수질, 자위피, 황구신 등)를 볶는 활석분초(滑石粉炒)에 사용된다는 점도 함께 기억해 두시면 좋습니다.</li></ul><br>",
       "images": []
     },
     {
       "id": "poje_1792048058655",
       "type": "poje",
-      "title": "【역방향】\n黃芩(황금)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "황금 (黃芩)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "황금",
       "contentHtml": "• 沸焯(비작·천법).<br><br><ul><li>黃芩(황금) — 沸焯(비작·천법): 정확합니다. 황금은 찬물에 담가 연화하면 내부의 효소가 유효성분인 배당체(바이칼린)를 분해해 초록색으로 변하고(변록, 變綠) 약효가 떨어집니다. 그래서 끓는 물에 잠깐 데치는 비작(천법)이나 증법(蒸法)으로 효소를 파괴해 배당체를 보호하는(살효소 보배당체) 대표적인 약재입니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058656",
       "type": "poje",
-      "title": "【역방향】\n黃芪(황기)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "황기 (黃芪)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "황기",
       "contentHtml": "• 蜜炙(밀자).<br><br>아스트로 가리는 황당한기행을 하는 사람을 밀자",
       "images": []
     },
     {
       "id": "poje_1792048058657",
       "type": "poje",
-      "title": "【역방향】\n黃連(황련)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "황련 (黃連)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "황련",
       "contentHtml": "• 反製(반제)(生薑汁(생강즙) 炮製(포제): 薑黃連(강황련))<br>• 從製(종제)(苦膽汁(고담즙) 炮製(포제))<br>• 去殘根(거잔근).<br><br>항상 <span style=\"background-color: rgb(255, 0, 0);\">반</span>대로 <span style=\"background-color: rgb(255, 0, 0);\">생각</span>하는 황당한 련<br>종 고담 고딩 담임 황당한 련이었다<br>맨날 청소시킴 - 거잔근<br><br><br><ul><li>反製(반제) — 生薑汁(생강즙) 포제 → 薑黃連(강황련): 정확합니다. 찬 성질의 황련에 따뜻한 성질의 생강즙을 써서 한량한 성질을 완화하고 구토를 멈추는<u><b>(지구) 작용</b></u>을 높입니다. <em>(참고: 오수유즙으로 포제하는 유황련도 반제입니다.)</em> <br></li><li>從製(종제) — 苦膽汁(고담즙) 포제: 정확합니다. 찬 성질의 황련에 같은 찬 성질의 담즙을 써서 <u><b>청열사화</b></u> 작용을 더욱 강화합니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058658",
       "type": "poje",
-      "title": "【역방향】\n黃柏(황백)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "황백 (黃柏)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "황백",
       "contentHtml": "• 刮除(괄제)·去粗皮(거조피) 제거<br>• 細絲(세사) 절제<br>• 鹽炙(염자).<br><br>황당하게 백그램이나 소금을 쳐버림<br><br><br><ul><li>刮除(괄제)·去粗皮(거조피): 황백은 수피류(나무껍질)라서 겉의 거친 코르크층(조피)을 칼로 긁어내어 제거하는 괄제의 대표 약재가 맞습니다. <br></li><li>細絲(세사) 절제: 껍질류(피류) 약재는 보통 가늘게 채 써는 세사(2~3 mm)로 절제하며, 황백 역시 세사 절제의 대표 약재입니다. (함께 나오는 약재: 진피, 후박, 상백피 등) <br></li><li>鹽炙(염자): 황백은 소금물로 볶아 <u><b>인약입신(신장으로 이끔)하여 자음강화·퇴허열 작용을 높이는 염자법의 가장 대표적인 약재입니다.</b></u> <em>(참고로 상초의 열을 내릴 때는 주자(酒炙), 지혈 목적일 때는 초탄(炒炭)도 쓰입니다.)</em></li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058659",
       "type": "poje",
-      "title": "【역방향】\n黃精(황정)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "황정 (黃精)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "황정",
       "contentHtml": "• 厚片(후편) 절제.<br><br>황정민 열심히 일한 <span style=\"background-color: rgb(255, 0, 0);\">후 편</span>하게&nbsp;",
       "images": []
     },
     {
       "id": "poje_1792048058660",
       "type": "poje",
-      "title": "【역방향】\n厚朴(후박)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "후박 (厚朴)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "후박",
       "contentHtml": "• 刮除(괄제)·去粗皮(거조피) 제거<br>• 細絲(세사) 절제<br>• 薑炙(강자).<br><br>후.. 밖으로 나와.. (강자)<br><br><ul><li>刮除(괄제)·去粗皮(거조피) 제거: 후박은 두꺼운 나무껍질(수피) 약재라 바깥쪽의 거친 코르크층(조피)을 긁어내거나 깎아내는 괄제·거조피 과정이 적용되는 것이 맞습니다. (두충·황백 등 수피 약재와 같은 결입니다.) <br></li><li>細絲(세사) 절제: 두꺼운 껍질 약재를 가늘게 채 썰듯 자르는 세사 절제 형태가 정확히 매칭됩니다. <br></li><li>薑炙(강자): 생강즙으로 포제하는 강자는 후박의 대표 1순위 포제법입니다. 생후박은 매운맛과 자극성이 강해 인후·위장을 자극할 수 있는데, 강자를 거치면 자극성을 줄이고 온중화습(溫中化濕)·강역지구(降逆止嘔)·관중소창 작용을 높입니다.&nbsp;</li></ul>",
       "images": []
     },
     {
       "id": "poje_1792048058661",
       "type": "poje",
-      "title": "【역방향】\n豨薟草(희렴초)\n적용되는 포제법·정선법·비약용부위 제거 항목을 모두 쓰시오.",
-      "category": "포제학 개념",
+      "title": "희렴초 (豨薟草)",
+      "category": "약재별 포제 (역방향)",
+      "targetHerb": "희렴",
       "contentHtml": "• 酒蒸(주증).<br>희희 취했어<br><br><br><ul><li>시험 대비 포인트 (주증 목적): 생희렴초는 한성(寒性)과 자극성(구토·위장 자극 유발 등)이 있어, 주증을 거치면 성질이 온화해지고 독성·부작용이 줄어들며, 거풍습(祛風濕)·통경락(通經絡)·강근골 작용이 한층 부드럽고 효과적으로 발휘됩니다.</li></ul>",
       "images": []
     }

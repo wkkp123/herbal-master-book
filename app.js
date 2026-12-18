@@ -226,8 +226,13 @@
           item.hanja || "",
           item.category || "",
           item.subcat || "",
+          item.efficacy || "",
+          item.efficacyKo || "",
+          item.efficacyMnem || "",
+          (item.herbs || []).map((h) => `${h.name} ${h.baseName} ${h.hanja || ""}`).join(" "),
           (item.mnemonics || []).map((m) => m.text).join(" "),
           stripTags(item.contentHtml || ""),
+          stripTags(item.extraHtml || ""),
           stripTags(item.rawHtml || ""),
           saved.memos[item.id] || "",
         ]
@@ -313,25 +318,40 @@
       }
 
     if (item.type === "herb") {
-      const matchedPoje = DATA.poje.filter(
-        (p) =>
-          (p.title && p.title.includes(item.name)) ||
-          (p.contentHtml && p.contentHtml.includes(item.name))
-      );
-      if (matchedPoje.length) {
+      const exactRevPoje = DATA.poje.filter((p) => p.targetHerb && p.targetHerb === item.name);
+      const fwdPoje = DATA.poje.filter((p) => {
+        if (p.targetHerb) return false;
+        const txt = stripTags(p.contentHtml || "");
+        return item.name.length >= 2 && new RegExp(`(?<![가-힣])${item.name}(?![가-힣])`).test(txt);
+      });
+
+      if (exactRevPoje.length || fwdPoje.length) {
         bodyHtml += `<div class="poje-box">
           <div class="section-label">🔥 관련 포제 개념</div>
-          <div class="chip-grid">
-            ${matchedPoje
-              .map(
-                (p) => `
-              <button class="entity-chip chip-poje" data-peek-id="${escapeHtml(p.id)}">
-                ${escapeHtml(p.title || "포제 항목")}
-              </button>
-            `
-              )
-              .join("")}
-          </div>
+          ${exactRevPoje
+            .map(
+              (p) => `
+            <div class="poje-inline-detail rich-html blindable-efficacy">
+              ${sanitizeContentHtml(p.contentHtml)}
+            </div>
+          `
+            )
+            .join("")}
+          ${
+            fwdPoje.length
+              ? `<div class="chip-grid" style="${exactRevPoje.length ? "margin-top:8px;" : ""}">
+                  ${fwdPoje
+                    .map(
+                      (p) => `
+                    <button class="entity-chip chip-poje" data-peek-id="${escapeHtml(p.id)}">
+                      ${escapeHtml(p.title || "포제 항목")}
+                    </button>
+                  `
+                    )
+                    .join("")}
+                </div>`
+              : ""
+          }
         </div>`;
       }
 
@@ -343,7 +363,7 @@
       });
       if (grouped.size) {
         bodyHtml += `<div class="formula-link-box">
-          <div class="section-label">🔗 이 약재가 들어가는 처방 (포제 형태별)</div>
+          <div class="section-label">🔗 이 약재가 들어가는 처방 (포제 형태별 · ${(item.formulas || []).length}방)</div>
           ${[...grouped.entries()]
             .map(
               ([k, list]) => `
@@ -367,7 +387,7 @@
         </div>`;
       }
 
-      if (item.rawHtml) {
+      if (item.rawHtml && !item.efficacy && !item.efficacyKo) {
         const cleanRawHtml = sanitizeContentHtml(item.rawHtml);
         bodyHtml += `<div class="section-block rich-html blindable-efficacy">${cleanRawHtml}</div>`;
       }
@@ -392,6 +412,15 @@
       }
       const cleanContentHtml = sanitizeContentHtml(item.contentHtml);
       bodyHtml += `<div class="section-block rich-html blindable-efficacy">${cleanContentHtml}</div>`;
+      if (item.extraHtml && item.extraHtml.trim()) {
+        const cleanExtra = sanitizeContentHtml(item.extraHtml);
+        bodyHtml += `
+          <details class="extra-exam-details">
+            <summary>📖 국시 기출 해설 · 주치 · 용법 보기</summary>
+            <div class="extra-exam-body rich-html blindable-efficacy">${cleanExtra}</div>
+          </details>
+        `;
+      }
     } else {
       const cleanContentHtml = sanitizeContentHtml(item.contentHtml);
       bodyHtml += `<div class="section-block rich-html blindable-efficacy">${cleanContentHtml}</div>`;
@@ -473,6 +502,24 @@
     rootEl.querySelectorAll(".blindable-efficacy, .blindable-mnemonic, .blindable-title").forEach((el) => {
       el.addEventListener("click", () => el.classList.toggle("revealed"));
     });
+
+    rootEl.querySelectorAll(".orig-img-grid img").forEach((img) => {
+      img.addEventListener("click", () => openImageLightbox(img.src));
+    });
+  }
+
+  function openImageLightbox(src) {
+    let lb = document.getElementById("imgLightbox");
+    if (!lb) {
+      lb = document.createElement("div");
+      lb.id = "imgLightbox";
+      lb.className = "img-lightbox";
+      lb.innerHTML = `<img alt="확대 이미지" />`;
+      lb.addEventListener("click", () => lb.classList.add("hidden"));
+      document.body.appendChild(lb);
+    }
+    lb.querySelector("img").src = src;
+    lb.classList.remove("hidden");
   }
 
   function render() {
@@ -709,6 +756,7 @@
     } else if (e.key === "Escape") {
       if ($("peekDrawer")) $("peekDrawer").classList.add("hidden");
       if ($("labelModal")) $("labelModal").classList.add("hidden");
+      if ($("imgLightbox")) $("imgLightbox").classList.add("hidden");
       peekHistory = [];
     }
   });
