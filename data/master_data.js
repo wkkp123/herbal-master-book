@@ -11,7 +11,12 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "마황 발한해표약 - 지옥불의 마황 너무 뜨거워서 땀내고 한기 빠짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-46615982919848c0e6369507f688bd3ce71fa6dd.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.23.27.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.23.51.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.48.00.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386263",
@@ -106,7 +111,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "계지 발한해표 신온해표약 - 쟤가 저번에 말한 걔지? 가슴이 뜨거워진다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.11.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.24.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386263",
@@ -229,7 +237,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "자소엽 발한해표 신온해표약 - 자기소개하는데 너무 부끄러워 얼굴이 뜨겁고 땀이난다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.51.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386277",
@@ -321,7 +331,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "강활 발한해표약 - 나는 강한놈만 보면 피가 뜨거워지며 발한해표한다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.25.59.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386268",
@@ -388,7 +400,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백지 발한해표 신온해표약 - 시험지를 받았는데 아는게 하나도 없어 백지로 낼까봐 부끄러워 뜨겁고 땀이남",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.29.04.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.29.16.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386268",
@@ -469,7 +484,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "방풍 발한해표약 - 방풍되는 바람막이를 입으니 땀이나고 덥네",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.31.48.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386268",
@@ -578,7 +595,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "고본 발한해표약 - 높은곳에서 경치를 보니 성공해야겠다는 마음이 뜨거워진다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.33.21.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386416",
@@ -603,7 +622,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "생강 발한해표약 - 성공할 생각에 마음이 뜨거워진다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.41.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.51.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386264",
@@ -873,7 +895,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "신이 발한해표약 - 신이나게 땀나게 노니 발한",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.08.png"
+      ],
       "formulas": [],
       "subcat": "발한해표약",
       "efficacyKo": "산풍한 통비규",
@@ -890,7 +914,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "세신 발한해표 신온해표약 - 세신사가 너무 같은곳만 밀어서 뜨겁다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.22.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386268",
@@ -1044,7 +1070,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "창이자 발한해표약 - 창석이집 자가 잔디(창이자 생약명)들은 햇빛을 뜨겁게 땀나도록 받겠지",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.50.05.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.50.38.png"
+      ],
       "formulas": [],
       "subcat": "발한해표 신온해표약",
       "efficacyKo": "통비규 산풍습 지통",
@@ -1061,7 +1090,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "박하 발산풍열약 - 박하 너무 시원해 열이 싹 날아가",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 7.58.44.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386270",
@@ -1188,7 +1219,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "갈근 발산풍열약 - 갈증나니 갈근탕 먹고 시원하게 해결",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.02.42.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.08.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386275",
@@ -1220,7 +1254,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "시호 발산풍열약 - 서커스 쇼(시호~)에 날아다니는 사람들을 보니 시원하게 열이 풀린다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.30.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-04 오후 2.25.22.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386276",
@@ -1343,7 +1380,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "승마 발산풍열약 - 승마장 가서 말타면서 시원 시원",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.05.19.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386275",
@@ -1396,7 +1435,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "우방자 발산풍열약 - 우~~ 방자한놈 노는건 시원시원하긴하네",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.00.01.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386271",
@@ -1428,7 +1469,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "상엽 발산풍열약 - 나무에서 위쪽에 위치한 잎들은 시원하겠당",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.00.28.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386270",
@@ -1453,7 +1496,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "만형자 발산풍열약 - 만난 형이랑 자동차 드라이브 시원하게 고고",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 7.38.24.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386416",
@@ -1562,7 +1607,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "석고 청열사화약 - 돌덩이 같은 고등학생이 사와라는데",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.05.31.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386264",
@@ -1636,7 +1683,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "지모 청열사화약 - 빵사와 그러지 뭐 (지모)",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.06.56.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386302",
@@ -1710,7 +1759,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "괄루근 - 청열사화<br><br>괄루는 청화열담약 - 인데 괄루근은 청열사화 괄루괄루거리는 초딩 빵셔틀시키기",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.27.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.43.png"
+      ],
       "formulas": [],
       "subcat": "청열사화약",
       "efficacyKo": "청열생진 소종배농",
@@ -1727,7 +1779,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "치자 청열사화약 - 한대 치면서 빵사와",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.16.23.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386279",
@@ -1850,7 +1904,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "노근 청열사화약 - 노가다 근육맨까지 나한테 빵 사와래",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.09.25.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386270",
@@ -1882,7 +1938,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "죽엽 청열사화약 - 빵 사와 (사화) 죽여버린다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.12.31.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386271",
@@ -1935,7 +1993,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "담죽엽 청열사화약 - 죽엽과 같은 스토리",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.12.47.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.13.52.png"
+      ],
       "formulas": [],
       "subcat": "청열사화약",
       "efficacyKo": "청열제번 리뇨통림",
@@ -1952,7 +2013,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "하고초 청열사화약 - 하이고 또 빵사오라네<br>",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.17.31.png"
+      ],
       "formulas": [],
       "subcat": "청열사화약",
       "efficacyKo": "청간화 산울결 강혈압",
@@ -2003,7 +2066,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "황금 청열조습약 - 황금을 보니 조급해짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.21.00.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.22.31.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386268",
@@ -2196,7 +2262,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "황련 청열조습약 - 황당한 년과 같이 있으려니 조급해짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.23.37.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386279",
@@ -2298,7 +2366,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "황백 청열조습약 - 황제였다가 백수가 되니 조급해짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.37.41.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.37.52.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386303",
@@ -2358,7 +2429,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "용담초 청열조습약 - 용의 쓸개(용담)를 훔치려다 용이 깨어나서 엄청 조급해짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.25.13.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386307",
@@ -2425,7 +2498,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "대두황권 청열조습약 - 대두 청년한테 시술을 황급히 권함 그래서 조급해짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.26.57.png"
+      ],
       "formulas": [],
       "subcat": "청열조습약",
       "efficacyKo": "청열이습 해표거서",
@@ -2442,7 +2517,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "생지황 청열양혈약 - 지가 황제의 핏줄(혈통)인줄 아는 양",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-178ebe32940e0fa07ea7edbc8647757c2bb9de4c.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386268",
@@ -2632,7 +2709,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "현삼 청열양혈약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-532aa17d7c0f00a31980df3d91c8d80a0427dacf.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386290",
@@ -2685,7 +2764,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "목단피 청열양혈약 - 양의 피를 빼기 위해 목을 매달아 피를 뺐다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-958d6405787b4e07cdebcd623e3dd563e5b7ea11.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386295",
@@ -2797,7 +2878,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "금은화 청열해독약 - 너무 금은화처럼 돈만 탐하는건 독이된다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.53.29.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386271",
@@ -2853,7 +2936,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "연교 청열해독약 - 해독을 위해 배를 갈라서 연교",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.53.42.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386270",
@@ -2934,7 +3019,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "포공영 청열해독약 - 4대 공영방송 sbs kbs mbc 등등에서 유해가스 해독하라는 긴급방송을 한다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-630d132e7da91120ab4074cc698ba86acfbc7fe4.jpg"
+      ],
       "formulas": [],
       "subcat": "청열해독약",
       "efficacyKo": "청열해독 소종산결 리습통림 소울통유",
@@ -2951,7 +3038,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "자화지정 청열해독약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-4496c197bff6e9190c0c5f89f93f39daf7dfe5db.jpg"
+      ],
       "formulas": [],
       "subcat": "청열해독약",
       "efficacyKo": "청열해독 량혈소종",
@@ -3068,7 +3157,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백두옹 청열해독약 - 백두산 옹달샘물 마시고 해독~!",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-9f651e6011242b8389553f9c853bb910183a97f4.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386311",
@@ -3093,7 +3184,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "진피 이기약 - 이기적인놈을 진짜 피날때까지 팸",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-f5dd2216055b98ae7c42ba5fd489d427fee7fbb1.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386277",
@@ -3300,7 +3393,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "웅담 청열해독약 - 웅담은 곰의 해독 작용을 한다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-fedcf727ec6e8a6e7ad4b9bf7897841e21d34512.jpg"
+      ],
       "formulas": [],
       "subcat": "청열해독약",
       "efficacyKo": "청열해독 지경 명목퇴예",
@@ -3317,7 +3412,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백렴 청열해독약 - 독버섯을 백마리 염소가 먹고 싹다 폐사 해독해야해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-d1a8767c19b11dc29b75c5c043e9de25f6bc1bb0.jpg"
+      ],
       "formulas": [],
       "subcat": "청열해독약",
       "efficacyKo": "렴창생기 청열해독",
@@ -3470,7 +3567,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "어성초 청열해독약 - 물고기 비린내나는 풀먹고 식중독 해독",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-04 오후 3.19.55.png"
+      ],
       "formulas": [],
       "subcat": "청열해독약",
       "efficacyKo": "청열해독 배농 이뇨통림",
@@ -3521,7 +3620,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "청호 청허열약 - 호랑이 연못에서 허열 싹 뺌",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-d91be91d4994cf7a9a0a012485f64c51c320f377.jpg"
+      ],
       "formulas": [],
       "subcat": "청허열약",
       "efficacyKo": "청열절학 퇴허열 양혈 해서",
@@ -3555,7 +3656,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "지골피 청허열약 - 땅보고 걷다 뼈와 피가 있는걸 보고 허열 싹 사라짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.29.34.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386298",
@@ -3621,7 +3724,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "대황 사하약 공하약 - 큰 황금똥을 싸게함",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-6d706ba19010af2088fd6afacfbd6dc5c16c6d15.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-bd820c5d0891c0021165ad3f22893f81f01baa82.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386281",
@@ -3765,7 +3871,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "망초 사하약 - 시험 망친 이유는 폭풍 설사때문에ㅜㅜ",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-6a0c6d664b1ac9891d666266554904f74217b9be.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386281",
@@ -3832,7 +3940,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "노회 사하약 공하약 - 너 회만 먹으면 설사싼다며",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-4f1d8859b631a2e5f678548f110ce3f852c91f0c.jpg"
+      ],
       "formulas": [],
       "subcat": "사하약 공하약",
       "efficacyKo": "사하통변 청간화 살충",
@@ -3849,7 +3959,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "화마인 윤하약 - 똥이 안나와서 화 마이 났다 화마인 먹고 윤하",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.37.49.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.38.28.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386287",
@@ -3948,7 +4061,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "원화 사하약 - 푸른주스 원샷하고 화장실에서 설사",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-3f4972b283c972eb078f327cdcbb298e8fcb9d05.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386289",
@@ -4007,7 +4122,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "파두 사하약 - 똥꼬를 파도파도 또 싸네",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-93cbff7b4ac89d56ae7a8025cbab01387eb78770.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386285",
@@ -4039,7 +4156,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "속수자 준하축수약 - 속수무책으로 설사가 쏟아져내려버린다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-7abd2e878c0ad1cf04faa0148f5d204eefb4fc3e.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.46.34.png"
+      ],
       "formulas": [],
       "subcat": "준하축수약",
       "efficacyKo": "사하축수 파혈소징 살충 공독",
@@ -4056,7 +4176,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "독활 거풍습지통약 - 독하게 싸워봤지만 졌어 지통",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.49.06.png",
+        "extracted_anki/images/본초_국시_이론~5장/paste-95dc73c6e9a412e34afe2c5b79e62d032c9e987c.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-800bd54b3ca31a57d7ba4f4b31fd895952889b8a.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386276",
@@ -4109,7 +4233,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "위령선 거풍습지통약 - 위로를 해주며 눈물을 닦고 아픈마음 사라지게",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-c3dd04f114eb23475f39ec75407f2f22045a9b84.jpg"
+      ],
       "formulas": [],
       "subcat": "거풍습지통약",
       "efficacyKo": "거풍습 통경락 지비통 소담축음 치골경",
@@ -4151,7 +4277,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "진교 거풍습지통약 - 싸움에서 진교.. 지통",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-5801ffb68c102e37f622f3263ba70ae1b6a499ff.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-5d0408c157dd65f7c455274f45d7f257f360731d.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386391",
@@ -4183,7 +4312,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "해동피 거풍습지통약 - 고기해동할때 피안나오도록 거습하고 아프지않게 빠르게 죽여줌",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-66aa4e3452ba19940806175c975170cc37fbbd39.jpg"
+      ],
       "formulas": [],
       "subcat": "거풍습지통약",
       "efficacyKo": "거풍습 통경락 살충지양",
@@ -4200,7 +4331,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "초오 거풍습지통약 - 초등학교 오학년 뛰어놀다 다친놈 땀을 식혀주고 지통약줌",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-fe4281e723334e5021e25859d7b75216e8c0deac.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386394",
@@ -4259,7 +4392,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "모과 거풍습서근활락약 - 모가지(모과)를 비틀어도 유연하네",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-ca966a00a06587ce8de2430b61aaac91576a73a3.jpg"
+      ],
       "formulas": [],
       "subcat": "거풍습서근활락약",
       "efficacyKo": "서근활락 화습화위",
@@ -4344,7 +4479,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "희렴 거풍습서근활락약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-b1bab629efa2e262420a606f33e80ced364f3618.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-76808d8deae11a1b08d9ad30cd0f60fd1a393e90.jpg"
+      ],
       "formulas": [],
       "subcat": "거풍습서근활락약",
       "efficacyKo": "거풍습 통경락 청열해독",
@@ -4361,7 +4499,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "오초사 거풍습서근활락약 - 오초만에 마사지 완료",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-5fd025ea5f4da5435b099c9963724c925e68cdf8.jpg"
+      ],
       "formulas": [],
       "subcat": "거풍습서근활락약",
       "efficacyKo": "거풍습 통경락 정경휵",
@@ -4378,7 +4518,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "취오동 거풍습서근활락약 - 취해서 오들오들 얼어버린놈 마사지로 풀어줌",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-ea14a43521724b8b660541f91855b35d30a30c0e.jpg"
+      ],
       "formulas": [],
       "subcat": "거풍습서근활락약",
       "efficacyKo": "거풍제습 지통지양",
@@ -4395,7 +4537,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "오가피 거풍습강근골약 - 헬스장 오고 가며 피나게 노력하니 강근골됨",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-6b495ca87cb27bba348b0b8a9a959444588bd9b8.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-57b1fc5d82dfe0f973c8210f88b820d116364c68.jpg"
+      ],
       "formulas": [],
       "subcat": "거풍습강근골약",
       "efficacyKo": "거풍습 강근골 보간신 리수소종",
@@ -4412,7 +4557,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "상기생 거풍습강근골약 - 상급 기생과 매일밤 운동하니 강근골해짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-9775b8dc6618281e679c97a7eabb7b1c15666ca5.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386396",
@@ -4461,7 +4608,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "창출 방향화습약 - 창으로 출구를 뚫으니 환기되며 습기빠짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-681d54221f5a0cda6311d92eefd2bcc127b9cdf0.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386268",
@@ -4542,7 +4691,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "후박 방향화습약 - 냄새가 너무 심해서 후.. 밖으로 나가야겠어",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-0a0f92288330339b3709f0f6b60b1cbb53537f59.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386281",
@@ -4651,7 +4802,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "곽향 방향화습약 - 곽범 향기",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-ccb21d8730115a983a510e0c9148f43924683114.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386405",
@@ -4676,7 +4829,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "사인 방향화습약 - 사인이 고독사였어… 방에 향기가 와우 …",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-82e61eb2db330b03a4cff4f629440ae93e9ddf1e.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386323",
@@ -4739,7 +4894,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백두구 방향화습약 - 백두산을 올라갔더니 공기의 향이 아주좋아",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-e26850b9e73b0d3f6adc2ab17d016ae0599a0026.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-4c1e443a52413401b12531c9b98e59007d078eb5.jpg"
+      ],
       "formulas": [],
       "subcat": "방향화습약",
       "efficacyKo": "행기 화습 건위 온위지구",
@@ -4806,7 +4964,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "복령 이수소종약 - 소중한 그녀를 보고 오렴",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-ba0b2657a0295b3792441a4dd04d13036fff409e.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-e1337c1e41994308f197742be98624e913f71922.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386276",
@@ -5132,7 +5293,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "저령 이수소종약 - 저놈의 영혼까지 소중하게 대해야지",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-b7d0ac9539a08064b9a9b89b8fd1399aadf5f48b.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-144c6c2f2b28d767513028867f955a3cf15a6ae3.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386408",
@@ -5164,7 +5328,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "택사 이수소종약 - 내 소중한 돈을 다 택스로 내야한다니",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-f3465701e5ed635611f85ce95b2697ad979d42ca.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386288",
@@ -5238,7 +5404,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "의이인 이수소종약 - 이 시대는 의인이 별로 없어 소중해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-1752c0410f9528d248c5b65eef52a27fa738a6a2.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386330",
@@ -5304,7 +5472,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "차전자 이뇨통림약 - 전기차 타고 가는데 오줌마려워 휴게소가자",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-093bd0994f23f5832af8641c1268c3ca7f78c667.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386306",
@@ -5350,7 +5520,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "목통 이뇨통림약 - 나무통에 오줌갈김",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-73ced1362d52b4d1d022516f8947d84b451fe322.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-23f87ea4c4a7c6830a78df0dcae7ca9b3fa2dfd4.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386305",
@@ -5403,7 +5576,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "활석 이뇨통림약 - 오줌발이 활모양으로 날아감",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-3804db1eb62e5036c38064e6df52023f003f0e72.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386325",
@@ -5515,7 +5690,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "비해 이뇨통림약 - 비오는 해변에 몰래 오줌갈김",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-d4fd57d128afa31a2b6588c01f92c3023ca13461.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-7a815a23f9baa9f9e6da70de76913aa914992348.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-62bc8b33a7894e8a2356e68e97161bda929bdecb.jpg"
+      ],
       "formulas": [],
       "subcat": "이뇨통림약",
       "efficacyKo": "이습거탁 거풍제습",
@@ -5616,7 +5795,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "등심초 이뇨통림약 - 등신같은놈이 바지에 오줌갈김",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-ad2a7b170f74b62ee1f75978304cb7bafd1d5465.jpg"
+      ],
       "formulas": [],
       "subcat": "이뇨통림약",
       "efficacyKo": "청심화 이뇨통림",
@@ -5650,7 +5831,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "인진호 이습퇴황약 - 빈지노는 지금은 퇴물인 황제였다(한국힙합 황제)",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-89b818467dfa46a2abe87ee44eea35c370f72d58.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386406",
@@ -5692,7 +5875,14 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "부자 온리약 - 부자지간은 이세상에 하나밖에없다 하나밖에없는. 우리아빠",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-531576dd31cb23577513cd7ea2d72a88d4690d4e.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-e26a2e5485ae5b68db057557cc07e2ab95e069fc.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-29e7a6c4b84f215d1612253c9ec8e50c1e427bd9.jpg",
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 10.43.07.png",
+        "extracted_anki/images/본초_국시_6~11장/paste-4b66e6dd9b5ce2015060e4fe15d80b82af21434c.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-0e94d3730eef1488f5f0bd471b918c18090005e8.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386278",
@@ -5811,7 +6001,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "건강 온리약 - 오직 건강만이 제일 중요하다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.25.30.png",
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.24.13.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386269",
@@ -6015,7 +6208,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "오수유 온리약 - 우리학과에 오수생은 저사람이 유일하다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.33.39.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386286",
@@ -6110,7 +6305,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "정향 온리약 - 똑바른 방향은 오직 여기로만 가야한다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-77eda0e244bdf56b26ce851bc7f5ec0735f4e053.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-a212af769b6fcbef40459a6f0f52f9ba61a21c20.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386359",
@@ -6152,7 +6350,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "소회향 온리약 - 회향한 소가 오직 한마리 뿐…",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-fcb14054bc83c814e809e2353dd9aecfbcb42bb6.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-f94452c401aa4866ec102f66f1a21c29307cbc2b.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386323",
@@ -6251,7 +6452,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "지실 이기약 - 지 실속만 챙겨서 도망간 천하의 이기적인 놈",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오전 12.09.53.png",
+        "extracted_anki/images/본초_국시_6~11장/paste-fe529bb25e5fa4d98b4a16f0f56d24a6135c38e5.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386281",
@@ -6325,7 +6529,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "지각 이기약 - 맨날 지각하는 이기적인놈",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오전 12.11.20.png"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386276",
@@ -6406,7 +6612,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "목향 이기약 - 목에 향수를 너무 많이 뿌리는 이기적인놈",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-e8b421419dc9a55b64a11b8ac53e03439445c1c1.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-845c083bf104b3c9b91410e0c95b6bdb063ec26c.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386277",
@@ -6589,7 +6798,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "천련자 이기약 - 천하의 이기적인련",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-f74a8923c89b11ee8aae03aee45a534aa057629e.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386346",
@@ -6714,7 +6925,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "대복피 이기약 - 대놓고 복근 자랑하며 뚱뚱이들 피 말리는 이기적인 놈",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-dbbe49d3f17aa44a75b3beeeae31b864c735c28a.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386405",
@@ -6756,7 +6969,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "선학초 수렴지혈약 - 선생님이 피흘리는 학생 지혈해줌",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-b2f8b72dd97a79e55bf969a623f658a9ceb89bac.jpg"
+      ],
       "formulas": [],
       "subcat": "수렴지혈약",
       "efficacyKo": "수렴지혈 절학 지리 살충",
@@ -6773,7 +6988,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백급 수렴지혈약 - 피를 마니 흘려 급격하게 하얘진다 빨리 지혈해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-9a99eb45880ecf266c757f6a65ce3329fc4ffbc2.jpg"
+      ],
       "formulas": [],
       "subcat": "수렴지혈약",
       "efficacyKo": "수렴지혈 소종생기",
@@ -6807,7 +7024,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "우절 수렴지혈약 - 오른팔 절단났다 지혈해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-15688a2ce710af6a86ee9acc15344a0b58468dc4.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386388",
@@ -6832,7 +7051,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "대계 양혈지혈약 - 소계 대계 연결",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-c506e2b407a884bde863c6942d5d857a099649cc.jpg"
+      ],
       "formulas": [],
       "subcat": "양혈지혈약",
       "efficacyKo": "량혈지혈 산어소종",
@@ -6874,7 +7095,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "지유 양혈지혈약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-c08666552c4a22bcb5ced625b4e710f270905d58.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-51c61351cca8337a80d40f9a9dfbdbf62aebaa6c.jpg"
+      ],
       "formulas": [],
       "subcat": "양혈지혈약",
       "efficacyKo": "량혈지혈 해독렴창",
@@ -6891,7 +7115,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "괴화 양혈지혈약 - 괴도 루팡이 화려하게 등장해 양손으로 지혈을 함",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-53356496a86366455fbb4c3bb71c63ce75f80c82.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386386",
@@ -6916,7 +7142,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "측백엽 양혈지혈약 - 측은한 백수형의 코피를 양쪽다 지혈 양혈지혈",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-4a81dbdcfad5edde0ca3c1d1ca2ade18d2ee2230.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386386",
@@ -6975,7 +7203,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "삼칠 화어지혈약 - 산모의 산후 21일간 어혈을 풀며 지혈함",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-0ed08bd739f18de49c94241d997ac0e0263f2e54.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-a557fbe1661b175e512e8e0e74a3a678c9f78f03.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-5c03268e3006819fe9ec023270eaae4670291a44.jpg"
+      ],
       "formulas": [],
       "subcat": "화어지혈약",
       "efficacyKo": "화어지혈 활혈정통",
@@ -7017,7 +7249,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "애엽 온경지혈약 - 산모 배위에 따뜻한 애기 올려주며 지혈",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-63c69cfaa13e9345db16c09a45786f054de6020b.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386389",
@@ -7059,7 +7293,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "천궁 활혈거어약 - 천국을 활발하게 걸어",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f88abbdec6b28704df1684d322299c77f4094065.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-481566a680e2423bb4614ee87254241911459d5b.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386268",
@@ -7280,7 +7517,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "단삼 활혈거어약 - 단걸 사러 활발하게 걸어가는 모습",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-68f72dec2e270ed59ccd783b62be291f76b6698e.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-98a557bec25094627f209e32d90be50262fd964c.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-c65df28638fd17b2d6be2bd6be2db10025dd2f9f.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386355",
@@ -7305,7 +7546,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "유향 활혈거어약 - 너(you)를 향해 활발하게 걸어가",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-d044678c8a193a72816860727aacc6ef1712b0c1.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386359",
@@ -7344,7 +7587,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "현호색 활혈거어약 - 현란한 호피무늬 색 바지를 입고 활발히 걸어가",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e9f297d8870fdc33d841d2de729d0ba01def7662.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-2f0e418870254512ed193573879813aba7646c0e.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386383",
@@ -7369,7 +7615,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "울금 활혈거어약 - 우는거 금지 웃으면서 활발하게 걸어~~",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-5974ddd5c10fc0a48ebeff75c969456c2d138dc3.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ea26266838571cc2b53ba3154eb53ee68f0b67eb.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386357",
@@ -7401,7 +7650,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "강황 활혈거어약 - 카레먹으러 맛집으로 활발히 걸어가",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-5b88813caffe2f62410da7bfd84044f79d6dc704.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-4fc7cafef550c2ae583360699730573856da3021.jpg"
+      ],
       "formulas": [],
       "subcat": "활혈거어약",
       "efficacyKo": "파혈행기 통경지통",
@@ -7452,7 +7704,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "익모초 활혈거어약 - 익산의 한 초등학생이 활발하게 걸어가는걸 봤다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-25a6ef310183ba53b10034bf5b85e57186e018cd.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ca0976a1f000bbb5e08c088f0d00dc5887e06faa.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-1aa2db9c7c93ef267e4c865711edb444c2de343c.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386396",
@@ -7477,7 +7733,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "도인 활혈거어약 - 또잉또잉 활발하게 걷는 소리",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e84f87e73ddbaa56bd2bb5cb1200870744f96d73.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-691107cd19664f2c961e8a37370850b093b9f90f.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386334",
@@ -7558,7 +7817,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "홍화 활혈거어약 - 빨간 꽃밭을 활발하게 걸어",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-57e7d5874add6727e295b533175d922e4ab124b0.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386334",
@@ -7611,7 +7872,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "우슬 활혈거어약 - 웃으면서 활발하게 걸어",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-ba70c1ce0f50d478789d1302f566c2608466c592.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-16e4f4cf1dd32e7f4ccc9b8db615e5a3a4dd8d24.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386288",
@@ -7719,7 +7983,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "천산갑 활혈거어약 - 저사람은 천산가보다 따라가자~~!! 활발하게 걸어가는모습",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-05887532fd1dcaf6bd6f02f81efc2965867f2984.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386434",
@@ -7761,7 +8027,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "수질 활혈거어약 - 오늘 수질이 좋다 호숫가를 활발하게 걸어",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-b1a87fe631bc9f56347f38edcfcc10f096706b99.jpg"
+      ],
       "formulas": [],
       "subcat": "활혈거어약",
       "efficacyKo": "파혈축어 통경",
@@ -7829,7 +8097,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "왕불류행 활혈거어약 - 왕이 불륜하러가는길에 들키지 않도록 빠르게 걷는 모습",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e1c3b8034756d73fc43722e7e1ab342014536662.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-effb9899e2949e0fb604547c720c33ac46a91a52.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-77aecf01d9caeaf7dfc694aafc533bdc437a8673.jpg"
+      ],
       "formulas": [],
       "subcat": "활혈거어약",
       "efficacyKo": "활혈통경 하유 소종이뇨",
@@ -7981,7 +8253,14 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "반하 온화한담약 - 그 오빠가 너무 온화하다며 나 반했어",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f202c626bc1036ae6fa76a365c0bcfdc763c7e00.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-4f6446205643544bce0956c2106b5b000a17330d.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-2a3f4994ecb1abf0ae6fb1d2ad702e6045cec2ef.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-808ca63448fc5b799b20408fee9a364c45708a42.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-1623ebed928e3678d21234e78e967527be4a7496.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-4e05867e459ebf26d91a59a0bdc80e375f57059a.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386269",
@@ -8167,7 +8446,12 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "천남성 온화한담약 - 천국의 남성들은 다 온화하다며",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e1d15be8d5c7228362fb76fcfaf3b2e25177cfe0.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-9b46bda913190110538db3f65033b64ae1cfb451.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-82538ef65baa1880c9903e152aca4b316b415c5b.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-89168a8c5114e31549f318f9fb0deca1dfd5170f.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386394",
@@ -8259,7 +8543,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "선복화 온화한담약 - 독기가 가득했던 친구가 선생님께 복수하고 난뒤로는 온화하다며",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e86736b01199b567e0e16c82197324b75718874f.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386374",
@@ -8301,7 +8587,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "전호 청화열담약 - 쌤들한테 얘네 담넘어갔다고 전해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-dd343eb011948c4b1dec301d2dc4932f63ab049a.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386276",
@@ -8340,7 +8628,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "길경 청화열담약 - 청소년들이 길에서 경찰을 만나 담아래에 숨었다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/스크린샷 2025-12-30 오후 3.04.26.png",
+        "extracted_anki/images/본초_국시_12~17장/paste-35074e3c44a3201184b819068a2c97b0c8223b9c.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-5b879829cd735accd91bba87c631db853c237fab.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386270",
@@ -8463,7 +8755,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "괄루 청화열담약 - 청소년들이 담장 밑에서 괄루괄루",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-ff2c65624cb886375c26f385dd2e5f2737b35f5a.jpg"
+      ],
       "formulas": [],
       "subcat": "청화열담약",
       "efficacyKo": "화담지해 청열산결",
@@ -8514,7 +8808,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "천축황 청화열담약 - 천재축구황제는 항상 수업을 안듣고 담을 넘어간다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-9fd985d30ba8b68c33c64852747a89ecd3b3d5af.jpg"
+      ],
       "formulas": [],
       "subcat": "청화열담약",
       "efficacyKo": "청열화담 청심정경",
@@ -8531,7 +8827,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "죽여 청화열담약 - 청소년들이 담밑에서 죽여",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-49ce987ef4d637c0ac67561b68b8dd500f3ce19f.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386423",
@@ -8598,7 +8896,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "해조 청화열담약 - 해줘 허락해줘 뽀뽀해줘 담밑에서 담넘어가게 해줘~~~ 뭐든 해줘~~~",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f57a0c8613702517a1766727c72bd86a9e327b6f.jpg"
+      ],
       "formulas": [],
       "subcat": "청화열담약",
       "efficacyKo": "소담연견 리수소종",
@@ -8615,7 +8915,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "곤포 청화열담약 - 공포스러운 선배들이 담밑에 항상 계셨다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-b83c64b0eafefe19b279f88ac873099954cad49a.jpg"
+      ],
       "formulas": [],
       "subcat": "청화열담약",
       "efficacyKo": "소담연견 리수퇴종",
@@ -8666,7 +8968,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "동과자 청화열담약 - 겨울 방학식 날 청소년들이 과자 까먹으며 담 밑에서 노닥거림(",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-ade401c6449aa4803f1b34903e08dc277809b6eb.jpg"
+      ],
       "formulas": [],
       "subcat": "청화열담약",
       "efficacyKo": "청폐화담 이습배농",
@@ -8683,7 +8987,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "행인 지해평천약 - 지나가는 행인이 치고가길래 평생 천벌받아라!",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-95d68a7746e252edf3d966cdaf57b78221ddaee4.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-78f05d771aa27db64c3d6d7196c53396d685347a.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386263",
@@ -8750,7 +9057,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백과 지해평천약 - 과일 백개 동시에 삼키려다 기침",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-2728da9557d3008e409310f527a2ebfa551a5c85.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-b14c1d7987eb3f75b6ef1250c922e765dfa713e2.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386373",
@@ -8775,7 +9085,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백부근 지해평천약 - 백두산 정상 부근에 오르니 산소가 부족해 기침",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-ab43a196e5adf66ff798ab84abd0dd0f28d0c6b7.jpg"
+      ],
       "formulas": [],
       "subcat": "지해평천약",
       "efficacyKo": "윤폐지해 멸슬살충",
@@ -8792,7 +9104,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "자완 지해평천약 - 경기를 망친 좌완투수 평생 천벌받음",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-01966ffd25ff0b664d9927dbf5efccd35015e3d5.jpg"
+      ],
       "formulas": [],
       "subcat": "지해평천약",
       "efficacyKo": "화담지해",
@@ -8809,7 +9123,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "관동화 지해평천약 - 그 동화에서 악당은 평생 천벌받음",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f1f3bd4e1098d5d845e167623b196a379e60261a.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386373",
@@ -8873,7 +9189,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "상백피 지해평천약 - 상대를 백프로 피나게 때린놈 평생 천벌받음",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-066e829a0ca43af5182fada17d0b77477747ba86.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386373",
@@ -8915,7 +9233,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "산조인 양심안신약 - 산에서 만난거 맞다니까 안심해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e3a26e44a1568781ec795be7cc018135610709b4.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-704af258030d21746c9b2406aded2592276c2515.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-19e86d6460b739e8f634d4da0781e70c6fa210bc.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386336",
@@ -8961,7 +9283,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "원지 양심안신약 - 멀리서 오셨구나 안심하세요 여긴 안전해요",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-c17d4806edb3490764789e02a53f038bec01cfcf.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-40e7655a2c02b9944a794de90c09052a0e9e411a.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-3cbecaca0477a411f02a25cf48eeac47522cc1e2.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386336",
@@ -9014,7 +9340,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "주사 중진안신약 - 주사가 얌전하니 안심하고 마셔",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-a6013f03638ccb6cb63e1d6f2910c5b98f2670e0.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386357",
@@ -9053,7 +9381,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "자석 안신약 중진안신약 - 자석이 있으니 나침반을 만들수있어 안심해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-1ec5a674c8c2f361ed19ef5d050a21518ff41a08.jpg"
+      ],
       "formulas": [],
       "subcat": "중진안신약",
       "efficacyKo": "잠양안신 총이명목 납기평천",
@@ -9070,7 +9400,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "용골 중진안신약 - 용은 골로갔으니까 안심해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-3d777ed47ef31d08874230c5ac76a5f86864e3a3.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386267",
@@ -9126,7 +9458,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백자인 양심안신약 - 백자를 깬 사람이 누구냐 양심선언해라",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-810bb0584937f353b01a6cf2c8c4a2262ac82332.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-146f37b3fad465330bbcf38be14c20dc7d46c915.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386355",
@@ -9227,7 +9562,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "조구등 평간식풍약 - 평양갈때먹는식품이 마싯고 조크등",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-2a82073f5bba7157a28d6d83901b91903d70aa49.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-b9df96f057777a351cb931bad7b5881a4c5ab09c.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-680d9a25fcd3e1ba382f810194b30a5b7152285d.jpg"
+      ],
       "formulas": [],
       "subcat": "평간식풍약",
       "efficacyKo": "식풍지경 청열평간",
@@ -9244,7 +9583,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "천마 평간식풍약 - 천국의 말타고 평양 갈때 식품이 필요해",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-bfff66ccc4e4700ea45a4fa7393e9a80dd2a4221.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ce5636e96407e2d39f4b04e1d97b0d6603ff9d13.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386396",
@@ -9276,7 +9618,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백강잠 평간식풍약 - 하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-64821e896c3f08bb2205c7df025035733c19d561.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386393",
@@ -9301,7 +9645,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "전갈 평간식풍약 - 하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-245d3989916585368d9a7106bbc7b65df29c6be2.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386393",
@@ -9360,7 +9706,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "결명자 평간식풍약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/스크린샷 2025-12-30 오후 5.34.37.png"
+      ],
       "formulas": [],
       "subcat": "평간잠양약",
       "efficacyKo": "청간명목 평간잠양 윤장통편",
@@ -9377,7 +9725,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "석결명 평간잠양약 - 전복 껍질(석결명) 주워 온 평택 간 잠수부 양반",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-15d6f17f195c90886ede2ef23672db2886dd328b.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386396",
@@ -9402,7 +9752,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "모려 평간잠양약 - 평택간잠수부양반이 잠수해서 따온 굴껍질",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-61982536d4b3ca8f02c56f71303728393405c40f.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386267",
@@ -9505,7 +9857,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백질려 평간잠양약 - 오빠 돈많이 벌잖아 백사줘 하는 여친한테 ㅈㄴ 질린평택 간 잠수부 양반",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-c2c0236efeea094df52c74228bdb167e9fb77a74.jpg"
+      ],
       "formulas": [],
       "subcat": "평간잠양약",
       "efficacyKo": "평간잠양 소간해울 거풍명목 거풍지양",
@@ -9522,7 +9876,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "석창포 개규약 - 창석이푸푸냄새에 코가 개규됨",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-bebe45ddc5b83a9bbde9b395685005d1d94adfd5.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-86768313c3d67c22f28fecbe778de887a093b226.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-668a4cabe3c3848196f75a26cbce45b9f262430b.jpg"
+      ],
       "formulas": [],
       "subcat": "개규약",
       "efficacyKo": "개규영신 화습화위",
@@ -9539,7 +9897,12 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "사향 개규약 - 죽은사람의 향기를 맡으니 코가 뻥 뚫림",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-10c713b233dad35de35c25c3104749bda0c7999b.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-5550917c577390c191d6f0aba40e4383f0cd9c8d.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ad1ace40dd96a861a0b84e366a8982b45d55f85a.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-e0b35b3521c508374bbd8b26af420ce8173cf3d6.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386357",
@@ -9578,7 +9941,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "빙편 개규약 - 아이스크림이 너무 시원해서 눈이 뜨였다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-9cba4b5b50c8c35e5f8a26266cd4a5824acb5ee9.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386357",
@@ -9670,7 +10035,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "장뇌 개규약 - 장난으로 뇌냄새를 맡았다가 콧구멍이 뚫렸다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-4de412381ec5773e85633d42e628dc25aea972aa.jpg"
+      ],
       "formulas": [],
       "subcat": "개규약",
       "efficacyKo": "제습살충 온산지통 개규벽예",
@@ -9687,7 +10054,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "인삼 보익 보기약 - 너무 당연함",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-af4a0dc0e2aba6d38830ca24e0bbce2d2e1f8664.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-7cee9718703c68c0ece6ef27dfcd41da9e540c3d.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386276",
@@ -9957,7 +10327,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백출 보익 보기약 - 백번출제된 문제 보기를 다 외웠어 이제",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-b0819ce71a4664029c8a15211c00c67d36882d4b.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386286",
@@ -10206,7 +10578,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "황기 보익 보기약 - 황당한 기행을 보기",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-c99b596e75a052cde37fad5b48236a0d71151d7d.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386306",
@@ -10322,7 +10696,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "당삼 보익 보기약 - 보기중에 당연히 삼번으로 찍어야지",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-a71c11bbc7577392393d8ca101f0147af25424ad.jpg"
+      ],
       "formulas": [],
       "subcat": "보기약",
       "efficacyKo": "보중익기 건비익폐",
@@ -10339,7 +10715,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백편두 보기약 - 영화를 하루에 백편두 보기 가능",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f1d4e3dd22647fce179cb09db08c2c41bcb13ee7.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386330",
@@ -10364,7 +10742,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "감초 보익 보기약 - 감춰둔거 꺼내 ‘보기’",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-defc0766825fd3f692b33c8aa600e536a2b29418.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386263",
@@ -11275,7 +11655,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "봉밀 보기약 - 봉지 밀봉한거 열어 ‘보기’",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-a74b0091e5bab2f4e0b70744ef7e59622f90d954.jpg"
+      ],
       "formulas": [],
       "subcat": "보기약",
       "efficacyKo": "보중 완급지통 윤폐지해 활장통편 해독",
@@ -11292,7 +11674,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "녹용 보익 보양약 - 너무 당연함",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-98233f9f3de9cbc18b7cf2acbdcc017b8af4b6f8.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386352",
@@ -11368,7 +11752,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "파극천 보양약 - 파국인 부부관계도 천국을 보여주는 보양식",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-12c3df3a6a390990d80bf0bfd73c98bb3249a4f2.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386353",
@@ -11400,7 +11786,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "육종용 보익 보양약 - 보양을 위해 복날에는 꼭 고기를 종용한다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-5309e64a5926f230edd525a40838346003c09858.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386288",
@@ -11446,7 +11834,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "음양곽 보양약 - 저 음탕한 양 좀 봐 보양을 얼마나 많이 하길래 저렇게 음탕한거야",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-37ef0e96870bd5d5dc4775e21c6d6154c55a963b.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "보신장양 거풍제습",
@@ -11463,7 +11853,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "두충 보익 보양약 - 양의 머리에 벌레가 꼬이는거 봐바",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-73e7da6c7b01be7ffa9ddbfc341f85d511c324c5.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386352",
@@ -11516,7 +11908,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "속단 보양약 - 속도 단속 도 피해가는 속도위반 한 커플 보양 비결은",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-d356026b0dda31e4fd5fbf8dd40fc8c91406768a.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-6be60c5f1cf9de32bce93823e6fe5c2de7ec4049.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-a0b2951696d5cc6ea300f91c4811562ad890f26b.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "보간신 안태지루 활혈 속근골",
@@ -11533,7 +11929,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "익지인 보익 보양약 - 익산 지인이 인삼 줌 보양하라고",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-c67c02c7ff74f25374b6adccaff24fdddb7cc51a.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-802cccc8e92e78ec9c2d24fe0aa7b01843ead664.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "온비개위섭연 온신고정 축뇨",
@@ -11584,7 +11983,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "보골지 보양약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-02486bbe53c3549aa911a58f938dcd52572fc3dc.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386365",
@@ -11609,7 +12010,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "구척 보익 보양약 - 키가 구척이네 보양을 잘했나보다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-eec938ba77ba615ec584e5501ee9a6cb5e4571b2.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "보간신 강요슬 거풍습",
@@ -11660,7 +12063,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "합개 보양약 - 어제 총 몇번 했더라 합계해봐 보양이 효과가 좋았어",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-9c3c549fae67e872ad3f82b714fac3c7d8d8353f.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "보폐기 조신양 익정혈 정천수",
@@ -11711,7 +12116,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "토사자 보양약 - 또 싸자 또 싸자 최강 보양식",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-18714798190ea3633a436aafebec9048253261c6.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "보양익음 고정축뇨 명목 지사",
@@ -11745,7 +12152,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "쇄양 보익 보양약 - 저 양좀 봐 쇠로 된 양이야 보양",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-a4bede0456592fcc369729d6c06b04222f894158.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "보신조양 윤장통편",
@@ -11762,7 +12171,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "구자 보익 보양약 - 구십살인데도 자전거를 잘 타는건 보양을 해서임",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-cf30252f14ed7c2c026228ce999e1c3dd750b126.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "보간신 난요슬 장양고정",
@@ -11830,7 +12241,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "사상자 보양약 - 잘못먹었다가는 사상자를 만들수도있는 침대위의 미친 보양식",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-1960f1a004c50acee94f7474ab104dc66b16fc19.jpg"
+      ],
       "formulas": [],
       "subcat": "보양약",
       "efficacyKo": "온신장양 산한거풍 조습살충",
@@ -11847,7 +12260,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "당귀 보혈약 - 당연히 귀여운 여자를 보면 피가 끓지",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-bf735651dd8f29c040f57de4fed92ec64b3c64e3.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-2315546be339f9fd4123da12e156f48a8744551b.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386280",
@@ -12166,7 +12582,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "숙지황 보익 보혈약 - 숙지황의 시꺼먼 색처럼 검붉은 피를 보혈",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-2b7f776871d7ca6868443994c726a0db140f1cc4.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-6a49de8be53465f7e4664e59d66fe43c9f4a26a7.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ac1f0f35088069389c7abf3c3b43c0c890a11321.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386296",
@@ -12338,7 +12758,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "하수오 보혈약 - 하수같이 게임하는 니 플레이를 보니가 열받아서 피가 끓어",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-3422cb54a34bcf1aad62979c27da882cac76f710.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-329682c7f58ea96092763e61c97c223a31cbdaab.jpg"
+      ],
       "formulas": [],
       "subcat": "보혈약",
       "efficacyKo": "보익정혈 해독절학 윤장통변",
@@ -12372,7 +12795,12 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "아교 보익 보혈약 - 애교를 들으니 피가 싹 돈다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-16c4d9239d2d76ef483511763b3fea1b85c5e310.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-e929b58c81f7117fbf1a53d4444b6d833e550012.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-84a2a1fcabc567ffe667745ea31f4826c5792130.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-6b1d75ce81290b2087add6b02e7497c2cddd7581.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386341",
@@ -12467,7 +12895,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "옥죽 보음약 - 옥으로 만든 대나무숲이 진짜 있다고 내가 봄!",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-951901f5639889fccded4b7d00be352638dabfe1.jpg"
+      ],
       "formulas": [],
       "subcat": "보음약",
       "efficacyKo": "자음윤폐 생진양위",
@@ -12501,7 +12931,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "맥문동 보음약 - 맥주먹는 아이를 내가 어제 봤다니까!!!!!!!!",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-d778a2451abb92bd61f59498910f617dc3c47328.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-6697c58320ce2f4d1f0a057f1c64edb129339279.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386290",
@@ -12624,7 +13057,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "천문동 보음약 - 천하에 문제있는 아이들만 모아놓음 (모음)",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-78ba6b9099d5adac7524415ffaccededad86fd2d.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ab65483934ad7102a604c51cc18820ea71cbff4d.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386340",
@@ -12670,7 +13106,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "구기자 보익약 보음약 - 시험지를 구긴걸 교수님이 봄(보음)",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f77ed31485b4cecd44b1a36ff6518f27a4480c29.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386344",
@@ -12772,7 +13210,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "상심자 보익 보음약 - 상심해서 보고 움",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-d8bc93bdb9bd14c3fa964c65022c864c6d5fef02.jpg"
+      ],
       "formulas": [],
       "subcat": "보음약",
       "efficacyKo": "자음보혈 생진 윤장",
@@ -12823,7 +13263,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "귀판 보음약 - 어제 해변에서 거북이봄!!!!!!!!",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-5b627c6adafb74066096aeac7eef59265904a2c5.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-7794f0a0055c708a13ed1a7fb86214eca3227b03.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386349",
@@ -12862,7 +13305,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "별갑 보익 보음약 - 별나게 깝치는거 봄",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-9fbcae3c48850a95bd787afdc7837c56f56ea605.jpg"
+      ],
       "formulas": [],
       "subcat": "보음약",
       "efficacyKo": "자음잠양 연견산결",
@@ -12913,7 +13358,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "부소맥 지한약 - 식은땀 날때는 소맥한잔하고 진정하면 땀 안나",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-d44c1c02fd24e3e30a212d47e4e511a21c9d2d1f.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386360",
@@ -12980,7 +13427,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "가자 삽장지사약 - 자꾸 화장실 가자는놈 한테 먹이니 조용해짐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-a77ecae295454e4fa3cfc614dc314737bd9015ed.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386359",
@@ -13012,7 +13461,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "육두구 삽장지사약 - 설사가 안멈춰서 육두문자날리는놈한테 먹여서 조용히 시킴",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-46e19d3a5132ab597f9a4f3a5e6dac95048ddc1b.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386364",
@@ -13044,7 +13495,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "적석지 수삽 삽장지사약 - 빨간 돌덩어리 똥 못나오게 막기",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-9369d5db1c66ae54e5728e934f008372dd9f8b57.jpg"
+      ],
       "formulas": [],
       "subcat": "삽장지사약",
       "efficacyKo": "삽장지사 수렴지혈 생기렴창",
@@ -13061,7 +13514,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "오매 삽장지사약 - 오늘 매운거 먹었더니 피똥",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-27c2bd2609a5a6cef9a654eb9732e73bba1cb1d5.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386421",
@@ -13162,7 +13617,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "오미자 삽정축뇨지대약 - 오 미친놈 자꾸 오줌 흘리네",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-9452ec1eb52d1df8d4fd95e873a8dbfbb63c26bd.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386269",
@@ -13236,7 +13693,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "연자육 삽정축뇨지대약 - 연예인 육덕진 매력을 흘리고 다니는걸 싹 막기",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-2dbc6bf22f8077ecc42451e4728e429fec72c9b6.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386330",
@@ -13261,7 +13720,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "산수유 삽정축뇨지대약 - 산에서 수유하다가 모유 자꾸 흘리는거 막기",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-6da75e59ef2e35fc307dc9ee527b2e8740e29fad.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386343",
@@ -13314,7 +13775,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "검실 삽정축뇨지대약 - 검도 실력이 대단해서 오줌과 정액나오는길을 싹 잘라 막음",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-21ae5e950760ef208a3b5d263d42287837b78937.jpg"
+      ],
       "formulas": [],
       "subcat": "삽정축뇨지대약",
       "efficacyKo": "보비지사 거습지대 익신고정",
@@ -13331,7 +13794,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "금앵자 삽정축뇨지대약 - 금색앵무새자식이 내 고추를 꽉 쪼아서막음",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-d4091b245a964244fa7510360b656865115973c1.jpg"
+      ],
       "formulas": [],
       "subcat": "삽정축뇨지대약",
       "efficacyKo": "고정축뇨 삽장지사",
@@ -13390,7 +13855,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "해표초 삽정축뇨지대약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-a3775fdc830a224530c9c4d91ba9550a0e0d88e7.jpg"
+      ],
       "formulas": [],
       "subcat": "삽정축뇨지대약",
       "efficacyKo": "수렴지혈 고정지대 제산지통 수습렴창",
@@ -13407,7 +13874,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "백반 삽정축뇨지대약 - 백반을 너무 많이 먹어서 좔좔싸는걸 막는다",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-a49d03bac2312501ee427bc797f69649cfd61a50.jpg"
+      ],
       "formulas": [],
       "subcat": "삽정축뇨지대약",
       "efficacyKo": "해독살충 조습지양 지혈지사 청열소담",
@@ -13424,7 +13893,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "산사 소도약 - 산사태가 나서 막혔던 차들을 싹 시원하게 밀어버림",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-7bdab565b1067b3f895b184f1b2ed0658939425d.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-1987915020391c01c3ad6d0ca41eb03b3a6e5aba.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-e4cce8dd76d402b6e9ea43cd3dbf32e0d103aab6.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386432",
@@ -13456,7 +13929,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "신국 소도약 - 신곡을 내니 막혔던 커리어가 풀림",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-3302273091f9a7017b8159bede101801607e970c.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-65f627a30682d9479c5f2f37b62f70c0996f4be2.jpg"
+      ],
       "formulas": [],
       "subcat": "소도약",
       "efficacyKo": "소식화위",
@@ -13473,7 +13949,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "곡아 소도약 - 고가도로를 타니 안막힘",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-938bd1a055e021ce3c4dd2a03a64781ecf82b78e.jpg"
+      ],
       "formulas": [],
       "subcat": "소도약",
       "efficacyKo": "소식화중 건비개위",
@@ -13490,7 +13968,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "맥아 소도약 - 맥아더 장군의 작전으로 막혔던 전쟁이 풀림",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-0e1520441f61655114cb8b5c7aede3a93654c759.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-8d723cad3415f67285bc9b98c263685e0d2847f8.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-d2c2b12f6f6cfb6f77f40f30f648942a3d94a774.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386395",
@@ -13522,7 +14004,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "내복자 소도약 - 꽉 끼는 내복을 벗으니 체한게 싹 내려가며 소화됨",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-012f29c3f28786d4ad42ade3b2ac139be16e8dc5.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386427",
@@ -13554,7 +14038,11 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "계내금 소도약 - 계약서에 내가 금을 쏟아부었더니 막혔던 비즈니스가 싹 풀림",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-6315b9cddeb98735ad07e3a3e3b8c1f71250c4e0.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-8e671c89dddbdda73059698b501958d2e7105ebf.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-590184095626d5ebc1bae1d36313ded1c0ddfeaa.jpg"
+      ],
       "formulas": [],
       "subcat": "소도약",
       "efficacyKo": "운비소식 고정지유 화견소석",
@@ -13571,7 +14059,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "사군자 군자 네명이서 캠핑가면 구충약 - 부터",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-cd372a2e1f764ff1710270886110c7d4e3f719c9.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-9f4ae98a41b995545f209ea32f05e56620b510d2.jpg"
+      ],
       "formulas": [],
       "subcat": "구충약",
       "efficacyKo": "살충소적",
@@ -13588,7 +14079,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "고련피 구충약 - 고려시대엔 피자 먹기전 구충부터",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-4b3dbda6a5f6418df9a485c2a3bdcd5412a6e8a7.jpg"
+      ],
       "formulas": [],
       "subcat": "구충약",
       "efficacyKo": "살충 요선 청열조습",
@@ -13605,7 +14098,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "빈랑자 구충약 - 빈티나는 낭자가 역시 머리에 이를 싹 데리고와서 구충",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-66a784ab19d9e98050285925daa0f0a73afee349.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-7a1ba5367bac238fe5a3ca8b00109de93305703c.jpg"
+      ],
       "formulas": [],
       "subcat": "구충약",
       "efficacyKo": "살충 소적행기 리수",
@@ -13639,7 +14135,10 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "학슬 구충약 - 학으로 슬기롭게 구충해야지",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 11.28.38.png",
+        "extracted_anki/images/본초_국시_6~11장/paste-09fc1f2e0b2c8154112735ae34ee8a49db177316.jpg"
+      ],
       "formulas": [],
       "subcat": "구충약",
       "efficacyKo": "소아감적",
@@ -13707,7 +14206,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "과체 용토약 - 영토 너 왜 과제 안했냐",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-f1c279073b44c341b931b6787067697b93cd8700.jpg"
+      ],
       "formulas": [],
       "subcat": "용토약",
       "efficacyKo": "용토담식 취비중 거습열",
@@ -13724,7 +14225,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "상산 용토약 - 난이도 상급 산을 등산하는데 너무 힘들어서 토함",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-611119193fa56ed7e87666e42b8c420a6fe5a1e3.jpg"
+      ],
       "formulas": [],
       "subcat": "용토약",
       "efficacyKo": "용토담음 절학",
@@ -13775,7 +14278,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "유황 외용약 - 유황 바르기",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-2c6121b8fbb96ccefab3d3db3801f563e9c3961a.jpg"
+      ],
       "formulas": [],
       "subcat": "외용약",
       "efficacyKo": "외용 해독살충 보화조양 통변",
@@ -13792,7 +14297,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "비석 외용약 - 바깥에 두는 비석",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-0fe81b8c4cc5d687d57c8899fd7464e16a7734b4.jpg"
+      ],
       "formulas": [],
       "subcat": "외용약",
       "efficacyKo": "외용 거담평천 식창거부",
@@ -13809,7 +14316,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "웅황 외용약 - 웅장한 황제를 만나니 몸이 떨리지도않는다 여기는 벌레한마리없넹",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-bffa0e23cbfc71acba2c4cffd24333e0d27165dc.jpg"
+      ],
       "formulas": [
         {
           "id": "formula_1795324386357",
@@ -13834,7 +14343,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "경분 외용약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-82e2250550649ac7187891db8ce2191df2b91f84.jpg"
+      ],
       "formulas": [],
       "subcat": "외용약",
       "efficacyKo": "외용 살충공독 렴창",
@@ -13851,7 +14362,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "연단 외용약 - 연고 단단히 발라라",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-2d8314764836c6fe1e0c99db0a6bd89bc569277e.jpg"
+      ],
       "formulas": [],
       "subcat": "외용약",
       "efficacyKo": "외용 발독생기 청열지통",
@@ -13885,7 +14398,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "붕사 외용약 - 붕대아래에 바름",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-fa1459172746e5b652346b297cd9ef2939a7a210.jpg"
+      ],
       "formulas": [],
       "subcat": "외용약",
       "efficacyKo": "외용 청열해독 소종방부",
@@ -13902,7 +14417,9 @@ window.MASTER_DATA = {
       "mnemonics": [],
       "poje": [],
       "rawHtml": "반묘 외용약",
-      "images": [],
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-9da716fb88d7b92bf0ef0a9c7a1c1ae714f8ffad.jpg"
+      ],
       "formulas": [],
       "subcat": "외용약",
       "efficacyKo": "외용 공독식창 파혈산결",
@@ -27733,6 +28250,59 @@ window.MASTER_DATA = {
   ],
   "theory": [
     {
+      "id": "theory_1767065169908",
+      "type": "btheory",
+      "title": "川芎 천궁",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>川芎 천궁</div><div><br></div><div>혈중의 기약</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f88abbdec6b28704df1684d322299c77f4094065.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-481566a680e2423bb4614ee87254241911459d5b.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767065206378",
+      "type": "btheory",
+      "title": "乳香 유향",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>乳香 유향</div><div><br></div><div>활혈거어약중</div><div>소중한새끼한테 젖향이 난다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-d044678c8a193a72816860727aacc6ef1712b0c1.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767065243545",
+      "type": "btheory",
+      "title": "沒藥 몰약",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>沒藥 몰약</div><div><br></div><div>활혈약 중에 소중한새끼 몰래 포경수술예약</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-1fc7b0000a56f6d1d8003f38057588f645385443.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767065403664",
+      "type": "btheory",
+      "title": "玄胡索 현호색",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>玄胡索 현호색</div><div><br></div><div>활발하게 걷는데 자기혼자 이기적으로 화려하게 입음</div><div>임신부는 화려하게 입으면 안됨</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e9f297d8870fdc33d841d2de729d0ba01def7662.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-2f0e418870254512ed193573879813aba7646c0e.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767065458926",
+      "type": "btheory",
+      "title": "鬱金 울금",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>鬱金 울금</div><div><br></div><div>활혈거어 - 금요일에 울체된거 다 풀자</div><div>청소년 마음을 열고 시원하게 놀기</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-5974ddd5c10fc0a48ebeff75c969456c2d138dc3.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ea26266838571cc2b53ba3154eb53ee68f0b67eb.jpg"
+      ]
+    },
+    {
       "id": "theory_1767065570890",
       "type": "btheory",
       "title": "효능이 아닌것은? 청열",
@@ -27744,12 +28314,56 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767065638351",
+      "type": "btheory",
+      "title": "丹參 단삼",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>丹參 단삼</div><div><br></div><div>단걸 사러 활혈거어하는데</div><div>량혈 양혈</div><div><br></div><div>단걸 사올테니까 <span style=\"color: rgb(255, 0, 0);\"><u><b>예민한거 안심</b></u></span>좀해봐</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-68f72dec2e270ed59ccd783b62be291f76b6698e.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-98a557bec25094627f209e32d90be50262fd964c.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-c65df28638fd17b2d6be2bd6be2db10025dd2f9f.jpg"
+      ]
+    },
+    {
       "id": "theory_1767065801797",
       "type": "btheory",
       "title": "어혈 제거 및 통증 완화 (활혈거어, 활혈지통):효능: 혈액순환을 돕고 뭉친 피(어혈)를 풀어줍니다.\n주치: 무월경(경폐), 산후의 오로 체류,",
       "category": "본초_국시_12~17장",
       "contentHtml": "<div>虎杖根 호장근</div><div>활혈거어약 중</div><div>리습열 하고 장군앞에 있으니까 기침하지마라</div>",
       "images": []
+    },
+    {
+      "id": "theory_1767065975897",
+      "type": "btheory",
+      "title": "益母草 익모초활혈거어약 중 이뇨소종 초딩이 오줌 쌈부녀의 어혈증 치료 거어생신걸어서 어머니 생신잔치까지 감",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>益母草 익모초</div><div>활혈거어약 중 이뇨소종 초딩이 오줌 쌈</div><div>부녀의 어혈증 치료 거어생신</div><div>걸어서 어머니 생신잔치까지 감</div><div><br></div><h1><b>충울자(茺蔚子)</b></h1>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-25a6ef310183ba53b10034bf5b85e57186e018cd.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ca0976a1f000bbb5e08c088f0d00dc5887e06faa.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-1aa2db9c7c93ef267e4c865711edb444c2de343c.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767065992740",
+      "type": "btheory",
+      "title": "桃仁 도인",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>桃仁 도인</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e84f87e73ddbaa56bd2bb5cb1200870744f96d73.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767066010291",
+      "type": "btheory",
+      "title": "紅花 홍화",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>紅花 홍화</div><div><br></div><div>활혈거어중에 대량 소량 구분</div><div>임산부한테 꽃선물하면 너무 설레서안됨</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-57e7d5874add6727e295b533175d922e4ab124b0.jpg"
+      ]
     },
     {
       "id": "theory_1767066156948",
@@ -27760,6 +28374,26 @@ window.MASTER_DATA = {
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-ba70c1ce0f50d478789d1302f566c2608466c592.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-16e4f4cf1dd32e7f4ccc9b8db615e5a3a4dd8d24.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767066180971",
+      "type": "btheory",
+      "title": "穿山甲 천산갑활혈거어약중에소중한놈이 배신해도 젖을 내어주는 천사",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>穿山甲 천산갑</div><div>활혈거어약중에</div><div>소중한놈이 배신해도 젖을 내어주는 천사</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-05887532fd1dcaf6bd6f02f81efc2965867f2984.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767066198225",
+      "type": "btheory",
+      "title": "水蛭 수질",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>水蛭 수질</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-b1a87fe631bc9f56347f38edcfcc10f096706b99.jpg"
       ]
     },
     {
@@ -27775,6 +28409,53 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767066532826",
+      "type": "btheory",
+      "title": "半夏 반하온화한담 - 조습화담지구에서 가장 강력해서 반함소비 못하게 다 사줌",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>半夏 반하</div><div>온화한담 - 조습화담</div><div>지구에서 가장 강력해서 반함</div><div>소비 못하게 다 사줌</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f202c626bc1036ae6fa76a365c0bcfdc763c7e00.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-4f6446205643544bce0956c2106b5b000a17330d.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-2a3f4994ecb1abf0ae6fb1d2ad702e6045cec2ef.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-808ca63448fc5b799b20408fee9a364c45708a42.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-1623ebed928e3678d21234e78e967527be4a7496.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767066598774",
+      "type": "btheory",
+      "title": "天南星 천남성유독 천남성이 심해거풍 허풍산걸지도 산결지통",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>天南星 천남성</div><div>유독 천남성이 심해</div><div>거풍 허풍</div><div>산걸지도 산결지통</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e1d15be8d5c7228362fb76fcfaf3b2e25177cfe0.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-9b46bda913190110538db3f65033b64ae1cfb451.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-82538ef65baa1880c9903e152aca4b316b415c5b.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-89168a8c5114e31549f318f9fb0deca1dfd5170f.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074280440",
+      "type": "btheory",
+      "title": "白附子 백부자",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>白附子 백부자</div><div><br></div><div>조습화담 - 온화한담 약 중에</div><div>백억부자도 산게 구리면 해독한다</div><div>산걸해독</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-531576dd31cb23577513cd7ea2d72a88d4690d4e.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074290377",
+      "type": "btheory",
+      "title": "旋覆花 선복화",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>旋覆花 선복화</div><div><br></div><div>온화한담약인데? 소담 - 화담&nbsp;</div><div>강기 지구</div><div>지구에서 가장 강력한 기억 선생님한테 복수</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e86736b01199b567e0e16c82197324b75718874f.jpg"
+      ]
+    },
+    {
       "id": "theory_1767074615804",
       "type": "btheory",
       "title": "咳逆喘滿 치료咳喘痰多色黃 치료폐경에 작용하여 하강을 주관",
@@ -27782,6 +28463,38 @@ window.MASTER_DATA = {
       "contentHtml": "<div>前胡 전호</div><div><br></div><div>청화열담 중에</div><div>선산풍열 - 선생님이 담넘어갔다고 전해듣고 열냄</div>",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-dd343eb011948c4b1dec301d2dc4932f63ab049a.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074723139",
+      "type": "btheory",
+      "title": "桔梗 길경",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>桔梗 길경</div><div><br></div><div>길가는 경찰 쟤 개패기</div><div>선폐 거담 - 먼저 패 그담에 팰게 내가</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/스크린샷 2025-12-30 오후 3.04.26.png",
+        "extracted_anki/images/본초_국시_12~17장/paste-35074e3c44a3201184b819068a2c97b0c8223b9c.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-5b879829cd735accd91bba87c631db853c237fab.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074748157",
+      "type": "btheory",
+      "title": "栝樓 괄루",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>栝樓 괄루</div><div><br></div><div>괄루괄루 초딩 패모 안대</div><div>청화열담&nbsp;</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-ff2c65624cb886375c26f385dd2e5f2737b35f5a.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074815733",
+      "type": "btheory",
+      "title": "왼 패모貝母 오 반하半夏",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "왼 패모貝母 오 반하半夏",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-4e05867e459ebf26d91a59a0bdc80e375f57059a.jpg"
       ]
     },
     {
@@ -27795,6 +28508,16 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767074881625",
+      "type": "btheory",
+      "title": "竹茹 죽여",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>竹茹 죽여</div><div><br></div><div>청화열담 약 중에 제번지구는 죽여</div><div>제번지구 - 노근도 있음(청열사화)</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-49ce987ef4d637c0ac67561b68b8dd500f3ce19f.jpg"
+      ]
+    },
+    {
       "id": "theory_1767074915514",
       "type": "btheory",
       "title": "감초와 배합했을 때 상반 작용 일으킴",
@@ -27802,6 +28525,26 @@ window.MASTER_DATA = {
       "contentHtml": "<div>海藻 해조</div><div>담에서 연경누나 뽀뽀해줘</div><div>리수소종</div>",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-f57a0c8613702517a1766727c72bd86a9e327b6f.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074938117",
+      "type": "btheory",
+      "title": "昆布 곤포 (다시마)",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>昆布 곤포 (다시마)</div><div><br></div><div>해조와 상수</div><div><br></div><div>청화열담</div><div>공포스러운 선배 소담선배 연견선배</div><div>무서워서 쌀뻔했다</div><div>소중하지만 무서운 선배</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-b83c64b0eafefe19b279f88ac873099954cad49a.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767074956846",
+      "type": "btheory",
+      "title": "冬瓜子 동과자",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>冬瓜子 동과자</div><div><br></div><div>청폐화담 - 청화열담</div><div>리수배농 리습배농 - 이 새끼는 습관적으로 배신하농 전과자라</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-ade401c6449aa4803f1b34903e08dc277809b6eb.jpg"
       ]
     },
     {
@@ -27816,12 +28559,128 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767075615325",
+      "type": "btheory",
+      "title": "百部根 백부근",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>百部根 백부근</div><div><br></div><div>윤폐지해 - 화담지해평천</div><div>백두산 정상 부근에 가니까 벌레들이 많아 살충해야겠어</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-ab43a196e5adf66ff798ab84abd0dd0f28d0c6b7.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767075696060",
+      "type": "btheory",
+      "title": "紫苑 자완",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>紫苑 자완</div><div><br></div><div>외감내상 외내 상관없이</div><div><br></div><div>좌우상관없이 좌완투수를쓴다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-01966ffd25ff0b664d9927dbf5efccd35015e3d5.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767075714981",
+      "type": "btheory",
+      "title": "款冬花 관동화",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>款冬花 관동화</div><div><br></div><div>지해화담 - 화담지해평천약이라고</div><div>관동에서는 아직도 윤석열 폐하</div><div><br></div><div><span style=\"background-color: rgb(255, 0, 0);\">윤폐하기 - 관동화</span></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f1f3bd4e1098d5d845e167623b196a379e60261a.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767076077364",
+      "type": "btheory",
+      "title": "桑白皮 상백피",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>桑白皮 상백피</div><div><br></div><div>상대를 백프로 피나게하는 싸패가... 평균 천명</div><div>쌀것같아 무서워서</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-066e829a0ca43af5182fada17d0b77477747ba86.jpg"
+      ]
+    },
+    {
       "id": "theory_1767076170905",
       "type": "btheory",
       "title": "강기(降氣): '기를 아래로 내린다'는 뜻입니다. 소자는 기가 위로 치밀어 올라 발생하는 기침, 가래, 숨 가쁨(천식)을 진정시키기 위해 기운을",
       "category": "본초_국시_12~17장",
       "contentHtml": "<div>蘇子 소자</div><div><br></div><div>화담지해평천약?</div><div><br></div><div>기를내려서 지해평천하게해줌</div>",
       "images": []
+    },
+    {
+      "id": "theory_1767076271505",
+      "type": "btheory",
+      "title": "白果 백과",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>白果 백과</div><div><br></div><div>렴폐평천 - 지해평천약중에</div><div>수삽지대</div><div><br></div><div>평천지해약 중에 백개 과일 을 먹으면 속이 콱 막혀서 못싼다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-2728da9557d3008e409310f527a2ebfa551a5c85.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-b14c1d7987eb3f75b6ef1250c922e765dfa713e2.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767076341938",
+      "type": "btheory",
+      "title": "朱砂 주사",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>朱砂 주사</div><div><br></div><div>진심안심해라 나 다 해독했다</div><div>주사없어</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-a6013f03638ccb6cb63e1d6f2910c5b98f2670e0.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767076483193",
+      "type": "btheory",
+      "title": "磁石 자석",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>磁石 자석</div><div><br></div><div>잠양약 중</div><div><br></div><div>자석으로 나침반을 만드니</div><div>귀와 눈이 맑은것처럼 어디든지 갈수있다</div><div><br></div><div>인기가 많아져서 납기가 평균 천건</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-1ec5a674c8c2f361ed19ef5d050a21518ff41a08.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767077996776",
+      "type": "btheory",
+      "title": "龍骨 용골",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>龍骨 용골</div><div><br></div><div>용은 골로갔으니 안심하고 쌀거같은거 참아</div><div>용잡으러 평양까지</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-3d777ed47ef31d08874230c5ac76a5f86864e3a3.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767078073491",
+      "type": "btheory",
+      "title": "酸棗仁 산조인안신약중에 땀안나게하는것왜냐면 산에서 등산하다가 만났으니까",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>酸棗仁 산조인</div><div>안신약중에 땀안나게하는것</div><div>왜냐면 산에서 등산하다가 만났으니까</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-e3a26e44a1568781ec795be7cc018135610709b4.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-704af258030d21746c9b2406aded2592276c2515.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-19e86d6460b739e8f634d4da0781e70c6fa210bc.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767078137151",
+      "type": "btheory",
+      "title": "柏子仁 백자인",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>柏子仁 백자인</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-810bb0584937f353b01a6cf2c8c4a2262ac82332.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-146f37b3fad465330bbcf38be14c20dc7d46c915.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767078203714",
+      "type": "btheory",
+      "title": "遠志 원지멀리 시골에 오니까 거대한 개구리",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>遠志 원지</div><div>멀리 시골에 오니까 거대한 개구리&nbsp;</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-c17d4806edb3490764789e02a53f038bec01cfcf.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-40e7655a2c02b9944a794de90c09052a0e9e411a.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-3cbecaca0477a411f02a25cf48eeac47522cc1e2.jpg"
+      ]
     },
     {
       "id": "theory_1767078350658",
@@ -27840,6 +28699,59 @@ window.MASTER_DATA = {
       "images": []
     },
     {
+      "id": "theory_1767083502999",
+      "type": "btheory",
+      "title": "釣鉤藤 조구등",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>釣鉤藤 조구등</div><div><br></div><div>소아 + 고혈압</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-2a82073f5bba7157a28d6d83901b91903d70aa49.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-b9df96f057777a351cb931bad7b5881a4c5ab09c.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-680d9a25fcd3e1ba382f810194b30a5b7152285d.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767083596040",
+      "type": "btheory",
+      "title": "天麻 천마",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>天麻 천마</div><div><br></div><div>식풍 + 평간잠양</div><div>평양의 대장 천마</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-bfff66ccc4e4700ea45a4fa7393e9a80dd2a4221.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ce5636e96407e2d39f4b04e1d97b0d6603ff9d13.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767083632298",
+      "type": "btheory",
+      "title": "白殭蠶 백강잠",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>白殭蠶 백강잠</div><div><br></div><div>식풍약중에 소아</div><div>소아의 경풍 - 백프로 강한 잠 (애기들)</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-64821e896c3f08bb2205c7df025035733c19d561.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767083675645",
+      "type": "btheory",
+      "title": "全蝎 전갈",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>全蝎 전갈</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>해독+식풍</b></u></span></div><div>식풍약 중에 해독해야하는건 전갈</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-245d3989916585368d9a7106bbc7b65df29c6be2.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767083698752",
+      "type": "btheory",
+      "title": "決明子 결명자",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>決明子 결명자</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/스크린샷 2025-12-30 오후 5.34.37.png"
+      ]
+    },
+    {
       "id": "theory_1767084482225",
       "type": "btheory",
       "title": "전복 껍데기",
@@ -27850,12 +28762,117 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767084502680",
+      "type": "btheory",
+      "title": "牡蠣 모려",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>牡蠣 모려</div><div><br></div><div>평간잠양약 중에</div><div>연견산결</div><div>연견이가 산거야?(연견산결)</div><div>제가 산지도(제산지통)</div><div>누가샀는지 <span style=\"background-color: rgb(255, 0, 0);\">몰라</span></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-61982536d4b3ca8f02c56f71303728393405c40f.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767084523690",
+      "type": "btheory",
+      "title": "白蒺藜 백질려",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>白蒺藜 백질려</div><div><br></div><div>잠양약 중에</div><div>백사달라는 말 질려 라는 속안에 뭉쳐있던 말을 풀었다</div><div>무슨 명목으로 사달라는거야 그런말 이제 지양해</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-c2c0236efeea094df52c74228bdb167e9fb77a74.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767097682345",
+      "type": "btheory",
+      "title": "麝香 사향",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>麝香 사향</div><div><br></div><div>개규약 중</div><div>최산 - 출산 촉진</div><div>우린 최선을 다했지만 사향 죽음의 냄새가 온다</div><div>새로운 아기는 나왔지만 엄마는 죽음..ㅜㅜ</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-10c713b233dad35de35c25c3104749bda0c7999b.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-5550917c577390c191d6f0aba40e4383f0cd9c8d.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ad1ace40dd96a861a0b84e366a8982b45d55f85a.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-e0b35b3521c508374bbd8b26af420ce8173cf3d6.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767098151480",
+      "type": "btheory",
+      "title": "冰片 빙편",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>冰片 빙편</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-9cba4b5b50c8c35e5f8a26266cd4a5824acb5ee9.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767098222685",
+      "type": "btheory",
+      "title": "石菖蒲 석창포",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>石菖蒲 석창포</div><div><br></div><div>개규 + 화습</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-bebe45ddc5b83a9bbde9b395685005d1d94adfd5.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-86768313c3d67c22f28fecbe778de887a093b226.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-668a4cabe3c3848196f75a26cbce45b9f262430b.jpg"
+      ]
+    },
+    {
       "id": "theory_1767098332379",
       "type": "btheory",
       "title": "신산온통 (辛散溫通): * 의미: 맛이 맵고(辛) 성질이 따뜻하여(溫), 뭉친 것을 흩어버리고(散) 막힌 곳을 시원하게 소통시킨다(通)는 뜻입니",
       "category": "본초_국시_12~17장",
       "contentHtml": "蘇合香 소합향<br><br>개규약 중<br>방향 - 소나무향으로<br>",
       "images": []
+    },
+    {
+      "id": "theory_1767098388972",
+      "type": "btheory",
+      "title": "樟腦 장뇌",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>樟腦 장뇌</div><div><br></div><div>개규약 중에</div><div>살충온산(청열)지통</div><div>온산(청열)에서 벌레를 뇌에 넣고 왔네</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-4de412381ec5773e85633d42e628dc25aea972aa.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767098651252",
+      "type": "btheory",
+      "title": "人蔘 인삼",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>人蔘 인삼</div><div><br></div><div>대보원기</div><div>비폐 보비익폐</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-af4a0dc0e2aba6d38830ca24e0bbce2d2e1f8664.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767098671618",
+      "type": "btheory",
+      "title": "黨參 당삼",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>黨參 당삼</div><div><br></div><div>보기건비 인삼대체</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-a71c11bbc7577392393d8ca101f0147af25424ad.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767098696937",
+      "type": "btheory",
+      "title": "黃芪 황기",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>黃芪 황기</div><div><br></div><div>보기승양 - 보기</div><div>익산에서 위고비 맞고 이수퇴종 오줌싸는 황당한 기행</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-c99b596e75a052cde37fad5b48236a0d71151d7d.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767098758520",
+      "type": "btheory",
+      "title": "白朮 백출",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>白朮 백출</div><div><br></div><div>보기약 중에 백점 출신은 안태워 버스에</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-b0819ce71a4664029c8a15211c00c67d36882d4b.jpg"
+      ]
     },
     {
       "id": "theory_1767098843828",
@@ -27870,12 +28887,72 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767098963537",
+      "type": "btheory",
+      "title": "白扁豆 백편두",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>白扁豆 백편두</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-f1d4e3dd22647fce179cb09db08c2c41bcb13ee7.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099003626",
+      "type": "btheory",
+      "title": "甘草 감초",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>甘草 감초</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-defc0766825fd3f692b33c8aa600e536a2b29418.jpg"
+      ]
+    },
+    {
       "id": "theory_1767099079105",
       "type": "btheory",
       "title": "보중익기 (補中益氣):의미: '중초(中焦, 소화기관)'를 보하고 '기(氣)'를 더해준다는 뜻입니다.\n작용: 비장과 위장의 기능을 튼튼하게 하여 ",
       "category": "본초_국시_12~17장",
       "contentHtml": "<div>大棗 대조</div><div><br></div><div>보기약중에</div><div>안신까지...</div><div>돈대줘 걱정마</div>",
       "images": []
+    },
+    {
+      "id": "theory_1767099097799",
+      "type": "btheory",
+      "title": "蜂蜜 봉밀",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>蜂蜜 봉밀</div><div><br></div><div><span style=\"background-color: rgb(255, 170, 127);\">윤폐&amp;활장통편</span>(미끌미끌)</div><div>해독은 벌독</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-a74b0091e5bab2f4e0b70744ef7e59622f90d954.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099305413",
+      "type": "btheory",
+      "title": "鹿茸 녹용",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>鹿茸 녹용</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-98233f9f3de9cbc18b7cf2acbdcc017b8af4b6f8.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099333063",
+      "type": "btheory",
+      "title": "巴戟天 파극천",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>巴戟天 파극천</div><div><br></div><div>보양 한 부부사이</div><div>너무 뜨거워 제습기틀어야해</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-12c3df3a6a390990d80bf0bfd73c98bb3249a4f2.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099372766",
+      "type": "btheory",
+      "title": "肉蓯蓉 육종용",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>肉蓯蓉 육종용</div><div><br></div><div>보신 양들은 정통혈통 들만 종용합니다 양고기집전문</div><div>육종용이니까 윤장통변</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-5309e64a5926f230edd525a40838346003c09858.jpg"
+      ]
     },
     {
       "id": "theory_1767099449305",
@@ -27885,6 +28962,28 @@ window.MASTER_DATA = {
       "contentHtml": "<div>淫羊藿 음양곽</div>",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-37ef0e96870bd5d5dc4775e21c6d6154c55a963b.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099475442",
+      "type": "btheory",
+      "title": "杜仲 두충",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>杜仲 두충</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-73e7da6c7b01be7ffa9ddbfc341f85d511c324c5.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099528268",
+      "type": "btheory",
+      "title": "續斷 속단",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>續斷 속단</div><img src=\"paste-a0b2951696d5cc6ea300f91c4811562ad890f26b.jpg\"><br><br>안태지루<br>속근골 - 속단 속속",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-d356026b0dda31e4fd5fbf8dd40fc8c91406768a.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-6be60c5f1cf9de32bce93823e6fe5c2de7ec4049.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-a0b2951696d5cc6ea300f91c4811562ad890f26b.jpg"
       ]
     },
     {
@@ -27898,6 +28997,57 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767099599911",
+      "type": "btheory",
+      "title": "狗脊 구척보양약중 키가 너무 커서 강요슬해야함너무 커서 간신같다",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>狗脊 구척</div><div>보양약중 키가 너무 커서 강요슬해야함</div><div>너무 커서 간신같다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-eec938ba77ba615ec584e5501ee9a6cb5e4571b2.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099672994",
+      "type": "btheory",
+      "title": "益智仁 익지인",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>益智仁 익지인</div><div><br></div><div>지인</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-c67c02c7ff74f25374b6adccaff24fdddb7cc51a.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-802cccc8e92e78ec9c2d24fe0aa7b01843ead664.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099731403",
+      "type": "btheory",
+      "title": "蛤蚧 합개정천수 - 합개",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>蛤蚧 합개</div><div>정천수 - 합개</div><div><br></div><div>익산정통혈통 도마뱀판매자 점천수</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-9c3c549fae67e872ad3f82b714fac3c7d8d8353f.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099743076",
+      "type": "btheory",
+      "title": "胡桃仁 호도인",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>胡桃仁 호도인</div><div><br></div><div>보신적 있졍 보신익정 호두같은 불알</div><div>씨 니까 윤장통변</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-691107cd19664f2c961e8a37370850b093b9f90f.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099764725",
+      "type": "btheory",
+      "title": "菟絲子 토사자",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>菟絲子 토사자</div><div><br></div><div>보양약 중에</div><div>또싸자 그만 고정축뇨해</div><div>싸고 난 후 현자타임 - 명목</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-18714798190ea3633a436aafebec9048253261c6.jpg"
+      ]
+    },
+    {
       "id": "theory_1767099783842",
       "type": "btheory",
       "title": "육두구와 효능 유사",
@@ -27905,6 +29055,37 @@ window.MASTER_DATA = {
       "contentHtml": "<div>鎖陽 쇄양</div><div><br></div><div>보신 저양 쇠로 된 양이에요</div><div>쇠로 된 장이라 윤장</div>",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-a4bede0456592fcc369729d6c06b04222f894158.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099796498",
+      "type": "btheory",
+      "title": "韮子 구자",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>韮子 구자</div><div><br></div><div>보간신 - 보양</div><div>난 요슬 요슬을 따뜻하게</div><div>장양고정 -&nbsp;</div><div><span style=\"background-color: rgb(255, 0, 0);\">장양고정</span></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-cf30252f14ed7c2c026228ce999e1c3dd750b126.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099820137",
+      "type": "btheory",
+      "title": "蛇床子 사상자",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>蛇床子 사상자</div><div><br></div><div>보양약중 살충약</div><div>벌레들을 사상하라</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-1960f1a004c50acee94f7474ab104dc66b16fc19.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767099918157",
+      "type": "btheory",
+      "title": "當歸 당귀",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>當歸 당귀</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>윤장?????</b></u></span></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b><br></b></u></span></div><div><font color=\"#ff0000\"><b><u>똥 나오라고 당기니까 윤장</u></b></font></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-bf735651dd8f29c040f57de4fed92ec64b3c64e3.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-2315546be339f9fd4123da12e156f48a8744551b.jpg"
       ]
     },
     {
@@ -27930,6 +29111,30 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767100152516",
+      "type": "btheory",
+      "title": "何首烏 하수오",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>何首烏 하수오</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-3422cb54a34bcf1aad62979c27da882cac76f710.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-329682c7f58ea96092763e61c97c223a31cbdaab.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100230076",
+      "type": "btheory",
+      "title": "阿膠 아교",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>阿膠 아교</div><div><br></div><div>보혈약 중에</div><div>혈이 부족해서 허번실면까지가는...</div><div>애교많은 여친이랑 있으면 보혈이랑 잠도 잘 옴</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-16c4d9239d2d76ef483511763b3fea1b85c5e310.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-e929b58c81f7117fbf1a53d4444b6d833e550012.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-84a2a1fcabc567ffe667745ea31f4826c5792130.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-6b1d75ce81290b2087add6b02e7497c2cddd7581.jpg"
+      ]
+    },
+    {
       "id": "theory_1767100545901",
       "type": "btheory",
       "title": "초롱꽃과 잔대의 뿌리이다\n양음청폐 거담의 효능이있다\n익위생진의 효능으로 위음허증을 주치한다\n폐위상음으로 인한 열이 있는 경우에 적당하며 허한에 ",
@@ -27937,6 +29142,38 @@ window.MASTER_DATA = {
       "contentHtml": "<div>沙參 사삼</div><div>사막에서 인삼을 캠 - 생진 (촉촉하게 해줌)</div><div>양음 - 보음</div><div>청폐 거담 (사막이라 목이 캑캑)</div><div><br></div><div>익위생진</div>",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-7cee9718703c68c0ece6ef27dfcd41da9e540c3d.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100635434",
+      "type": "btheory",
+      "title": "麥門冬 맥문동",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>麥門冬 맥문동</div><div><img src=\"paste-6697c58320ce2f4d1f0a057f1c64edb129339279.jpg\"><br></div><div>둘다 폐 보음</div><div><br></div><div>윤폐양음 - 보음</div><div>청소년의 마음으로 제일 열심히 맥주마심</div><div>수겸이 윤성이</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-d778a2451abb92bd61f59498910f617dc3c47328.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-6697c58320ce2f4d1f0a057f1c64edb129339279.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100670898",
+      "type": "btheory",
+      "title": "天門冬 천문동",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>天門冬 천문동</div><div><br></div><div>청화열담 자음윤조</div><div><br></div><div>천하의 문제많은 아이들</div><div>청폐강화 - 담배너무많이펴서 폐 강화됨</div><div>자음윤조 자 음 윤석열조지지모</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-78ba6b9099d5adac7524415ffaccededad86fd2d.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-ab65483934ad7102a604c51cc18820ea71cbff4d.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100686567",
+      "type": "btheory",
+      "title": "玉竹 옥죽",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>玉竹 옥죽</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-951901f5639889fccded4b7d00be352638dabfe1.jpg"
       ]
     },
     {
@@ -27955,6 +29192,37 @@ window.MASTER_DATA = {
       "contentHtml": "<div>枸杞子 구기자</div><div>시험지를 구기자 교수가 눈을 뜨게 도와줌</div><div><br></div><div>자음윤폐 - 자음 보음</div><div>생진양위 - 진액을 생성하고 위를 보호</div><div><br></div>",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-f77ed31485b4cecd44b1a36ff6518f27a4480c29.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100898930",
+      "type": "btheory",
+      "title": "桑椹子 상심자",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>桑椹子 상심자</div><div><br></div><div>자음-보음</div><div>윤양을 잃어서 상심</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-d8bc93bdb9bd14c3fa964c65022c864c6d5fef02.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100943873",
+      "type": "btheory",
+      "title": "龜板 귀판",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>龜板 귀판</div><div><br></div><div>잠양약 중에 거북이 껍질 정도면 익산 신축 건물골조를 올릴수있다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-5b627c6adafb74066096aeac7eef59265904a2c5.jpg",
+        "extracted_anki/images/본초_국시_12~17장/paste-7794f0a0055c708a13ed1a7fb86214eca3227b03.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767100956459",
+      "type": "btheory",
+      "title": "鱉甲 별갑",
+      "category": "본초_국시_12~17장",
+      "contentHtml": "<div>鱉甲 별갑</div><div><br></div><div>자음잠양 중에&nbsp;</div><div>연견이가 산거니까 깝치지마</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_12~17장/paste-9fbcae3c48850a95bd787afdc7837c56f56ea605.jpg"
       ]
     },
     {
@@ -27986,6 +29254,36 @@ window.MASTER_DATA = {
       "images": []
     },
     {
+      "id": "theory_1767101492180",
+      "type": "btheory",
+      "title": "訶子 가자",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>訶子 가자</div><div><br></div><div>자꾸 화장실 가자 하는놈한테 먹여 삽장지사</div><div>두명이서 장난치다 사고내고 렴치없이 폐차 하러 가자고 함</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-a77ecae295454e4fa3cfc614dc314737bd9015ed.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101523598",
+      "type": "btheory",
+      "title": "육두蔲 육두구",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>육두蔲 육두구</div><div><br></div><div>설사가 안멈춰서 육두문자 날리는 놈한테 먹임</div><div>따뜻하고 행복한기분으로 만들어줌</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-46e19d3a5132ab597f9a4f3a5e6dac95048ddc1b.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101547196",
+      "type": "btheory",
+      "title": "烏梅 오매",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>烏梅 오매</div><div><br></div><div>오늘 매운거 먹자</div><div><br></div><div>삽장 - 삽장 지사약 중</div><div>생진 - 땀나고 (매운거먹어서)</div><div>오늘 매운거 먹자 - 안해 안회</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-27c2bd2609a5a6cef9a654eb9732e73bba1cb1d5.jpg"
+      ]
+    },
+    {
       "id": "theory_1767101584854",
       "type": "btheory",
       "title": "수렴지혈",
@@ -28004,6 +29302,16 @@ window.MASTER_DATA = {
       "images": []
     },
     {
+      "id": "theory_1767101715220",
+      "type": "btheory",
+      "title": "五味子 오미자",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>五味子 오미자</div><div><br></div><div>삽정지사약 중에 자신을 패는 렴폐자신</div><div><br></div><div>오미친자식이라 자책</div><div>반성할테니까 안심해</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-9452ec1eb52d1df8d4fd95e873a8dbfbb63c26bd.jpg"
+      ]
+    },
+    {
       "id": "theory_1767101765786",
       "type": "btheory",
       "title": "유정에 익신고정 - 성욕이 없음에도 정액이 저절로 나옴",
@@ -28011,6 +29319,16 @@ window.MASTER_DATA = {
       "contentHtml": "<div>蓮子肉 연자육</div><div><br></div><div>보비지사 익신고정 거습지대면 검실인데</div><div>보비지사 익신고정 양심안신이면 연자육?</div><div><br>고기가 연하니까 안심해?<br></div>",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-2dbc6bf22f8077ecc42451e4728e429fec72c9b6.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101789278",
+      "type": "btheory",
+      "title": "芡實 검실",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>芡實 검실</div><div><br></div><div>보비거습 보비지사 거습지대 익신고정</div><div><br></div><div>익신 고정 = 새는걸 막는거니 삽정지대축뇨약</div><div>보비</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-21ae5e950760ef208a3b5d263d42287837b78937.jpg"
       ]
     },
     {
@@ -28024,6 +29342,56 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767101840738",
+      "type": "btheory",
+      "title": "金櫻子 금앵자",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>金櫻子 금앵자</div><div><br></div><div>삽장지사 - 고정축뇨 고정으로 축구하는 요일 금요일 엥</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-d4091b245a964244fa7510360b656865115973c1.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101902775",
+      "type": "btheory",
+      "title": "해표초 (海螵蛸)",
+      "category": "본초_국시_18장",
+      "contentHtml": "해표초 (海螵蛸)<br><br>해표초 상표초 - 삽정지대축뇨약<br><br>고정지대 - 삽정지대축뇨약<br><u><b>제산지통<br></b></u>수렴지혈 수습렴창<br>해운대 대표 초등학생 피나게한거 지혈하고 수습해야돼",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-a3775fdc830a224530c9c4d91ba9550a0e0d88e7.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101921979",
+      "type": "btheory",
+      "title": "白礬 백반",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>白礬 백반</div><div><br></div><div>조식으로 백반 먹는 습관은 지양해라</div><div>상처에 백반바르고 설사에 똥꾸멍에 백반 박아 넣어 멈추게 하기</div><div><br></div><div>청소년열명에게 백반 주니 담소나누는것도 줄이고 밥 처머그ㅡㅁ</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-a49d03bac2312501ee427bc797f69649cfd61a50.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101983751",
+      "type": "btheory",
+      "title": "瓜蒂 과체",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>瓜蒂 과체</div><div><br></div><div>용토약 중 취해서 해서 내는걸 깜빡한 과제 거 쓰벌~ 못냈네~</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-f1c279073b44c341b931b6787067697b93cd8700.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767101997704",
+      "type": "btheory",
+      "title": "常山 상산",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>常山 상산</div><div><br></div><div>영토가 산 정상까지 가서 절함</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-611119193fa56ed7e87666e42b8c420a6fe5a1e3.jpg"
+      ]
+    },
+    {
       "id": "theory_1767102115944",
       "type": "btheory",
       "title": "解毒殺蟲 補火助陽 通便보화조양 통변",
@@ -28034,6 +29402,56 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1767102135646",
+      "type": "btheory",
+      "title": "砒石 비석",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>砒石 비석</div><div><br></div><div>묘비 비석이 삼산에 있다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-0fe81b8c4cc5d687d57c8899fd7464e16a7734b4.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767102144865",
+      "type": "btheory",
+      "title": "雄黃 웅황",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>雄黃 웅황</div><div><br></div><div>황황</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-bffa0e23cbfc71acba2c4cffd24333e0d27165dc.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767102154008",
+      "type": "btheory",
+      "title": "輕粉 경분",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>輕粉 경분</div><div><br></div><div>수은 = 경분</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-82e2250550649ac7187891db8ce2191df2b91f84.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767102165969",
+      "type": "btheory",
+      "title": "鉛丹 연단",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>鉛丹 연단</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-2d8314764836c6fe1e0c99db0a6bd89bc569277e.jpg"
+      ]
+    },
+    {
+      "id": "theory_1767102178189",
+      "type": "btheory",
+      "title": "硼砂 붕사",
+      "category": "본초_국시_18장",
+      "contentHtml": "<div>硼砂 붕사</div><div><br></div><div>4붕 붕4</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_18장/paste-fa1459172746e5b652346b297cd9ef2939a7a210.jpg"
+      ]
+    },
+    {
       "id": "theory_1767102202365",
       "type": "btheory",
       "title": "蝕瘡을 치료",
@@ -28041,6 +29459,28 @@ window.MASTER_DATA = {
       "contentHtml": "<div>斑猫 반묘</div><div><br></div><div>파혈산결 - 반말모드에 빡쳐 술자리 산걸 파하게 함</div>",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-9da716fb88d7b92bf0ef0a9c7a1c1ae714f8ffad.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766584055391",
+      "type": "btheory",
+      "title": "茯苓복령 효능 주치",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>茯苓</div><div>복령 효능 주치</div><div><br></div><div>이수소종 중에 안신 건비</div><div>보고싶은데 이건 비밀로 해줄테니까 안심하고 보고와</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-ba0b2657a0295b3792441a4dd04d13036fff409e.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-e1337c1e41994308f197742be98624e913f71922.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766584107715",
+      "type": "btheory",
+      "title": "猪苓 저령 주치 효능",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<br>猪苓 저령 주치 효능<br><br>이수소종약 중에 수습 수종<br>수습정체증을 해결해주지만 너무 많이 나오게 해서 <span style=\"color: rgb(255, 0, 0);\"><u><b>저수지만들급</b></u></span>으로 빼기 때문에 조심",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-b7d0ac9539a08064b9a9b89b8fd1399aadf5f48b.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-144c6c2f2b28d767513028867f955a3cf15a6ae3.jpg"
       ]
     },
     {
@@ -28064,12 +29504,75 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766584719815",
+      "type": "btheory",
+      "title": "車前子 차전자 효능 주치",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "車前子 차전자 효능 주치<br><br>이뇨통림약 중 청간명목 전기차는 빨라서 멀리 봐야돼<br>명목 , 거담<br>삼십키로 제한은 지사정이고",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-093bd0994f23f5832af8641c1268c3ca7f78c667.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766585161051",
+      "type": "btheory",
+      "title": "목통",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "목통<br><br>이뇨통림약 중<br>사심을 가지고 통유<br>키스를 너무 많이 해서 구설생창에 목통<br>심장이 뜨거웠던거 쌌다(청심사화)",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-73ced1362d52b4d1d022516f8947d84b451fe322.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-23f87ea4c4a7c6830a78df0dcae7ca9b3fa2dfd4.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766585186799",
+      "type": "btheory",
+      "title": "滑石 활석",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>滑石 활석</div><div><br></div><div>이뇨통림이라 결석 없애고 습 없앰</div><div><br></div><div>청열해서(더운거) 청서습(습한거)</div><div><br></div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-3804db1eb62e5036c38064e6df52023f003f0e72.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766585293708",
+      "type": "btheory",
+      "title": "비해",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>비해</div><div><img src=\"paste-62bc8b33a7894e8a2356e68e97161bda929bdecb.jpg\"><br></div><div>비오는 해변에서 오줌싸니까 바다가 탁한게 사라졌다 - 거탁</div><div>이런 허풍이 많은</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-d4fd57d128afa31a2b6588c01f92c3023ca13461.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-7a815a23f9baa9f9e6da70de76913aa914992348.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-62bc8b33a7894e8a2356e68e97161bda929bdecb.jpg"
+      ]
+    },
+    {
       "id": "theory_1766585317593",
       "type": "btheory",
       "title": "이소변, 하초로 들어가 습열을 청리",
       "category": "본초_국시_6~11장",
       "contentHtml": "지부자<br><br>이뇨통림약 중 청열<br>하초로 들어가 - 바닥부터 시작한<br>청소년부터 열심히 하면 땅부자가 될 수 있다",
       "images": []
+    },
+    {
+      "id": "theory_1766585339569",
+      "type": "btheory",
+      "title": "燈心草 등심초",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>燈心草 등심초</div><div><br></div><div>이뇨통림약 중에 청소년의 마음을 강화해주기 위해 등신이라고 놀리지마</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-ad2a7b170f74b62ee1f75978304cb7bafd1d5465.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766585449027",
+      "type": "btheory",
+      "title": "茵蔯蒿 인진호",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>茵蔯蒿 인진호</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-89b818467dfa46a2abe87ee44eea35c370f72d58.jpg"
+      ]
     },
     {
       "id": "theory_1766586198092",
@@ -28089,6 +29592,17 @@ window.MASTER_DATA = {
       "category": "본초_국시_6~11장",
       "contentHtml": "천오두川烏頭<br><br>온리약 중 - 온경지통<br>천국의 오두막은 습해선 절대 안돼<br><br>",
       "images": []
+    },
+    {
+      "id": "theory_1766586377789",
+      "type": "btheory",
+      "title": "건강",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "건강<br>온리약 (온중) 중에 건강해서 온 폐와 장기가 화음을 쌓는다<br><br>건강해야 능수능란하게 운동을한다",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.25.30.png",
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.24.13.png"
+      ]
     },
     {
       "id": "theory_1766586847654",
@@ -28118,6 +29632,27 @@ window.MASTER_DATA = {
       "category": "본초_국시_6~11장",
       "contentHtml": "<div>高良薑 고량강</div><div><br></div><div>온중 - 온리약</div><div>비위허한</div><div>한@기체</div><div><br></div><div>고량주를 잘마시는게 비위가 좋다</div><div>고량주마시고 지통</div>",
       "images": []
+    },
+    {
+      "id": "theory_1766587783496",
+      "type": "btheory",
+      "title": "小茴香 소회향",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>小茴香 소회향</div><div><br></div><div>온리약 중 - 난간 한산</div><div>난간 고환편타 한산</div><div>소의 고환이 안좋아서 회향함</div><div><br></div><div>그 우직한 소가 회향할 정도면 <span style=\"color: rgb(255, 0, 0);\"><u><b>이거는 개 위기인</b></u></span> 상황이다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-fcb14054bc83c814e809e2353dd9aecfbcb42bb6.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-f94452c401aa4866ec102f66f1a21c29307cbc2b.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766588630696",
+      "type": "btheory",
+      "title": "陳皮 진피",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>陳皮 진피</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-f5dd2216055b98ae7c42ba5fd489d427fee7fbb1.jpg"
+      ]
     },
     {
       "id": "theory_1766588717657",
@@ -28151,6 +29686,17 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766670170948",
+      "type": "btheory",
+      "title": "木香 목향",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>木香 목향</div><div><br></div><div>이기약 중 이급후중</div><div><br></div><div>목에 향수를 이걸 급할때 뿌려 소개팅 후나 소개팅 중에</div><div><li><div><div><div>이급(裏急): 뱃속이 당기고 급박하며, 변을 참기 어려운 느낌</div></div></div></li><li><div><div><div>후중(後重): 변을 본 뒤에도 항문과 직장 쪽이 묵직하고, 변이 남아 있는 듯한 느낌</div></div></div></li></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-e8b421419dc9a55b64a11b8ac53e03439445c1c1.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-845c083bf104b3c9b91410e0c95b6bdb063ec26c.jpg"
+      ]
+    },
+    {
       "id": "theory_1766670322463",
       "type": "btheory",
       "title": "기병 - 기가 막혀서 생긴 병",
@@ -28173,12 +29719,32 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766670429859",
+      "type": "btheory",
+      "title": "川楝子 천련자",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>川楝子 천련자</div><div><br></div><div>행기지통 - 행기이기</div><div>이기약 중에 충적복통 살충요선</div><div>천하의 이기적인 벌레같은련 때문에 배아파 죽겠다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-f74a8923c89b11ee8aae03aee45a534aa057629e.jpg"
+      ]
+    },
+    {
       "id": "theory_1766670500922",
       "type": "btheory",
       "title": "降氣止呃 이기약 중 강기지애 하는 약 •  • 降氣止呃",
       "category": "본초_국시_6~11장",
       "contentHtml": "<div>柿蒂 시체</div>",
       "images": []
+    },
+    {
+      "id": "theory_1766670533792",
+      "type": "btheory",
+      "title": "大腹皮 대복피",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>大腹皮 대복피</div><div><br></div><div>하기관중 - 하기 이기</div><div>행수소종 - 이기?</div><div>대놓고 복근 노출 <span style=\"background-color: rgb(255, 170, 127);\">하기 관중</span>앞에서</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-dbbe49d3f17aa44a75b3beeeae31b864c735c28a.jpg"
+      ]
     },
     {
       "id": "theory_1766671012615",
@@ -28190,6 +29756,104 @@ window.MASTER_DATA = {
         "extracted_anki/images/본초_국시_6~11장/paste-7bdab565b1067b3f895b184f1b2ed0658939425d.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-1987915020391c01c3ad6d0ca41eb03b3a6e5aba.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-e4cce8dd76d402b6e9ea43cd3dbf32e0d103aab6.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766671241134",
+      "type": "btheory",
+      "title": "神麯 신국",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>神麯 신국</div><div><br></div><div>신곡발표하는 가수라서 새로운 소식 하이~</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-3302273091f9a7017b8159bede101801607e970c.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-65f627a30682d9479c5f2f37b62f70c0996f4be2.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766671352060",
+      "type": "btheory",
+      "title": "麥芽 맥아",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>麥芽 맥아</div><div><br></div><div>소식화중 - 소도약</div><div>회유하는 맥아더 장군</div><div><br></div><div>회유 - 유즙분비감소</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-0e1520441f61655114cb8b5c7aede3a93654c759.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-8d723cad3415f67285bc9b98c263685e0d2847f8.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-d2c2b12f6f6cfb6f77f40f30f648942a3d94a774.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766672177100",
+      "type": "btheory",
+      "title": "穀芽 곡아",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>穀芽 곡아</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-938bd1a055e021ce3c4dd2a03a64781ecf82b78e.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766672201956",
+      "type": "btheory",
+      "title": "萊菔子 내복자",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>萊菔子 내복자</div><div><br></div><div>소도약중 강기화담</div><div>내복입은 아이가 강가로 지어가 꽃이담!</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-012f29c3f28786d4ad42ade3b2ac139be16e8dc5.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766672314478",
+      "type": "btheory",
+      "title": "鷄內金 계내금",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>鷄內金 계내금</div><div><br></div><div>걔 내가 금요일에 만나자 했는데 비소식있네</div><div>소도약이라 요로결석 담낭결석 내려줌</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-6315b9cddeb98735ad07e3a3e3b8c1f71250c4e0.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-8e671c89dddbdda73059698b501958d2e7105ebf.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-590184095626d5ebc1bae1d36313ded1c0ddfeaa.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766672693356",
+      "type": "btheory",
+      "title": "使君子 사군자",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>使君子 사군자</div><div><br></div><div>사군자가 작은 애기들 잘 놀아줌</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-cd372a2e1f764ff1710270886110c7d4e3f719c9.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-9f4ae98a41b995545f209ea32f05e56620b510d2.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766672726318",
+      "type": "btheory",
+      "title": "苦楝皮 고련피",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>苦楝皮 고련피</div><div><br></div><div>요게 먼저다 요선 고려시대니까</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-4b3dbda6a5f6418df9a485c2a3bdcd5412a6e8a7.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766672830127",
+      "type": "btheory",
+      "title": "檳榔子 빈랑자",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>檳榔子 빈랑자</div><div><br></div><div>구충약 중에 소적행기 배가 꽉찬</div><div>빈대있는 낭자 길거리에서 아무거나 주워먹다가 배아파</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-66a784ab19d9e98050285925daa0f0a73afee349.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-7a1ba5367bac238fe5a3ca8b00109de93305703c.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766672947304",
+      "type": "btheory",
+      "title": "鶴虱 학슬",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>鶴虱 학슬</div><div><br></div><div>구충약중 소아감적은 사군자 학슬인데</div><div>천명정이라면 학슬</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 11.28.38.png",
+        "extracted_anki/images/본초_국시_6~11장/paste-09fc1f2e0b2c8154112735ae34ee8a49db177316.jpg"
       ]
     },
     {
@@ -28216,6 +29880,16 @@ window.MASTER_DATA = {
       "contentHtml": "<div>仙鶴草 선학초</div><div><br></div><div>선생님이 학생의 다양한 출혈을 지혈</div>",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-b2f8b72dd97a79e55bf969a623f658a9ceb89bac.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766673539476",
+      "type": "btheory",
+      "title": "白芨 백급",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>白芨 백급</div><div><br></div><div>수렴지혈약 중 소종생기</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-9a99eb45880ecf266c757f6a65ce3329fc4ffbc2.jpg"
       ]
     },
     {
@@ -28255,12 +29929,65 @@ window.MASTER_DATA = {
       "images": []
     },
     {
+      "id": "theory_1766675393830",
+      "type": "btheory",
+      "title": "地楡 지유",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>地楡 지유</div><div><br></div><div>량혈지혈 중 렴창은 지유</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-c08666552c4a22bcb5ced625b4e710f270905d58.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-51c61351cca8337a80d40f9a9dfbdbf62aebaa6c.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766675456530",
+      "type": "btheory",
+      "title": "槐花 괴화",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>槐花 괴화</div><div><br></div><div>양혈지혈약 중 청간사화</div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>청소년의 간을 사오라는 괴담....ㅜㅜ</b></u></span></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-53356496a86366455fbb4c3bb71c63ce75f80c82.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766675480505",
+      "type": "btheory",
+      "title": "側柏葉 측백엽",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>側柏葉 측백엽</div><div><br></div><div>양혈지혈약 중</div><div>노인의 만성기관지염</div><div>측두부에 흰머리 (측백) 치료</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-4a81dbdcfad5edde0ca3c1d1ca2ade18d2ee2230.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766675616310",
+      "type": "btheory",
+      "title": "三七 삼칠",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>三七 삼칠</div><div><br></div><div>화어지혈약 중 질박종통 창양종독</div><div>여드름이 삼주나 가네</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-0ed08bd739f18de49c94241d997ac0e0263f2e54.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-a557fbe1661b175e512e8e0e74a3a678c9f78f03.jpg",
+        "extracted_anki/images/본초_국시_6~11장/paste-5c03268e3006819fe9ec023270eaae4670291a44.jpg"
+      ]
+    },
+    {
       "id": "theory_1766675685697",
       "type": "btheory",
       "title": "생용시 자궁 수축\n性平味甘으로 心·肝經에 들어가 化瘀止血하여 각종 출혈을 치료하고,\n\n行血止痛하여 어혈로 인한 복통·흉복통·산후통을 치료하며 생",
       "category": "본초_국시_6~11장",
       "contentHtml": "<div>蒲黃 포황</div><div><br></div><div>화어지혈 + 복통 흉복통 산후통 등 배아픈거 치료</div><div><br></div><div>포황 뿌황 뿡 - 방귀 뿡 시원하게 껴서 배안아파</div>",
       "images": []
+    },
+    {
+      "id": "theory_1766675840924",
+      "type": "btheory",
+      "title": "艾葉 애엽",
+      "category": "본초_국시_6~11장",
+      "contentHtml": "<div>艾葉 애엽</div><div><br></div><div>온경지혈약 중에 (애가 있으니까 제습기는 지양해)</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-63c69cfaa13e9345db16c09a45786f054de6020b.jpg"
+      ]
     },
     {
       "id": "theory_1766458873371",
@@ -28270,6 +29997,28 @@ window.MASTER_DATA = {
       "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 12.00.53.png\">",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.00.53.png"
+      ]
+    },
+    {
+      "id": "theory_1766458944032",
+      "type": "btheory",
+      "title": "이미지 카드_1766458944032",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 12.02.18.png\">",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.02.04.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.02.18.png"
+      ]
+    },
+    {
+      "id": "theory_1766459168940",
+      "type": "btheory",
+      "title": "이미지 카드_1766459168940",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 12.06.05.png\">",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.05.56.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.06.05.png"
       ]
     },
     {
@@ -28291,6 +30040,46 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766478235862",
+      "type": "btheory",
+      "title": "마황 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "마황 주치",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.23.51.png"
+      ]
+    },
+    {
+      "id": "theory_1766478255759",
+      "type": "btheory",
+      "title": "계지",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "계지<br><br>발기 온신경통이 그 A양에게",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.11.png"
+      ]
+    },
+    {
+      "id": "theory_1766478268481",
+      "type": "btheory",
+      "title": "계지 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "계지 주치<br><br>걔지? 발한해기<br>온신경통이 A양한테",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.24.png"
+      ]
+    },
+    {
+      "id": "theory_1766478299690",
+      "type": "btheory",
+      "title": "자소엽 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "자소엽 주치<br><br>발산풍한 약 중에 하기관중 하기관중<br>안태",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.51.png"
+      ]
+    },
+    {
       "id": "theory_1766478343288",
       "type": "btheory",
       "title": "형개 효능",
@@ -28298,6 +30087,16 @@ window.MASTER_DATA = {
       "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.25.36.png\">",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.25.36.png"
+      ]
+    },
+    {
+      "id": "theory_1766478363514",
+      "type": "btheory",
+      "title": "강활 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "강활 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.25.59.png"
       ]
     },
     {
@@ -28321,6 +30120,26 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766478561065",
+      "type": "btheory",
+      "title": "백지 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "백지 주치",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.29.16.png"
+      ]
+    },
+    {
+      "id": "theory_1766478711987",
+      "type": "btheory",
+      "title": "방풍 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "방풍 효능<br><br>거풍거풍승습",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.31.48.png"
+      ]
+    },
+    {
       "id": "theory_1766478787086",
       "type": "btheory",
       "title": "방풍 주치",
@@ -28341,6 +30160,26 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766478853967",
+      "type": "btheory",
+      "title": "신이 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<br>신이 효능<br><br>답답했는데 신나게 뛰어노니 뻥 뚫린다",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.08.png"
+      ]
+    },
+    {
+      "id": "theory_1766478870760",
+      "type": "btheory",
+      "title": "세신",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "세신",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.22.png"
+      ]
+    },
+    {
       "id": "theory_1766478884474",
       "type": "btheory",
       "title": "구가의 성약",
@@ -28348,6 +30187,16 @@ window.MASTER_DATA = {
       "contentHtml": "생강 효능",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.41.png"
+      ]
+    },
+    {
+      "id": "theory_1766478894503",
+      "type": "btheory",
+      "title": "생강 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "생강 주치<br><br>온통 지구 <span style=\"background-color: rgb(255, 0, 0);\">생각</span>만해<br>지구온난화 폐지해<br><br>어해독 반하독",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.51.png"
       ]
     },
     {
@@ -28369,12 +30218,84 @@ window.MASTER_DATA = {
       "images": []
     },
     {
+      "id": "theory_1766479843508",
+      "type": "btheory",
+      "title": "창이자 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "창이자 효능<br><br>발산풍한약 중 창으로 구멍뚫기",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.50.05.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.50.38.png"
+      ]
+    },
+    {
+      "id": "theory_1766487542699",
+      "type": "btheory",
+      "title": "박하 효능 벽예기",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "박하 효능 벽예기<br>두명이서 벽에 기대서<br><br>시원하게해서두통없앰<br>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 7.58.44.png"
+      ]
+    },
+    {
+      "id": "theory_1766487607278",
+      "type": "btheory",
+      "title": "우방자 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "우방자 효능<br><br>이인삼조로 소풍가서<br>선폐거담 (선배 담배) 해독투진",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.00.01.png"
+      ]
+    },
+    {
+      "id": "theory_1766487634247",
+      "type": "btheory",
+      "title": "상엽 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "상엽 효능<br><br>소산풍열 - 발산풍열<br>명목 - 맨위에있는 잎이니 멀리 보니까 명목<br>청폐윤조 - 맨위에 있는 잎이니 맑은 공기 마시고 촉촉한 비도 맞음",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.00.28.png"
+      ]
+    },
+    {
       "id": "theory_1766487746184",
       "type": "btheory",
       "title": "發熱(발열) : 열이 난다.\n微惡風寒(미오풍한) : 바람과 추위를 약간 싫어한다.\n咽乾口渴(인건구갈) : 목이 건조하고 갈증이 난다.",
       "category": "본초_국시_이론~5장",
       "contentHtml": "국화 주치",
       "images": []
+    },
+    {
+      "id": "theory_1766487793652",
+      "type": "btheory",
+      "title": "갈근 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "갈근 효능 주치<br><br>발표해기 - 발산풍열<br>해열<br>항배강통&nbsp;",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.02.42.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.08.png"
+      ]
+    },
+    {
+      "id": "theory_1766487816061",
+      "type": "btheory",
+      "title": "시호 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "시호 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.30.png"
+      ]
+    },
+    {
+      "id": "theory_1766487831035",
+      "type": "btheory",
+      "title": "시호 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "시호 주치<br><br>반표반리 반반 나눠서 싸움 - 화해하시호",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-04 오후 2.25.22.png"
+      ]
     },
     {
       "id": "theory_1766487989206",
@@ -28387,6 +30308,26 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766488022043",
+      "type": "btheory",
+      "title": "만형자 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "만형자 효능 주치<br><br>오랜만에 만난 두목형님과 시원하게 드라이브",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 7.38.24.png"
+      ]
+    },
+    {
+      "id": "theory_1766541949623",
+      "type": "btheory",
+      "title": "석고 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "석고 효능 주치<br><br>청열 사화 중 제번지갈 쟤 번지 갈기기전에 석고로 보호좀 해라<br><br>폐위기분 실열증<br>공사현장 석고때문에 폐 안좋아짐",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.05.31.png"
+      ]
+    },
+    {
       "id": "theory_1766542067274",
       "type": "btheory",
       "title": "氣分實熱로 인한 고열번갈에 석고와 배합시 상수작용을 한다.",
@@ -28394,6 +30335,37 @@ window.MASTER_DATA = {
       "contentHtml": "지모<br><br>지모 - 쿨한느낌<br>기분실열 기분이 열받아도 쿨한걸 유지<br>청열사화약 중 자음 - 음의 기운 보충 - 쿨한걸 유지&nbsp;",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.06.56.png"
+      ]
+    },
+    {
+      "id": "theory_1766542170811",
+      "type": "btheory",
+      "title": "노근蘆根 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "노근蘆根 효능 주치<br><br>노가다 근육맨 청열사화약<br>한여름에 노가다 해서 열병얻음<br>지구에서 제일 많이 버는 노가다 근육맨",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.09.25.png"
+      ]
+    },
+    {
+      "id": "theory_1766542311286",
+      "type": "btheory",
+      "title": "괄루근 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "괄루근 효능 주치<br><br>청열생진 청소년 생일자 열명 중에<br>진짜 소중한놈에 괄호 쳐놓음<br><br>치갈의 요약 - 치괄의 요약<br><span style=\"color: rgb(255, 0, 0);\"><u><b>청열생진 - 노근 죽엽 괄루근</b></u></span>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.27.png",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.43.png"
+      ]
+    },
+    {
+      "id": "theory_1766542355352",
+      "type": "btheory",
+      "title": "죽엽 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "죽엽 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.12.31.png"
       ]
     },
     {
@@ -28418,6 +30390,16 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766542702260",
+      "type": "btheory",
+      "title": "夏枯草 하고초 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<br><div>夏枯草 하고초 효능 주치</div><div><br></div><div>청간화- 노회&amp;하고초</div><div>노해? 하이고 이 종간나새끼를....</div><div><br></div><div>걔 지금 울걸? 하이고....</div><div><br></div><div>하... 고혈압</div><div>하 ... 또 빵사오라네(사화) 울고싶네</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.17.31.png"
+      ]
+    },
+    {
       "id": "theory_1766542766658",
       "type": "btheory",
       "title": "淸肝瀉火청간사화, 明目退翳명목퇴예\n거풍열, 청간명목의 효능",
@@ -28433,6 +30415,16 @@ window.MASTER_DATA = {
       "contentHtml": "<div>黃芩황금 효능 주치<br></div>",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.21.00.png"
+      ]
+    },
+    {
+      "id": "theory_1766542955394",
+      "type": "btheory",
+      "title": "황금 황련 황백 비교",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "황금 황련 황백 비교",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.22.31.png"
       ]
     },
     {
@@ -28495,6 +30487,26 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766543989288",
+      "type": "btheory",
+      "title": "玄參현삼 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "玄參현삼 효능<br><br>청열양혈약 중&nbsp;<br>청열양음 자음강화 (음) (까만)<br>연견산결 ... (삼)",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-532aa17d7c0f00a31980df3d91c8d80a0427dacf.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766544017560",
+      "type": "btheory",
+      "title": "목단피牡丹皮 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "목단피牡丹皮 효능<br><br>활발하게 살아 있는 물고기(활혈산어)를 목매달아 피를 빼서 차갑게 함(량혈)",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-958d6405787b4e07cdebcd623e3dd563e5b7ea11.jpg"
+      ]
+    },
+    {
       "id": "theory_1766544110537",
       "type": "btheory",
       "title": "血滯經閉, 痛經 치료熱入血分열입혈분, 發斑疹발반진,  吐衄토뉵,  熱淋 열림 치료목단피와 상수치료",
@@ -28543,6 +30555,16 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766544978250",
+      "type": "btheory",
+      "title": "紫花地丁 자화지정 효능 특징",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "紫花地丁 자화지정 효능 특징",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-4496c197bff6e9190c0c5f89f93f39daf7dfe5db.jpg"
+      ]
+    },
+    {
       "id": "theory_1766545052589",
       "type": "btheory",
       "title": "이것과 백렴의 공통된 효능 - 소종\n열증과 부종의 증상 치료",
@@ -28551,12 +30573,62 @@ window.MASTER_DATA = {
       "images": []
     },
     {
+      "id": "theory_1766545121023",
+      "type": "btheory",
+      "title": "魚腥草 어성초 효능해독했으니까 어서 싸배농 & 이뇨",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>魚腥草 어성초 효능</div><div>해독했으니까&nbsp;<span style=\"background-color: rgb(255, 0, 0);\">어서</span>&nbsp;싸</div><div>배농 &amp; 이뇨</div><br>폐 - 배신한놈(배농) 패자<br>폐옹",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-04 오후 3.19.55.png"
+      ]
+    },
+    {
+      "id": "theory_1766545149004",
+      "type": "btheory",
+      "title": "白頭翁 백두옹 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "白頭翁 백두옹 효능 주치<br><br>청열해독 중 - 차가운피 (늙은 지혜로운 노인)",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-9f651e6011242b8389553f9c853bb910183a97f4.jpg"
+      ]
+    },
+    {
       "id": "theory_1766553903394",
       "type": "btheory",
       "title": "화어배농(化瘀排膿)\n장옹(腸癰) → 급·만성 충수염, 복강 농양\n폐옹(肺癰) → 폐농양, 화농성 폐질환\n\n\n •  •  • 排膿祛瘀 清熱解毒",
       "category": "본초_국시_이론~5장",
       "contentHtml": "패장초<br><br>폐옹 장옹 폐장옹 패장초",
       "images": []
+    },
+    {
+      "id": "theory_1766554015680",
+      "type": "btheory",
+      "title": "熊膽 웅담 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "熊膽 웅담 효능 주치<br><br>청열해독약 중에<br>명목퇴예<br><br>명목상 퇴근 예~ ㅡ 웅 담에봐",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-fedcf727ec6e8a6e7ad4b9bf7897841e21d34512.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766554061421",
+      "type": "btheory",
+      "title": "蘞 백렴 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "蘞 백렴 효능 주치",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-d1a8767c19b11dc29b75c5c043e9de25f6bc1bb0.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766554157114",
+      "type": "btheory",
+      "title": "靑蒿 청호 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "靑蒿 청호 효능<br><br>해서 양혈 퇴허열 청열절학<br>죄다 덥고 뜨거운거 빼는 청허열제의 대표 청호",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-d91be91d4994cf7a9a0a012485f64c51c320f377.jpg"
+      ]
     },
     {
       "id": "theory_1766554290222",
@@ -28577,6 +30649,26 @@ window.MASTER_DATA = {
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-6d706ba19010af2088fd6afacfbd6dc5c16c6d15.jpg",
         "extracted_anki/images/본초_국시_이론~5장/paste-bd820c5d0891c0021165ad3f22893f81f01baa82.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766554597580",
+      "type": "btheory",
+      "title": "芒硝 망초 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<br>芒硝 망초 효능 주치",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-6a0c6d664b1ac9891d666266554904f74217b9be.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766554624777",
+      "type": "btheory",
+      "title": "蘆薈 노회 알로에 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "蘆薈 노회 알로에 효능 주치<br><br>사하약<br>청간화 - 종간나 새끼가 노(no) 해?<br><br>살충",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-4f1d8859b631a2e5f678548f110ce3f852c91f0c.jpg"
       ]
     },
     {
@@ -28616,6 +30708,17 @@ window.MASTER_DATA = {
       "contentHtml": "巴豆 파두 효능<br><br>사한적 - 차갑게 막힌것을 싸게함<br>+ 거담<br>파도파도 이야기(담)가 나온다&nbsp;",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-93cbff7b4ac89d56ae7a8025cbab01387eb78770.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766555209025",
+      "type": "btheory",
+      "title": "續隨子 속수자 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "續隨子 속수자 효능",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-7abd2e878c0ad1cf04faa0148f5d204eefb4fc3e.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.46.34.png"
       ]
     },
     {
@@ -28691,6 +30794,27 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "theory_1766557029650",
+      "type": "btheory",
+      "title": "烏梢蛇 오초사 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>烏梢蛇 오초사 효능 주치</div><div><br></div><div>관절굴신불리 - 거풍습서근활락약</div><div>정경휵 - 훅에 오초만에 사망</div><div><br></div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-5fd025ea5f4da5435b099c9963724c925e68cdf8.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766557846129",
+      "type": "btheory",
+      "title": "豨薟 희렴 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>豨薟 희렴 효능 주치</div><div><br></div><div>희렴초 주증</div><div><br></div><div>희희거리는 마약중독자 해독</div><div>고혈압 중풍으로 인해 몸이 삐그덕 거리는거 치료하니 희희 웃음이 나온다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-b1bab629efa2e262420a606f33e80ced364f3618.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-76808d8deae11a1b08d9ad30cd0f60fd1a393e90.jpg"
+      ]
+    },
+    {
       "id": "theory_1766557892524",
       "type": "btheory",
       "title": "희렴과 배합하면 상수작용을 한다.",
@@ -28698,6 +30822,17 @@ window.MASTER_DATA = {
       "contentHtml": "<div>臭梧桐 취오등 효능 주치</div><div><br></div><div><div>취해서 떨어져 반신불수됨 / 취했을땐 진통제먹는걸 지양해라</div></div>",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-ea14a43521724b8b660541f91855b35d30a30c0e.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766558036998",
+      "type": "btheory",
+      "title": "五加皮 오가피 효능 주치",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>五加皮 오가피 효능 주치<br></div><div><br></div><div>거풍습강근골 중 리수소종</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-6b495ca87cb27bba348b0b8a9a959444588bd9b8.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-57b1fc5d82dfe0f973c8210f88b820d116364c68.jpg"
       ]
     },
     {
@@ -28738,6 +30873,27 @@ window.MASTER_DATA = {
       "contentHtml": "藿香 곽향 효능 주치<br><div><br></div>",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-ccb21d8730115a983a510e0c9148f43924683114.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766583050838",
+      "type": "btheory",
+      "title": "砂仁행기 화습 건비 - 방향화습",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "<div>砂仁</div><div>행기 화습 건비 - 방향화습</div><div><br></div><div>니가 안태운게 사인이다</div><div>방향화습약 중에 안태는 사인밖에 없다</div>",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-82e61eb2db330b03a4cff4f629440ae93e9ddf1e.jpg"
+      ]
+    },
+    {
+      "id": "theory_1766583125993",
+      "type": "btheory",
+      "title": "백두구 효능",
+      "category": "본초_국시_이론~5장",
+      "contentHtml": "백두구 효능<br><br>방향화습 - 백두산은 지구꼭대기 온 위 지구<br><br>상 중 이초 (상반신) &lt;- 백두산 정상",
+      "images": [
+        "extracted_anki/images/본초_국시_이론~5장/paste-e26850b9e73b0d3f6adc2ab17d016ae0599a0026.jpg",
+        "extracted_anki/images/본초_국시_이론~5장/paste-4c1e443a52413401b12531c9b98e59007d078eb5.jpg"
       ]
     },
     {

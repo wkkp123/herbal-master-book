@@ -77,7 +77,13 @@
   function resolveImageSrc(src, category) {
     const raw = String(src || "").trim();
     if (!raw) return "";
-    if (/^(https?:|data:|\/|extracted_anki\/)/i.test(raw)) return raw;
+    if (/^(https?:|data:|\/)/i.test(raw)) return raw;
+    if (/^extracted_anki\//i.test(raw)) {
+      return raw
+        .split("/")
+        .map((seg) => encodeURIComponent(seg))
+        .join("/");
+    }
     const cleanName = raw.split("/").pop();
     const folder = encodeURIComponent(category || "");
     return folder
@@ -250,7 +256,7 @@
     if (!resolved.length) return "";
 
     return `
-      <details class="orig-img-details">
+      <details class="orig-img-details" open>
         <summary>원본 이미지 (${resolved.length}장)</summary>
         <div class="orig-img-grid">
           ${resolved

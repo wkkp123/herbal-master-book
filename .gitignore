@@ -1,4 +1,5 @@
 *.apkg
 *.py
-extracted_anki/
+extracted_anki/*
+!extracted_anki/images/
 .DS_Store
