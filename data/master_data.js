@@ -6,14 +6,9 @@ window.MASTER_DATA = {
       "name": "마황",
       "hanja": "麻黃",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "發汗解表 宣肺平喘 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "지옥불의 마황 너무 뜨거워서 땀내고 한기 빠짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "마황 발한해표약 - 지옥불의 마황 너무 뜨거워서 땀내고 한기 빠짐",
       "images": [],
@@ -95,7 +90,10 @@ window.MASTER_DATA = {
           "hanja": "麻黃",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표약",
+      "efficacyKo": "발한해표 선폐평천 리수소종",
+      "efficacyMnem": "발열악한 두통비색 마진투발부해 해수기천 풍수부종"
     },
     {
       "id": "herb_1789200796319",
@@ -103,14 +101,9 @@ window.MASTER_DATA = {
       "name": "계지",
       "hanja": "桂枝",
       "category": "발한해표 신온해표약",
-      "efficacy": "",
+      "efficacy": "發汗解肌 溫經通陽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "쟤가 저번에 말한 걔지? 가슴이 뜨거워진다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "계지 발한해표 신온해표약 - 쟤가 저번에 말한 걔지? 가슴이 뜨거워진다",
       "images": [],
@@ -220,7 +213,10 @@ window.MASTER_DATA = {
           "hanja": "桂枝",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "발한해기 온경통양",
+      "efficacyMnem": "걔지? 하면서 온신경통이 ㅇㅇㅇ양에게 집중 발한해기 / 풍한표증, 담음과 축수 치료, 온경"
     },
     {
       "id": "herb_1789200796320",
@@ -228,14 +224,9 @@ window.MASTER_DATA = {
       "name": "자소엽",
       "hanja": "紫蘇葉",
       "category": "발한해표 신온해표약",
-      "efficacy": "",
+      "efficacy": "解表散寒 行氣寬中 安胎 解魚蟹毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "자기소개하는데 너무 부끄러워 얼굴이 뜨겁고 땀이난다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "자소엽 발한해표 신온해표약 - 자기소개하는데 너무 부끄러워 얼굴이 뜨겁고 땀이난다",
       "images": [],
@@ -261,7 +252,10 @@ window.MASTER_DATA = {
           "hanja": "紫蘇葉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "해표산한 행기관중 안태 해어해독",
+      "efficacyMnem": "행복한기분으로 관중앞에 서려는데 헤어해도 안태워줘 직접 표를 산 한 남자의 자기소개 / 임신오조 태동부안"
     },
     {
       "id": "herb_1789200796321",
@@ -269,14 +263,9 @@ window.MASTER_DATA = {
       "name": "형개",
       "hanja": "荊芥",
       "category": "발한해표 신온해표약",
-      "efficacy": "",
+      "efficacy": "祛風解表 祛風解痙 祛風透疹 炒炭止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "형의 개를 안으면 몸이 따뜻해지면서 마음이 풀려"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "형개 발한해표 신온해표약 - 형의 개를 안으면 몸이 따뜻해지면서 마음이 풀려",
       "images": [],
@@ -316,7 +305,10 @@ window.MASTER_DATA = {
           "hanja": "荊芥",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "거풍해표 거풍해경 거풍투진 초탄지혈",
+      "efficacyMnem": "해군 대표 해경 투쟁 초탄하면 지혈 / 해표 해경 투진"
     },
     {
       "id": "herb_1789200796322",
@@ -324,14 +316,9 @@ window.MASTER_DATA = {
       "name": "강활",
       "hanja": "羌活",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "解表散寒 祛風勝濕 止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "나는 강한놈만 보면 피가 뜨거워지며 발한해표한다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "강활 발한해표약 - 나는 강한놈만 보면 피가 뜨거워지며 발한해표한다",
       "images": [],
@@ -385,7 +372,10 @@ window.MASTER_DATA = {
           "hanja": "羌活",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표약",
+      "efficacyKo": "해표산한 거풍승습 지통",
+      "efficacyMnem": "강한놈은 해표산한 허풍없이 승리하는 습관을 들인다. 이기고 나서 지통한다 / 족태양방광경의 풍한표증에 의한 두신통, 상반신의 기육풍습통 치료"
     },
     {
       "id": "herb_1789200796323",
@@ -393,14 +383,9 @@ window.MASTER_DATA = {
       "name": "백지",
       "hanja": "白芷",
       "category": "발한해표 신온해표약",
-      "efficacy": "",
+      "efficacy": "散風除濕 通竅止痛 消腫排膿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "시험지를 받았는데 아는게 하나도 없어 백지로 낼까봐 부끄러워 뜨겁고 땀이남"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백지 발한해표 신온해표약 - 시험지를 받았는데 아는게 하나도 없어 백지로 낼까봐 부끄러워 뜨겁고 땀이남",
       "images": [],
@@ -468,7 +453,10 @@ window.MASTER_DATA = {
           "hanja": "白芷",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "산풍제습 통규지통 소종배농",
+      "efficacyMnem": "산에서 제습해서 만든 백지 통규지통 구멍이 잘 뚫리는 백지 소종배농 소중한 과목을 배신하고 시험지를 백지로 냄 / 외감풍사로 인한 두통 미릉골통 아통 비연 치료"
     },
     {
       "id": "herb_1789200796324",
@@ -476,14 +464,9 @@ window.MASTER_DATA = {
       "name": "방풍",
       "hanja": "防風",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "祛風解表 勝濕止痛 祛風止痙",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "방풍되는 바람막이를 입으니 땀이나고 덥네"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "방풍 발한해표약 - 방풍되는 바람막이를 입으니 땀이나고 덥네",
       "images": [],
@@ -579,7 +562,10 @@ window.MASTER_DATA = {
           "hanja": "防風",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "거풍해표 승습지통 거풍지경",
+      "efficacyMnem": "거풍(바람) 해치우고, 승습(습기) 이겨서 통증 잡고, 지경(경련)도 잠재우는 / 외감풍한 또는 풍열표증, 풍신소양증, 풍한으로 인한 풍습비통, 파상풍 추휵경련"
     },
     {
       "id": "herb_1789200796325",
@@ -587,14 +573,9 @@ window.MASTER_DATA = {
       "name": "고본",
       "hanja": "藁本",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "發表散寒 祛風勝濕 止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "높은곳에서 경치를 보니 성공해야겠다는 마음이 뜨거워진다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "고본 발한해표약 - 높은곳에서 경치를 보니 성공해야겠다는 마음이 뜨거워진다",
       "images": [],
@@ -606,7 +587,10 @@ window.MASTER_DATA = {
           "hanja": "藁本",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표약",
+      "efficacyKo": "발표산한 거풍승습 지통",
+      "efficacyMnem": "발표(발표산한) 망치고, 바람 맞고 비 젖어(거풍승습) 삭신이 쑤시는 통(지통)에... (Go)할지 스톱할지 근본(고본)부터 고민되네"
     },
     {
       "id": "herb_1789200796326",
@@ -614,14 +598,9 @@ window.MASTER_DATA = {
       "name": "생강",
       "hanja": "生薑",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "發汗解表 溫中止嘔 溫肺止咳 解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "성공할 생각에 마음이 뜨거워진다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "생강 발한해표약 - 성공할 생각에 마음이 뜨거워진다",
       "images": [],
@@ -878,7 +857,10 @@ window.MASTER_DATA = {
           "hanja": "生薑",
           "isProcessed": true
         }
-      ]
+      ],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "발한해표 온중지구 온폐지해 해독",
+      "efficacyMnem": "매운 맛으로 땀내고 토멈추고 기침멈추고 해독하던게 생각나 / 풍한표증의 풍한감모 오심구토 해수 어해독 반하독 , 구가의 성약으로 위한이나 담습이 비위에 조체된 것 치료"
     },
     {
       "id": "herb_1789200796327",
@@ -886,18 +868,16 @@ window.MASTER_DATA = {
       "name": "신이",
       "hanja": "辛夷",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "散風寒 通鼻竅",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "신이나게 땀나게 노니 발한"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "신이 발한해표약 - 신이나게 땀나게 노니 발한",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "발한해표약",
+      "efficacyKo": "산풍한 통비규",
+      "efficacyMnem": "바람과 추위(산풍한) 싹 날리고 꽉 막힌 코 구멍(통비규) 뻥 뚫리니, 아이 신나(신이)"
     },
     {
       "id": "herb_1789200796328",
@@ -905,14 +885,9 @@ window.MASTER_DATA = {
       "name": "세신",
       "hanja": "細辛",
       "category": "발한해표 신온해표약",
-      "efficacy": "",
+      "efficacy": "散寒解表 溫肺化痰 祛風 散寒止痛 通竅",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "세신사가 너무 같은곳만 밀어서 뜨겁다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "세신 발한해표 신온해표약 - 세신사가 너무 같은곳만 밀어서 뜨겁다",
       "images": [],
@@ -994,7 +969,10 @@ window.MASTER_DATA = {
           "hanja": "細辛",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "산한해표 온폐화담 거풍 산한지통 통규",
+      "efficacyMnem": "폐(온폐화담), 구멍(통규), 뼈마디 통증(산한지통)까지 찬 기운(산한) 싹 털어내는 세(細)상 매운(辛) 맛"
     },
     {
       "id": "herb_1789200796329",
@@ -1002,14 +980,9 @@ window.MASTER_DATA = {
       "name": "향유",
       "hanja": "香薷",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "發汗解表 化中化濕 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "향유를 쓴 촛불로 뜨겁게 발한해표시킨다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "향유 발한해표약 - 향유를 쓴 촛불로 뜨겁게 발한해표시킨다",
       "images": [],
@@ -1021,7 +994,10 @@ window.MASTER_DATA = {
           "hanja": "香薷",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발한해표약",
+      "efficacyKo": "발한해표 화중화습 이수소종",
+      "efficacyMnem": "발안에 불이 붙으면 물을 부어야지 기름을 붓냐"
     },
     {
       "id": "herb_1789200796330",
@@ -1029,18 +1005,16 @@ window.MASTER_DATA = {
       "name": "총백",
       "hanja": "蔥白",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "發汗解表 通陽散結 解毒殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "총을 백방을 쐇더니 총열이 뜨거워져 한기가 사라짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "총백 발한해표약 - 총을 백방을 쐇더니 총열이 뜨거워져 한기가 사라짐",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "발한해표약",
+      "efficacyKo": "발한해표 통양산결 해독살충",
+      "efficacyMnem": "총을 백방 쏘아 뜨거워진 열로 발한해표"
     },
     {
       "id": "herb_1789200796331",
@@ -1048,18 +1022,16 @@ window.MASTER_DATA = {
       "name": "정류",
       "hanja": "檉柳",
       "category": "발한해표 신온해표약",
-      "efficacy": "",
+      "efficacy": "疏風散寒 透疹解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "정류장에서 버스 놓쳐서 다음 정류장까지 전력질주하니 몸이 후끈 달아오르고 땀남"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "정류 발한해표 신온해표약 - 정류장에서 버스 놓쳐서 다음 정류장까지 전력질주하니 몸이 후끈 달아오르고 땀남",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "소풍산한 투진해독",
+      "efficacyMnem": "정류장에서 전력질주하여 땀내고 한기를 날림"
     },
     {
       "id": "herb_1789200796332",
@@ -1067,18 +1039,16 @@ window.MASTER_DATA = {
       "name": "창이자",
       "hanja": "蒼耳子",
       "category": "발한해표약",
-      "efficacy": "",
+      "efficacy": "通鼻竅 散風濕 止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "창석이집 자가 잔디(창이자 생약명)들은 햇빛을 뜨겁게 땀나도록 받겠지"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "창이자 발한해표약 - 창석이집 자가 잔디(창이자 생약명)들은 햇빛을 뜨겁게 땀나도록 받겠지",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "발한해표 신온해표약",
+      "efficacyKo": "통비규 산풍습 지통",
+      "efficacyMnem": "구멍을 뚫는 창을쓰는게 이 산의 풍습이다"
     },
     {
       "id": "herb_1789200796333",
@@ -1086,14 +1056,9 @@ window.MASTER_DATA = {
       "name": "박하",
       "hanja": "薄荷",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "疏散風熱 清利頭目 利咽透疹 疏肝解郁 辟穢氣",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "박하 너무 시원해 열이 싹 날아가"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "박하 발산풍열약 - 박하 너무 시원해 열이 싹 날아가",
       "images": [],
@@ -1175,7 +1140,10 @@ window.MASTER_DATA = {
           "hanja": "薄荷",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "소산풍열 청리두통 이인투진 소해간울 벽예기",
+      "efficacyMnem": "소풍 총리 이인투쟁 소간 벽을 두고 얘기 마지막으로 박하사탕"
     },
     {
       "id": "herb_1789200796334",
@@ -1183,14 +1151,9 @@ window.MASTER_DATA = {
       "name": "국화",
       "hanja": "菊花",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "疏風清熱 平肝明目",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "국화 꽂고 시원하게 보내주자"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "국화 발산풍열약 - 국화 꽂고 시원하게 보내주자",
       "images": [],
@@ -1209,7 +1172,10 @@ window.MASTER_DATA = {
           "hanja": "菊花",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "소풍청열 평간명목",
+      "efficacyMnem": "국화빵 직원 열받았어 미워 차가운 바람이 사장님이 인건비도 안주고 구걸해야돼이제 / 발열 미오풍한 인건구갈"
     },
     {
       "id": "herb_1789200796335",
@@ -1217,14 +1183,9 @@ window.MASTER_DATA = {
       "name": "갈근",
       "hanja": "葛根",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "發表解肌 透發麻疹 解熱生津 升陽止瀉",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "갈증나니 갈근탕 먹고 시원하게 해결"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "갈근 발산풍열약 - 갈증나니 갈근탕 먹고 시원하게 해결",
       "images": [],
@@ -1243,7 +1204,10 @@ window.MASTER_DATA = {
           "hanja": "葛根",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "발표해기 투발마진 해열생진 승양지사",
+      "efficacyMnem": "발표하기 투덜거리며 발표하려 마이크쥔 승진해서 양복입고 지사 발령 갈구 / 주치 항배 뻐근 - 항구에 배타고 지사 발령"
     },
     {
       "id": "herb_1789200796336",
@@ -1251,14 +1215,9 @@ window.MASTER_DATA = {
       "name": "시호",
       "hanja": "柴胡",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "和解退熱 疏肝解郁 升舉陽氣",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "서커스 쇼(시호~)에 날아다니는 사람들을 보니 시원하게 열이 풀린다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "시호 발산풍열약 - 서커스 쇼(시호~)에 날아다니는 사람들을 보니 시원하게 열이 풀린다",
       "images": [],
@@ -1368,7 +1327,10 @@ window.MASTER_DATA = {
           "hanja": "柴胡",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "화해퇴열 소간해울 승거양기",
+      "efficacyMnem": "화해하고 열빼기 속안 풀기 승강기에서 뽀뽀하시호~ / 반표반리의 사기 소산, 간기울결의 흉협창통 월경부조, 기허하함의 구사탈항"
     },
     {
       "id": "herb_1789200796337",
@@ -1376,14 +1338,9 @@ window.MASTER_DATA = {
       "name": "승마",
       "hanja": "升麻",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "升陽舉陷 發表透疹 清熱解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "승마장 가서 말타면서 시원 시원"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "승마 발산풍열약 - 승마장 가서 말타면서 시원 시원",
       "images": [],
@@ -1423,7 +1380,10 @@ window.MASTER_DATA = {
           "hanja": "升麻",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "승양거함 발표투진 청열해독",
+      "efficacyMnem": "말 해독이 끝났다고 발표돼서 승마양껏함"
     },
     {
       "id": "herb_1789200796338",
@@ -1431,14 +1391,9 @@ window.MASTER_DATA = {
       "name": "우방자",
       "hanja": "牛蒡子",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "疏散風熱 宣肺祛痰 利咽散腫 解毒透疹",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "우~~ 방자한놈 노는건 시원시원하긴하네"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "우방자 발산풍열약 - 우~~ 방자한놈 노는건 시원시원하긴하네",
       "images": [],
@@ -1457,7 +1412,10 @@ window.MASTER_DATA = {
           "hanja": "牛蒡子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "소산풍열 선폐거담 리인산종 해독투진",
+      "efficacyMnem": "소풍간 청소년 열명이 이인삼조로 담배피고 성병 해독추진"
     },
     {
       "id": "herb_1789200796339",
@@ -1465,14 +1423,9 @@ window.MASTER_DATA = {
       "name": "상엽",
       "hanja": "桑葉",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "疏散風熱 平肝明目 清肺潤燥 涼血止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "나무에서 위쪽에 위치한 잎들은 시원하겠당"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "상엽 발산풍열약 - 나무에서 위쪽에 위치한 잎들은 시원하겠당",
       "images": [],
@@ -1484,7 +1437,10 @@ window.MASTER_DATA = {
           "hanja": "桑葉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "소산풍열 평간명목 청폐윤조 량혈지혈",
+      "efficacyMnem": "소풍에서 청소년 폐기능과 시력을 평가해서 상줌"
     },
     {
       "id": "herb_1789200796340",
@@ -1492,14 +1448,9 @@ window.MASTER_DATA = {
       "name": "만형자",
       "hanja": "蔓荊子",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "清利頭目 疏散風熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "만난 형이랑 자동차 드라이브 시원하게 고고"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "만형자 발산풍열약 - 만난 형이랑 자동차 드라이브 시원하게 고고",
       "images": [],
@@ -1511,7 +1462,10 @@ window.MASTER_DATA = {
           "hanja": "蔓荊子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "청리두목 소산풍열",
+      "efficacyMnem": "청량리 두목은 소풍가는걸 열살부터 좋아했지만 지금은 만살먹은 형이다 / 청리두목 - 풍열목적 종통 다루, 소산풍열 - 외감풍열로 인한 두통 치간종통"
     },
     {
       "id": "herb_1789200796341",
@@ -1519,14 +1473,9 @@ window.MASTER_DATA = {
       "name": "담두시",
       "hanja": "淡豆豉",
       "category": "발산풍열 신량해표약",
-      "efficacy": "",
+      "efficacy": "解表 宣發郁熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "담임이 두시까지 풍선열개불라고 시킴 신랑 해피하게 하려고"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "담두시 발산풍열 신량해표약 - 담임이 두시까지 풍선열개불라고 시킴 신랑 해피하게 하려고",
       "images": [],
@@ -1538,7 +1487,10 @@ window.MASTER_DATA = {
           "hanja": "淡豆豉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열 신량해표약",
+      "efficacyKo": "해표 선발울열",
+      "efficacyMnem": "담임이 두시까지 울열을 밖으로 선발하게 시킴"
     },
     {
       "id": "herb_1789200796342",
@@ -1546,14 +1498,9 @@ window.MASTER_DATA = {
       "name": "선퇴",
       "hanja": "蟬蛻",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "疏散風熱 利咽開音 透疹息風 解痙",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "매미가 허물을 벗으니 아주 시원해하네"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "선퇴 발산풍열약 - 매미가 허물을 벗으니 아주 시원해하네",
       "images": [],
@@ -1565,7 +1512,10 @@ window.MASTER_DATA = {
           "hanja": "蟬蛻",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "발산풍열약",
+      "efficacyKo": "소산풍열 리인개음 투진식풍 해경",
+      "efficacyMnem": "매미 허물 벗고 목소리 트이며 시원하게 风 열을 날림"
     },
     {
       "id": "herb_1789200796343",
@@ -1573,18 +1523,16 @@ window.MASTER_DATA = {
       "name": "부평",
       "hanja": "浮萍",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "宣散風熱 透疹止癢 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "부평 양아치들이 노는건 시원시원하다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "부평 발산풍열약 - 부평 양아치들이 노는건 시원시원하다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "발산풍열약",
+      "efficacyKo": "선산풍열 투진지양 이수소종",
+      "efficacyMnem": "부평 양아치들 풍열 흩트리고 땀내며 이수소종"
     },
     {
       "id": "herb_1789200796344",
@@ -1592,18 +1540,16 @@ window.MASTER_DATA = {
       "name": "목적",
       "hanja": "木賊",
       "category": "발산풍열약",
-      "efficacy": "",
+      "efficacy": "疏散風熱 明目退翳 涼血止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "우리가 여름 휴가를 오는 목적 = 시원하게 발산풍열하려고"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "목적 발산풍열약 - 우리가 여름 휴가를 오는 목적 = 시원하게 발산풍열하려고",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "발산풍열약",
+      "efficacyKo": "소산풍열 명목퇴예 량혈지혈",
+      "efficacyMnem": "휴가 목적은 눈 맑아지고 시원하게 피 식히기"
     },
     {
       "id": "herb_1789200796345",
@@ -1611,14 +1557,9 @@ window.MASTER_DATA = {
       "name": "석고",
       "hanja": "石膏",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "清熱瀉火 除煩止渴 清熱收斂",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "돌덩이 같은 고등학생이 사와라는데"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "석고 청열사화약 - 돌덩이 같은 고등학생이 사와라는데",
       "images": [],
@@ -1679,7 +1620,10 @@ window.MASTER_DATA = {
           "hanja": "石膏",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열사화약",
+      "efficacyKo": "청열사화 제번지갈 청열수렴",
+      "efficacyMnem": "번지점프갈 청소년 열명 사오렴 (석고로 만든 헬멧) / 폐열천해 위열구토 구설생창 치간종통"
     },
     {
       "id": "herb_1789200796346",
@@ -1687,14 +1631,9 @@ window.MASTER_DATA = {
       "name": "지모",
       "hanja": "知母",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "清熱瀉火 滋陰潤燥",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "빵사와 그러지 뭐 (지모)"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "지모 청열사화약 - 빵사와 그러지 뭐 (지모)",
       "images": [],
@@ -1755,7 +1694,10 @@ window.MASTER_DATA = {
           "hanja": "知母",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열사화약",
+      "efficacyKo": "청열사화 자음윤조",
+      "efficacyMnem": "기분실열로 인한 고열번갈에 석고와 배합시 상수작용을 한다"
     },
     {
       "id": "herb_1789200796347",
@@ -1763,18 +1705,16 @@ window.MASTER_DATA = {
       "name": "괄루근",
       "hanja": "栝樓根",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "清熱生津 消腫排膿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "- 청열사화\n\n괄루는 청화열담약 - 인데 괄루근은 청열사화 괄루괄루거리는 초딩 빵셔틀시키기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "괄루근 - 청열사화<br><br>괄루는 청화열담약 - 인데 괄루근은 청열사화 괄루괄루거리는 초딩 빵셔틀시키기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열사화약",
+      "efficacyKo": "청열생진 소종배농",
+      "efficacyMnem": "청소년 열명이 생즙이 나오는 소중한 배노 하면서 괄호를 침 / 본초회언에 오장울열을 쫓아낸다고 함, 치갈의 요약 (이를 갈며 키운 소중한 배)"
     },
     {
       "id": "herb_1789200796348",
@@ -1782,14 +1722,9 @@ window.MASTER_DATA = {
       "name": "치자",
       "hanja": "梔子",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "瀉火除煩 清熱利濕 涼血解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "한대 치면서 빵사와"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "치자 청열사화약 - 한대 치면서 빵사와",
       "images": [],
@@ -1899,7 +1834,10 @@ window.MASTER_DATA = {
           "hanja": "梔子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열사화약",
+      "efficacyKo": "사화제번 청열이습 량혈해독",
+      "efficacyMnem": "사화라는 쟤 뻔뻔한 습관을 보니 청소년이 이 습관이 안들도록 해독해주자 / 사화제번 - 열병의 심번 고열황달, 량혈해독 - 혈열출혈"
     },
     {
       "id": "herb_1789200796349",
@@ -1907,14 +1845,9 @@ window.MASTER_DATA = {
       "name": "노근",
       "hanja": "蘆根",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "清熱生津 止嘔除煩",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "노가다 근육맨까지 나한테 빵 사와래"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "노근 청열사화약 - 노가다 근육맨까지 나한테 빵 사와래",
       "images": [],
@@ -1933,7 +1866,10 @@ window.MASTER_DATA = {
           "hanja": "蘆根",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열사화약",
+      "efficacyKo": "청열생진 지구제번",
+      "efficacyMnem": "지구 burn again 생즙이 나오는 녹은 지구 / 열병으로 인한 상진 번열구갈 위열구토 폐열해수"
     },
     {
       "id": "herb_1789200796350",
@@ -1941,14 +1877,9 @@ window.MASTER_DATA = {
       "name": "죽엽",
       "hanja": "竹葉",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "清熱生津 除煩利尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "빵 사와 (사화) 죽여버린다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "죽엽 청열사화약 - 빵 사와 (사화) 죽여버린다",
       "images": [],
@@ -1988,7 +1919,10 @@ window.MASTER_DATA = {
           "hanja": "竹葉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열사화약",
+      "efficacyKo": "청열생진 제번리뇨",
+      "efficacyMnem": "빵 사와 안 오면 죽여버리고 이뇨시켜버림"
     },
     {
       "id": "herb_1789200796351",
@@ -1996,18 +1930,16 @@ window.MASTER_DATA = {
       "name": "담죽엽",
       "hanja": "淡竹葉",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "清熱除煩 利尿通淋",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "죽엽과 같은 스토리"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "담죽엽 청열사화약 - 죽엽과 같은 스토리",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열사화약",
+      "efficacyKo": "청열제번 리뇨통림",
+      "efficacyMnem": "죽엽이라 제번리뇨 도둑이 숲을 지나 도망가서 담에 죽여"
     },
     {
       "id": "herb_1789200796352",
@@ -2015,18 +1947,16 @@ window.MASTER_DATA = {
       "name": "하고초",
       "hanja": "夏枯草",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "清肝火 散郁結 降血壓",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "하이고 또 빵사오라네"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "하고초 청열사화약 - 하이고 또 빵사오라네<br>",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열사화약",
+      "efficacyKo": "청간화 산울결 강혈압",
+      "efficacyMnem": "하이고 산에서 울고 풀어라 혈압 낮추고 / 청간화 - 간열에 속하는 고혈압병증을 치료"
     },
     {
       "id": "herb_1789200796353",
@@ -2034,18 +1964,16 @@ window.MASTER_DATA = {
       "name": "밀몽화",
       "hanja": "密蒙花",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "清熱瀉火 養肝明目 退翳",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년들이 몰래 몽정함 싼 느낌 청열 싸화"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "밀몽화 청열사화약 - 청소년들이 몰래 몽정함 싼 느낌 청열 싸화",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열사화약",
+      "efficacyKo": "청열사화 양간명목 퇴예",
+      "efficacyMnem": "몰래 몽정하고 눈 맑아지게 청열사화"
     },
     {
       "id": "herb_1789200796354",
@@ -2053,18 +1981,16 @@ window.MASTER_DATA = {
       "name": "청상자",
       "hanja": "靑葙子",
       "category": "청열사화약",
-      "efficacy": "",
+      "efficacy": "清肝瀉火 明目退翳",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년 상급 자녀 (일진) 야 빵 사와"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "청상자 청열사화약 - 청소년 상급 자녀 (일진) 야 빵 사와",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열사화약",
+      "efficacyKo": "청간사화 명목퇴예",
+      "efficacyMnem": "저 상자만 치우면 명목상 퇴근 예~~~"
     },
     {
       "id": "herb_1789200796355",
@@ -2072,14 +1998,9 @@ window.MASTER_DATA = {
       "name": "황금",
       "hanja": "黃芩",
       "category": "청열조습약",
-      "efficacy": "",
+      "efficacy": "清熱燥濕 瀉火解毒 止血 安胎",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "황금을 보니 조급해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "황금 청열조습약 - 황금을 보니 조급해짐",
       "images": [],
@@ -2259,7 +2180,10 @@ window.MASTER_DATA = {
           "hanja": "黃芩",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열조습약",
+      "efficacyKo": "청열조습 사화해독 지혈 안태",
+      "efficacyMnem": "지 혀를 넣는 저 습관을 사과해도 안태워"
     },
     {
       "id": "herb_1789200796356",
@@ -2267,14 +2191,9 @@ window.MASTER_DATA = {
       "name": "황련",
       "hanja": "黃連",
       "category": "청열조습약",
-      "efficacy": "",
+      "efficacy": "清熱燥濕 瀉火解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "황당한 년과 같이 있으려니 조급해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "황련 청열조습약 - 황당한 년과 같이 있으려니 조급해짐",
       "images": [],
@@ -2363,7 +2282,10 @@ window.MASTER_DATA = {
           "hanja": "黃連",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열조습약",
+      "efficacyKo": "청열조습 사화해독",
+      "efficacyMnem": "심화를 사하고 중초의 열을 청한다"
     },
     {
       "id": "herb_1789200796357",
@@ -2371,14 +2293,9 @@ window.MASTER_DATA = {
       "name": "황백",
       "hanja": "黃柏",
       "category": "청열조습약",
-      "efficacy": "",
+      "efficacy": "清熱燥濕 瀉火解毒 清退虛熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "황제였다가 백수가 되니 조급해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "황백 청열조습약 - 황제였다가 백수가 되니 조급해짐",
       "images": [],
@@ -2425,7 +2342,10 @@ window.MASTER_DATA = {
           "hanja": "黃柏",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열조습약",
+      "efficacyKo": "청열조습 사화해독 청퇴허열",
+      "efficacyMnem": "퇴출당해서 헐… 황당하게 백수됨"
     },
     {
       "id": "herb_1789200796358",
@@ -2433,14 +2353,9 @@ window.MASTER_DATA = {
       "name": "용담초",
       "hanja": "龍膽草",
       "category": "청열조습약",
-      "efficacy": "",
+      "efficacy": "清熱燥濕 瀉肝定驚",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "용의 쓸개(용담)를 훔치려다 용이 깨어나서 엄청 조급해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "용담초 청열조습약 - 용의 쓸개(용담)를 훔치려다 용이 깨어나서 엄청 조급해짐",
       "images": [],
@@ -2452,7 +2367,10 @@ window.MASTER_DATA = {
           "hanja": "龍膽草",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열조습약",
+      "efficacyKo": "청열조습 사간정경",
+      "efficacyMnem": "용감한 싹안정형 / 청열조습 - 습열황달, 간경의 열성 하초습열을 치료하는 약물"
     },
     {
       "id": "herb_1789200796359",
@@ -2460,14 +2378,9 @@ window.MASTER_DATA = {
       "name": "고삼",
       "hanja": "苦蔘",
       "category": "청열조습약",
-      "efficacy": "",
+      "efficacy": "清熱燥濕 殺蟲 利尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "고삼들이 조급해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "고삼 청열조습약 - 고삼들이 조급해",
       "images": [],
@@ -2479,7 +2392,10 @@ window.MASTER_DATA = {
           "hanja": "苦參",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열조습약",
+      "efficacyKo": "청열조습 살충 리뇨",
+      "efficacyMnem": "고삼이 독서실에 벌레 잡다가 오줌 쌈 / 하초습열 치료"
     },
     {
       "id": "herb_1789200796360",
@@ -2487,18 +2403,16 @@ window.MASTER_DATA = {
       "name": "백선피",
       "hanja": "白鮮皮",
       "category": "청열조습약",
-      "efficacy": "",
+      "efficacy": "清熱燥濕 祛風解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "허옇게 피말릴때까지 조습해버리기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백선피 청열조습약 - 허옇게 피말릴때까지 조습해버리기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열조습약",
+      "efficacyKo": "청열조습 거풍해독",
+      "efficacyMnem": "허얗게 피말릴 때까지 습기 제거하고 풍 해독"
     },
     {
       "id": "herb_1789200796361",
@@ -2506,18 +2420,16 @@ window.MASTER_DATA = {
       "name": "대두황권",
       "hanja": "大豆黃卷",
       "category": "청열조습약",
-      "efficacy": "",
+      "efficacy": "清熱利濕 解表祛暑",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "대두 청년한테 시술을 황급히 권함 그래서 조급해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대두황권 청열조습약 - 대두 청년한테 시술을 황급히 권함 그래서 조급해짐",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열조습약",
+      "efficacyKo": "청열이습 해표거서",
+      "efficacyMnem": "대두 청년 조급하게 해표하고 거서"
     },
     {
       "id": "herb_1789200796362",
@@ -2525,14 +2437,9 @@ window.MASTER_DATA = {
       "name": "생지황",
       "hanja": "生地黃",
       "category": "청열양혈약",
-      "efficacy": "",
+      "efficacy": "清熱涼血 生津止渴",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "지가 황제의 핏줄(혈통)인줄 아는 양"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "생지황 청열양혈약 - 지가 황제의 핏줄(혈통)인줄 아는 양",
       "images": [],
@@ -2677,7 +2584,10 @@ window.MASTER_DATA = {
           "hanja": "生地黃",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열양혈약",
+      "efficacyKo": "청열량혈 생진지갈",
+      "efficacyMnem": "생쥐인지가 … 차갑게 얼어붙음… 생쥐면 황당하다"
     },
     {
       "id": "herb_1789200796363",
@@ -2685,14 +2595,9 @@ window.MASTER_DATA = {
       "name": "건지황",
       "hanja": "乾地黃",
       "category": "청열양혈약",
-      "efficacy": "",
+      "efficacy": "清熱涼血 養陰生津",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "지가 황제의 핏줄(혈통)인줄 아는 양"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "건지황 청열양혈약 - 지가 황제의 핏줄(혈통)인줄 아는 양",
       "images": [],
@@ -2711,7 +2616,10 @@ window.MASTER_DATA = {
           "hanja": "乾地黃",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열양혈약",
+      "efficacyKo": "청열량혈 양음생진",
+      "efficacyMnem": "양고기는 음 생으로 먹는게 진짜다"
     },
     {
       "id": "herb_1789200796364",
@@ -2719,14 +2627,9 @@ window.MASTER_DATA = {
       "name": "현삼",
       "hanja": "玄蔘",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "清熱養陰 解毒散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청열양혈약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "현삼 청열양혈약",
       "images": [],
@@ -2766,7 +2669,10 @@ window.MASTER_DATA = {
           "hanja": "玄參",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열양혈약",
+      "efficacyKo": "청열양음 해독산결",
+      "efficacyMnem": "스크럽 산걸 해도 음양이(어둡고 밝은게) 안지워져 / 자음강화 연견산결"
     },
     {
       "id": "herb_1789200796365",
@@ -2774,14 +2680,9 @@ window.MASTER_DATA = {
       "name": "목단피",
       "hanja": "牡丹皮",
       "category": "청열양혈약",
-      "efficacy": "",
+      "efficacy": "清熱涼血 活血散瘀",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "양의 피를 빼기 위해 목을 매달아 피를 뺐다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "목단피 청열양혈약 - 양의 피를 빼기 위해 목을 매달아 피를 뺐다",
       "images": [],
@@ -2863,7 +2764,10 @@ window.MASTER_DATA = {
           "hanja": "牡丹皮",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열양혈약",
+      "efficacyKo": "청열량혈 활혈산어",
+      "efficacyMnem": "아직 활발한 산 물고기를 열을 빼고 피를 차갑게 목매달아 피를 뺀다"
     },
     {
       "id": "herb_1789200796366",
@@ -2871,18 +2775,16 @@ window.MASTER_DATA = {
       "name": "자초",
       "hanja": "紫草",
       "category": "청열양혈약",
-      "efficacy": "",
+      "efficacy": "清熱涼血 活血解毒 透疹",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "자초가 푸른느낌 자초만뜯어먹는 양"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "자초 청열양혈약 - 자초가 푸른느낌 자초만뜯어먹는 양",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열양혈약",
+      "efficacyKo": "청열량혈 활혈해독 투진",
+      "efficacyMnem": "자초 뜯어먹는 양이 피 식히고 해독"
     },
     {
       "id": "herb_1789200796367",
@@ -2890,14 +2792,9 @@ window.MASTER_DATA = {
       "name": "금은화",
       "hanja": "金銀花",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "疏散風熱 清熱解毒 涼血止痢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "너무 금은화처럼 돈만 탐하는건 독이된다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "금은화 청열해독약 - 너무 금은화처럼 돈만 탐하는건 독이된다",
       "images": [],
@@ -2923,7 +2820,10 @@ window.MASTER_DATA = {
           "hanja": "金銀花",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열해독약",
+      "efficacyKo": "소산풍열 청열해독 량혈지리",
+      "efficacyMnem": "소풍가서 청소년 도박중독이 도박중에 차가운피로 지리게 잘함 / 소산풍열 - 외감풍열 온병초기의 발열, 청열해독 - 창옹절정, 량혈지리 - 혈리혈변"
     },
     {
       "id": "herb_1789200796368",
@@ -2931,18 +2831,16 @@ window.MASTER_DATA = {
       "name": "인동등",
       "hanja": "忍冬藤",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 疏風通絡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "인터넷 동영상 쇼츠 릴스 중독 해독"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "인동등 청열해독약 - 인터넷 동영상 쇼츠 릴스 중독 해독",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 소풍통락",
+      "efficacyMnem": "동영상 중독 해독하고 바람통하게 통락"
     },
     {
       "id": "herb_1789200796369",
@@ -2950,14 +2848,9 @@ window.MASTER_DATA = {
       "name": "연교",
       "hanja": "連翹",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 消癰散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "해독을 위해 배를 갈라서 연교"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "연교 청열해독약 - 해독을 위해 배를 갈라서 연교",
       "images": [],
@@ -3025,7 +2918,10 @@ window.MASTER_DATA = {
           "hanja": "連翹",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 소옹산결",
+      "efficacyMnem": "소 오늘 산걸 해독하려고 배를 연교 창가의 문을 연교 / 청열해독 - 외감풍열 혹은 온병의 초기, 소옹산결 - 외상내옹, 라력을 치료"
     },
     {
       "id": "herb_1789200796370",
@@ -3033,18 +2929,16 @@ window.MASTER_DATA = {
       "name": "포공영",
       "hanja": "蒲公英",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 消腫散結 利濕通淋 消乳通乳",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "4대 공영방송 sbs kbs mbc 등등에서 유해가스 해독하라는 긴급방송을 한다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "포공영 청열해독약 - 4대 공영방송 sbs kbs mbc 등등에서 유해가스 해독하라는 긴급방송을 한다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 소종산결 리습통림 소울통유",
+      "efficacyMnem": "진솔이의 화를 풀려고 네가지 공을 들였다"
     },
     {
       "id": "herb_1789200796371",
@@ -3052,18 +2946,16 @@ window.MASTER_DATA = {
       "name": "자화지정",
       "hanja": "紫花地丁",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "清熱解毒 涼血消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청열해독약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "자화지정 청열해독약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 량혈소종",
+      "efficacyMnem": "자지정화하고 독 풀고 소종"
     },
     {
       "id": "herb_1789200796372",
@@ -3071,18 +2963,16 @@ window.MASTER_DATA = {
       "name": "대청엽",
       "hanja": "大靑葉",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 涼血消斑",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "대왕 청개구리의 독을 해독"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대청엽 청열해독약 - 대왕 청개구리의 독을 해독",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 량혈소반",
+      "efficacyMnem": "대청개구리 독 해독하고 피 식힘"
     },
     {
       "id": "herb_1789200796373",
@@ -3090,18 +2980,16 @@ window.MASTER_DATA = {
       "name": "판람근",
       "hanja": "板藍根",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 涼血利咽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "마약을 판 사람 해독"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "판람근 청열해독약 - 마약을 판 사람 해독",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 량혈리인",
+      "efficacyMnem": "마약 판 사람 독 해독하고 목구멍 리인"
     },
     {
       "id": "herb_1789200796374",
@@ -3109,18 +2997,16 @@ window.MASTER_DATA = {
       "name": "청대",
       "hanja": "靑黛",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 涼血消斑 清肝瀉火 定驚",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년 대표 출신이 성인이 되고 불법약물에 손을 대 해독해야함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "청대 청열해독약 - 청소년 대표 출신이 성인이 되고 불법약물에 손을 대 해독해야함",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 량혈소반 청간사화 정경",
+      "efficacyMnem": "청대표 약물 중독 해독하고 간화 내림"
     },
     {
       "id": "herb_1789200796375",
@@ -3128,14 +3014,9 @@ window.MASTER_DATA = {
       "name": "우황",
       "hanja": "牛黃",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清心解毒 化痰開竅 息風止痙",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "우황청심원 먹고 숙취해독"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "우황 청열해독약 - 우황청심원 먹고 숙취해독",
       "images": [],
@@ -3154,7 +3035,10 @@ window.MASTER_DATA = {
           "hanja": "牛黃",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열해독약",
+      "efficacyKo": "청심해독 화담개규 식풍지경",
+      "efficacyMnem": "우황 먹고 마음 청정 해독하고 구멍 개규"
     },
     {
       "id": "herb_1789200796376",
@@ -3162,18 +3046,16 @@ window.MASTER_DATA = {
       "name": "마치현",
       "hanja": "馬齒莧",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 涼血止血 止痢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "말의 이빨에 물려 독이 퍼지기 전에 해독"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "마치현 청열해독약 - 말의 이빨에 물려 독이 퍼지기 전에 해독",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 량혈지혈 지리",
+      "efficacyMnem": "말 이빨 독 해독하고 피 지혈"
     },
     {
       "id": "herb_1789200796377",
@@ -3181,14 +3063,9 @@ window.MASTER_DATA = {
       "name": "백두옹",
       "hanja": "白頭翁",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 涼血止痢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백두산 옹달샘물 마시고 해독~!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백두옹 청열해독약 - 백두산 옹달샘물 마시고 해독~!",
       "images": [],
@@ -3200,7 +3077,10 @@ window.MASTER_DATA = {
           "hanja": "白頭翁",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 량혈지리",
+      "efficacyMnem": "열독하리 치료 / 젊은 뜨거운피 반대 차가운피 청소년때의 독기까지 빠짐"
     },
     {
       "id": "herb_1789200796471",
@@ -3208,14 +3088,9 @@ window.MASTER_DATA = {
       "name": "진피",
       "hanja": "陳皮",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "理氣健脾 燥濕化痰",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "이기적인놈을 진짜 피날때까지 팸"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "진피 이기약 - 이기적인놈을 진짜 피날때까지 팸",
       "images": [],
@@ -3367,7 +3242,10 @@ window.MASTER_DATA = {
           "hanja": "陳皮",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "리기조중 조습화담",
+      "efficacyMnem": "존나습하다 비가 조준해서 오는거처럼 진짜 피하기 힘들다 / 비폐경의 기분약으로 방향성비, 생강죽여 반하복령 창출후박 배합"
     },
     {
       "id": "herb_1789200796379",
@@ -3375,14 +3253,9 @@ window.MASTER_DATA = {
       "name": "패장초",
       "hanja": "敗醬草",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "排膿祛瘀 清熱解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "패배한 장수의 화병을 해독해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "패장초 청열해독약 - 패배한 장수의 화병을 해독해",
       "images": [],
@@ -3394,7 +3267,10 @@ window.MASTER_DATA = {
           "hanja": "敗醬草",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청열해독약",
+      "efficacyKo": "배농거어 청열해독",
+      "efficacyMnem": "배신한놈 생기사라질때까지 패장 / 배농 생기"
     },
     {
       "id": "herb_1789200796380",
@@ -3402,18 +3278,16 @@ window.MASTER_DATA = {
       "name": "백화사설초",
       "hanja": "白花蛇舌草",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 利濕通淋",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백화 뱀 한테 물린 독 해독"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백화사설초 청열해독약 - 백화 뱀 한테 물린 독 해독",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 이습통림",
+      "efficacyMnem": "뱀독 해독하고 이습통림"
     },
     {
       "id": "herb_1789200796381",
@@ -3421,18 +3295,16 @@ window.MASTER_DATA = {
       "name": "웅담",
       "hanja": "熊膽",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 止痙 明目退翳",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "웅담은 곰의 해독 작용을 한다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "웅담 청열해독약 - 웅담은 곰의 해독 작용을 한다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 지경 명목퇴예",
+      "efficacyMnem": "너무 집가고싶은 지경 명목상 퇴근 나 간담 ~ 웅 담에봐 / 청열해독 - 열독창옹 치창종통, 지경 - 간담경에 들어가 울열을 청설하고 경련을 억제, 명목퇴예 - 목적종통 수명(눈부심)"
     },
     {
       "id": "herb_1789200796382",
@@ -3440,18 +3312,16 @@ window.MASTER_DATA = {
       "name": "백렴",
       "hanja": "白蘞",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "斂瘡生肌 清熱解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "독버섯을 백마리 염소가 먹고 싹다 폐사 해독해야해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백렴 청열해독약 - 독버섯을 백마리 염소가 먹고 싹다 폐사 해독해야해",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "렴창생기 청열해독",
+      "efficacyMnem": "창세기 백번 정독 (청독) / 열독옹종 수화탕상(화상) 치료"
     },
     {
       "id": "herb_1789200796383",
@@ -3459,18 +3329,16 @@ window.MASTER_DATA = {
       "name": "누로",
       "hanja": "漏蘆",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 排膿通乳 舒筋通絡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오줌 누러 가서 독을 다 뺀다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "누로 청열해독약 - 오줌 누러 가서 독을 다 뺀다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 배농통유 서근통락",
+      "efficacyMnem": "오줌 누러 가서 독 빼고 배농통유"
     },
     {
       "id": "herb_1789200796384",
@@ -3478,18 +3346,16 @@ window.MASTER_DATA = {
       "name": "산자고",
       "hanja": "山慈菇",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 化痰散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "산에서 자란 고딩은 자체적으로 해독능력이 있어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "산자고 청열해독약 - 산에서 자란 고딩은 자체적으로 해독능력이 있어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 화담산결",
+      "efficacyMnem": "산 고딩 독 해독하고 뭉친 것 산결"
     },
     {
       "id": "herb_1789200796385",
@@ -3497,18 +3363,16 @@ window.MASTER_DATA = {
       "name": "녹두",
       "hanja": "綠豆",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 消暑利水",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "독때문에 대가리가 초록색이 됨"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "녹두 청열해독약 - 독때문에 대가리가 초록색이 됨",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 소서리수",
+      "efficacyMnem": "독 풀고 더위 식히는 녹두"
     },
     {
       "id": "herb_1789200796386",
@@ -3516,18 +3380,16 @@ window.MASTER_DATA = {
       "name": "위릉채",
       "hanja": "委陵菜",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 涼血止痢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "위험한 왕릉 채굴하다가 미이라의 독에 걸려 해독"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "위릉채 청열해독약 - 위험한 왕릉 채굴하다가 미이라의 독에 걸려 해독",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 량혈지리",
+      "efficacyMnem": "왕릉 미이라 독 해독하고 이질 멈춤"
     },
     {
       "id": "herb_1789200796387",
@@ -3535,18 +3397,16 @@ window.MASTER_DATA = {
       "name": "야국화",
       "hanja": "野菊花",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 疏風平肝",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "야밤에 국화차먹고 염증해독하기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "야국화 청열해독약 - 야밤에 국화차먹고 염증해독하기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 소풍평간",
+      "efficacyMnem": "야밤에 독 해독하고 간 평정"
     },
     {
       "id": "herb_1789200796388",
@@ -3554,18 +3414,16 @@ window.MASTER_DATA = {
       "name": "조휴",
       "hanja": "蚤休",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 消腫止痛 息風定驚",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "조휴일의 노래를 들으면 청소년들의 귀가 해독된다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "조휴 청열해독약 - 조휴일의 노래를 들으면 청소년들의 귀가 해독된다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 소종지통 식풍정경",
+      "efficacyMnem": "휴일 노래 듣고 해독하고 지통"
     },
     {
       "id": "herb_1789200796389",
@@ -3573,18 +3431,16 @@ window.MASTER_DATA = {
       "name": "반변련",
       "hanja": "半邊蓮",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "利尿消腫 清熱解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "마약 중독돼 반병신련이 된놈을 해독해주자"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "반변련 청열해독약 - 마약 중독돼 반병신련이 된놈을 해독해주자",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "이뇨소종 청열해독",
+      "efficacyMnem": "소중이를 차서 반병신련을 만듦 / 소종"
     },
     {
       "id": "herb_1789200796390",
@@ -3592,18 +3448,16 @@ window.MASTER_DATA = {
       "name": "토복령",
       "hanja": "土茯苓",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "解毒 除濕 通利關節",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "토하는게 복어독때문인거같으니 해독하자"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "토복령 청열해독약 - 토하는게 복어독때문인거같으니 해독하자",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "해독 제습 통리관절",
+      "efficacyMnem": "복어독 해독하고 습 제거 관절 통리"
     },
     {
       "id": "herb_1789200796391",
@@ -3611,18 +3465,16 @@ window.MASTER_DATA = {
       "name": "어성초",
       "hanja": "魚腥草",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 排膿 利尿通淋",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "물고기 비린내나는 풀먹고 식중독 해독"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "어성초 청열해독약 - 물고기 비린내나는 풀먹고 식중독 해독",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 배농 이뇨통림",
+      "efficacyMnem": "폐경의 열독 청해 / 배농 이뇨"
     },
     {
       "id": "herb_1789200796392",
@@ -3630,18 +3482,16 @@ window.MASTER_DATA = {
       "name": "사간",
       "hanja": "射干",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 消痰利咽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "해독하러 약을 사간"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "사간 청열해독약 - 해독하러 약을 사간",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 소담리인",
+      "efficacyMnem": "약 사가서 독 해독하고 가래 삭힘"
     },
     {
       "id": "herb_1789200796393",
@@ -3649,18 +3499,16 @@ window.MASTER_DATA = {
       "name": "산두근",
       "hanja": "山豆根",
       "category": "청열해독약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 消腫利咽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년시절 연애는 독이다 두근두근 해독해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "산두근 청열해독약 - 청소년시절 연애는 독이다 두근두근 해독해",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청열해독약",
+      "efficacyKo": "청열해독 소종리인",
+      "efficacyMnem": "두근거리는 독 해독하고 목구멍 리인"
     },
     {
       "id": "herb_1789200796394",
@@ -3668,18 +3516,16 @@ window.MASTER_DATA = {
       "name": "청호",
       "hanja": "靑蒿",
       "category": "청허열약",
-      "efficacy": "",
+      "efficacy": "清熱截瘧 退虛熱 涼血 解暑",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "호랑이 연못에서 허열 싹 뺌"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "청호 청허열약 - 호랑이 연못에서 허열 싹 뺌",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청허열약",
+      "efficacyKo": "청열절학 퇴허열 양혈 해서",
+      "efficacyMnem": "호랑이 연못에서 허열 퇴장시키고 해서"
     },
     {
       "id": "herb_1789200796395",
@@ -3687,18 +3533,16 @@ window.MASTER_DATA = {
       "name": "백미",
       "hanja": "白薇",
       "category": "청허열약",
-      "efficacy": "",
+      "efficacy": "清熱涼血 利尿通淋 解毒療瘡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백미러에 귀신보고 허열 싹 사라짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백미 청허열약 - 백미러에 귀신보고 허열 싹 사라짐",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청허열약",
+      "efficacyKo": "청열량혈 이뇨통림 해독료창",
+      "efficacyMnem": "귀신 보고 허열 싹 사라지고 이뇨"
     },
     {
       "id": "herb_1789200796396",
@@ -3706,14 +3550,9 @@ window.MASTER_DATA = {
       "name": "지골피",
       "hanja": "地骨皮",
       "category": "청허열약",
-      "efficacy": "",
+      "efficacy": "涼血退蒸 清熱肺熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "땅보고 걷다 뼈와 피가 있는걸 보고 허열 싹 사라짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "지골피 청허열약 - 땅보고 걷다 뼈와 피가 있는걸 보고 허열 싹 사라짐",
       "images": [],
@@ -3732,7 +3571,10 @@ window.MASTER_DATA = {
           "hanja": "地骨皮",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청허열약",
+      "efficacyKo": "량혈퇴증 - 골증조열 혈열토뉵, 청설폐열 - 폐열해천",
+      "efficacyMnem": ""
     },
     {
       "id": "herb_1789200796397",
@@ -3740,18 +3582,16 @@ window.MASTER_DATA = {
       "name": "은시호",
       "hanja": "銀柴胡",
       "category": "청허열약",
-      "efficacy": "",
+      "efficacy": "清熱涼血 退虛熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "은색 시베리아 호랑이를 마주치니 허열이 싹 사라짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "은시호 청허열약 - 은색 시베리아 호랑이를 마주치니 허열이 싹 사라짐",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청허열약",
+      "efficacyKo": "청열량혈 퇴허열",
+      "efficacyMnem": "은호랑이 보고 허열 싹 퇴장"
     },
     {
       "id": "herb_1789200796398",
@@ -3759,18 +3599,16 @@ window.MASTER_DATA = {
       "name": "호황련",
       "hanja": "胡黃連",
       "category": "청허열약",
-      "efficacy": "",
+      "efficacy": "退虛熱 清濕熱 除骨蒸",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "호랑이 황제가 푸른 연못에서 시원하게 허열"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "호황련 청허열약 - 호랑이 황제가 푸른 연못에서 시원하게 허열",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청허열약",
+      "efficacyKo": "퇴허열 청습열 제골증",
+      "efficacyMnem": "황제 연못에서 허열 퇴장 습열 청소"
     },
     {
       "id": "herb_1789200796399",
@@ -3778,14 +3616,9 @@ window.MASTER_DATA = {
       "name": "대황",
       "hanja": "大黃",
       "category": "사하약 공하약",
-      "efficacy": "",
+      "efficacy": "瀉下通便 瀉火解毒 活血祛瘀 清熱利濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "큰 황금똥을 싸게함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대황 사하약 공하약 - 큰 황금똥을 싸게함",
       "images": [],
@@ -3916,7 +3749,10 @@ window.MASTER_DATA = {
           "hanja": "大黃",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "사하약 공하약",
+      "efficacyKo": "사하공적 이담 사화 청열해독 활혈거어",
+      "efficacyMnem": "대황님 뵈러 사하라 사막에 공무 볼적에 활발하게 걸어가는데 이담배좀 사화 / 사하공적 - 적체실증 적체편비, 사화 - 실화두통 목적, 활혈거어 - 경폐 징가"
     },
     {
       "id": "herb_1789200796400",
@@ -3924,14 +3760,9 @@ window.MASTER_DATA = {
       "name": "망초",
       "hanja": "芒硝",
       "category": "사하약",
-      "efficacy": "",
+      "efficacy": "瀉下通便 潤燥軟堅 清熱瀉火",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "시험 망친 이유는 폭풍 설사때문에ㅜㅜ"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "망초 사하약 - 시험 망친 이유는 폭풍 설사때문에ㅜㅜ",
       "images": [],
@@ -3985,7 +3816,10 @@ window.MASTER_DATA = {
           "hanja": "芒硝",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "사하약",
+      "efficacyKo": "사하 연견 청열사화 외용",
+      "efficacyMnem": "김연경선수가 경기망초 외용? 사하약 먹고 청열한테 지사약 사화 / 사하 연견 - 변비 적체복통, 외용 - 아간종통"
     },
     {
       "id": "herb_1789200796401",
@@ -3993,18 +3827,16 @@ window.MASTER_DATA = {
       "name": "노회",
       "hanja": "蘆薈",
       "category": "사하약 공하약",
-      "efficacy": "",
+      "efficacy": "瀉下通便 清肝火 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "너 회만 먹으면 설사싼다며"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "노회 사하약 공하약 - 너 회만 먹으면 설사싼다며",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "사하약 공하약",
+      "efficacyKo": "사하통변 청간화 살충",
+      "efficacyMnem": "너 회먹기전에 살충약 먹어 안그럼 사하 똥변 지려 청어에 간을 해? 화내면서 노회 / 사하통변 청간화 - 치열결변비 부녀경폐, 살충 - 완선(피부질환)에 외용"
     },
     {
       "id": "herb_1789200796402",
@@ -4012,14 +3844,9 @@ window.MASTER_DATA = {
       "name": "화마인",
       "hanja": "火麻仁",
       "category": "윤하약",
-      "efficacy": "",
+      "efficacy": "潤腸通便 滋養補虛 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "똥이 안나와서 화 마이 났다 화마인 먹고 윤하"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "화마인 윤하약 - 똥이 안나와서 화 마이 났다 화마인 먹고 윤하",
       "images": [],
@@ -4031,7 +3858,10 @@ window.MASTER_DATA = {
           "hanja": "火麻仁",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "윤하약",
+      "efficacyKo": "윤장통편 윤조 살충",
+      "efficacyMnem": "윤석열나오는장면 통편집하고 윤조 나와 = 모두 살충시킴 화마이나서"
     },
     {
       "id": "herb_1789200796403",
@@ -4039,18 +3869,16 @@ window.MASTER_DATA = {
       "name": "욱리인",
       "hanja": "郁李仁",
       "category": "사하약 윤하약",
-      "efficacy": "",
+      "efficacy": "潤腸通便 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "욱!!!하고 똥을 쑥 싸버려"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "욱리인 사하약 윤하약 - 욱!!!하고 똥을 쑥 싸버려",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "사하약 윤하약",
+      "efficacyKo": "윤장통편 이수소종",
+      "efficacyMnem": "줄서는데 노인이 자양보허 자네가 양보혀~ 욱함"
     },
     {
       "id": "herb_1789200796404",
@@ -4058,14 +3886,9 @@ window.MASTER_DATA = {
       "name": "감수",
       "hanja": "甘遂",
       "category": "사하약",
-      "efficacy": "",
+      "efficacy": "瀉水逐飲 消腫散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "감당안되게 수돗물처럼 설사가 쏟아진다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "감수 사하약 - 감당안되게 수돗물처럼 설사가 쏟아진다",
       "images": [],
@@ -4084,7 +3907,10 @@ window.MASTER_DATA = {
           "hanja": "甘遂",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "사하약",
+      "efficacyKo": "사수축음 소종산결",
+      "efficacyMnem": "감당 안 되게 수돗물 설사 쏟아짐"
     },
     {
       "id": "herb_1789200796405",
@@ -4092,14 +3918,9 @@ window.MASTER_DATA = {
       "name": "대극",
       "hanja": "大戟",
       "category": "사하약",
-      "efficacy": "",
+      "efficacy": "瀉水逐飲 消腫散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "설사때매 약속에 늦어서 여친이 극대노"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대극 사하약 - 설사때매 약속에 늦어서 여친이 극대노",
       "images": [],
@@ -4111,7 +3932,10 @@ window.MASTER_DATA = {
           "hanja": "大戟",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "사하약",
+      "efficacyKo": "사수축음 소종산결",
+      "efficacyMnem": "늦어서 극대노 설사 사수"
     },
     {
       "id": "herb_1789200796406",
@@ -4119,14 +3943,9 @@ window.MASTER_DATA = {
       "name": "원화",
       "hanja": "芫花",
       "category": "사하약",
-      "efficacy": "",
+      "efficacy": "瀉水逐飲 祛痰止咳 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "푸른주스 원샷하고 화장실에서 설사"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "원화 사하약 - 푸른주스 원샷하고 화장실에서 설사",
       "images": [],
@@ -4138,7 +3957,10 @@ window.MASTER_DATA = {
           "hanja": "芫花",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "사하약",
+      "efficacyKo": "사화축수 해독살충",
+      "efficacyMnem": "꽃좀 사화축수있곘어? 살충해도 괜찮은놈으로"
     },
     {
       "id": "herb_1789200796407",
@@ -4146,18 +3968,16 @@ window.MASTER_DATA = {
       "name": "견우자",
       "hanja": "牽牛子",
       "category": "사하약",
-      "efficacy": "",
+      "efficacy": "瀉下逐水 消積殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "설사때매 직녀만나러 못감"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "견우자 사하약 - 설사때매 직녀만나러 못감",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "사하약",
+      "efficacyKo": "사하축수 소적살충",
+      "efficacyMnem": "견우 설사 때문에 직녀 못 만남"
     },
     {
       "id": "herb_1789200796408",
@@ -4165,18 +3985,16 @@ window.MASTER_DATA = {
       "name": "상륙",
       "hanja": "商陸",
       "category": "사하약",
-      "efficacy": "",
+      "efficacy": "瀉水消腫 通利二便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "상륙작전 시작인데 너 어디가냐? 설사하러"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "상륙 사하약 - 상륙작전 시작인데 너 어디가냐? 설사하러",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "사하약",
+      "efficacyKo": "사수소종 통리어변",
+      "efficacyMnem": "상륙작전 중 설사하러 어변 통리"
     },
     {
       "id": "herb_1789200796409",
@@ -4184,14 +4002,9 @@ window.MASTER_DATA = {
       "name": "파두",
       "hanja": "巴豆",
       "category": "사하약",
-      "efficacy": "",
+      "efficacy": "峻下冷積 祛痰利咽 外用蝕瘡 殺蟲 逐水 止瀉",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "똥꼬를 파도파도 또 싸네"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "파두 사하약 - 똥꼬를 파도파도 또 싸네",
       "images": [],
@@ -4210,7 +4023,10 @@ window.MASTER_DATA = {
           "hanja": "巴豆",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "사하약",
+      "efficacyKo": "사한적 거담 외용 식창 살충 축수 지사",
+      "efficacyMnem": "참 관찰하면 문종민의 매력이 파두파두 나와 / 축사하는 사람이 거기서 담배피던데 … 파두 상한적 있어? 외용? 식장 살충할려고 배탈은 지사정아니예여? (참관탈문 효능)"
     },
     {
       "id": "herb_1789200796410",
@@ -4218,18 +4034,16 @@ window.MASTER_DATA = {
       "name": "속수자",
       "hanja": "續隨子",
       "category": "준하축수약",
-      "efficacy": "",
+      "efficacy": "瀉下逐水 破血消癥 殺蟲 攻毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "속수무책으로 설사가 쏟아져내려버린다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "속수자 준하축수약 - 속수무책으로 설사가 쏟아져내려버린다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "준하축수약",
+      "efficacyKo": "사하축수 파혈소징 살충 공독",
+      "efficacyMnem": "속수무책으로 팍 혈당스파이크 와서 쓰러짐 혼자라 고독하니 살충하게 사화줄수 있겠어? / 어혈적취 공하, 어혈경폐 징하비괴 치료"
     },
     {
       "id": "herb_1789200796411",
@@ -4237,14 +4051,9 @@ window.MASTER_DATA = {
       "name": "독활",
       "hanja": "獨活",
       "category": "거풍습지통약",
-      "efficacy": "",
+      "efficacy": "祛風濕 止痛 解表",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "독하게 싸워봤지만 졌어 지통"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "독활 거풍습지통약 - 독하게 싸워봤지만 졌어 지통",
       "images": [],
@@ -4284,7 +4093,10 @@ window.MASTER_DATA = {
           "hanja": "獨活",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "거풍습지통약",
+      "efficacyKo": "거풍습 지통 해표",
+      "efficacyMnem": "족소음경에 작용하여 복풍두통치료 / 풍습 거부 지가 통이래 내가 해군대표다"
     },
     {
       "id": "herb_1789200796412",
@@ -4292,18 +4104,16 @@ window.MASTER_DATA = {
       "name": "위령선",
       "hanja": "威靈仙",
       "category": "거풍습지통약",
-      "efficacy": "",
+      "efficacy": "祛風濕 通經絡 止痺痛 消痰逐飲 治骨鯁",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "위로를 해주며 눈물을 닦고 아픈마음 사라지게"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "위령선 거풍습지통약 - 위로를 해주며 눈물을 닦고 아픈마음 사라지게",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습지통약",
+      "efficacyKo": "거풍습 통경락 지비통 소담축음 치골경",
+      "efficacyMnem": "풍습으로 통경 락페스티벌에 지각한 비의 통곡소리에 소가 담을 넘어 축사로 음메하며 가는걸 시골 경찰들이 위력적인 경비선 (위령선)을 쳤다 / 풍습비통 관절굴신불리 제골경"
     },
     {
       "id": "herb_1789200796413",
@@ -4311,14 +4121,9 @@ window.MASTER_DATA = {
       "name": "방기",
       "hanja": "防己",
       "category": "거풍습지통약",
-      "efficacy": "",
+      "efficacy": "祛風濕 止痛 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "습한 똥방귀에 머리아플정도… 풍습하고 지통"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "방기 거풍습지통약 - 습한 똥방귀에 머리아플정도… 풍습하고 지통",
       "images": [],
@@ -4330,7 +4135,10 @@ window.MASTER_DATA = {
           "hanja": "防己",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "거풍습지통약",
+      "efficacyKo": "거풍습 지통 리수소종",
+      "efficacyMnem": "거풍습 지통에 물방귀낌 / 풍습박통 수종각기"
     },
     {
       "id": "herb_1789200796414",
@@ -4338,14 +4146,9 @@ window.MASTER_DATA = {
       "name": "진교",
       "hanja": "秦艽",
       "category": "거풍습지통약",
-      "efficacy": "",
+      "efficacy": "祛風除濕 舒筋通絡 清虛熱 除蒸 利濕退黃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "싸움에서 진교.. 지통"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "진교 거풍습지통약 - 싸움에서 진교.. 지통",
       "images": [],
@@ -4364,7 +4167,10 @@ window.MASTER_DATA = {
           "hanja": "秦艽",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "거풍습지통약",
+      "efficacyKo": "거풍제습 서근통락 청허열 제증 이습퇴황",
+      "efficacyMnem": "청소년 무섭게 청허열 하던 너도 싸움에서 졌으니 퇴물이다…  / 거풍제습 서근통락(풍습비통), 청허열 제증(골증조열), 이습퇴황(습열황달)"
     },
     {
       "id": "herb_1789200796415",
@@ -4372,18 +4178,16 @@ window.MASTER_DATA = {
       "name": "해동피",
       "hanja": "海桐皮",
       "category": "거풍습지통약",
-      "efficacy": "",
+      "efficacy": "祛風濕 通經絡 殺蟲止癢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "고기해동할때 피안나오도록 거습하고 아프지않게 빠르게 죽여줌"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "해동피 거풍습지통약 - 고기해동할때 피안나오도록 거습하고 아프지않게 빠르게 죽여줌",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습지통약",
+      "efficacyKo": "거풍습 통경락 살충지양",
+      "efficacyMnem": "모든 경락에서 습기를 제거하고 살충제는 쓰지마라 해동할때 피 안나오게 하려면"
     },
     {
       "id": "herb_1789200796416",
@@ -4391,14 +4195,9 @@ window.MASTER_DATA = {
       "name": "초오",
       "hanja": "草烏",
       "category": "거풍습지통약",
-      "efficacy": "",
+      "efficacy": "祛風除濕 溫經止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "초등학교 오학년 뛰어놀다 다친놈 땀을 식혀주고 지통약줌"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "초오 거풍습지통약 - 초등학교 오학년 뛰어놀다 다친놈 땀을 식혀주고 지통약줌",
       "images": [],
@@ -4410,7 +4209,10 @@ window.MASTER_DATA = {
           "hanja": "草烏",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "거풍습지통약",
+      "efficacyKo": "거풍제습 온경지통",
+      "efficacyMnem": "거제풍습대로 놀아줬더니 온경지가 아프다… 초오 / 풍한습비 관절동통 심복냉통 한산작통"
     },
     {
       "id": "herb_1789200796417",
@@ -4418,18 +4220,16 @@ window.MASTER_DATA = {
       "name": "잠사",
       "hanja": "蠶沙",
       "category": "거풍습지통약",
-      "efficacy": "",
+      "efficacy": "祛風除濕 和胃化濁",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "자면서 죽으려고 제습기 틀어놓고 거풍습 후 아프지않게 사망"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "잠사 거풍습지통약 - 자면서 죽으려고 제습기 틀어놓고 거풍습 후 아프지않게 사망",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습지통약",
+      "efficacyKo": "거풍제습 화위화탁",
+      "efficacyMnem": "누에 똥으로 풍습 날리고 위장 화합"
     },
     {
       "id": "herb_1789200796418",
@@ -4437,18 +4237,16 @@ window.MASTER_DATA = {
       "name": "마전자",
       "hanja": "馬錢子",
       "category": "거풍습지통약",
-      "efficacy": "",
+      "efficacy": "通絡止痛 散結消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "말이 전자발찌 찬 발에 습기빼고 지통약 맥임"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "마전자 거풍습지통약 - 말이 전자발찌 찬 발에 습기빼고 지통약 맥임",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습지통약",
+      "efficacyKo": "통락지통 산결소종",
+      "efficacyMnem": "마비된 경락 통하게 하고 지통"
     },
     {
       "id": "herb_1789200796419",
@@ -4456,18 +4254,16 @@ window.MASTER_DATA = {
       "name": "모과",
       "hanja": "木瓜",
       "category": "거풍습서근활락약",
-      "efficacy": "",
+      "efficacy": "舒筋活絡 和濕化胃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "모가지(모과)를 비틀어도 유연하네"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "모과 거풍습서근활락약 - 모가지(모과)를 비틀어도 유연하네",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습서근활락약",
+      "efficacyKo": "서근활락 화습화위",
+      "efficacyMnem": "써근활로 떨어짐 화습… 화살이 위로 가네… 머가 잘못된걸까 / 서근활락(풍습비통 근맥구련 각기종통), 중초습사 토사전근"
     },
     {
       "id": "herb_1789200796420",
@@ -4475,18 +4271,16 @@ window.MASTER_DATA = {
       "name": "낙석등",
       "hanja": "絡石藤",
       "category": "거풍습서근활락약",
-      "efficacy": "",
+      "efficacy": "祛風通絡 涼血消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "낙석을 피해 유연히 움직임"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "낙석등 거풍습서근활락약 - 낙석을 피해 유연히 움직임",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습서근활락약",
+      "efficacyKo": "거풍통락 량혈소종",
+      "efficacyMnem": "낙석 피해서 유연하게 통락"
     },
     {
       "id": "herb_1789200796421",
@@ -4494,18 +4288,16 @@ window.MASTER_DATA = {
       "name": "사과락",
       "hanja": "絲瓜絡",
       "category": "거풍습서근활락약",
-      "efficacy": "",
+      "efficacy": "祛風 通絡 化痰",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "사과가 떨어지는걸 유연하게 피하기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "사과락 거풍습서근활락약 - 사과가 떨어지는걸 유연하게 피하기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습서근활락약",
+      "efficacyKo": "거풍 통락 화담",
+      "efficacyMnem": "수생 사과 떨어지는 것 유연하게 통락"
     },
     {
       "id": "herb_1789200796422",
@@ -4513,18 +4305,16 @@ window.MASTER_DATA = {
       "name": "상지",
       "hanja": "桑枝",
       "category": "거풍습서근활락약",
-      "efficacy": "",
+      "efficacy": "祛風濕 利關節",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "상체지방 마사지로 유연하고 부드럽게하기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "상지 거풍습서근활락약 - 상체지방 마사지로 유연하고 부드럽게하기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습서근활락약",
+      "efficacyKo": "거풍습 이관절",
+      "efficacyMnem": "상체 지방 마사지 유연하게 이관절"
     },
     {
       "id": "herb_1789200796423",
@@ -4532,18 +4322,16 @@ window.MASTER_DATA = {
       "name": "백화사",
       "hanja": "白花蛇",
       "category": "거풍습서근활락약",
-      "efficacy": "",
+      "efficacy": "祛風 通絡 定驚",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "흰 꽃뱀이 똬리 트는게 아주 유연해보인다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백화사 거풍습서근활락약 - 흰 꽃뱀이 똬리 트는게 아주 유연해보인다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습서근활락약",
+      "efficacyKo": "거풍 통락 정경",
+      "efficacyMnem": "꽃뱀 똬리 유연하게 통락"
     },
     {
       "id": "herb_1789200796424",
@@ -4551,18 +4339,16 @@ window.MASTER_DATA = {
       "name": "희렴",
       "hanja": "豨薟",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "祛風濕 通經絡 清熱解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "거풍습서근활락약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "희렴 거풍습서근활락약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습서근활락약",
+      "efficacyKo": "거풍습 통경락 청열해독",
+      "efficacyMnem": "힐신어서 염증 / 습해진 무좀 발을 경락마사지 & 청열해독"
     },
     {
       "id": "herb_1789200796425",
@@ -4570,18 +4356,16 @@ window.MASTER_DATA = {
       "name": "오초사",
       "hanja": "烏梢蛇",
       "category": "거풍습서근활락약",
-      "efficacy": "",
+      "efficacy": "祛風濕 通經絡 定驚抽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오초만에 마사지 완료"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "오초사 거풍습서근활락약 - 오초만에 마사지 완료",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습서근활락약",
+      "efficacyKo": "거풍습 통경락 정경휵",
+      "efficacyMnem": "정말 놀랐다 훅이 날아와서. 오초만에 사망 / 관절굴신부리 구급 지체마목 옹탄 치료"
     },
     {
       "id": "herb_1789200796426",
@@ -4589,18 +4373,16 @@ window.MASTER_DATA = {
       "name": "취오동",
       "hanja": "臭梧桐",
       "category": "거풍습서근활락약",
-      "efficacy": "",
+      "efficacy": "祛風除濕 止痛降壓",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "취해서 오들오들 얼어버린놈 마사지로 풀어줌"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "취오동 거풍습서근활락약 - 취해서 오들오들 얼어버린놈 마사지로 풀어줌",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습서근활락약",
+      "efficacyKo": "거풍제습 지통지양",
+      "efficacyMnem": "취해서 떨어진 반신불수 / 취했을땐 진통제먹는걸 지양해라 라는 거제풍습이 있다. (희렴과 상수작용)"
     },
     {
       "id": "herb_1789200796427",
@@ -4608,18 +4390,16 @@ window.MASTER_DATA = {
       "name": "오가피",
       "hanja": "五加皮",
       "category": "거풍습강근골약",
-      "efficacy": "",
+      "efficacy": "祛風濕 強筋骨 補肝腎 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "헬스장 오고 가며 피나게 노력하니 강근골됨"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "오가피 거풍습강근골약 - 헬스장 오고 가며 피나게 노력하니 강근골됨",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습강근골약",
+      "efficacyKo": "거풍습 강근골 보간신 리수소종",
+      "efficacyMnem": "하루에 헬스장피날때까지 다섯번가는게 풍습 강근골 리스한 소중한 차를 보관 신차 / 요슬연약 소아행지"
     },
     {
       "id": "herb_1789200796428",
@@ -4627,14 +4407,9 @@ window.MASTER_DATA = {
       "name": "상기생",
       "hanja": "桑寄生",
       "category": "거풍습강근골약",
-      "efficacy": "",
+      "efficacy": "祛風濕 補肝腎 強筋骨 安胎",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "상급 기생과 매일밤 운동하니 강근골해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "상기생 거풍습강근골약 - 상급 기생과 매일밤 운동하니 강근골해짐",
       "images": [],
@@ -4653,7 +4428,10 @@ window.MASTER_DATA = {
           "hanja": "桑寄生",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "거풍습강근골약",
+      "efficacyKo": "거풍습 보간신 강근골 안태",
+      "efficacyMnem": "상기생이기때문에 아까 그 차에 안태움"
     },
     {
       "id": "herb_1789200796429",
@@ -4661,18 +4439,16 @@ window.MASTER_DATA = {
       "name": "곡기생",
       "hanja": "槲寄生",
       "category": "거풍습강근골약",
-      "efficacy": "",
+      "efficacy": "祛風濕 補肝腎 強筋骨",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "밤마다 기생과 곡소리나게 하니 강해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "곡기생 거풍습강근골약 - 밤마다 기생과 곡소리나게 하니 강해짐",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "거풍습강근골약",
+      "efficacyKo": "거풍습 보간신 강근골",
+      "efficacyMnem": "밤마다 곡소리 내며 강근골"
     },
     {
       "id": "herb_1789200796430",
@@ -4680,14 +4456,9 @@ window.MASTER_DATA = {
       "name": "창출",
       "hanja": "蒼朮",
       "category": "방향화습약",
-      "efficacy": "",
+      "efficacy": "燥濕健脾 發汗 祛風濕 明目",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "창으로 출구를 뚫으니 환기되며 습기빠짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "창출 방향화습약 - 창으로 출구를 뚫으니 환기되며 습기빠짐",
       "images": [],
@@ -4755,7 +4526,10 @@ window.MASTER_DATA = {
           "hanja": "蒼朮",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "방향화습약",
+      "efficacyKo": "조습건비 발한 거풍습 제장명목",
+      "efficacyMnem": "비와서 졸라 습해서 쇼핑데이트 제가짱이다 명목상 저걸 사길 바란다"
     },
     {
       "id": "herb_1789200796431",
@@ -4763,14 +4537,9 @@ window.MASTER_DATA = {
       "name": "후박",
       "hanja": "厚朴",
       "category": "방향화습약",
-      "efficacy": "",
+      "efficacy": "燥濕行氣 下氣 消痰平喘",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "냄새가 너무 심해서 후.. 밖으로 나가야겠어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "후박 방향화습약 - 냄새가 너무 심해서 후.. 밖으로 나가야겠어",
       "images": [],
@@ -4866,7 +4635,10 @@ window.MASTER_DATA = {
           "hanja": "厚朴",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "방향화습약",
+      "efficacyKo": "소적 행기조습 하기 소담평천",
+      "efficacyMnem": "소싯적에 후나밖에 몰라 행복한기분좋습니다 소담평천 하기 소싯적 / 장위적체 습조기체 담음해천"
     },
     {
       "id": "herb_1789200796432",
@@ -4874,14 +4646,9 @@ window.MASTER_DATA = {
       "name": "곽향",
       "hanja": "藿香",
       "category": "방향화습약",
-      "efficacy": "",
+      "efficacy": "化濕 解表祛暑 止嘔",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "곽범 향기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "곽향 방향화습약 - 곽범 향기",
       "images": [],
@@ -4893,7 +4660,10 @@ window.MASTER_DATA = {
           "hanja": "藿香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "방향화습약",
+      "efficacyKo": "곽향 해표거서 지구 치선",
+      "efficacyMnem": "곽범형이 해군대표랑 싸우는데 해군대표가 치사하게 먼저 발포해서 지구 거기서 하면서 쫓아감 곽범 해군대표 둘다 남자라 성비가 개위태롭다 / 서습으로 인한 두혼흉민 오심구니 식욕부진"
     },
     {
       "id": "herb_1789200796433",
@@ -4901,14 +4671,9 @@ window.MASTER_DATA = {
       "name": "사인",
       "hanja": "砂仁",
       "category": "방향화습약",
-      "efficacy": "",
+      "efficacy": "行氣 化濕 健脾 溫中止嘔止瀉 理氣安胎",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "사인이 고독사였어… 방에 향기가 와우 …"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "사인 방향화습약 - 사인이 고독사였어… 방에 향기가 와우 …",
       "images": [],
@@ -4941,7 +4706,10 @@ window.MASTER_DATA = {
           "hanja": "砂仁",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "방향화습약",
+      "efficacyKo": "행기 화습 건비 온중지구지사 리기안태",
+      "efficacyMnem": "임신한 환자를 이기안태운게 사인이다 / 임신악조 태동부안"
     },
     {
       "id": "herb_1789200796434",
@@ -4949,18 +4717,16 @@ window.MASTER_DATA = {
       "name": "패란",
       "hanja": "佩蘭",
       "category": "방향화습약",
-      "efficacy": "",
+      "efficacy": "解暑 化濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "냄새난다고 팸"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "패란 방향화습약 - 냄새난다고 팸",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "방향화습약",
+      "efficacyKo": "해서 화습",
+      "efficacyMnem": "냄새 난다고 패서 습기 날림"
     },
     {
       "id": "herb_1789200796435",
@@ -4968,18 +4734,16 @@ window.MASTER_DATA = {
       "name": "백두구",
       "hanja": "白豆蔲",
       "category": "방향화습약",
-      "efficacy": "",
+      "efficacy": "行氣 化濕 健胃 溫胃止嘔",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백두산을 올라갔더니 공기의 향이 아주좋아"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백두구 방향화습약 - 백두산을 올라갔더니 공기의 향이 아주좋아",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "방향화습약",
+      "efficacyKo": "행기 화습 건위 온위지구",
+      "efficacyMnem": "지구위로(우주)로 가고싶어서 백두산 등반"
     },
     {
       "id": "herb_1789200796436",
@@ -4987,14 +4751,9 @@ window.MASTER_DATA = {
       "name": "초두구",
       "hanja": "草豆蔲",
       "category": "방향화습약",
-      "efficacy": "",
+      "efficacy": "燥濕行氣 溫中止嘔",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "양키캔들(초) 두고 (두구) 방에 향기좀 놔"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "초두구 방향화습약 - 양키캔들(초) 두고 (두구) 방에 향기좀 놔",
       "images": [],
@@ -5006,7 +4765,10 @@ window.MASTER_DATA = {
           "hanja": "草豆蔻",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "방향화습약",
+      "efficacyKo": "조습행기 온중지구",
+      "efficacyMnem": "초딩두명의 조는 습관 기여워 온중지구 머리가 지구 내핵까지 들어가겠어"
     },
     {
       "id": "herb_1789200796437",
@@ -5014,14 +4776,9 @@ window.MASTER_DATA = {
       "name": "초과",
       "hanja": "草果",
       "category": "방향화습약",
-      "efficacy": "",
+      "efficacy": "燥濕溫中 截瘧 特異惡臭",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "니 악취는 내 인내심을 초과했다 (애매)"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "초과 방향화습약 - 니 악취는 내 인내심을 초과했다 (애매)",
       "images": [],
@@ -5033,7 +4790,10 @@ window.MASTER_DATA = {
           "hanja": "草果",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "방향화습약",
+      "efficacyKo": "조습온중 절학",
+      "efficacyMnem": "내 인내심 초과한 악취 조습"
     },
     {
       "id": "herb_1789200796438",
@@ -5041,14 +4801,9 @@ window.MASTER_DATA = {
       "name": "복령",
       "hanja": "茯苓",
       "category": "이수소종약",
-      "efficacy": "",
+      "efficacy": "利水滲濕 健脾 安神",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "소중한 그녀를 보고 오렴"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "복령 이수소종약 - 소중한 그녀를 보고 오렴",
       "images": [],
@@ -5361,7 +5116,10 @@ window.MASTER_DATA = {
           "hanja": "茯苓",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이수소종약",
+      "efficacyKo": "리수삼습 건비 안신",
+      "efficacyMnem": "소변부리 비허설사 심계실면"
     },
     {
       "id": "herb_1789200796439",
@@ -5369,14 +5127,9 @@ window.MASTER_DATA = {
       "name": "저령",
       "hanja": "豬苓",
       "category": "이수소종약",
-      "efficacy": "",
+      "efficacy": "利水滲濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "저놈의 영혼까지 소중하게 대해야지"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "저령 이수소종약 - 저놈의 영혼까지 소중하게 대해야지",
       "images": [],
@@ -5395,7 +5148,10 @@ window.MASTER_DATA = {
           "hanja": "猪苓",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이수소종약",
+      "efficacyKo": "이수삼습 이수소종",
+      "efficacyMnem": "저놈 소중하게 영혼까지 소종"
     },
     {
       "id": "herb_1789200796440",
@@ -5403,14 +5159,9 @@ window.MASTER_DATA = {
       "name": "택사",
       "hanja": "澤瀉",
       "category": "이수소종약",
-      "efficacy": "",
+      "efficacy": "利水滲濕 清熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "내 소중한 돈을 다 택스로 내야한다니"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "택사 이수소종약 - 내 소중한 돈을 다 택스로 내야한다니",
       "images": [],
@@ -5471,7 +5222,10 @@ window.MASTER_DATA = {
           "hanja": "澤瀉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이수소종약",
+      "efficacyKo": "이수삼습 청열 이수소종",
+      "efficacyMnem": "소중한 돈 택스 내고 이수삼습"
     },
     {
       "id": "herb_1789200796441",
@@ -5479,14 +5233,9 @@ window.MASTER_DATA = {
       "name": "의이인",
       "hanja": "薏苡仁",
       "category": "이수소종약",
-      "efficacy": "",
+      "efficacy": "健脾滲濕 除痺 清熱 排膿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "이 시대는 의인이 별로 없어 소중해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "의이인 이수소종약 - 이 시대는 의인이 별로 없어 소중해",
       "images": [],
@@ -5505,7 +5254,10 @@ window.MASTER_DATA = {
           "hanja": "薏苡仁",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이수소종약",
+      "efficacyKo": "이습건비 이습제비 청열 배농",
+      "efficacyMnem": "비밀이 없는 의인 이습건비 이습제비 청열 배농 배를 넣었농"
     },
     {
       "id": "herb_1789200796442",
@@ -5513,18 +5265,16 @@ window.MASTER_DATA = {
       "name": "동과피",
       "hanja": "冬瓜皮",
       "category": "이수소종약",
-      "efficacy": "",
+      "efficacy": "利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "돈과 피는 매우 소중"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "동과피 이수소종약 - 돈과 피는 매우 소중",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이수소종약",
+      "efficacyKo": "이수소종",
+      "efficacyMnem": "돈과 피 소중하게 부종 뺌"
     },
     {
       "id": "herb_1789200796443",
@@ -5532,18 +5282,16 @@ window.MASTER_DATA = {
       "name": "옥미수",
       "hanja": "玉米鬚",
       "category": "이수소종약",
-      "efficacy": "",
+      "efficacy": "利水消腫 利膽退黃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "섬섬옥수 내 소중한 이쁜 손"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "옥미수 이수소종약 - 섬섬옥수 내 소중한 이쁜 손",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이수소종약",
+      "efficacyKo": "이수소종 이담퇴황",
+      "efficacyMnem": "섬섬옥수 손으로 이수소종"
     },
     {
       "id": "herb_1789200796444",
@@ -5551,14 +5299,9 @@ window.MASTER_DATA = {
       "name": "차전자",
       "hanja": "車前子",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "清熱利尿 通淋 明目 祛痰",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "전기차 타고 가는데 오줌마려워 휴게소가자"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "차전자 이뇨통림약 - 전기차 타고 가는데 오줌마려워 휴게소가자",
       "images": [],
@@ -5591,7 +5334,10 @@ window.MASTER_DATA = {
           "hanja": "車前子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "청열이뇨 통림 명목 거담",
+      "efficacyMnem": "전기차 오줌 참다 휴게소 이뇨통림"
     },
     {
       "id": "herb_1789200796445",
@@ -5599,14 +5345,9 @@ window.MASTER_DATA = {
       "name": "목통",
       "hanja": "木通",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "瀉心火 利尿通淋 通乳 通血脈",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "나무통에 오줌갈김"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "목통 이뇨통림약 - 나무통에 오줌갈김",
       "images": [],
@@ -5646,7 +5387,10 @@ window.MASTER_DATA = {
           "hanja": "木通",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "사심화 이수통림 통유 통혈맥",
+      "efficacyMnem": "사심을 가지고 숲으로 들어가 통유 통 혈맥 사심화 이수통림"
     },
     {
       "id": "herb_1789200796446",
@@ -5654,14 +5398,9 @@ window.MASTER_DATA = {
       "name": "활석",
       "hanja": "滑石",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "利尿通淋 清熱解暑 祛濕斂瘡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오줌발이 활모양으로 날아감"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "활석 이뇨통림약 - 오줌발이 활모양으로 날아감",
       "images": [],
@@ -5694,7 +5433,10 @@ window.MASTER_DATA = {
           "hanja": "滑石",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "이뇨통림 청열해서 거습렴창",
+      "efficacyMnem": "활모양 오줌발 이뇨통림"
     },
     {
       "id": "herb_1789200796447",
@@ -5702,14 +5444,9 @@ window.MASTER_DATA = {
       "name": "통초",
       "hanja": "通草",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "利尿通淋 通乳",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "통에 오줌이 썩어서 초록색이 됨 ;;;;;"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "통초 이뇨통림약 - 통에 오줌이 썩어서 초록색이 됨 ;;;;;",
       "images": [],
@@ -5728,7 +5465,10 @@ window.MASTER_DATA = {
           "hanja": "通草",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "이뇨통림 통유",
+      "efficacyMnem": "초록 오줌 통에 이뇨통림"
     },
     {
       "id": "herb_1789200796448",
@@ -5736,18 +5476,16 @@ window.MASTER_DATA = {
       "name": "해금사",
       "hanja": "海金沙",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "清熱利尿 通淋排石",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "해변의 금빛 모래밭에 오줌갈기기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "해금사 이뇨통림약 - 해변의 금빛 모래밭에 오줌갈기기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "청열이뇨 통림배석",
+      "efficacyMnem": "금빛 모래밭 오줌 이뇨통림"
     },
     {
       "id": "herb_1789200796449",
@@ -5755,18 +5493,16 @@ window.MASTER_DATA = {
       "name": "석위",
       "hanja": "石葦",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "清熱利尿 通淋 涼血止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "돌담 위에서 오줌갈기기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "석위 이뇨통림약 - 돌담 위에서 오줌갈기기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "청열이뇨 통림 량혈지혈",
+      "efficacyMnem": "돌담 위 오줌 이뇨통림"
     },
     {
       "id": "herb_1789200796450",
@@ -5774,18 +5510,16 @@ window.MASTER_DATA = {
       "name": "비해",
       "hanja": "萆薢",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "利濕去濁 祛風除濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "비오는 해변에 몰래 오줌갈김"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "비해 이뇨통림약 - 비오는 해변에 몰래 오줌갈김",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "이습거탁 거풍제습",
+      "efficacyMnem": "분칠을 청초하게 한거에 비해 거지처럼 탁하다"
     },
     {
       "id": "herb_1789200796451",
@@ -5793,18 +5527,16 @@ window.MASTER_DATA = {
       "name": "지부자",
       "hanja": "地膚子",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "清熱利尿 祛風止癢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "땅부자 땅에 오줌싸기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "지부자 이뇨통림약 - 땅부자 땅에 오줌싸기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "청열이뇨 거풍지양",
+      "efficacyMnem": "땅부자 땅에 이뇨통림"
     },
     {
       "id": "herb_1789200796452",
@@ -5812,14 +5544,9 @@ window.MASTER_DATA = {
       "name": "편축",
       "hanja": "萹蓄",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "利尿通淋 殺蟲 止癢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "편하게 축구보는데 움직이기 귀찮아 그냥 오줌싸버림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "편축 이뇨통림약 - 편하게 축구보는데 움직이기 귀찮아 그냥 오줌싸버림",
       "images": [],
@@ -5831,7 +5558,10 @@ window.MASTER_DATA = {
           "hanja": "萹蓄",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "이뇨통림 살충 지양",
+      "efficacyMnem": "축구 보다 귀찮아서 이뇨통림"
     },
     {
       "id": "herb_1789200796453",
@@ -5839,14 +5569,9 @@ window.MASTER_DATA = {
       "name": "구맥",
       "hanja": "瞿麥",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "利尿通淋 破血通經",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "맥주를 아홉잔이나 마시면 당연히 오줌갈기지"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "구맥 이뇨통림약 - 맥주를 아홉잔이나 마시면 당연히 오줌갈기지",
       "images": [],
@@ -5858,7 +5583,10 @@ window.MASTER_DATA = {
           "hanja": "瞿麥",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "이뇨통림 파혈통경",
+      "efficacyMnem": "맥주 9잔 마시고 이뇨통림"
     },
     {
       "id": "herb_1789200796454",
@@ -5866,18 +5594,16 @@ window.MASTER_DATA = {
       "name": "동규자",
       "hanja": "冬葵子",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "利尿通淋 下乳 潤腸",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오줌누는데 동규멍에서 똥도 나오넹"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "동규자 이뇨통림약 - 오줌누는데 동규멍에서 똥도 나오넹",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "이뇨통림 하유 윤장",
+      "efficacyMnem": "동구멍에서 오줌 똥 이뇨통림"
     },
     {
       "id": "herb_1789200796455",
@@ -5885,18 +5611,16 @@ window.MASTER_DATA = {
       "name": "등심초",
       "hanja": "燈心草",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "清心火 利尿通淋",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "등신같은놈이 바지에 오줌갈김"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "등심초 이뇨통림약 - 등신같은놈이 바지에 오줌갈김",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "청심화 이뇨통림",
+      "efficacyMnem": "바지에 오줌 싼 등신 이뇨통림"
     },
     {
       "id": "herb_1789200796456",
@@ -5904,18 +5628,16 @@ window.MASTER_DATA = {
       "name": "삼백초",
       "hanja": "三白草",
       "category": "이뇨통림약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 利尿消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "삼백초나 오줌참다가 질질쌈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "삼백초 이뇨통림약 - 삼백초나 오줌참다가 질질쌈",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이뇨통림약",
+      "efficacyKo": "청열해독 이뇨소종",
+      "efficacyMnem": "300초 참다 터진 이뇨통림"
     },
     {
       "id": "herb_1789200796457",
@@ -5923,14 +5645,9 @@ window.MASTER_DATA = {
       "name": "인진호",
       "hanja": "茵蔯蒿",
       "category": "이습퇴황약",
-      "efficacy": "",
+      "efficacy": "清熱利濕 退黃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "빈지노는 지금은 퇴물인 황제였다(한국힙합 황제)"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "인진호 이습퇴황약 - 빈지노는 지금은 퇴물인 황제였다(한국힙합 황제)",
       "images": [],
@@ -5942,7 +5659,10 @@ window.MASTER_DATA = {
           "hanja": "茵陳蒿",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이습퇴황약",
+      "efficacyKo": "이습퇴황",
+      "efficacyMnem": "빈지노는 지금은 퇴물인 황제였다(한국힙합 황제)"
     },
     {
       "id": "herb_1789200796458",
@@ -5950,18 +5670,16 @@ window.MASTER_DATA = {
       "name": "금전초",
       "hanja": "金錢草",
       "category": "이습퇴황약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 利尿通淋 排除結石",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "금전문제로 퇴출된 황제"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "금전초 이습퇴황약 - 금전문제로 퇴출된 황제",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이습퇴황약",
+      "efficacyKo": "이습퇴황 해독 배석",
+      "efficacyMnem": "금전문제로 퇴출된 황제 이습퇴황"
     },
     {
       "id": "herb_1789200796459",
@@ -5969,14 +5687,9 @@ window.MASTER_DATA = {
       "name": "부자",
       "hanja": "附子",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "回陽救逆 補火助陽 散寒止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "부자지간은 이세상에 하나밖에없다 하나밖에없는. 우리아빠"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "부자 온리약 - 부자지간은 이세상에 하나밖에없다 하나밖에없는. 우리아빠",
       "images": [],
@@ -6065,7 +5778,10 @@ window.MASTER_DATA = {
           "hanja": "附子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온리약",
+      "efficacyKo": "회양구역 보화조양 산한지통",
+      "efficacyMnem": "하나뿐인 우리 아빠 보화조양"
     },
     {
       "id": "herb_1789200796460",
@@ -6073,18 +5789,16 @@ window.MASTER_DATA = {
       "name": "천오두",
       "hanja": "川烏頭",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "祛風除濕 溫經止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "단 하나뿐인 천국같은 오두막집"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천오두 온리약 - 단 하나뿐인 천국같은 오두막집",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "온리약",
+      "efficacyKo": "거풍제습 온경지통",
+      "efficacyMnem": "천국 오두막 단 하나 뿐 온경지통"
     },
     {
       "id": "herb_1789200796461",
@@ -6092,14 +5806,9 @@ window.MASTER_DATA = {
       "name": "건강",
       "hanja": "乾薑",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "溫中散寒 回陽通脈 溫肺化飲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오직 건강만이 제일 중요하다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "건강 온리약 - 오직 건강만이 제일 중요하다",
       "images": [],
@@ -6202,7 +5911,10 @@ window.MASTER_DATA = {
           "hanja": "乾薑",
           "isProcessed": true
         }
-      ]
+      ],
+      "subcat": "온리약",
+      "efficacyKo": "온중산한 회양통맥 온폐화음 온경지혈",
+      "efficacyMnem": "중국가수들이 온… 회랑 양으로 회식 후 온전한폐로 화음 지혀를 잘 놀려서 노래를 부름."
     },
     {
       "id": "herb_1789200796462",
@@ -6210,14 +5922,9 @@ window.MASTER_DATA = {
       "name": "육계",
       "hanja": "肉桂",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "補火助陽 引火歸元 散寒止痛 溫通經脈",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "진짜 맛집 육개장은 여기가 유일하다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "육계 온리약 - 진짜 맛집 육개장은 여기가 유일하다",
       "images": [],
@@ -6292,7 +5999,10 @@ window.MASTER_DATA = {
           "hanja": "肉桂",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온리약",
+      "efficacyKo": "보화조양 인화귀원 산한지통 온통경락",
+      "efficacyMnem": "육개장을 보면한식문화를 알수 있다. ‘비’계는 한덩이도 안들어간다"
     },
     {
       "id": "herb_1789200796463",
@@ -6300,14 +6010,9 @@ window.MASTER_DATA = {
       "name": "오수유",
       "hanja": "吳茱萸",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "散寒止痛 降逆止嘔 助陽止瀉",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "우리학과에 오수생은 저사람이 유일하다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "오수유 온리약 - 우리학과에 오수생은 저사람이 유일하다",
       "images": [],
@@ -6347,7 +6052,10 @@ window.MASTER_DATA = {
           "hanja": "吳茱萸",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온리약",
+      "efficacyKo": "산한 행기 조습 지통 소간하기 온중지사 외용 인화하행",
+      "efficacyMnem": "오수생 유일하게 한기 날리고 오심 멈춤"
     },
     {
       "id": "herb_1789200796464",
@@ -6355,14 +6063,9 @@ window.MASTER_DATA = {
       "name": "필발",
       "hanja": "蓽撥",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "溫中散寒 下氣止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "필살기 발차기는 저 사람만 쓸수있다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "필발 온리약 - 필살기 발차기는 저 사람만 쓸수있다",
       "images": [],
@@ -6374,7 +6077,10 @@ window.MASTER_DATA = {
           "hanja": "蓽茇",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온리약",
+      "efficacyKo": "온중산한 하기지통",
+      "efficacyMnem": "필살기 발차기 유일하게 지통"
     },
     {
       "id": "herb_1789200796465",
@@ -6382,18 +6088,16 @@ window.MASTER_DATA = {
       "name": "필징가",
       "hanja": "蓽澄茄",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "溫中散寒 行氣止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "내 주변에 꼴통은 너밖에 없어 넌 필수로 징역을 가야돼"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "필징가 온리약 - 내 주변에 꼴통은 너밖에 없어 넌 필수로 징역을 가야돼",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "온리약",
+      "efficacyKo": "온중산한 행기지통",
+      "efficacyMnem": "징역 갈 꼴통 유일하게 온중"
     },
     {
       "id": "herb_1789200796466",
@@ -6401,14 +6105,9 @@ window.MASTER_DATA = {
       "name": "정향",
       "hanja": "丁香",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "溫中降逆 補腎助陽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "똑바른 방향은 오직 여기로만 가야한다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "정향 온리약 - 똑바른 방향은 오직 여기로만 가야한다",
       "images": [],
@@ -6420,7 +6119,10 @@ window.MASTER_DATA = {
           "hanja": "丁香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온리약",
+      "efficacyKo": "온중지통 강역",
+      "efficacyMnem": "강력한 뻐큐닮은 정향 온’중지’통 누가 뻐큐해도 그냥 흘역~"
     },
     {
       "id": "herb_1789200796467",
@@ -6428,18 +6130,16 @@ window.MASTER_DATA = {
       "name": "고량강",
       "hanja": "高良薑",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "溫中散寒 止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "고량주에 강한놈은 너밖에 없다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "고량강 온리약 - 고량주에 강한놈은 너밖에 없다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "온리약",
+      "efficacyKo": "온중산한 지통",
+      "efficacyMnem": "고량주 강한 놈 유일 배 차가울 때 토함"
     },
     {
       "id": "herb_1789200796468",
@@ -6447,14 +6147,9 @@ window.MASTER_DATA = {
       "name": "소회향",
       "hanja": "小茴香",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "散寒止痛 理氣和胃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "회향한 소가 오직 한마리 뿐…"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "소회향 온리약 - 회향한 소가 오직 한마리 뿐…",
       "images": [],
@@ -6473,7 +6168,10 @@ window.MASTER_DATA = {
           "hanja": "小茴香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온리약",
+      "efficacyKo": "산한 난간 온신 지통 리기개위",
+      "efficacyMnem": "산한가운데 간난 아기를 은신했다. 이거 개 위기다. 일단 집으로 회향하자"
     },
     {
       "id": "herb_1789200796469",
@@ -6481,18 +6179,16 @@ window.MASTER_DATA = {
       "name": "호초",
       "hanja": "胡椒",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "溫中散寒 下氣消痰",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "후추를 이딴식으로 많이 넣는사람은 너밖에 못봣어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "호초 온리약 - 후추를 이딴식으로 많이 넣는사람은 너밖에 못봣어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "온리약",
+      "efficacyKo": "온중산한 하기소담",
+      "efficacyMnem": "후추 테러 유일하게 온중산한"
     },
     {
       "id": "herb_1789200796470",
@@ -6500,14 +6196,9 @@ window.MASTER_DATA = {
       "name": "촉초",
       "hanja": "蜀椒",
       "category": "온리약",
-      "efficacy": "",
+      "efficacy": "溫中止痛 殺蟲止癢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "이런 촉새같이 말이 많은 초딩은 너밖에 못봤어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "촉초 온리약 - 이런 촉새같이 말이 많은 초딩은 너밖에 못봤어",
       "images": [],
@@ -6519,7 +6210,10 @@ window.MASTER_DATA = {
           "hanja": "蜀椒",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온리약",
+      "efficacyKo": "온중지통 살충지양",
+      "efficacyMnem": "촉새 초딩 유일하게 온중지통"
     },
     {
       "id": "herb_1789200796472",
@@ -6527,14 +6221,9 @@ window.MASTER_DATA = {
       "name": "청피",
       "hanja": "靑皮",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "疏肝破氣 消積化滯",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "혼자만 푸른색 피를 흘리는 이기적인놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "청피 이기약 - 혼자만 푸른색 피를 흘리는 이기적인놈",
       "images": [],
@@ -6546,7 +6235,10 @@ window.MASTER_DATA = {
           "hanja": "青皮",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "소간파기 소적화체",
+      "efficacyMnem": "푸른 피 혼자만 흘리는 이기적인 놈 파기소적"
     },
     {
       "id": "herb_1789200796473",
@@ -6554,14 +6246,9 @@ window.MASTER_DATA = {
       "name": "지실",
       "hanja": "枳實",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "破氣消積 化痰除痞",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "지 실속만 챙겨서 도망간 천하의 이기적인 놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "지실 이기약 - 지 실속만 챙겨서 도망간 천하의 이기적인 놈",
       "images": [],
@@ -6622,7 +6309,10 @@ window.MASTER_DATA = {
           "hanja": "枳實",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "파기소적 화담제비",
+      "efficacyMnem": "소싯적 실체를 파기했다. 지 실체는 마담들을 위한 제비였다…. / 사리후중 대변부통 치료"
     },
     {
       "id": "herb_1789200796474",
@@ -6630,14 +6320,9 @@ window.MASTER_DATA = {
       "name": "지각",
       "hanja": "枳殼",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "理氣寬中 行滯消脹",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "맨날 지각하는 이기적인놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "지각 이기약 - 맨날 지각하는 이기적인놈",
       "images": [],
@@ -6705,7 +6390,10 @@ window.MASTER_DATA = {
           "hanja": "枳殼",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "이기관중 행체소창",
+      "efficacyMnem": "이기적인 가수가 관중들이 기다리는데 지각해놓고 행복한체하면서열창 / 흉협기체 창만동통 식적부화 담음내정"
     },
     {
       "id": "herb_1789200796475",
@@ -6713,14 +6401,9 @@ window.MASTER_DATA = {
       "name": "목향",
       "hanja": "木香",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "行氣止痛 健脾消食",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "목에 향수를 너무 많이 뿌리는 이기적인놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "목향 이기약 - 목에 향수를 너무 많이 뿌리는 이기적인놈",
       "images": [],
@@ -6781,7 +6464,10 @@ window.MASTER_DATA = {
           "hanja": "木香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "행기조중 지통",
+      "efficacyMnem": "행복한 기분이 조증까지 간다 지통 (마약 떠올리고 목향떠올리기) / 이급후중"
     },
     {
       "id": "herb_1789200796476",
@@ -6789,14 +6475,9 @@ window.MASTER_DATA = {
       "name": "향부자",
       "hanja": "香附子",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "疏肝理氣 調經止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "이기적으로 향수를 싹쓰리한다고 소문난 향부자"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "향부자 이기약 - 이기적으로 향수를 싹쓰리한다고 소문난 향부자",
       "images": [],
@@ -6836,7 +6517,10 @@ window.MASTER_DATA = {
           "hanja": "香附子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "소간리기 조경지통",
+      "efficacyMnem": "속안을 이기적으로 조경을 지가 통채로 꽃으로 함"
     },
     {
       "id": "herb_1789200796477",
@@ -6844,18 +6528,16 @@ window.MASTER_DATA = {
       "name": "토목향",
       "hanja": "土木香",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "健脾和胃 行氣止痛 驅蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "또 목에 향수를 이기적으로"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "토목향 이기약 - 또 목에 향수를 이기적으로",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이기약",
+      "efficacyKo": "건비화위 행기지통 구충",
+      "efficacyMnem": "또 목향 뿌리는 이기적인 놈 구충"
     },
     {
       "id": "herb_1789200796478",
@@ -6863,14 +6545,9 @@ window.MASTER_DATA = {
       "name": "침향",
       "hanja": "沈香",
       "category": "이기약 향수좀 빌려달라햇더니 아깝다고 침발라주며 향수라 구라친 이기약",
-      "efficacy": "",
+      "efficacy": "行氣止痛 溫中止嘔 納氣平喘",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "적인놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "침향 이기약 향수좀 빌려달라햇더니 아깝다고 침발라주며 향수라 구라친 이기약 - 적인놈",
       "images": [],
@@ -6896,7 +6573,10 @@ window.MASTER_DATA = {
           "hanja": "沈香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "행기지통 온중지구 납기평천",
+      "efficacyMnem": "침 발라 구라친 이기적인 놈 납기평천"
     },
     {
       "id": "herb_1789200796479",
@@ -6904,14 +6584,9 @@ window.MASTER_DATA = {
       "name": "천련자",
       "hanja": "川楝子",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "行氣止痛 殺蟲療癬",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "천하의 이기적인련"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천련자 이기약 - 천하의 이기적인련",
       "images": [],
@@ -6930,7 +6605,10 @@ window.MASTER_DATA = {
           "hanja": "川楝子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "행기지통 살충요선",
+      "efficacyMnem": "구충을 하려면 살충약 뿌리는게 우선이다 해서 천번연속 뿌림 / 충적복통"
     },
     {
       "id": "herb_1789200796480",
@@ -6938,18 +6616,16 @@ window.MASTER_DATA = {
       "name": "여지핵",
       "hanja": "荔枝核",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "行氣散結 祛寒止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "여친 지갑에서 핵폭탄급으로 돈 빼 쓰는 극도로 이기적인 놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "여지핵 이기약 - 여친 지갑에서 핵폭탄급으로 돈 빼 쓰는 극도로 이기적인 놈",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이기약",
+      "efficacyKo": "행기산결 거한지통",
+      "efficacyMnem": "여친 지갑 핵폭탄 이기적인 놈"
     },
     {
       "id": "herb_1789200796481",
@@ -6957,18 +6633,16 @@ window.MASTER_DATA = {
       "name": "해백",
       "hanja": "薤白",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "通陽散結 行氣導滯",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "여행에서 해외 백화점만 돌아다니는 이기적인 여친"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "해백 이기약 - 여행에서 해외 백화점만 돌아다니는 이기적인 여친",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이기약",
+      "efficacyKo": "통양산결 행기도체",
+      "efficacyMnem": "해외 백화점만 가는 이기적인 여친"
     },
     {
       "id": "herb_1789200796482",
@@ -6976,14 +6650,9 @@ window.MASTER_DATA = {
       "name": "단향",
       "hanja": "檀香",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "行氣溫中 開胃止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "다이어트하는데 옆에서 단향을 풍기며 디저트먹는 이기적인 놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "단향 이기약 - 다이어트하는데 옆에서 단향을 풍기며 디저트먹는 이기적인 놈",
       "images": [],
@@ -6995,7 +6664,10 @@ window.MASTER_DATA = {
           "hanja": "檀香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "행기온중 개위지통",
+      "efficacyMnem": "단향 풍기며 먹는 이기적인 놈"
     },
     {
       "id": "herb_1789200796483",
@@ -7003,18 +6675,16 @@ window.MASTER_DATA = {
       "name": "시체",
       "hanja": "柿蒂",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "降氣止呃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "시체처럼 누워서 손가락 하나 까딱 안 돕는 이기적인 놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "시체 이기약 - 시체처럼 누워서 손가락 하나 까딱 안 돕는 이기적인 놈",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이기약",
+      "efficacyKo": "강기지애",
+      "efficacyMnem": "강가로 기어가는 지애를 놓쳐서 시체가 됐다"
     },
     {
       "id": "herb_1789200796484",
@@ -7022,18 +6692,16 @@ window.MASTER_DATA = {
       "name": "매괴화",
       "hanja": "玫瑰花",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "行氣解郁 和血止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "매가 이기적으로 괴롭힘"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "매괴화 이기약 - 매가 이기적으로 괴롭힘",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이기약",
+      "efficacyKo": "행기해울 화혈지통",
+      "efficacyMnem": "매가 괴롭히는 이기적인 놈"
     },
     {
       "id": "herb_1789200796485",
@@ -7041,14 +6709,9 @@ window.MASTER_DATA = {
       "name": "대복피",
       "hanja": "大복皮",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "下氣寬中 行水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "대놓고 복근 자랑하며 뚱뚱이들 피 말리는 이기적인 놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대복피 이기약 - 대놓고 복근 자랑하며 뚱뚱이들 피 말리는 이기적인 놈",
       "images": [],
@@ -7060,7 +6723,10 @@ window.MASTER_DATA = {
           "hanja": "大腹皮",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "하기관중 행수소종",
+      "efficacyMnem": "학부생들 관중앞에서 수술하기 행수소종 (물뿌리고 종기뺴기) / 대자로 뻗어있는 환자 뱃가죽, 습조기체 치료"
     },
     {
       "id": "herb_1789200796486",
@@ -7068,18 +6734,16 @@ window.MASTER_DATA = {
       "name": "감송향",
       "hanja": "甘松香",
       "category": "이기약",
-      "efficacy": "",
+      "efficacy": "理氣止痛 開郁醒脾",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "감사할줄 모르는 이기적인놈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "감송향 이기약 - 감사할줄 모르는 이기적인놈",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "이기약",
+      "efficacyKo": "리기지통 개울성비",
+      "efficacyMnem": "감사할 줄 모르는 이기적인 놈"
     },
     {
       "id": "herb_1789200796487",
@@ -7087,18 +6751,16 @@ window.MASTER_DATA = {
       "name": "선학초",
       "hanja": "仙鶴草",
       "category": "수렴지혈약",
-      "efficacy": "",
+      "efficacy": "收斂止血 截瘧 止痢 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "선생님이 피흘리는 학생 지혈해줌"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "선학초 수렴지혈약 - 선생님이 피흘리는 학생 지혈해줌",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "수렴지혈약",
+      "efficacyKo": "수렴지혈 절학 지리 살충",
+      "efficacyMnem": "선생님이 피 흘리는 학생 지혈"
     },
     {
       "id": "herb_1789200796488",
@@ -7106,18 +6768,16 @@ window.MASTER_DATA = {
       "name": "백급",
       "hanja": "白芨",
       "category": "수렴지혈약",
-      "efficacy": "",
+      "efficacy": "收斂止血 消腫生肌",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "피를 마니 흘려 급격하게 하얘진다 빨리 지혈해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백급 수렴지혈약 - 피를 마니 흘려 급격하게 하얘진다 빨리 지혈해",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "수렴지혈약",
+      "efficacyKo": "수렴지혈 소종생기",
+      "efficacyMnem": "백화점 vip급이 영수증을 수령했는데 피가 거꾸로 솟아 지혈이 안된다. 소주를 종이컵에 한잔하고서야 생기를 되찾았다 / 폐위출혈 치료"
     },
     {
       "id": "herb_1789200796489",
@@ -7125,18 +6785,16 @@ window.MASTER_DATA = {
       "name": "종려피",
       "hanja": "棕櫚피",
       "category": "수렴지혈약",
-      "efficacy": "",
+      "efficacy": "收斂止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "피나는거 종료시켜 지혈해서"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "종려피 수렴지혈약 - 피나는거 종료시켜 지혈해서",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "수렴지혈약",
+      "efficacyKo": "수렴지혈",
+      "efficacyMnem": "피 나는 거 종료 수렴지혈"
     },
     {
       "id": "herb_1789200796490",
@@ -7144,14 +6802,9 @@ window.MASTER_DATA = {
       "name": "우절",
       "hanja": "藕節",
       "category": "수렴지혈약",
-      "efficacy": "",
+      "efficacy": "收斂止血 化瘀",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오른팔 절단났다 지혈해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "우절 수렴지혈약 - 오른팔 절단났다 지혈해",
       "images": [],
@@ -7163,7 +6816,10 @@ window.MASTER_DATA = {
           "hanja": "藕節",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "수렴지혈약",
+      "efficacyKo": "수렴지혈 화어",
+      "efficacyMnem": "지혈하기위에 화이어로 지짐 오른쪽 손 절단돼서"
     },
     {
       "id": "herb_1789200796491",
@@ -7171,18 +6827,16 @@ window.MASTER_DATA = {
       "name": "대계",
       "hanja": "大薊",
       "category": "양혈지혈약",
-      "efficacy": "",
+      "efficacy": "涼血止血 散瘀消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "소계 대계 연결"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대계 양혈지혈약 - 소계 대계 연결",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "양혈지혈약",
+      "efficacyKo": "량혈지혈 산어소종",
+      "efficacyMnem": "황달 치료"
     },
     {
       "id": "herb_1789200796492",
@@ -7190,14 +6844,9 @@ window.MASTER_DATA = {
       "name": "소계",
       "hanja": "小薊",
       "category": "양혈지혈약",
-      "efficacy": "",
+      "efficacy": "涼血止血 祛瘀消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "소 걔 양 혀랑 지혀랑 섞어서 키스하던데"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "소계 양혈지혈약 - 소 걔 양 혀랑 지혀랑 섞어서 키스하던데",
       "images": [],
@@ -7209,7 +6858,10 @@ window.MASTER_DATA = {
           "hanja": "小薊",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "양혈지혈약",
+      "efficacyKo": "량혈지혈 거어소종",
+      "efficacyMnem": "소 걔 양 혀 키스 량혈지혈"
     },
     {
       "id": "herb_1789200796493",
@@ -7217,18 +6869,16 @@ window.MASTER_DATA = {
       "name": "지유",
       "hanja": "地楡",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "涼血止血 解毒斂瘡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "양혈지혈약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "지유 양혈지혈약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "양혈지혈약",
+      "efficacyKo": "량혈지혈 해독렴창",
+      "efficacyMnem": "기름냄새때문에 창문 엶 / 객혈 붕루 탕상 옹종창독"
     },
     {
       "id": "herb_1789200796494",
@@ -7236,14 +6886,9 @@ window.MASTER_DATA = {
       "name": "괴화",
       "hanja": "槐花",
       "category": "양혈지혈약",
-      "efficacy": "",
+      "efficacy": "涼血止血 清肝瀉火",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "괴도 루팡이 화려하게 등장해 양손으로 지혈을 함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "괴화 양혈지혈약 - 괴도 루팡이 화려하게 등장해 양손으로 지혈을 함",
       "images": [],
@@ -7255,7 +6900,10 @@ window.MASTER_DATA = {
           "hanja": "槐花",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "양혈지혈약",
+      "efficacyKo": "량혈지혈 청간사화",
+      "efficacyMnem": "청담동간 친구가 사오라고 했다 청간사화~ / 변혈 치출혈 붕루 객혈 토혈 뉵혈 두창두통 현운목적종통"
     },
     {
       "id": "herb_1789200796495",
@@ -7263,14 +6911,9 @@ window.MASTER_DATA = {
       "name": "측백엽",
       "hanja": "側柏葉",
       "category": "양혈지혈약",
-      "efficacy": "",
+      "efficacy": "涼血止血 化痰止咳 生髮烏髮",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "측은한 백수형의 코피를 양쪽다 지혈 양혈지혈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "측백엽 양혈지혈약 - 측은한 백수형의 코피를 양쪽다 지혈 양혈지혈",
       "images": [],
@@ -7282,7 +6925,10 @@ window.MASTER_DATA = {
           "hanja": "側柏葉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "양혈지혈약",
+      "efficacyKo": "량혈지혈 수렴지혈 화담지해 생오발",
+      "efficacyMnem": "측면에 앉은 백발 노인이 가래랑 기침을 하며 생오리발을 끓여먹었다 / 병후탈모 조백 치료"
     },
     {
       "id": "herb_1789200796496",
@@ -7290,18 +6936,16 @@ window.MASTER_DATA = {
       "name": "백모근",
       "hanja": "白茅根",
       "category": "양혈지혈약",
-      "efficacy": "",
+      "efficacy": "涼血止血 清熱生津 利尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "양털 패딩 만든다고 모근 백개 뽑고 양한테서 피나는거 지혈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백모근 양혈지혈약 - 양털 패딩 만든다고 모근 백개 뽑고 양한테서 피나는거 지혈",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "양혈지혈약",
+      "efficacyKo": "량혈지혈 청열생진 이뇨",
+      "efficacyMnem": "모근 백개 뽑고 양 피 지혈"
     },
     {
       "id": "herb_1789200796497",
@@ -7309,18 +6953,16 @@ window.MASTER_DATA = {
       "name": "양제근",
       "hanja": "羊蹄根",
       "category": "양혈지혈약",
-      "efficacy": "",
+      "efficacy": "涼血止血 解毒 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "양 쟤 근데 피나는데"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "양제근 양혈지혈약 - 양 쟤 근데 피나는데",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "양혈지혈약",
+      "efficacyKo": "량혈지혈 해독 살충",
+      "efficacyMnem": "양 쟤 피 나는 거 양혈지혈"
     },
     {
       "id": "herb_1789200796498",
@@ -7328,18 +6970,16 @@ window.MASTER_DATA = {
       "name": "삼칠",
       "hanja": "三七",
       "category": "화어지혈약",
-      "efficacy": "",
+      "efficacy": "化瘀止血 活血定痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "산모의 산후 21일간 어혈을 풀며 지혈함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "삼칠 화어지혈약 - 산모의 산후 21일간 어혈을 풀며 지혈함",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "화어지혈약",
+      "efficacyKo": "화어지혈 활혈정통",
+      "efficacyMnem": "21일동안 화이어(불)로 지혈하고 마침내 지혈되니 피가 정통으로 돌았다 / 질박종통 창양종독"
     },
     {
       "id": "herb_1789200796499",
@@ -7347,14 +6987,9 @@ window.MASTER_DATA = {
       "name": "포황",
       "hanja": "蒲黃",
       "category": "화어지혈약",
-      "efficacy": "",
+      "efficacy": "化瘀止血 利尿通淋",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "포항앞바다를 보며 묵힌거 풀고 병원가서 지혈함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "포황 화어지혈약 - 포항앞바다를 보며 묵힌거 풀고 병원가서 지혈함",
       "images": [],
@@ -7366,7 +7001,10 @@ window.MASTER_DATA = {
           "hanja": "蒲黃",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "화어지혈약",
+      "efficacyKo": "화어지혈 이뇨통림",
+      "efficacyMnem": "포항 앞바다에서 활어(화어) 한사바리"
     },
     {
       "id": "herb_1789200796500",
@@ -7374,14 +7012,9 @@ window.MASTER_DATA = {
       "name": "애엽",
       "hanja": "艾葉",
       "category": "온경지혈약",
-      "efficacy": "",
+      "efficacy": "溫經止血 散寒止痛 祛濕止癢 外用",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "산모 배위에 따뜻한 애기 올려주며 지혈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "애엽 온경지혈약 - 산모 배위에 따뜻한 애기 올려주며 지혈",
       "images": [],
@@ -7393,7 +7026,10 @@ window.MASTER_DATA = {
           "hanja": "艾葉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온경지혈약",
+      "efficacyKo": "온경지혈 산한지통 제습지양 외용",
+      "efficacyMnem": "애들이 옆에서 온경지로 피를 멈추고 산한가운데서 지통해주고 촉촉해야 한다며 제습기는 지양했다… / 충임허손(붕루 월경과다), 하초허한(복중냉통 궁랭불잉), 피부습진, 외용(온구)"
     },
     {
       "id": "herb_1789200796501",
@@ -7401,18 +7037,16 @@ window.MASTER_DATA = {
       "name": "복룡간",
       "hanja": "伏龍肝",
       "category": "온경지혈약",
-      "efficacy": "",
+      "efficacy": "溫經止血 溫中止嘔 止瀉",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "용의 배에서 간을 빼고 뜨겁게 지혈해줌"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "복룡간 온경지혈약 - 용의 배에서 간을 빼고 뜨겁게 지혈해줌",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "온경지혈약",
+      "efficacyKo": "온경지혈 온중지구 지사",
+      "efficacyMnem": "용 간 빼고 뜨겁게 지혈"
     },
     {
       "id": "herb_1789200796502",
@@ -7420,14 +7054,9 @@ window.MASTER_DATA = {
       "name": "천궁",
       "hanja": "川芎",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血行氣 祛風止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "천국을 활발하게 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천궁 활혈거어약 - 천국을 활발하게 걸어",
       "images": [],
@@ -7635,7 +7264,10 @@ window.MASTER_DATA = {
           "hanja": "川芎",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈행기 거풍지통",
+      "efficacyMnem": "활발하게 비행기 타고 거센 바람을 맞아도 안아픔 천국갈생각에 / 두통 풍습비통"
     },
     {
       "id": "herb_1789200796503",
@@ -7643,14 +7275,9 @@ window.MASTER_DATA = {
       "name": "단삼",
       "hanja": "丹蔘",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血祛瘀 調經止痛 涼血消癰 養血安神",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "단걸 사러 활발하게 걸어가는 모습"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "단삼 활혈거어약 - 단걸 사러 활발하게 걸어가는 모습",
       "images": [],
@@ -7662,7 +7289,10 @@ window.MASTER_DATA = {
           "hanja": "丹參",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈거어 조경지통 량혈소옹 양혈안신",
+      "efficacyMnem": "단골 삼계탕집 작은 옹기에 담아주는데 조경도 이뻐서 활발하게 걸어감~ 맛있어서 안심"
     },
     {
       "id": "herb_1789200796504",
@@ -7670,14 +7300,9 @@ window.MASTER_DATA = {
       "name": "유향",
       "hanja": "乳香",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血行氣止痛 消腫生肌",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "너(you)를 향해 활발하게 걸어가"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "유향 활혈거어약 - 너(you)를 향해 활발하게 걸어가",
       "images": [],
@@ -7703,7 +7328,10 @@ window.MASTER_DATA = {
           "hanja": "乳香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈지통 소종생기",
+      "efficacyMnem": "찌찌향 맡고 활혈 및 소중이에 생기가 돈다…. / 훈육향으로도 불림 (m성향 들키면 몰락)"
     },
     {
       "id": "herb_1789200796505",
@@ -7711,14 +7339,9 @@ window.MASTER_DATA = {
       "name": "현호색",
       "hanja": "玄胡索",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血行氣 止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "현란한 호피무늬 색 바지를 입고 활발히 걸어가"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "현호색 활혈거어약 - 현란한 호피무늬 색 바지를 입고 활발히 걸어가",
       "images": [],
@@ -7730,7 +7353,10 @@ window.MASTER_DATA = {
           "hanja": "玄胡索",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈행기 지통",
+      "efficacyMnem": "현란하고 호화로운 색이 많은 야경을 보니(양귀비에 취해) 활발하고 행복한 기분 / 기체혈어 완복동통, 부인 혈체복통"
     },
     {
       "id": "herb_1789200796506",
@@ -7738,14 +7364,9 @@ window.MASTER_DATA = {
       "name": "울금",
       "hanja": "鬱金",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血止痛 行氣解郁 清熱涼血 清心開竅 利膽退黃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "우는거 금지 웃으면서 활발하게 걸어~~"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "울금 활혈거어약 - 우는거 금지 웃으면서 활발하게 걸어~~",
       "images": [],
@@ -7764,7 +7385,10 @@ window.MASTER_DATA = {
           "hanja": "鬱金",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈지통 행기해울 청열량혈 청심개규 이담퇴황",
+      "efficacyMnem": "우는 거 금지 웃으며 활발하게 걷기"
     },
     {
       "id": "herb_1789200796507",
@@ -7772,18 +7396,16 @@ window.MASTER_DATA = {
       "name": "강황",
       "hanja": "薑黃",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "破血行氣 通經止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "카레먹으러 맛집으로 활발히 걸어가"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "강황 활혈거어약 - 카레먹으러 맛집으로 활발히 걸어가",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "파혈행기 통경지통",
+      "efficacyMnem": "강한 황소가 파괴하면서 피가 비행기까지 튐 투우사의 통증이 경쾌하게 지통됨."
     },
     {
       "id": "herb_1789200796508",
@@ -7791,18 +7413,16 @@ window.MASTER_DATA = {
       "name": "아출",
       "hanja": "莪朮",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "破血行氣 消積止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "아침에 출발해서 활발히 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "아출 활혈거어약 - 아침에 출발해서 활발히 걸어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "파혈행기 소적지통",
+      "efficacyMnem": "아침 출발 활발히 걷기"
     },
     {
       "id": "herb_1789200796509",
@@ -7810,18 +7430,16 @@ window.MASTER_DATA = {
       "name": "삼릉",
       "hanja": "三稜",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "破血行氣 消積止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "세개의 능선을 활발하게 걸어가~~~"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "삼릉 활혈거어약 - 세개의 능선을 활발하게 걸어가~~~",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "파혈행기 소적지통",
+      "efficacyMnem": "세 능선 활발히 걸어가기"
     },
     {
       "id": "herb_1789200796510",
@@ -7829,14 +7447,9 @@ window.MASTER_DATA = {
       "name": "익모초",
       "hanja": "益母草",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血祛瘀 利尿消腫 清熱解毒 祛瘀生新",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "익산의 한 초등학생이 활발하게 걸어가는걸 봤다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "익모초 활혈거어약 - 익산의 한 초등학생이 활발하게 걸어가는걸 봤다",
       "images": [],
@@ -7848,7 +7461,10 @@ window.MASTER_DATA = {
           "hanja": "益母草",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈거어 이뇨소종 청열해독 거어생신",
+      "efficacyMnem": "익산까지 활발히 걸어서 생신축하드리니까 이녀석 소중해~ / 부과경산 요약, 부녀 어혈증"
     },
     {
       "id": "herb_1789200796511",
@@ -7856,14 +7472,9 @@ window.MASTER_DATA = {
       "name": "도인",
       "hanja": "桃仁",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血祛瘀 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "또잉또잉 활발하게 걷는 소리"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "도인 활혈거어약 - 또잉또잉 활발하게 걷는 소리",
       "images": [],
@@ -7931,7 +7542,10 @@ window.MASTER_DATA = {
           "hanja": "桃仁",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈거어 윤장통편",
+      "efficacyMnem": "활발히 걸어다니는 도인의 똥싸는 소리 또잉~"
     },
     {
       "id": "herb_1789200796512",
@@ -7939,14 +7553,9 @@ window.MASTER_DATA = {
       "name": "홍화",
       "hanja": "紅花",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血通經 散瘀止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "빨간 꽃밭을 활발하게 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "홍화 활혈거어약 - 빨간 꽃밭을 활발하게 걸어",
       "images": [],
@@ -7986,7 +7595,10 @@ window.MASTER_DATA = {
           "hanja": "紅花",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈거어통경",
+      "efficacyMnem": "꽃을 든 신부가 활발하게 걸어 신부입장길 / 대량복용 파혈통경, 소량복용 서간화혈"
     },
     {
       "id": "herb_1789200796513",
@@ -7994,14 +7606,9 @@ window.MASTER_DATA = {
       "name": "우슬",
       "hanja": "牛膝",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血祛瘀 補肝腎強筋骨 利尿通淋 引血引火下行",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "웃으면서 활발하게 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "우슬 활혈거어약 - 웃으면서 활발하게 걸어",
       "images": [],
@@ -8062,7 +7669,10 @@ window.MASTER_DATA = {
           "hanja": "牛膝",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈거어 보간신강근골 이뇨통림 인혈인화하행",
+      "efficacyMnem": "소 무릎! 활발하게 걸어 보간신강근골 산위쪽 숲을 지나 오줌 싸는데 혈과 화까지 다 하행한다… 시원하다.."
     },
     {
       "id": "herb_1789200796514",
@@ -8070,18 +7680,16 @@ window.MASTER_DATA = {
       "name": "호장근",
       "hanja": "虎杖根",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血定痛 清熱利濕 解毒利膽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "호랑이 장군을 선두로 활발하게 걸어서 행군"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "호장근 활혈거어약 - 호랑이 장군을 선두로 활발하게 걸어서 행군",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈정통 청열이습 해독이담",
+      "efficacyMnem": "호랑이 장군 선두 활발히 걸어 행군"
     },
     {
       "id": "herb_1789200796515",
@@ -8089,18 +7697,16 @@ window.MASTER_DATA = {
       "name": "오령지",
       "hanja": "五靈脂",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血止痛 化瘀止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오천원짜리 영양제 세트 먹고 활발히 걷기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "오령지 활혈거어약 - 오천원짜리 영양제 세트 먹고 활발히 걷기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈지통 화어지혈",
+      "efficacyMnem": "5천원 영양제 먹고 활발히 걷기"
     },
     {
       "id": "herb_1789200796516",
@@ -8108,14 +7714,9 @@ window.MASTER_DATA = {
       "name": "천산갑",
       "hanja": "穿山甲",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血通經 下乳 消腫排膿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "저사람은 천산가보다 따라가자~~!! 활발하게 걸어가는모습"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천산갑 활혈거어약 - 저사람은 천산가보다 따라가자~~!! 활발하게 걸어가는모습",
       "images": [],
@@ -8127,7 +7728,10 @@ window.MASTER_DATA = {
           "hanja": "穿山甲",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈통경 하유 소종배농",
+      "efficacyMnem": "왕이 불리한대도 지지하는걸 보니 천산가보다… 막힌 길을 뚫고 젖을 주러 가는 천사 (소중하니 배신은 높)"
     },
     {
       "id": "herb_1789200796517",
@@ -8135,18 +7739,16 @@ window.MASTER_DATA = {
       "name": "자충",
       "hanja": "䗪蟲",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "破血逐瘀 續筋接骨",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "자동차랑 충돌사고가 나도 활발하게 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "자충 활혈거어약 - 자동차랑 충돌사고가 나도 활발하게 걸어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "파혈축어 속근접골",
+      "efficacyMnem": "자동차 충돌에도 활발히 걸어"
     },
     {
       "id": "herb_1789200796518",
@@ -8154,18 +7756,16 @@ window.MASTER_DATA = {
       "name": "수질",
       "hanja": "水蛭",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "破血逐瘀 通經",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오늘 수질이 좋다 호숫가를 활발하게 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "수질 활혈거어약 - 오늘 수질이 좋다 호숫가를 활발하게 걸어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "파혈축어 통경",
+      "efficacyMnem": "수질 좋은 호숫가 활발히 걷기"
     },
     {
       "id": "herb_1789200796519",
@@ -8173,18 +7773,16 @@ window.MASTER_DATA = {
       "name": "택란",
       "hanja": "澤蘭",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血化瘀 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "테란(스타크래프트)의 마린(군대) 부대가 활발하게 행군한다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "택란 활혈거어약 - 테란(스타크래프트)의 마린(군대) 부대가 활발하게 행군한다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈화어 이수소종",
+      "efficacyMnem": "테란 부대 활발히 행군"
     },
     {
       "id": "herb_1789200796520",
@@ -8192,18 +7790,16 @@ window.MASTER_DATA = {
       "name": "능소화",
       "hanja": "凌霄花",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "涼血祛風 活血祛瘀",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "소화하려고 활발하게 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "능소화 활혈거어약 - 소화하려고 활발하게 걸어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "량혈거풍 활혈거어",
+      "efficacyMnem": "소화시키려 활발히 걷기"
     },
     {
       "id": "herb_1789200796521",
@@ -8211,18 +7807,16 @@ window.MASTER_DATA = {
       "name": "자연동",
       "hanja": "自然銅",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "散瘀止痛 接骨續筋",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "자연속을 활발하게 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "자연동 활혈거어약 - 자연속을 활발하게 걸어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "산어지통 접골속근",
+      "efficacyMnem": "자연 속 활발히 걷기"
     },
     {
       "id": "herb_1789200796522",
@@ -8230,18 +7824,16 @@ window.MASTER_DATA = {
       "name": "왕불류행",
       "hanja": "王不留行",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血通經 下乳 消腫利尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "왕이 불륜하러가는길에 들키지 않도록 빠르게 걷는 모습"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "왕불류행 활혈거어약 - 왕이 불륜하러가는길에 들키지 않도록 빠르게 걷는 모습",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈통경 하유 소종이뇨",
+      "efficacyMnem": "왕의 불륜길 빠르게 활발히 걷기"
     },
     {
       "id": "herb_1789200796523",
@@ -8249,14 +7841,9 @@ window.MASTER_DATA = {
       "name": "소목",
       "hanja": "蘇木",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血祛瘀 消腫止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "소나무 사이를 활발하게 걸어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "소목 활혈거어약 - 소나무 사이를 활발하게 걸어",
       "images": [],
@@ -8268,7 +7855,10 @@ window.MASTER_DATA = {
           "hanja": "蘇木",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈거어 소종지통",
+      "efficacyMnem": "소나무 사이 활발히 걷기"
     },
     {
       "id": "herb_1789200796524",
@@ -8276,18 +7866,16 @@ window.MASTER_DATA = {
       "name": "건칠",
       "hanja": "乾漆",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "破血祛瘀 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "건장하고 훤칠한남자의 비결이 뭐냐니까 러닝이래"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "건칠 활혈거어약 - 건장하고 훤칠한남자의 비결이 뭐냐니까 러닝이래",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "파혈거어 살충",
+      "efficacyMnem": "훤칠한 남자의 비결 러닝 활발히 걷기"
     },
     {
       "id": "herb_1789200796525",
@@ -8295,14 +7883,9 @@ window.MASTER_DATA = {
       "name": "조각자",
       "hanja": "皂角刺",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "消腫排膿 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "러닝조를 짜서 각자 활발하게 걷기~!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "조각자 활혈거어약 - 러닝조를 짜서 각자 활발하게 걷기~!",
       "images": [],
@@ -8314,7 +7897,10 @@ window.MASTER_DATA = {
           "hanja": "皂角刺",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "소종배농 살충",
+      "efficacyMnem": "러닝조 짜서 각자 활발히 걷기"
     },
     {
       "id": "herb_1789200796526",
@@ -8322,18 +7908,16 @@ window.MASTER_DATA = {
       "name": "혈갈",
       "hanja": "血竭",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "斂瘡生肌 化瘀止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "피토하고 갈증날때까지 러닝"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "혈갈 활혈거어약 - 피토하고 갈증날때까지 러닝",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "렴창생기 화어지통",
+      "efficacyMnem": "피 토하고 갈증 날 때까지 러닝"
     },
     {
       "id": "herb_1789200796527",
@@ -8341,18 +7925,16 @@ window.MASTER_DATA = {
       "name": "충울자",
       "hanja": "茺蔚子",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血調經 清肝明目",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "충신이 울자 우울증엔 러닝이야 활발하게 걸어봐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "충울자 활혈거어약 - 충신이 울자 우울증엔 러닝이야 활발하게 걸어봐",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈조경 청간명목",
+      "efficacyMnem": "충신 우울증에 러닝 활발히 걷기"
     },
     {
       "id": "herb_1789200796528",
@@ -8360,18 +7942,16 @@ window.MASTER_DATA = {
       "name": "권백",
       "hanja": "卷柏",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "活血通經",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "권투선수 백키로 러닝 훈련 활발하게 걷기~!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "권백 활혈거어약 - 권투선수 백키로 러닝 훈련 활발하게 걷기~!",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈통경",
+      "efficacyMnem": "권투선수 100kg 러닝 훈련 활발히 걷기"
     },
     {
       "id": "herb_1789200796529",
@@ -8379,18 +7959,16 @@ window.MASTER_DATA = {
       "name": "계혈등",
       "hanja": "鷄血藤",
       "category": "활혈거어약",
-      "efficacy": "",
+      "efficacy": "行血補血 舒筋活絡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "계 핏덩이 어혈이 등에 있더라 활혈거어 해야겠어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "계혈등 활혈거어약 - 계 핏덩이 어혈이 등에 있더라 활혈거어 해야겠어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "활혈거어약",
+      "efficacyKo": "행혈보혈 서근활락",
+      "efficacyMnem": "닭 피 어혈 등에 있어 활혈거어"
     },
     {
       "id": "herb_1789200796530",
@@ -8398,14 +7976,9 @@ window.MASTER_DATA = {
       "name": "반하",
       "hanja": "半夏",
       "category": "온화한담약",
-      "efficacy": "",
+      "efficacy": "燥濕化痰 降逆止嘔 消痞散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "그 오빠가 너무 온화하다며 나 반했어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "반하 온화한담약 - 그 오빠가 너무 온화하다며 나 반했어",
       "images": [],
@@ -8578,7 +8151,10 @@ window.MASTER_DATA = {
           "hanja": "半夏",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온화한담약",
+      "efficacyKo": "조습화담 강역지구 소비산결",
+      "efficacyMnem": "졸라 습하담 소비산걸 지구에서 가장 강역 / 습담 한음구토 위허구토 위열구토 임신구토 결흉 매핵기"
     },
     {
       "id": "herb_1789200796531",
@@ -8586,14 +8162,9 @@ window.MASTER_DATA = {
       "name": "천남성",
       "hanja": "天南星",
       "category": "온화한담약",
-      "efficacy": "",
+      "efficacy": "燥濕化痰 祛風止痙 散結止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "천국의 남성들은 다 온화하다며"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천남성 온화한담약 - 천국의 남성들은 다 온화하다며",
       "images": [],
@@ -8605,7 +8176,10 @@ window.MASTER_DATA = {
           "hanja": "天南星",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온화한담약",
+      "efficacyKo": "조습화담 거풍지경 산결지통",
+      "efficacyMnem": "첫남성(첫남친)이 졸라 습하다 거센태풍이 올 지경이야. 하면서 산에서 결별을 지가 통보했다 / 습담옹체 풍담(현훈 중풍담옹 전간 파상풍) 옹저담핵"
     },
     {
       "id": "herb_1789200796532",
@@ -8613,14 +8187,9 @@ window.MASTER_DATA = {
       "name": "백부자",
       "hanja": "白附子",
       "category": "화담지해평천약 온화한담약",
-      "efficacy": "",
+      "efficacy": "燥濕化痰 祛風止痙 解毒散結 燥濕止痛 止癢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백억 부자는 온화하다며"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백부자 화담지해평천약 온화한담약 - 백억 부자는 온화하다며",
       "images": [],
@@ -8632,7 +8201,10 @@ window.MASTER_DATA = {
           "hanja": "白附子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온화한담약",
+      "efficacyKo": "조습화담 거풍지경 해독산결 조습지통 지양",
+      "efficacyMnem": "백억부자가 조용한 습격에 화답하지 못하고 지갑에 통증이 올정도. 거지풍이 될 지경이다. 계속 사는 습관은 독이다. 그것을 지양해야한다"
     },
     {
       "id": "herb_1789200796533",
@@ -8640,14 +8212,9 @@ window.MASTER_DATA = {
       "name": "백개자",
       "hanja": "白芥子",
       "category": "온화한담약",
-      "efficacy": "",
+      "efficacy": "溫肺祛痰 利氣散結 通絡止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "비트코인 백개를 가진 자는 온화하다며"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백개자 온화한담약 - 비트코인 백개를 가진 자는 온화하다며",
       "images": [],
@@ -8659,7 +8226,10 @@ window.MASTER_DATA = {
           "hanja": "白芥子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온화한담약",
+      "efficacyKo": "온폐거담 리기산결 통락지통",
+      "efficacyMnem": "백개 가진 자 온화하게 폐 거담"
     },
     {
       "id": "herb_1789200796534",
@@ -8667,18 +8237,16 @@ window.MASTER_DATA = {
       "name": "조협",
       "hanja": "皂莢",
       "category": "온화한담약",
-      "efficacy": "",
+      "efficacy": "祛痰開竅 散結消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "저사람은 조폭이 협박해도 온화하다며"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "조협 온화한담약 - 저사람은 조폭이 협박해도 온화하다며",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "온화한담약",
+      "efficacyKo": "거담개규 산결소종",
+      "efficacyMnem": "조폭 협박에도 온화하게 거담개규"
     },
     {
       "id": "herb_1789200796535",
@@ -8686,14 +8254,9 @@ window.MASTER_DATA = {
       "name": "선복화",
       "hanja": "旋覆花",
       "category": "온화한담약",
-      "efficacy": "",
+      "efficacy": "消痰行水 降氣止嘔",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "독기가 가득했던 친구가 선생님께 복수하고 난뒤로는 온화하다며"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "선복화 온화한담약 - 독기가 가득했던 친구가 선생님께 복수하고 난뒤로는 온화하다며",
       "images": [],
@@ -8705,7 +8268,10 @@ window.MASTER_DATA = {
           "hanja": "旋覆花",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온화한담약",
+      "efficacyKo": "소담행수 강기지구",
+      "efficacyMnem": "먼저 복권에 당첨돼 화려하게 입었지만 소주담근 행주수건을 준비해 강가로 기어가 지구한바퀴 돌기"
     },
     {
       "id": "herb_1789200796536",
@@ -8713,18 +8279,16 @@ window.MASTER_DATA = {
       "name": "백전",
       "hanja": "白前",
       "category": "온화한담약",
-      "efficacy": "",
+      "efficacy": "降氣祛痰 止咳",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백전 백승하는 사람은 온화하다며"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백전 온화한담약 - 백전 백승하는 사람은 온화하다며",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "온화한담약",
+      "efficacyKo": "강기거담 지해",
+      "efficacyMnem": "백전백승 온화하게 기를 내림"
     },
     {
       "id": "herb_1789200796537",
@@ -8732,14 +8296,9 @@ window.MASTER_DATA = {
       "name": "전호",
       "hanja": "前胡",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "降氣祛痰 宣散風熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "쌤들한테 얘네 담넘어갔다고 전해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "전호 청화열담약 - 쌤들한테 얘네 담넘어갔다고 전해",
       "images": [],
@@ -8765,7 +8324,10 @@ window.MASTER_DATA = {
           "hanja": "前胡",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청화열담약",
+      "efficacyKo": "강기거담 선산풍열",
+      "efficacyMnem": "강력한기운으로 거대한 담을 넘어 선산에서 풍악을 열었다는 소문 / 쌤들한테 얘네 담넘어갔다고 전해"
     },
     {
       "id": "herb_1789200796538",
@@ -8773,14 +8335,9 @@ window.MASTER_DATA = {
       "name": "길경",
       "hanja": "桔梗",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "宣肺祛痰 利咽 排膿 開提肺氣",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년들이 길에서 경찰을 만나 담아래에 숨었다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "길경 청화열담약 - 청소년들이 길에서 경찰을 만나 담아래에 숨었다",
       "images": [],
@@ -8890,7 +8447,10 @@ window.MASTER_DATA = {
           "hanja": "桔梗",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청화열담약",
+      "efficacyKo": "선폐거담 리인 배농 개제폐기",
+      "efficacyMnem": "선착순 폐기물 반납이벤트 거대한 담배 압수 & 이인조 배구선수 농구선수 개인 제트기 폐기 / 외사범폐(해수담다 인후종통 실음 폐옹흉통 이질), 주즙지제 재제약생부"
     },
     {
       "id": "herb_1789200796539",
@@ -8898,18 +8458,16 @@ window.MASTER_DATA = {
       "name": "괄루",
       "hanja": "栝樓",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "化痰止咳 清熱散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년들이 담장 밑에서 괄루괄루"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "괄루 청화열담약 - 청소년들이 담장 밑에서 괄루괄루",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "화담지해 청열산결",
+      "efficacyMnem": "확담지 헤헤 청바지 열개 산더미 결제 (비싸다고 괄호 누락)"
     },
     {
       "id": "herb_1789200796540",
@@ -8917,18 +8475,16 @@ window.MASTER_DATA = {
       "name": "천패모",
       "hanja": "川貝母",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "清熱化痰 潤肺止咳 散結消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년 천 명이 패딩 입고 모여서 학교 담 밑에 쪼그려 앉음("
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천패모 청화열담약 - 청소년 천 명이 패딩 입고 모여서 학교 담 밑에 쪼그려 앉음(",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "청열화담 윤폐지해 산결소종",
+      "efficacyMnem": "청소년 1000명 패딩 입고 담 밑에 앉음"
     },
     {
       "id": "herb_1789200796541",
@@ -8936,18 +8492,16 @@ window.MASTER_DATA = {
       "name": "절패모",
       "hanja": "浙貝母",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "清熱化痰 散結消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년을 담밑에서 절대 패모 안돼"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "절패모 청화열담약 - 청소년을 담밑에서 절대 패모 안돼",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "청열화담 산결소종",
+      "efficacyMnem": "절대 패면 안 돼 담 밑 청소년"
     },
     {
       "id": "herb_1789200796542",
@@ -8955,18 +8509,16 @@ window.MASTER_DATA = {
       "name": "천축황",
       "hanja": "天竺黃",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "清熱化痰 清心定驚",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "천재축구황제는 항상 수업을 안듣고 담을 넘어간다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천축황 청화열담약 - 천재축구황제는 항상 수업을 안듣고 담을 넘어간다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "청열화담 청심정경",
+      "efficacyMnem": "천재축구선수황선홍 청소년 열명과 화담 청소년의 심경을 정말 경청"
     },
     {
       "id": "herb_1789200796543",
@@ -8974,14 +8526,9 @@ window.MASTER_DATA = {
       "name": "죽여",
       "hanja": "竹茹",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "清熱化痰 除煩止嘔",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년들이 담밑에서 죽여"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "죽여 청화열담약 - 청소년들이 담밑에서 죽여",
       "images": [],
@@ -8993,7 +8540,10 @@ window.MASTER_DATA = {
           "hanja": "竹茹",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청화열담약",
+      "efficacyKo": "청열화담 제번지구",
+      "efficacyMnem": "청소년 열명과 화담을 나누는 제일 번화한 지구의 죽여주는 맛집"
     },
     {
       "id": "herb_1789200796544",
@@ -9001,18 +8551,16 @@ window.MASTER_DATA = {
       "name": "죽력",
       "hanja": "竹瀝",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "清熱滑痰 祛風通絡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "죽여죽력"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "죽력 청화열담약 - 죽여죽력",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "청열활담 거풍통락",
+      "efficacyMnem": "죽여죽력 청화열담"
     },
     {
       "id": "herb_1789200796545",
@@ -9020,14 +8568,9 @@ window.MASTER_DATA = {
       "name": "청몽석",
       "hanja": "靑礞石",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "墜痰下氣 平肝定驚",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "청소년들이 몰래 돌담을 넘어가"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "청몽석 청화열담약 - 청소년들이 몰래 돌담을 넘어가",
       "images": [],
@@ -9039,7 +8582,10 @@ window.MASTER_DATA = {
           "hanja": "青礞石",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "청화열담약",
+      "efficacyKo": "추담하기 평간정경",
+      "efficacyMnem": "몰래 돌담 넘어 청화열담"
     },
     {
       "id": "herb_1789200796546",
@@ -9047,18 +8593,16 @@ window.MASTER_DATA = {
       "name": "해조",
       "hanja": "海藻",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "消痰軟堅 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "해줘 허락해줘 뽀뽀해줘 담밑에서 담넘어가게 해줘~~~ 뭐든 해줘~~~"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "해조 청화열담약 - 해줘 허락해줘 뽀뽀해줘 담밑에서 담넘어가게 해줘~~~ 뭐든 해줘~~~",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "소담연견 리수소종",
+      "efficacyMnem": "지는 공포에 해줘 ~ 라고 소담이가 연경이한테 말함 / 해조: 리수소종"
     },
     {
       "id": "herb_1789200796547",
@@ -9066,18 +8610,16 @@ window.MASTER_DATA = {
       "name": "곤포",
       "hanja": "昆布",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "消痰軟堅 利水退腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "공포스러운 선배들이 담밑에 항상 계셨다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "곤포 청화열담약 - 공포스러운 선배들이 담밑에 항상 계셨다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "소담연견 리수퇴종",
+      "efficacyMnem": "지는 공포에 해줘 ~ 라고 소담이가 연경이한테 말함 / 곤포: 리수퇴종"
     },
     {
       "id": "herb_1789200796548",
@@ -9085,18 +8627,16 @@ window.MASTER_DATA = {
       "name": "반대해",
       "hanja": "胖大海",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "清熱潤肺 利咽開音 通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "학교째고 담넘는건 반대야…"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "반대해 청화열담약 - 학교째고 담넘는건 반대야…",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "청열윤폐 리인개음 통변",
+      "efficacyMnem": "담 넘는 건 반대야 청화열담"
     },
     {
       "id": "herb_1789200796549",
@@ -9104,18 +8644,16 @@ window.MASTER_DATA = {
       "name": "비파엽",
       "hanja": "枇杷葉",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "清肺止咳 降逆止嘔",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "비파 악기 연주하는 예술고 청소년들이 담 넘어가다 걸림("
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "비파엽 청화열담약 - 비파 악기 연주하는 예술고 청소년들이 담 넘어가다 걸림(",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "청폐지해 강역지구",
+      "efficacyMnem": "비파 연주 예고생 담 넘다 걸림"
     },
     {
       "id": "herb_1789200796550",
@@ -9123,18 +8661,16 @@ window.MASTER_DATA = {
       "name": "동과자",
       "hanja": "冬瓜子",
       "category": "청화열담약",
-      "efficacy": "",
+      "efficacy": "清肺化痰 利濕排膿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "겨울 방학식 날 청소년들이 과자 까먹으며 담 밑에서 노닥거림("
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "동과자 청화열담약 - 겨울 방학식 날 청소년들이 과자 까먹으며 담 밑에서 노닥거림(",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "청화열담약",
+      "efficacyKo": "청폐화담 이습배농",
+      "efficacyMnem": "청소년을 팼다는 소식에 화가난 담임쌤이 찾아보니 이사람 수배노 전과자였다"
     },
     {
       "id": "herb_1789200796551",
@@ -9142,14 +8678,9 @@ window.MASTER_DATA = {
       "name": "행인",
       "hanja": "杏仁",
       "category": "지해평천약",
-      "efficacy": "",
+      "efficacy": "降氣止咳平喘 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "지나가는 행인이 치고가길래 평생 천벌받아라!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "행인 지해평천약 - 지나가는 행인이 치고가길래 평생 천벌받아라!",
       "images": [],
@@ -9203,7 +8734,10 @@ window.MASTER_DATA = {
           "hanja": "杏仁",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "지해평천약",
+      "efficacyKo": "지해평천 윤장통편",
+      "efficacyMnem": "지해랑 평택 천변을 걷는 행인 산책중에 시원하게 윤장통변 / 풍한·풍열 해수 조열해수 폐열해천 장조변비"
     },
     {
       "id": "herb_1789200796552",
@@ -9211,14 +8745,9 @@ window.MASTER_DATA = {
       "name": "백과",
       "hanja": "白果",
       "category": "지해평천약",
-      "efficacy": "",
+      "efficacy": "斂肺平喘 止帶縮尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "과일 백개 동시에 삼키려다 기침"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백과 지해평천약 - 과일 백개 동시에 삼키려다 기침",
       "images": [],
@@ -9230,7 +8759,10 @@ window.MASTER_DATA = {
           "hanja": "白果",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "지해평천약",
+      "efficacyKo": "렴폐평천 수삽지대",
+      "efficacyMnem": "과일 100개 기침 지해평천 / 효천담수 폐열담천 대하 소변빈수"
     },
     {
       "id": "herb_1789200796553",
@@ -9238,18 +8770,16 @@ window.MASTER_DATA = {
       "name": "백부근",
       "hanja": "百部根",
       "category": "지해평천약",
-      "efficacy": "",
+      "efficacy": "潤肺止咳 滅虱殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백두산 정상 부근에 오르니 산소가 부족해 기침"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백부근 지해평천약 - 백두산 정상 부근에 오르니 산소가 부족해 기침",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "지해평천약",
+      "efficacyKo": "윤폐지해 멸슬살충",
+      "efficacyMnem": "백명의 부하 근육맨들이 멸치들을 슬라이스 벌레취급 살충 하고 윤석열 폐지해!!! 소리침 / 폐로해수 치료"
     },
     {
       "id": "herb_1789200796554",
@@ -9257,18 +8787,16 @@ window.MASTER_DATA = {
       "name": "자완",
       "hanja": "紫菀",
       "category": "지해평천약",
-      "efficacy": "",
+      "efficacy": "潤肺下氣 化痰止咳",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "경기를 망친 좌완투수 평생 천벌받음"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "자완 지해평천약 - 경기를 망친 좌완투수 평생 천벌받음",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "지해평천약",
+      "efficacyKo": "화담지해",
+      "efficacyMnem": "화담지해 화는 담에 내고 지금은 해결할때야 / 외감 내상 및 한열 막론 화담지해 요약"
     },
     {
       "id": "herb_1789200796555",
@@ -9276,14 +8804,9 @@ window.MASTER_DATA = {
       "name": "관동화",
       "hanja": "款冬花",
       "category": "지해평천약",
-      "efficacy": "",
+      "efficacy": "潤肺下氣 止咳化痰",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "그 동화에서 악당은 평생 천벌받음"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "관동화 지해평천약 - 그 동화에서 악당은 평생 천벌받음",
       "images": [],
@@ -9295,7 +8818,10 @@ window.MASTER_DATA = {
           "hanja": "款冬花",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "지해평천약",
+      "efficacyKo": "윤폐하기 지해화담",
+      "efficacyMnem": "윤폐하 지혜를 늘리려면 담화를 하는것보단 관련된 동화를 읽어보십시오"
     },
     {
       "id": "herb_1789200796556",
@@ -9303,14 +8829,9 @@ window.MASTER_DATA = {
       "name": "소자",
       "hanja": "蘇子",
       "category": "화담지해평천약",
-      "efficacy": "",
+      "efficacy": "降氣化痰 止咳平喘 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "소가 자야되는데 기침을 계속 해서 못자요"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "소자 화담지해평천약 - 소가 자야되는데 기침을 계속 해서 못자요",
       "images": [],
@@ -9336,7 +8857,10 @@ window.MASTER_DATA = {
           "hanja": "紫蘇子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "지해평천약",
+      "efficacyKo": "강기화담 지해평천 윤장통편",
+      "efficacyMnem": "소가 기침 자야 되는데 못 자 지해평천"
     },
     {
       "id": "herb_1789200796557",
@@ -9344,14 +8868,9 @@ window.MASTER_DATA = {
       "name": "상백피",
       "hanja": "桑白皮",
       "category": "지해평천약",
-      "efficacy": "",
+      "efficacy": "瀉肺平喘 利尿消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "상대를 백프로 피나게 때린놈 평생 천벌받음"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "상백피 지해평천약 - 상대를 백프로 피나게 때린놈 평생 천벌받음",
       "images": [],
@@ -9363,7 +8882,10 @@ window.MASTER_DATA = {
           "hanja": "桑白皮",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "지해평천약",
+      "efficacyKo": "사폐평천 리뇨소종",
+      "efficacyMnem": "사이코패스가 하루에 평균 천대는 때림 이녀석 소중이만 골라서 때림 상대 백프로 피남"
     },
     {
       "id": "herb_1789200796558",
@@ -9371,18 +8893,16 @@ window.MASTER_DATA = {
       "name": "정력자",
       "hanja": "葶藶子",
       "category": "지해평천약",
-      "efficacy": "",
+      "efficacy": "瀉肺平喘 行水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "정력을 잘못 자랑했다간 평생 천벌받음"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "정력자 지해평천약 - 정력을 잘못 자랑했다간 평생 천벌받음",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "지해평천약",
+      "efficacyKo": "사폐평천 행수소종",
+      "efficacyMnem": "정력 자랑 천벌 지해평천"
     },
     {
       "id": "herb_1789200796559",
@@ -9390,14 +8910,9 @@ window.MASTER_DATA = {
       "name": "산조인",
       "hanja": "酸棗仁",
       "category": "양심안신약",
-      "efficacy": "",
+      "efficacy": "養心安神 斂汗生津",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "산에서 만난거 맞다니까 안심해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "산조인 양심안신약 - 산에서 만난거 맞다니까 안심해",
       "images": [],
@@ -9430,7 +8945,10 @@ window.MASTER_DATA = {
           "hanja": "酸棗仁",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "양심안신약",
+      "efficacyKo": "양심안신 렴한생진",
+      "efficacyMnem": "산에서 조인한 맛집에 양심가격이니 안심하라더니 염치없이 한상가득 생맥주를 진열한다 / 체허다한 도한, 귀비탕 구성약물"
     },
     {
       "id": "herb_1789200796560",
@@ -9438,14 +8956,9 @@ window.MASTER_DATA = {
       "name": "원지",
       "hanja": "遠志",
       "category": "양심안신약",
-      "efficacy": "",
+      "efficacy": "寧心安神 祛痰開竅 消癰腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "멀리서 오셨구나 안심하세요 여긴 안전해요"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "원지 양심안신약 - 멀리서 오셨구나 안심하세요 여긴 안전해요",
       "images": [],
@@ -9485,7 +8998,10 @@ window.MASTER_DATA = {
           "hanja": "遠志",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "양심안신약",
+      "efficacyKo": "령심안신 거담개규 소옹종",
+      "efficacyMnem": "먼지방으로 여행을 잘 도착해서 령심안신한 후에 거대한 담넘는 개구리도 보며 소주를 옹기종기 모여서 마심 / 심신부녕 경계실면 심신부교 미혹건망 경간 한담해수 옹저종독 유방창통"
     },
     {
       "id": "herb_1789200796561",
@@ -9493,14 +9009,9 @@ window.MASTER_DATA = {
       "name": "주사",
       "hanja": "朱砂",
       "category": "중진안신약",
-      "efficacy": "",
+      "efficacy": "鎮心安神 清熱解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "주사가 얌전하니 안심하고 마셔"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "주사 중진안신약 - 주사가 얌전하니 안심하고 마셔",
       "images": [],
@@ -9526,7 +9037,10 @@ window.MASTER_DATA = {
           "hanja": "朱砂",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "중진안신약",
+      "efficacyKo": "진심안신 청열해독",
+      "efficacyMnem": "주사부리는 친구에게 진심안신하라고 타이르고 청포도 열개 먹여 해독 / 심화항성 심신부안 경계 전간"
     },
     {
       "id": "herb_1789200796562",
@@ -9534,18 +9048,16 @@ window.MASTER_DATA = {
       "name": "자석",
       "hanja": "磁石",
       "category": "안신약 중진안신약",
-      "efficacy": "",
+      "efficacy": "潛陽安神 聰耳明目 納氣平喘",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "자석이 있으니 나침반을 만들수있어 안심해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "자석 안신약 중진안신약 - 자석이 있으니 나침반을 만들수있어 안심해",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "중진안신약",
+      "efficacyKo": "잠양안신 총이명목 납기평천",
+      "efficacyMnem": "자석 수출 회사 총 두 회사에게 명목상으로 납기 하는데 평균 천만원치 계약 성공 잠시 양손을 모으고 안심하자…"
     },
     {
       "id": "herb_1789200796563",
@@ -9553,14 +9065,9 @@ window.MASTER_DATA = {
       "name": "용골",
       "hanja": "龍骨",
       "category": "중진안신약",
-      "efficacy": "",
+      "efficacy": "平肝潛陽 鎮靜安神 收斂固澀",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "용은 골로갔으니까 안심해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "용골 중진안신약 - 용은 골로갔으니까 안심해",
       "images": [],
@@ -9586,7 +9093,10 @@ window.MASTER_DATA = {
           "hanja": "龍骨",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "중진안신약",
+      "efficacyKo": "평간잠양 진정안신 수렴고삽",
+      "efficacyMnem": "용의 뼈를 찾으러 평택간잠수부 양반이 진정안신하고 수령한 고급 삽으로 뼈를 팠다 / 음허양항(두훈목현), 경광번조 심계실면 자한 도한 유정활정 소변부금 구사구리 혈변 대하불지"
     },
     {
       "id": "herb_1789200796564",
@@ -9594,18 +9104,16 @@ window.MASTER_DATA = {
       "name": "호박",
       "hanja": "琥珀",
       "category": "중진안신약",
-      "efficacy": "",
+      "efficacy": "鎮驚安神 散瘀止血 利尿通淋",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "너 뒤에서 호박씨 까진 않을테니 안심해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "호박 중진안신약 - 너 뒤에서 호박씨 까진 않을테니 안심해",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "중진안신약",
+      "efficacyKo": "진경안신 산어지혈 이뇨통림",
+      "efficacyMnem": "뒤에서 호박씨 안 까 안심해"
     },
     {
       "id": "herb_1789200796565",
@@ -9613,14 +9121,9 @@ window.MASTER_DATA = {
       "name": "백자인",
       "hanja": "柏子仁",
       "category": "양심안신약",
-      "efficacy": "",
+      "efficacy": "養心安神 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백자를 깬 사람이 누구냐 양심선언해라"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백자인 양심안신약 - 백자를 깬 사람이 누구냐 양심선언해라",
       "images": [],
@@ -9632,7 +9135,10 @@ window.MASTER_DATA = {
           "hanja": "柏子仁",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "양심안신약",
+      "efficacyKo": "양심안신 윤장통편",
+      "efficacyMnem": "백자만드는 장인이 양심가격이니 안심하라며 윤기나는 장독대를 통채로 편하게 볼수있게 해주셨다 / 혈허불면 경계정충 장조변비"
     },
     {
       "id": "herb_1789200796566",
@@ -9640,18 +9146,16 @@ window.MASTER_DATA = {
       "name": "합환피",
       "hanja": "合歡皮",
       "category": "해울안신약",
-      "efficacy": "",
+      "efficacy": "解郁安神 活血消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "합격해서 환호하며 우울증이 풀리고 안심"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "합환피 해울안신약 - 합격해서 환호하며 우울증이 풀리고 안심",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "해울안신약",
+      "efficacyKo": "해울안신 활혈소종",
+      "efficacyMnem": "합격 환호 우울증 풀리고 안심"
     },
     {
       "id": "herb_1789200796567",
@@ -9659,18 +9163,16 @@ window.MASTER_DATA = {
       "name": "영지",
       "hanja": "靈芝",
       "category": "양심안신약",
-      "efficacy": "",
+      "efficacy": "補氣安神 止咳平喘",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "영지는 양심적이니까 안심해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "영지 양심안신약 - 영지는 양심적이니까 안심해",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "양심안신약",
+      "efficacyKo": "보기안신 지해평천",
+      "efficacyMnem": "영지 양심적 안심해"
     },
     {
       "id": "herb_1789200796568",
@@ -9678,14 +9180,9 @@ window.MASTER_DATA = {
       "name": "야교등",
       "hanja": "夜交藤",
       "category": "양심안신약",
-      "efficacy": "",
+      "efficacy": "養心安神 祛風通絡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "밤에는 다리에 불이 들어오니 안심해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "야교등 양심안신약 - 밤에는 다리에 불이 들어오니 안심해",
       "images": [],
@@ -9697,7 +9194,10 @@ window.MASTER_DATA = {
           "hanja": "夜交藤",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "양심안신약",
+      "efficacyKo": "양심안신 거풍통락",
+      "efficacyMnem": "밤 다리 불 안심해"
     },
     {
       "id": "herb_1789200796569",
@@ -9705,18 +9205,16 @@ window.MASTER_DATA = {
       "name": "영양각",
       "hanja": "羚羊角",
       "category": "평간식풍약",
-      "efficacy": "",
+      "efficacy": "平肝息風 清熱解毒 明目",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "영양 만점 음식사러 가는곳은 평양 식품마트 감"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "영양각 평간식풍약 - 영양 만점 음식사러 가는곳은 평양 식품마트 감",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "평간식풍약",
+      "efficacyKo": "평간식풍 청열해독 명목",
+      "efficacyMnem": "영양 만점 음식 평양 식품마트 감"
     },
     {
       "id": "herb_1789200796570",
@@ -9724,18 +9222,16 @@ window.MASTER_DATA = {
       "name": "조구등",
       "hanja": "釣鉤藤",
       "category": "평간식풍약",
-      "efficacy": "",
+      "efficacy": "息風止痙 清熱平肝",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "평양갈때먹는식품이 마싯고 조크등"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "조구등 평간식풍약 - 평양갈때먹는식품이 마싯고 조크등",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "평간식풍약",
+      "efficacyKo": "식풍지경 청열평간",
+      "efficacyMnem": "조기축구등번호 7번 선수가 식겁할 풍채로 지고 있는 경기를 캐리한다. 총열골넣었는데 평가는? / 열성동풍, 소아경풍, 간열상항 고혈압"
     },
     {
       "id": "herb_1789200796571",
@@ -9743,14 +9239,9 @@ window.MASTER_DATA = {
       "name": "천마",
       "hanja": "天麻",
       "category": "평간식풍약",
-      "efficacy": "",
+      "efficacy": "息風止痙 平肝潛陽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "천국의 말타고 평양 갈때 식품이 필요해"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천마 평간식풍약 - 천국의 말타고 평양 갈때 식품이 필요해",
       "images": [],
@@ -9769,7 +9260,10 @@ window.MASTER_DATA = {
           "hanja": "天麻",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "평간식풍약",
+      "efficacyKo": "식풍지경 평간잠양",
+      "efficacyMnem": "하늘을 나는 말의 식겁한 풍채에 놀랄 지경이다. 평택간잠수부양반도 보고 놀라서 연락이 왔다 / 경계추육 지체마목 수족부수 현훈두통"
     },
     {
       "id": "herb_1789200796572",
@@ -9777,14 +9271,9 @@ window.MASTER_DATA = {
       "name": "백강잠",
       "hanja": "白殭蠶",
       "category": "평간식풍약",
-      "efficacy": "",
+      "efficacy": "息風止痙 祛風止痛 化痰散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백강잠 평간식풍약 - 하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트",
       "images": [],
@@ -9796,7 +9285,10 @@ window.MASTER_DATA = {
           "hanja": "白殭蠶",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "평간식풍약",
+      "efficacyKo": "식풍지경 거풍지통 화담산결",
+      "efficacyMnem": "백번 강에 잠수한 사람이 외풍이 심한날 식겁한 풍채로 해경한테 잡힘. 설에 열번 더 할거래 / 간경 작용, 내풍 식풍해경, 외풍 설열, 소아 경풍, 풍열두통"
     },
     {
       "id": "herb_1789200796573",
@@ -9804,14 +9296,9 @@ window.MASTER_DATA = {
       "name": "전갈",
       "hanja": "全蝎",
       "category": "평간식풍약",
-      "efficacy": "",
+      "efficacy": "息風止痙 攻毒散結 通絡止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "전갈 평간식풍약 - 하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트",
       "images": [],
@@ -9823,7 +9310,10 @@ window.MASTER_DATA = {
           "hanja": "全蝎",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "평간식풍약",
+      "efficacyKo": "식풍지경 공독산결 통락지통",
+      "efficacyMnem": "식겁한풍채의 놀랄지경인 전갈에게 쏘여서 해독하려고 산걸 꺼내 피가 통하는곳을 잠구고 지통했다"
     },
     {
       "id": "herb_1789200796574",
@@ -9831,18 +9321,16 @@ window.MASTER_DATA = {
       "name": "오공",
       "hanja": "蜈蚣",
       "category": "평간식풍약",
-      "efficacy": "",
+      "efficacy": "息風止痙 攻毒散結 通絡止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "오공 평간식풍약 - 하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "평간식풍약",
+      "efficacyKo": "식풍지경 공독산결 통락지통",
+      "efficacyMnem": "오공 전갈 지네 평양 식품마트"
     },
     {
       "id": "herb_1789200796575",
@@ -9850,18 +9338,16 @@ window.MASTER_DATA = {
       "name": "구인",
       "hanja": "蚯蚓",
       "category": "평간식풍약",
-      "efficacy": "",
+      "efficacy": "清熱息風 通絡 平喘 利尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "구인 광고를 보고 갔더니 평양 식품마트였다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "구인 평간식풍약 - 구인 광고를 보고 갔더니 평양 식품마트였다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "평간식풍약",
+      "efficacyKo": "청열식풍 통락 평천 이뇨",
+      "efficacyMnem": "구인 광고 평양 식품마트"
     },
     {
       "id": "herb_1789200796576",
@@ -9869,18 +9355,16 @@ window.MASTER_DATA = {
       "name": "결명자",
       "hanja": "決明子",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "清肝明目 平肝潛陽 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "평간식풍약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "결명자 평간식풍약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "평간잠양약",
+      "efficacyKo": "청간명목 평간잠양 윤장통편",
+      "efficacyMnem": "윤석열이랑 같이 나오는 장면은 통편집 / 결국 유명해진 청담동간 유명 목사님과 평택간 잠수하는 양반 (간열·풍열 목적종통, 간양상항 두목현량, 열결 장조변비)"
     },
     {
       "id": "herb_1789200796577",
@@ -9888,14 +9372,9 @@ window.MASTER_DATA = {
       "name": "석결명",
       "hanja": "石決明",
       "category": "평간잠양약",
-      "efficacy": "",
+      "efficacy": "平肝潛陽 清肝明目",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "전복 껍질(석결명) 주워 온 평택 간 잠수부 양반"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "석결명 평간잠양약 - 전복 껍질(석결명) 주워 온 평택 간 잠수부 양반",
       "images": [],
@@ -9907,7 +9386,10 @@ window.MASTER_DATA = {
           "hanja": "石決明",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "평간잠양약",
+      "efficacyKo": "평간잠양 청간명목",
+      "efficacyMnem": "전복 껍질 평택 간 잠수부 양반"
     },
     {
       "id": "herb_1789200796578",
@@ -9915,14 +9397,9 @@ window.MASTER_DATA = {
       "name": "모려",
       "hanja": "牡蠣",
       "category": "평간잠양약",
-      "efficacy": "",
+      "efficacy": "平肝潛陽 軟堅散結 收斂固澀 制酸止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "평택간잠수부양반이 잠수해서 따온 굴껍질"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "모려 평간잠양약 - 평택간잠수부양반이 잠수해서 따온 굴껍질",
       "images": [],
@@ -9955,7 +9432,10 @@ window.MASTER_DATA = {
           "hanja": "牡蠣",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "평간잠양약",
+      "efficacyKo": "평간잠양 연견산결 수렴고삽 제산지통",
+      "efficacyMnem": "평택간잠수부양반이 연예인과 견학가서 산더미 결제 모려 수령하고 삽시간에 다 먹어치우고 제가 산거예요 지갑 통통~"
     },
     {
       "id": "herb_1789200796579",
@@ -9963,14 +9443,9 @@ window.MASTER_DATA = {
       "name": "진주",
       "hanja": "珍珠",
       "category": "평간잠양약",
-      "efficacy": "",
+      "efficacy": "鎮心定驚 清肝明目 解毒生肌",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "바다 깊이 잠수해 진주 건져 올린 평택 간 잠수부 양반"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "진주 평간잠양약 - 바다 깊이 잠수해 진주 건져 올린 평택 간 잠수부 양반",
       "images": [],
@@ -9982,7 +9457,10 @@ window.MASTER_DATA = {
           "hanja": "珍珠",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "평간잠양약",
+      "efficacyKo": "진심정경 청간명목 해독생肌",
+      "efficacyMnem": "바다 깊이 잠수 진주 평택 간 잠수부 양반"
     },
     {
       "id": "herb_1789200796580",
@@ -9990,14 +9468,9 @@ window.MASTER_DATA = {
       "name": "대자석",
       "hanja": "代赭石",
       "category": "평간잠양약",
-      "efficacy": "",
+      "efficacy": "平肝潛陽 降逆止嘔 涼血止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "평택간 잠수부 양반 대단한 자식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대자석 평간잠양약 - 평택간 잠수부 양반 대단한 자식",
       "images": [],
@@ -10016,7 +9489,10 @@ window.MASTER_DATA = {
           "hanja": "代赭石",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "평간잠양약",
+      "efficacyKo": "평간잠양 강역지구 량혈지혈",
+      "efficacyMnem": "대단한 자식 평택 간 잠수부 양반"
     },
     {
       "id": "herb_1789200796581",
@@ -10024,18 +9500,16 @@ window.MASTER_DATA = {
       "name": "백질려",
       "hanja": "白蒺藜",
       "category": "평간잠양약",
-      "efficacy": "",
+      "efficacy": "平肝潛陽 疏肝解郁 祛風明目 祛風止癢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오빠 돈많이 벌잖아 백사줘 하는 여친한테 ㅈㄴ 질린평택 간 잠수부 양반"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백질려 평간잠양약 - 오빠 돈많이 벌잖아 백사줘 하는 여친한테 ㅈㄴ 질린평택 간 잠수부 양반",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "평간잠양약",
+      "efficacyKo": "평간잠양 소간해울 거풍명목 거풍지양",
+      "efficacyMnem": "평택간 잠수부양반이랑 소간먹으며 해장하며 울컥 그거 명목상으론 바람이야 그거 바람은 이제 지양하자 질린다 질려"
     },
     {
       "id": "herb_1789200796582",
@@ -10043,18 +9517,16 @@ window.MASTER_DATA = {
       "name": "석창포",
       "hanja": "石菖蒲",
       "category": "개규약",
-      "efficacy": "",
+      "efficacy": "開竅寧神 化濕和胃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "창석이푸푸냄새에 코가 개규됨"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "석창포 개규약 - 창석이푸푸냄새에 코가 개규됨",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "개규약",
+      "efficacyKo": "개규영신 화습화위",
+      "efficacyMnem": "개그맨 어린 신입 창석이(영신) 하.. 습 … 하… 위로 올릴까?(1군) / 담습몽폐 신지혼미, 습탁중조 완비부기 금구하리"
     },
     {
       "id": "herb_1789200796583",
@@ -10062,14 +9534,9 @@ window.MASTER_DATA = {
       "name": "사향",
       "hanja": "麝香",
       "category": "개규약",
-      "efficacy": "",
+      "efficacy": "開竅醒神 活血散結 止痛 催產",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "죽은사람의 향기를 맡으니 코가 뻥 뚫림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "사향 개규약 - 죽은사람의 향기를 맡으니 코가 뻥 뚫림",
       "images": [],
@@ -10095,7 +9562,10 @@ window.MASTER_DATA = {
           "hanja": "麝香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "개규약",
+      "efficacyKo": "개규성신 활혈산결 지통 최산",
+      "efficacyMnem": "개규맨 성신여대 행사 사양합니다 지갑 텅텅 비는거 사양합니다 최산 배드 챌린지 사양합니다 산걸 활활 태우는거 사양합니다 정신혼미 사양합니다 / 사기가 심규를 몽폐, 심복폭통 질타손상"
     },
     {
       "id": "herb_1789200796584",
@@ -10103,14 +9573,9 @@ window.MASTER_DATA = {
       "name": "빙편",
       "hanja": "氷片",
       "category": "개규약",
-      "efficacy": "",
+      "efficacy": "開竅醒神 清熱止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "아이스크림이 너무 시원해서 눈이 뜨였다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "빙편 개규약 - 아이스크림이 너무 시원해서 눈이 뜨였다",
       "images": [],
@@ -10122,7 +9587,10 @@ window.MASTER_DATA = {
           "hanja": "冰片",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "개규약",
+      "efficacyKo": "개규성신 청열지통",
+      "efficacyMnem": "빙수맛집 편의점에서 개규맨 성신여대 행사후에 청하열병먹고 지통 … 너무 힘들었어… / 신지경궐 인후종통 구창 창양종독"
     },
     {
       "id": "herb_1789200796585",
@@ -10130,14 +9598,9 @@ window.MASTER_DATA = {
       "name": "소합향",
       "hanja": "蘇合香",
       "category": "개규약",
-      "efficacy": "",
+      "efficacy": "開竅辟穢 止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "소나무 합판의 향기에 코가 뚫림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "소합향 개규약 - 소나무 합판의 향기에 코가 뚫림",
       "images": [],
@@ -10149,7 +9612,10 @@ window.MASTER_DATA = {
           "hanja": "蘇合香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "개규약",
+      "efficacyKo": "개규벽예 지통",
+      "efficacyMnem": "소나무 합판 향 코 뻥 개규"
     },
     {
       "id": "herb_1789200796586",
@@ -10157,14 +9623,9 @@ window.MASTER_DATA = {
       "name": "안식향",
       "hanja": "安息香",
       "category": "개규약 온개약",
-      "efficacy": "",
+      "efficacy": "開竅辟穢 行氣活血 止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "음식안시켰는데 냄새가 킁킁 하며 콧구멍열림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "안식향 개규약 온개약 - 음식안시켰는데 냄새가 킁킁 하며 콧구멍열림",
       "images": [],
@@ -10176,7 +9637,10 @@ window.MASTER_DATA = {
           "hanja": "安息香",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "온개약 개규약",
+      "efficacyKo": "개규벽예 행기활혈 지통",
+      "efficacyMnem": "음식 안 시켜도 냄새 콧구멍 개규"
     },
     {
       "id": "herb_1789200796587",
@@ -10184,18 +9648,16 @@ window.MASTER_DATA = {
       "name": "섬수",
       "hanja": "蟾酥",
       "category": "개규약",
-      "efficacy": "",
+      "efficacy": "解毒消腫 開竅止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "삼수를 하니 눈이 뜨여(개규) 통달하게 됐다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "섬수 개규약 - 삼수를 하니 눈이 뜨여(개규) 통달하게 됐다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "개규약",
+      "efficacyKo": "해독소종 개규지통",
+      "efficacyMnem": "삼수 눈 뜨여 통달 개규"
     },
     {
       "id": "herb_1789200796588",
@@ -10203,18 +9665,16 @@ window.MASTER_DATA = {
       "name": "장뇌",
       "hanja": "樟腦",
       "category": "개규약",
-      "efficacy": "",
+      "efficacy": "祛濕殺蟲 溫散止痛 開竅辟穢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "장난으로 뇌냄새를 맡았다가 콧구멍이 뚫렸다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "장뇌 개규약 - 장난으로 뇌냄새를 맡았다가 콧구멍이 뚫렸다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "개규약",
+      "efficacyKo": "제습살충 온산지통 개규벽예",
+      "efficacyMnem": "걔 그 벽에 있는 장롱에 뇌물 숨겨놨어. 온산에 지 통장도 숨겨놨는데 제습하고 살충하고 찾아봐 / 온산지통(인후종통 창양종독), 개규벽예(신혼경궐)"
     },
     {
       "id": "herb_1789200796589",
@@ -10222,14 +9682,9 @@ window.MASTER_DATA = {
       "name": "인삼",
       "hanja": "人蔘",
       "category": "보익 보기약",
-      "efficacy": "",
+      "efficacy": "大補元氣 補脾益肺 生津止渴 安神益智",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "너무 당연함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "인삼 보익 보기약 - 너무 당연함",
       "images": [],
@@ -10486,7 +9941,10 @@ window.MASTER_DATA = {
           "hanja": "人參",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보기약",
+      "efficacyKo": "대보원기 보비익폐 생진지갈 안신증지",
+      "efficacyMnem": "대보원기 보기약 너무 당연함 / 모든 기허 병증, 비위기허 폐기불족 심신부안"
     },
     {
       "id": "herb_1789200796590",
@@ -10494,14 +9952,9 @@ window.MASTER_DATA = {
       "name": "백출",
       "hanja": "白朮",
       "category": "보익 보기약",
-      "efficacy": "",
+      "efficacy": "補氣健脾 燥濕利水 止汗 安胎",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백번출제된 문제 보기를 다 외웠어 이제"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백출 보익 보기약 - 백번출제된 문제 보기를 다 외웠어 이제",
       "images": [],
@@ -10737,7 +10190,10 @@ window.MASTER_DATA = {
           "hanja": "白朮",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보기약",
+      "efficacyKo": "보기건비 조습이수 지한 안태",
+      "efficacyMnem": "올백 출신 학생 이랑 볼건데 이건 비밀이다. 조기학습을 이수한 친구야. 지한이는 안태웠어. (경쟁자라)"
     },
     {
       "id": "herb_1789200796591",
@@ -10745,14 +10201,9 @@ window.MASTER_DATA = {
       "name": "황기",
       "hanja": "黃芪",
       "category": "보익 보기약",
-      "efficacy": "",
+      "efficacy": "補氣升陽 益衛固表 托瘡生肌 利水消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "황당한 기행을 보기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "황기 보익 보기약 - 황당한 기행을 보기",
       "images": [],
@@ -10855,7 +10306,10 @@ window.MASTER_DATA = {
           "hanja": "黃芪",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보기약",
+      "efficacyKo": "보기승양 익위고표 탁창생기 이수퇴종",
+      "efficacyMnem": "황금기차 탑승 하는데 보기 승차 양보하는거. 익산에 위고비 처방 선착순 표받으러 기차탐. 딱 창석이가 생각남. 이수역에서 퇴근 종치자마자 창석이 옴 / 창상 사용"
     },
     {
       "id": "herb_1789200796592",
@@ -10863,18 +10317,16 @@ window.MASTER_DATA = {
       "name": "당삼",
       "hanja": "黨蔘",
       "category": "보익 보기약",
-      "efficacy": "",
+      "efficacy": "補中益氣 健脾益肺",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "보기중에 당연히 삼번으로 찍어야지"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "당삼 보익 보기약 - 보기중에 당연히 삼번으로 찍어야지",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보기약",
+      "efficacyKo": "보중익기 건비익폐",
+      "efficacyMnem": "당연히 3번 찍기 보기약"
     },
     {
       "id": "herb_1789200796593",
@@ -10882,14 +10334,9 @@ window.MASTER_DATA = {
       "name": "백편두",
       "hanja": "白扁豆",
       "category": "보기약",
-      "efficacy": "",
+      "efficacy": "健脾化中 消暑化濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "영화를 하루에 백편두 보기 가능"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백편두 보기약 - 영화를 하루에 백편두 보기 가능",
       "images": [],
@@ -10901,7 +10348,10 @@ window.MASTER_DATA = {
           "hanja": "白扁豆",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보기약",
+      "efficacyKo": "건비화중 소서화습",
+      "efficacyMnem": "소설 백편두 읽을수있어 소설 서점에서 화려한 습작을 찾았다. 건비화중 그건 비밀스럽게 영화화 중이다."
     },
     {
       "id": "herb_1789200796594",
@@ -10909,14 +10359,9 @@ window.MASTER_DATA = {
       "name": "감초",
       "hanja": "甘草",
       "category": "보익 보기약",
-      "efficacy": "",
+      "efficacy": "補脾益氣 潤肺止咳 緩急止痛 清熱解毒 調和諸藥",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "감춰둔거 꺼내 ‘보기’"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "감초 보익 보기약 - 감춰둔거 꺼내 ‘보기’",
       "images": [],
@@ -11579,7 +11024,10 @@ window.MASTER_DATA = {
           "hanja": "甘草",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보기약",
+      "efficacyKo": "보비익기 윤폐지해 완급지통 청열해독",
+      "efficacyMnem": "(자리)보러 비행기타고 익산 기행 윤 폐지해 완전 급하게 지갑 텅비었어 계약하느라"
     },
     {
       "id": "herb_1789200796595",
@@ -11587,14 +11035,9 @@ window.MASTER_DATA = {
       "name": "대조",
       "hanja": "大棗",
       "category": "보기약",
-      "efficacy": "",
+      "efficacy": "補中益氣 養血安神",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "보기들을 대조해서 정답을 골라봐~"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대조 보기약 - 보기들을 대조해서 정답을 골라봐~",
       "images": [],
@@ -11816,7 +11259,10 @@ window.MASTER_DATA = {
           "hanja": "大棗",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보기약",
+      "efficacyKo": "보중익기 양혈안신",
+      "efficacyMnem": "보기 대조해서 정답 보기약"
     },
     {
       "id": "herb_1789200796596",
@@ -11824,18 +11270,16 @@ window.MASTER_DATA = {
       "name": "봉밀",
       "hanja": "蜂蜜",
       "category": "보기약",
-      "efficacy": "",
+      "efficacy": "補中 緩急止痛 潤肺止咳 潤腸通便 解毒",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "봉지 밀봉한거 열어 ‘보기’"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "봉밀 보기약 - 봉지 밀봉한거 열어 ‘보기’",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보기약",
+      "efficacyKo": "보중 완급지통 윤폐지해 활장통편 해독",
+      "efficacyMnem": "꿀로 만든 윤활제 보는중 완급지통 완급조절해서 안아프게 윤폐지해 윤활제는 폐지해 꿀나오니 활장통편 해독"
     },
     {
       "id": "herb_1789200796597",
@@ -11843,14 +11287,9 @@ window.MASTER_DATA = {
       "name": "녹용",
       "hanja": "鹿茸",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "補腎陽 益精血 強筋骨",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "너무 당연함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "녹용 보익 보양약 - 너무 당연함",
       "images": [],
@@ -11862,7 +11301,10 @@ window.MASTER_DATA = {
           "hanja": "鹿茸",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보양약",
+      "efficacyKo": "보신양 익정혈 강근건골",
+      "efficacyMnem": "사슴님이 보신 양은 익산 정통 혈통입니다. 강근건골로 유명합니다(결정사)"
     },
     {
       "id": "herb_1789200796598",
@@ -11870,18 +11312,16 @@ window.MASTER_DATA = {
       "name": "녹각",
       "hanja": "鹿角",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "溫腎陽 強筋骨 活血消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "너무 당연함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "녹각 보익 보양약 - 너무 당연함",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온신양 강근골 활혈소종",
+      "efficacyMnem": "녹용 녹각 너무 당연함"
     },
     {
       "id": "herb_1789200796599",
@@ -11889,18 +11329,16 @@ window.MASTER_DATA = {
       "name": "녹각교",
       "hanja": "鹿角膠",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "溫補肝腎 益精養血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "녹용 녹각 녹각교"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "녹각교 보익 보양약 - 녹용 녹각 녹각교",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온보간신 익정양혈",
+      "efficacyMnem": "녹용 녹각 녹각교 보양약"
     },
     {
       "id": "herb_1789200796600",
@@ -11908,18 +11346,16 @@ window.MASTER_DATA = {
       "name": "녹각상",
       "hanja": "鹿角霜",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "溫腎助陽 收斂止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "서리 맞은 사슴뿔까지 죄다 최고급 보양식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "녹각상 보양약 - 서리 맞은 사슴뿔까지 죄다 최고급 보양식",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온신조양 수렴지혈",
+      "efficacyMnem": "녹용, 녹각, 녹각교에 이어 서리 맞은 사슴뿔(녹각상)까지 죄다 최고급 보양식(보양약)"
     },
     {
       "id": "herb_1789200796601",
@@ -11927,14 +11363,9 @@ window.MASTER_DATA = {
       "name": "파극천",
       "hanja": "巴戟天",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補腎助陽 祛風除濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "파국인 부부관계도 천국을 보여주는 보양식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "파극천 보양약 - 파국인 부부관계도 천국을 보여주는 보양식",
       "images": [],
@@ -11953,7 +11384,10 @@ window.MASTER_DATA = {
           "hanja": "巴戟天",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보양약",
+      "efficacyKo": "보신조양 거풍제습",
+      "efficacyMnem": "보온 신발 조은 양말 에 바람 막고 제습기 안틀면 태풍오면 파국이다 / 신경 작용, 신양 온보, 근골강장, 신허 풍습 요슬비통"
     },
     {
       "id": "herb_1789200796602",
@@ -11961,14 +11395,9 @@ window.MASTER_DATA = {
       "name": "육종용",
       "hanja": "肉蓯蓉",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "補腎陽 益精血 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "보양을 위해 복날에는 꼭 고기를 종용한다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "육종용 보익 보양약 - 보양을 위해 복날에는 꼭 고기를 종용한다",
       "images": [],
@@ -12001,7 +11430,10 @@ window.MASTER_DATA = {
           "hanja": "肉蓯蓉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보양약",
+      "efficacyKo": "보신양익정혈 윤장통변",
+      "efficacyMnem": "육류 섭취 종용 보신양익정혈 (고기를 사러온거) 그래야 윤장통변한다 / 신양부족 양위부잉 요슬랭통 근골연약 장조편비"
     },
     {
       "id": "herb_1789200796603",
@@ -12009,18 +11441,16 @@ window.MASTER_DATA = {
       "name": "음양곽",
       "hanja": "淫羊藿",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補腎壯陽 祛風除濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "저 음탕한 양 좀 봐 보양을 얼마나 많이 하길래 저렇게 음탕한거야"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "음양곽 보양약 - 저 음탕한 양 좀 봐 보양을 얼마나 많이 하길래 저렇게 음탕한거야",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보신장양 거풍제습",
+      "efficacyMnem": "보신 하러 장어 양껏 먹고 음양의 기운 충전 / 신양부족 남자 양위부육 여자 자궁발육부전 풍한비통 풍한습비"
     },
     {
       "id": "herb_1789200796604",
@@ -12028,14 +11458,9 @@ window.MASTER_DATA = {
       "name": "두충",
       "hanja": "杜仲",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "補肝腎 強筋骨 安胎",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "양의 머리에 벌레가 꼬이는거 봐바"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "두충 보익 보양약 - 양의 머리에 벌레가 꼬이는거 봐바",
       "images": [],
@@ -12075,7 +11500,10 @@ window.MASTER_DATA = {
           "hanja": "杜仲",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보양약",
+      "efficacyKo": "보간신 강근골 안태",
+      "efficacyMnem": "두 충신은 간신을 보고 강한 근육과 뼈밖에 없는 바보는 안태워야한다고 조언했다 / 요슬산통 근골무력 임신루혈 태동불안"
     },
     {
       "id": "herb_1789200796605",
@@ -12083,18 +11511,16 @@ window.MASTER_DATA = {
       "name": "속단",
       "hanja": "續斷",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補肝腎 安胎止漏 活血 續筋骨",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "속도 단속 도 피해가는 속도위반 한 커플 보양 비결은"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "속단 보양약 - 속도 단속 도 피해가는 속도위반 한 커플 보양 비결은",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보간신 안태지루 활혈 속근골",
+      "efficacyMnem": "간신을 보고 안태우면 지루할것이라고 활발한 젊은 피가 필요하다고 속은걸 / 충임부고 태루하혈 오배산통 족슬무력 외상성 근골손상"
     },
     {
       "id": "herb_1789200796606",
@@ -12102,18 +11528,16 @@ window.MASTER_DATA = {
       "name": "익지인",
       "hanja": "益智仁",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "溫脾開胃攝涎 溫腎固精 縮尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "익산 지인이 인삼 줌 보양하라고"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "익지인 보익 보양약 - 익산 지인이 인삼 줌 보양하라고",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온비개위섭연 온신고정 축뇨",
+      "efficacyMnem": "익산 지인이 온통 비계만 위에 있는걸 보고 섭섭해연 이라고 함. 온통 신고정신이 투철 … 지인 손절한거 축하요 / 비위허한 설사 완복랭통 구다타연, 신서 유닉유정 붕중루혈"
     },
     {
       "id": "herb_1789200796607",
@@ -12121,18 +11545,16 @@ window.MASTER_DATA = {
       "name": "선모",
       "hanja": "仙茅",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補腎壯陽 祛風除濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "신선들이 지리산 풀밭에서 캐먹고 기운 펄펄 낸다는 신선 보양식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "선모 보양약 - 신선들이 지리산 풀밭에서 캐먹고 기운 펄펄 낸다는 신선 보양식",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보신장양 거풍제습",
+      "efficacyMnem": "신선 보양식 거풍제습"
     },
     {
       "id": "herb_1789200796608",
@@ -12140,18 +11562,16 @@ window.MASTER_DATA = {
       "name": "호로파",
       "hanja": "葫蘆巴",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "溫腎助陽 祛寒止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "호로(호로자식 소리 듣던 놈이) 파(파스를 부모님께 붙여드리고), 보양식(보양) 대접하며 따뜻하게 효도함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "호로파 보익 보양약 - 호로(호로자식 소리 듣던 놈이) 파(파스를 부모님께 붙여드리고), 보양식(보양) 대접하며 따뜻하게 효도함",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온신조양 거한지통",
+      "efficacyMnem": "호로자식 파스 부모님 보양식"
     },
     {
       "id": "herb_1789200796609",
@@ -12159,14 +11579,9 @@ window.MASTER_DATA = {
       "name": "보골지",
       "hanja": "補骨脂",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "補腎壯陽 固精縮尿 溫脾止瀉",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "보양약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "보골지 보양약",
       "images": [],
@@ -12178,7 +11593,10 @@ window.MASTER_DATA = {
           "hanja": "補骨脂",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보양약",
+      "efficacyKo": "보신장양 고정축뇨 온비지사",
+      "efficacyMnem": "온 비지한 사람들이 다 보신한다고 장어 양껏 먹고 맛있어서 몸이 고정돼 축제요~~ 이웃긴광경을 보고올지 고민중 / 하원부고 양위 활정 빈뇨 요슬랭통, 비허설사"
     },
     {
       "id": "herb_1789200796610",
@@ -12186,18 +11604,16 @@ window.MASTER_DATA = {
       "name": "구척",
       "hanja": "狗脊",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "補肝腎 強腰膝 祛風濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "키가 구척이네 보양을 잘했나보다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "구척 보익 보양약 - 키가 구척이네 보양을 잘했나보다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보간신 강요슬 거풍습",
+      "efficacyMnem": "구척짜리 튀는 비주얼의 신입생이 간신들을 보고 술강요 풍습은 거부하겠다고 함"
     },
     {
       "id": "herb_1789200796611",
@@ -12205,18 +11621,16 @@ window.MASTER_DATA = {
       "name": "골쇄보",
       "hanja": "骨碎補",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "續傷止痛 補腎強骨",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "골을(뼈를) 쇠 처럼 단단하게 보양"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "골쇄보 보양약 - 골을(뼈를) 쇠 처럼 단단하게 보양",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "속상지통 보신강골",
+      "efficacyMnem": "뼈를 쇠처럼 보양"
     },
     {
       "id": "herb_1789200796612",
@@ -12224,18 +11638,16 @@ window.MASTER_DATA = {
       "name": "동충하초",
       "hanja": "冬蟲夏草",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補腎益肺 止血化痰",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "겨울을 여름처럼 보낼수있게 팔팔하게 보양"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "동충하초 보양약 - 겨울을 여름처럼 보낼수있게 팔팔하게 보양",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보신익폐 지혈화담",
+      "efficacyMnem": "겨울 여름 팔팔 보양"
     },
     {
       "id": "herb_1789200796613",
@@ -12243,18 +11655,16 @@ window.MASTER_DATA = {
       "name": "합개",
       "hanja": "蛤蚧",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補肺氣 助腎陽 益精血 定喘",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "어제 총 몇번 했더라 합계해봐 보양이 효과가 좋았어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "합개 보양약 - 어제 총 몇번 했더라 합계해봐 보양이 효과가 좋았어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보폐기 조신양 익정혈 정천수",
+      "efficacyMnem": "조신한 양 익산 정통 혈통 보고 아닌건 폐기해서 정말 천마리 수컷 합계 맞나요?"
     },
     {
       "id": "herb_1789200796614",
@@ -12262,18 +11672,16 @@ window.MASTER_DATA = {
       "name": "호도인",
       "hanja": "胡桃仁",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補腎益精 溫肺定喘 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "불알모양 호두 호도인으로 보양했다간 불알이 호두처럼 딲딱해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "호도인 보양약 - 불알모양 호두 호도인으로 보양했다간 불알이 호두처럼 딲딱해짐",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보신익정 온폐정천 윤장통변",
+      "efficacyMnem": "보신적 잇졍 온천 폐장한데서 정말 천개 파는 호두파는 도인 (씨는 윤장통변)"
     },
     {
       "id": "herb_1789200796615",
@@ -12281,18 +11689,16 @@ window.MASTER_DATA = {
       "name": "자하거",
       "hanja": "紫河車",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "溫腎補精 益氣養血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "자기 아래꺼 보양좀 하자"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "자하거 보양약 - 자기 아래꺼 보양좀 하자",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온신보정 익기양혈",
+      "efficacyMnem": "자기 아래꺼 보양"
     },
     {
       "id": "herb_1789200796616",
@@ -12300,18 +11706,16 @@ window.MASTER_DATA = {
       "name": "토사자",
       "hanja": "菟絲子",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補陽益陰 固精縮尿 明目 止瀉",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "또 싸자 또 싸자 최강 보양식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "토사자 보양약 - 또 싸자 또 싸자 최강 보양식",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보양익음 고정축뇨 명목 지사",
+      "efficacyMnem": "보양하는 익산 음식 지가 사자니까 축구하는 요일에 고정으로 먹게 또 사자"
     },
     {
       "id": "herb_1789200796617",
@@ -12319,18 +11723,16 @@ window.MASTER_DATA = {
       "name": "사원질려",
       "hanja": "沙苑蒺藜",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "補腎固精 養肝明目",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "사원에서 스님들까지 질릴때까지 할 수 있게만드는 미친보양식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "사원질려 보양약 - 사원에서 스님들까지 질릴때까지 할 수 있게만드는 미친보양식",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보신고정 양간명목",
+      "efficacyMnem": "사원 스님 질릴 때까지 보양"
     },
     {
       "id": "herb_1789200796618",
@@ -12338,18 +11740,16 @@ window.MASTER_DATA = {
       "name": "쇄양",
       "hanja": "鎖陽",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "補腎助陽 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "저 양좀 봐 쇠로 된 양이야 보양"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "쇄양 보익 보양약 - 저 양좀 봐 쇠로 된 양이야 보양",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보신조양 윤장통편",
+      "efficacyMnem": "저양 보신적있어요? 장이 쇠(쇄)로 돼서 윤장통변하는 양"
     },
     {
       "id": "herb_1789200796619",
@@ -12357,18 +11757,16 @@ window.MASTER_DATA = {
       "name": "구자",
       "hanja": "韭子",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "補肝腎 暖腰膝 壯陽固精",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "구십살인데도 자전거를 잘 타는건 보양을 해서임"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "구자 보익 보양약 - 구십살인데도 자전거를 잘 타는건 보양을 해서임",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "보간신 난요슬 장양고정",
+      "efficacyMnem": "구남자친구 보고가니신난다 난요새슬슬 자기야 라고 애칭이 고정됐어(현남친)"
     },
     {
       "id": "herb_1789200796620",
@@ -12376,18 +11774,16 @@ window.MASTER_DATA = {
       "name": "양기석",
       "hanja": "陽起石",
       "category": "보익 보양약",
-      "efficacy": "",
+      "efficacy": "溫腎壯陽",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "양기를 올려주는 돌"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "양기석 보익 보양약 - 양기를 올려주는 돌",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온신장양",
+      "efficacyMnem": "양기 올리는 돌 보양"
     },
     {
       "id": "herb_1789200796621",
@@ -12395,18 +11791,16 @@ window.MASTER_DATA = {
       "name": "해구신",
       "hanja": "海狗腎",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "暖腎壯陽 益精補髓",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "물개 생식기(해구신)로 만든 말해 뭐해 정력 최강 보양식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "해구신 보양약 - 물개 생식기(해구신)로 만든 말해 뭐해 정력 최강 보양식",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "난신장양 익정보수",
+      "efficacyMnem": "물개 생식기 정력 최강 보양"
     },
     {
       "id": "herb_1789200796622",
@@ -12414,18 +11808,16 @@ window.MASTER_DATA = {
       "name": "해마",
       "hanja": "海馬",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "溫腎壯陽 散結消腫",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "바다의 정력의 왕 말같은 정력을 가지게되는 보양식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "해마 보양약 - 바다의 정력의 왕 말같은 정력을 가지게되는 보양식",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온신장양 산결소종",
+      "efficacyMnem": "바다 말 정력 왕 보양"
     },
     {
       "id": "herb_1789200796623",
@@ -12433,18 +11825,16 @@ window.MASTER_DATA = {
       "name": "사상자",
       "hanja": "蛇床子",
       "category": "보양약",
-      "efficacy": "",
+      "efficacy": "溫腎壯陽 散寒祛風 燥濕殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "잘못먹었다가는 사상자를 만들수도있는 침대위의 미친 보양식"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "사상자 보양약 - 잘못먹었다가는 사상자를 만들수도있는 침대위의 미친 보양식",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보양약",
+      "efficacyKo": "온신장양 산한거풍 조습살충",
+      "efficacyMnem": "산한가운데 거대한 폭탄이 풍덩 주변의 벌레들도 싹 죽고 온몸이 장애양 / 전쟁의 사상자들 (양위 궁냉불잉 한습대하 음양대하 풍습개선 피부소양)"
     },
     {
       "id": "herb_1789200796624",
@@ -12452,14 +11842,9 @@ window.MASTER_DATA = {
       "name": "당귀",
       "hanja": "當歸",
       "category": "보혈약",
-      "efficacy": "",
+      "efficacy": "補血 活血止痛 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "당연히 귀여운 여자를 보면 피가 끓지"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "당귀 보혈약 - 당연히 귀여운 여자를 보면 피가 끓지",
       "images": [],
@@ -12765,7 +12150,10 @@ window.MASTER_DATA = {
           "hanja": "當歸",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보혈약",
+      "efficacyKo": "보혈 활혈지통 윤장",
+      "efficacyMnem": "저혈압인사람 윤기나는 장어로 보혈 활혈지통 하고 당장귀가해"
     },
     {
       "id": "herb_1789200796625",
@@ -12773,14 +12161,9 @@ window.MASTER_DATA = {
       "name": "숙지황",
       "hanja": "熟地黃",
       "category": "보익 보혈약",
-      "efficacy": "",
+      "efficacy": "養血滋陰 補精益髓",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "숙지황의 시꺼먼 색처럼 검붉은 피를 보혈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "숙지황 보익 보혈약 - 숙지황의 시꺼먼 색처럼 검붉은 피를 보혈",
       "images": [],
@@ -12939,7 +12322,10 @@ window.MASTER_DATA = {
           "hanja": "熟地黃",
           "isProcessed": true
         }
-      ]
+      ],
+      "subcat": "보혈약",
+      "efficacyKo": "양혈자음 보정익수",
+      "efficacyMnem": "양의 혈이야 자 음미해봐 숙취의 황제야 보정익수 보정이란 있을수가없는 숙취에 좋아 / 간신경 보익 요약"
     },
     {
       "id": "herb_1789200796626",
@@ -12947,18 +12333,16 @@ window.MASTER_DATA = {
       "name": "하수오",
       "hanja": "何首烏",
       "category": "보혈약",
-      "efficacy": "",
+      "efficacy": "補益精血 解毒截瘧 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "하수같이 게임하는 니 플레이를 보니가 열받아서 피가 끓어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "하수오 보혈약 - 하수같이 게임하는 니 플레이를 보니가 열받아서 피가 끓어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보혈약",
+      "efficacyKo": "보익정혈 해독절학 윤장통변",
+      "efficacyMnem": "보스가 익산 정통 혈통인데 해독해줘서 절하고 왔다 / 넌 하수요 하며 조언해줌 (제용: 보익정혈, 생용: 해독절학 윤장통변, 숙지황과 상수작용)"
     },
     {
       "id": "herb_1789200796627",
@@ -12966,18 +12350,16 @@ window.MASTER_DATA = {
       "name": "백수오",
       "hanja": "白首烏",
       "category": "보익약 보혈약",
-      "efficacy": "",
+      "efficacy": "補肝腎 益精血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백수아들 볼때마다 피가 끓어 보혈"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백수오 보익약 보혈약 - 백수아들 볼때마다 피가 끓어 보혈",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보혈약",
+      "efficacyKo": "보간신 익정혈",
+      "efficacyMnem": "백수 아들 피 끓어 보혈"
     },
     {
       "id": "herb_1789200796628",
@@ -12985,14 +12367,9 @@ window.MASTER_DATA = {
       "name": "아교",
       "hanja": "阿膠",
       "category": "보익 보혈약",
-      "efficacy": "",
+      "efficacy": "補血止血 滋陰潤肺",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "애교를 들으니 피가 싹 돈다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "아교 보익 보혈약 - 애교를 들으니 피가 싹 돈다",
       "images": [],
@@ -13032,7 +12409,10 @@ window.MASTER_DATA = {
           "hanja": "阿膠",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보혈약",
+      "efficacyKo": "보혈지혈 자음윤폐",
+      "efficacyMnem": "보스(윤석열)혈통이 지혈통인듯 애교부리는 놈한테 자음윤폐 자..음.. 윤석열대통령은 폐위됐다. 수고해 / 토혈 뇨혈 객혈 혈허음휴 허번실면 허로객혈"
     },
     {
       "id": "herb_1789200796629",
@@ -13040,14 +12420,9 @@ window.MASTER_DATA = {
       "name": "용안육",
       "hanja": "龍眼肉",
       "category": "보혈약",
-      "efficacy": "",
+      "efficacy": "補益心脾 養血安神",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "용안이 육감적이라 딱 봐도 피가 끓어여"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "용안육 보혈약 - 용안이 육감적이라 딱 봐도 피가 끓어여",
       "images": [],
@@ -13059,7 +12434,10 @@ window.MASTER_DATA = {
           "hanja": "龍眼肉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보혈약",
+      "efficacyKo": "보익심피 양혈안신",
+      "efficacyMnem": "용안 육감적 피 끓음 보혈"
     },
     {
       "id": "herb_1789200796630",
@@ -13067,18 +12445,16 @@ window.MASTER_DATA = {
       "name": "사삼",
       "hanja": "沙蔘",
       "category": "보음약",
-      "efficacy": "",
+      "efficacy": "養陰清肺 祛痰 益胃生津",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "사막의 모래(사) 속에서 인삼 캐는 걸 진짜 내가 봄!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "사삼 보음약 - 사막의 모래(사) 속에서 인삼 캐는 걸 진짜 내가 봄!",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "양음청폐 거담 익위생진",
+      "efficacyMnem": "양심 음청 폐급이다. 거 다음에는 이거 위생 진짜 좋은거 사삼"
     },
     {
       "id": "herb_1789200796631",
@@ -13086,18 +12462,16 @@ window.MASTER_DATA = {
       "name": "옥죽",
       "hanja": "玉竹",
       "category": "보음약",
-      "efficacy": "",
+      "efficacy": "滋陰潤肺 生津養胃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "옥으로 만든 대나무숲이 진짜 있다고 내가 봄!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "옥죽 보음약 - 옥으로 만든 대나무숲이 진짜 있다고 내가 봄!",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "자음윤폐 생진양위",
+      "efficacyMnem": "자 마시기 시작 윤성이 패배 생맥주 진짜 양이 많아 위가 다 찼다 오 쭉 ~구겨넣자"
     },
     {
       "id": "herb_1789200796632",
@@ -13105,18 +12479,16 @@ window.MASTER_DATA = {
       "name": "황정",
       "hanja": "黃精",
       "category": "보음약",
-      "efficacy": "",
+      "efficacy": "補氣養陰 健脾潤肺 益腎",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "나 어제 황정민 봄!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "황정 보음약 - 나 어제 황정민 봄!",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "보기양음 건비윤폐 익신",
+      "efficacyMnem": "황정민 본 보음약"
     },
     {
       "id": "herb_1789200796633",
@@ -13124,14 +12496,9 @@ window.MASTER_DATA = {
       "name": "맥문동",
       "hanja": "麥門冬",
       "category": "보음약",
-      "efficacy": "",
+      "efficacy": "潤肺養陰 益胃生津 清心除熱 兼能潤腸",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "맥주먹는 아이를 내가 어제 봤다니까!!!!!!!!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "맥문동 보음약 - 맥주먹는 아이를 내가 어제 봤다니까!!!!!!!!",
       "images": [],
@@ -13241,7 +12608,10 @@ window.MASTER_DATA = {
           "hanja": "麥門冬",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보음약",
+      "efficacyKo": "윤폐양음 익위생진 청심제열 겸능윤장",
+      "efficacyMnem": "익산위생과 진짜 빡셈 청소년들이 제일 열심히 신고함 수겸이는 윤성이랑 장난으로 신고함 윤성이때문에 폐업하는 곳이 음청많음"
     },
     {
       "id": "herb_1789200796634",
@@ -13249,14 +12619,9 @@ window.MASTER_DATA = {
       "name": "천문동",
       "hanja": "天門冬",
       "category": "보음약",
-      "efficacy": "",
+      "efficacy": "清肺降火 滋陰潤燥",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "천하에 문제있는 아이들만 모아놓음 (모음)"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "천문동 보음약 - 천하에 문제있는 아이들만 모아놓음 (모음)",
       "images": [],
@@ -13289,7 +12654,10 @@ window.MASTER_DATA = {
           "hanja": "天門冬",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보음약",
+      "efficacyKo": "청폐강화 자음윤조",
+      "efficacyMnem": "천하의 문제있는 아이들 폐 강화한다고 담배 뻑뻑 자 음지로 … / 폐신음허 열증, 폐열상음 조해각혈"
     },
     {
       "id": "herb_1789200796635",
@@ -13297,14 +12665,9 @@ window.MASTER_DATA = {
       "name": "구기자",
       "hanja": "枸杞子",
       "category": "보익약 보음약",
-      "efficacy": "",
+      "efficacy": "滋陰潤肺 生津養胃 滋補肝腎 明目",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "시험지를 구긴걸 교수님이 봄(보음)"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "구기자 보익약 보음약 - 시험지를 구긴걸 교수님이 봄(보음)",
       "images": [],
@@ -13337,7 +12700,10 @@ window.MASTER_DATA = {
           "hanja": "枸杞子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보음약",
+      "efficacyKo": "자음윤폐 생진양위 자보간신 명목",
+      "efficacyMnem": "자 마시기 시작 윤성이 패배 생맥주 진짜 양이 많아 위가 다 찼다 오 쭉 ~구겨넣자"
     },
     {
       "id": "herb_1789200796636",
@@ -13345,14 +12711,9 @@ window.MASTER_DATA = {
       "name": "석곡",
       "hanja": "石斛",
       "category": "보익 보음약",
-      "efficacy": "",
+      "efficacy": "益胃生津 滋陰清熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "돌을 곡괭이로 파니 나오는 보석을 보충함 (봄) 보석을 모음(보음)"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "석곡 보익 보음약 - 돌을 곡괭이로 파니 나오는 보석을 보충함 (봄) 보석을 모음(보음)",
       "images": [],
@@ -13378,7 +12739,10 @@ window.MASTER_DATA = {
           "hanja": "石斛",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보음약",
+      "efficacyKo": "익위생진 자음청열",
+      "efficacyMnem": "돌 곡괭이 보석 모음 보음약"
     },
     {
       "id": "herb_1789200796637",
@@ -13386,18 +12750,16 @@ window.MASTER_DATA = {
       "name": "백합",
       "hanja": "百合",
       "category": "보음약",
-      "efficacy": "",
+      "efficacy": "潤肺止咳 清心安神",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백합 백송이를 모아놓음(모음) 여친 선물로 줄려고"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백합 보음약 - 백합 백송이를 모아놓음(모음) 여친 선물로 줄려고",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "윤폐지해 청심안신",
+      "efficacyMnem": "백합 백송이 모음 보음약"
     },
     {
       "id": "herb_1789200796638",
@@ -13405,18 +12767,16 @@ window.MASTER_DATA = {
       "name": "상심자",
       "hanja": "桑椹子",
       "category": "보익 보음약",
-      "efficacy": "",
+      "efficacy": "滋陰補血 生津 潤腸",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "상심해서 보고 움"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "상심자 보익 보음약 - 상심해서 보고 움",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "자음보혈 생진 윤장",
+      "efficacyMnem": "자음퀴즈준비 피 보일때까지 했는데…탈락… 상심… 생맥주 진짜 윤성이 양만큼 마심…. ㅜㅜ"
     },
     {
       "id": "herb_1789200796639",
@@ -13424,18 +12784,16 @@ window.MASTER_DATA = {
       "name": "한련초",
       "hanja": "旱蓮草",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "滋補肝腎 涼血止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "보음약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "한련초 보음약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "자보간신 량혈지혈",
+      "efficacyMnem": "한련초 보고 봄 보음약"
     },
     {
       "id": "herb_1789200796640",
@@ -13443,18 +12801,16 @@ window.MASTER_DATA = {
       "name": "여정자",
       "hanja": "女貞子",
       "category": "보익 보음약",
-      "efficacy": "",
+      "efficacy": "滋補肝腎 明目烏髮",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "여기 정자 떨어져있는거 봄(보음)"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "여정자 보익 보음약 - 여기 정자 떨어져있는거 봄(보음)",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "자보간신 명목오발",
+      "efficacyMnem": "정자 떨어진 거 봄 보음약"
     },
     {
       "id": "herb_1789200796641",
@@ -13462,14 +12818,9 @@ window.MASTER_DATA = {
       "name": "귀판",
       "hanja": "龜板",
       "category": "보음약",
-      "efficacy": "",
+      "efficacy": "滋陰潛陽 益腎健骨 養血補心 止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "어제 해변에서 거북이봄!!!!!!!!"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "귀판 보음약 - 어제 해변에서 거북이봄!!!!!!!!",
       "images": [],
@@ -13495,7 +12846,10 @@ window.MASTER_DATA = {
           "hanja": "龜板",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보음약",
+      "efficacyKo": "자음잠양 익신건골 양혈보심 지혈",
+      "efficacyMnem": "잠수부양반~ / 자음잠양 귀판 별갑"
     },
     {
       "id": "herb_1789200796642",
@@ -13503,18 +12857,16 @@ window.MASTER_DATA = {
       "name": "별갑",
       "hanja": "鱉甲",
       "category": "보익 보음약",
-      "efficacy": "",
+      "efficacy": "滋陰潛陽 軟堅散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "별나게 깝치는거 봄"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "별갑 보익 보음약 - 별나게 깝치는거 봄",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "자음잠양 연견산결",
+      "efficacyMnem": "연견이가 산다한걸~ 별 꼴갑이야~ / 자음잠양 귀판 별갑"
     },
     {
       "id": "herb_1789200796643",
@@ -13522,18 +12874,16 @@ window.MASTER_DATA = {
       "name": "흑지마",
       "hanja": "黑芝麻",
       "category": "보익약 보음약",
-      "efficacy": "",
+      "efficacy": "補肝腎 益精血 潤腸通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "흙먹는거 봄(보음) 흙먹지마"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "흑지마 보익약 보음약 - 흙먹는거 봄(보음) 흙먹지마",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "보간신 익정혈 윤장통변",
+      "efficacyMnem": "흙 먹는 거 봄 흙먹지마"
     },
     {
       "id": "herb_1789200796644",
@@ -13541,18 +12891,16 @@ window.MASTER_DATA = {
       "name": "저실자",
       "hanja": "楮實子",
       "category": "보익 보음약",
-      "efficacy": "",
+      "efficacy": "滋陰補腎 清肝明目 利尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "저 사람이 실탄으로 자살시도하는걸 봄 / 저사람 실탄으로 자살하려고 실탄 모음(보음)"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "저실자 보익 보음약 - 저 사람이 실탄으로 자살시도하는걸 봄 / 저사람 실탄으로 자살하려고 실탄 모음(보음)",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "보음약",
+      "efficacyKo": "자음보신 청간명목 이뇨",
+      "efficacyMnem": "실탄으로 자살 모음 보음약"
     },
     {
       "id": "herb_1789200796645",
@@ -13560,14 +12908,9 @@ window.MASTER_DATA = {
       "name": "부소맥",
       "hanja": "浮小麥",
       "category": "지한약",
-      "efficacy": "",
+      "efficacy": "益氣 除熱 止汗",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "식은땀 날때는 소맥한잔하고 진정하면 땀 안나"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "부소맥 지한약 - 식은땀 날때는 소맥한잔하고 진정하면 땀 안나",
       "images": [],
@@ -13579,7 +12922,10 @@ window.MASTER_DATA = {
           "hanja": "浮小麥",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "지한약",
+      "efficacyKo": "익기 제열 지한",
+      "efficacyMnem": "식은땀 날 때 소맥 한 잔 지한"
     },
     {
       "id": "herb_1789200796646",
@@ -13587,14 +12933,9 @@ window.MASTER_DATA = {
       "name": "마황근",
       "hanja": "麻黃根",
       "category": "지한약",
-      "efficacy": "",
+      "efficacy": "固表止汗",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "마황은 (근)데 발한이라 하지않았어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "마황근 지한약 - 마황은 (근)데 발한이라 하지않았어",
       "images": [],
@@ -13606,7 +12947,10 @@ window.MASTER_DATA = {
           "hanja": "麻黃根",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "지한약",
+      "efficacyKo": "고표지한",
+      "efficacyMnem": "자한 도한 주리 고밀하지 않은 증, 수렴 성질"
     },
     {
       "id": "herb_1789200796647",
@@ -13614,18 +12958,16 @@ window.MASTER_DATA = {
       "name": "나도근",
       "hanja": "糯稻根",
       "category": "지한약",
-      "efficacy": "",
+      "efficacy": "益胃生津 清虛熱 止汗",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "나도 마황근 헷갈렷어 나도 소맥같이먹어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "나도근 지한약 - 나도 마황근 헷갈렷어 나도 소맥같이먹어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "지한약",
+      "efficacyKo": "익위생진 청허열 지한",
+      "efficacyMnem": "청허열 작용 지한약"
     },
     {
       "id": "herb_1789200796648",
@@ -13633,14 +12975,9 @@ window.MASTER_DATA = {
       "name": "가자",
       "hanja": "訶子",
       "category": "삽장지사약",
-      "efficacy": "",
+      "efficacy": "利咽 斂肺下氣 澀腸止瀉",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "자꾸 화장실 가자는놈 한테 먹이니 조용해짐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "가자 삽장지사약 - 자꾸 화장실 가자는놈 한테 먹이니 조용해짐",
       "images": [],
@@ -13659,7 +12996,10 @@ window.MASTER_DATA = {
           "hanja": "訶子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "삽장지사약",
+      "efficacyKo": "이인 염폐하기 삽장지사",
+      "efficacyMnem": "두명이서 염치없이 폐차하기 삽으로 장난치다 지가 사고내서 폐차장 가자~"
     },
     {
       "id": "herb_1789200796649",
@@ -13667,14 +13007,9 @@ window.MASTER_DATA = {
       "name": "육두구",
       "hanja": "肉豆蔲",
       "category": "삽장지사약",
-      "efficacy": "",
+      "efficacy": "澀腸止瀉 溫中行氣",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "설사가 안멈춰서 육두문자날리는놈한테 먹여서 조용히 시킴"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "육두구 삽장지사약 - 설사가 안멈춰서 육두문자날리는놈한테 먹여서 조용히 시킴",
       "images": [],
@@ -13693,7 +13028,10 @@ window.MASTER_DATA = {
           "hanja": "肉豆蔻",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "삽장지사약",
+      "efficacyKo": "삽장지사 온중행기",
+      "efficacyMnem": "오는중에 행복한 기분이었지만 삽으로 장난치다 사고내서 육두문자욕을 들음 / 외용: 사리부지 치료"
     },
     {
       "id": "herb_1789200796650",
@@ -13701,18 +13039,16 @@ window.MASTER_DATA = {
       "name": "적석지",
       "hanja": "赤石脂",
       "category": "수삽 삽장지사약",
-      "efficacy": "",
+      "efficacy": "澀腸止瀉 收斂止血 生肌斂瘡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "빨간 돌덩어리 똥 못나오게 막기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "적석지 수삽 삽장지사약 - 빨간 돌덩어리 똥 못나오게 막기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽장지사약",
+      "efficacyKo": "삽장지사 수렴지혈 생기렴창",
+      "efficacyMnem": "붉은 돌을 판다고 삽으로 장난치다 사고 나서 지혈하고 생기가 없어 창문을 열었다"
     },
     {
       "id": "herb_1789200796651",
@@ -13720,14 +13056,9 @@ window.MASTER_DATA = {
       "name": "오매",
       "hanja": "烏梅",
       "category": "삽장지사약",
-      "efficacy": "",
+      "efficacy": "斂肺澀腸 生津安蛔",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오늘 매운거 먹었더니 피똥"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "오매 삽장지사약 - 오늘 매운거 먹었더니 피똥",
       "images": [],
@@ -13739,7 +13070,10 @@ window.MASTER_DATA = {
           "hanja": "烏梅",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "삽장지사약",
+      "efficacyKo": "렴폐삽장 생진안회",
+      "efficacyMnem": "염폐(렴폐) 나게 / 삽장(된장/쌈장) 찍었더니 / 생진(생짜로) / 안희(아니야)! / 오매!(매워) / 허열소갈 회궐구토복통"
     },
     {
       "id": "herb_1789200796652",
@@ -13747,14 +13081,9 @@ window.MASTER_DATA = {
       "name": "앵속각",
       "hanja": "罌粟殼",
       "category": "삽장지사약",
-      "efficacy": "",
+      "efficacy": "斂肺 澀腸 止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "엥 속았다 삽으로 장난치다 지가 사고낸걸"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "앵속각 삽장지사약 - 엥 속았다 삽으로 장난치다 지가 사고낸걸",
       "images": [],
@@ -13766,7 +13095,10 @@ window.MASTER_DATA = {
           "hanja": "罌粟殼",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "삽장지사약",
+      "efficacyKo": "렴폐 삽장 지통",
+      "efficacyMnem": "엥 속았다 삽으로 사고 낸 걸 지사"
     },
     {
       "id": "herb_1789200796653",
@@ -13774,18 +13106,16 @@ window.MASTER_DATA = {
       "name": "우여량",
       "hanja": "禹餘粮",
       "category": "삽장지사약",
-      "efficacy": "",
+      "efficacy": "澀腸止瀉 止血 止帶",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "우여곡절 끝에 바지에 지린 똥… 삽으로 퍼담고 똥꼬 틀어막아 지사"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "우여량 삽장지사약 - 우여곡절 끝에 바지에 지린 똥… 삽으로 퍼담고 똥꼬 틀어막아 지사",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽장지사약",
+      "efficacyKo": "삽장지사 지혈 지대",
+      "efficacyMnem": "우여곡절 끝 바지 지린 똥 틀어막아 지사"
     },
     {
       "id": "herb_1789200796654",
@@ -13793,18 +13123,16 @@ window.MASTER_DATA = {
       "name": "석류피",
       "hanja": "石榴皮",
       "category": "삽장지사약",
-      "efficacy": "",
+      "efficacy": "澀腸止瀉 驅蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "석류 먹고 피똥 싸는 놈 삽으로 똥구멍 쑤셔 막아 지사"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "석류피 삽장지사약 - 석류 먹고 피똥 싸는 놈 삽으로 똥구멍 쑤셔 막아 지사",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽장지사약",
+      "efficacyKo": "삽장지사 구충",
+      "efficacyMnem": "석류 피똥 싸는 놈 쑤셔 막아 지사 / 석류 피나게 한 벌레 살충"
     },
     {
       "id": "herb_1789200796655",
@@ -13812,18 +13140,16 @@ window.MASTER_DATA = {
       "name": "오배자",
       "hanja": "五倍子",
       "category": "삽장지사약",
-      "efficacy": "",
+      "efficacy": "斂肺降火 澀腸止瀉 固精止汗 止血 斂瘡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "설사가 평소보다 다섯배 많이 나와서 지사약을 먹자"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "오배자 삽장지사약 - 설사가 평소보다 다섯배 많이 나와서 지사약을 먹자",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽장지사약",
+      "efficacyKo": "렴폐강화 삽장지사 고정지한 지혈 렴창",
+      "efficacyMnem": "설사 5배 많이 나와 지사약 먹자"
     },
     {
       "id": "herb_1789200796656",
@@ -13831,14 +13157,9 @@ window.MASTER_DATA = {
       "name": "오미자",
       "hanja": "五味子",
       "category": "삽정축뇨지대약",
-      "efficacy": "",
+      "efficacy": "斂肺滋腎 生津斂汗 澀精止瀉 寧心安神",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "오 미친놈 자꾸 오줌 흘리네"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "오미자 삽정축뇨지대약 - 오 미친놈 자꾸 오줌 흘리네",
       "images": [],
@@ -13899,7 +13220,10 @@ window.MASTER_DATA = {
           "hanja": "五味子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "렴폐자신 생진렴한 삽정지사 녕심안신",
+      "efficacyMnem": "폐렴이 와 일할 자신이 없던 생쥐 한마리가 삽질을 정지하고 영심이가 안심하라고 준 오미자 한잔을 마시며 쉰다"
     },
     {
       "id": "herb_1789200796657",
@@ -13907,14 +13231,9 @@ window.MASTER_DATA = {
       "name": "연자육",
       "hanja": "蓮子肉",
       "category": "삽정축뇨지대약",
-      "efficacy": "",
+      "efficacy": "補脾止瀉 益腎固精 養心安神",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "연예인 육덕진 매력을 흘리고 다니는걸 싹 막기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "연자육 삽정축뇨지대약 - 연예인 육덕진 매력을 흘리고 다니는걸 싹 막기",
       "images": [],
@@ -13926,7 +13245,10 @@ window.MASTER_DATA = {
           "hanja": "蓮子肉",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "보비지사 익신고정 양심안신",
+      "efficacyMnem": "뽀삐가 지사약을 먹을땐 익숙하게 고정적으로먹는 양심적이어서 안심하고 먹는 연한 고기가 있다 / 오래된 설사 유정 불안 불면"
     },
     {
       "id": "herb_1789200796658",
@@ -13934,14 +13256,9 @@ window.MASTER_DATA = {
       "name": "산수유",
       "hanja": "山茱萸",
       "category": "삽정축뇨지대약",
-      "efficacy": "",
+      "efficacy": "補益肝腎 收斂固澀",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "산에서 수유하다가 모유 자꾸 흘리는거 막기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "산수유 삽정축뇨지대약 - 산에서 수유하다가 모유 자꾸 흘리는거 막기",
       "images": [],
@@ -13981,7 +13298,10 @@ window.MASTER_DATA = {
           "hanja": "山茱萸",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "보익간신 수렴고삽",
+      "efficacyMnem": "눈에 보이는 간신들을 다 수렴고삽 시켰다 산에서 수유하도록 / 간신휴손 현훈 양위 유정 활정유뇨 허한"
     },
     {
       "id": "herb_1789200796659",
@@ -13989,18 +13309,16 @@ window.MASTER_DATA = {
       "name": "검실",
       "hanja": "芡實",
       "category": "삽정축뇨지대약",
-      "efficacy": "",
+      "efficacy": "補脾止瀉 祛濕止帶 益腎固精",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "검도 실력이 대단해서 오줌과 정액나오는길을 싹 잘라 막음"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "검실 삽정축뇨지대약 - 검도 실력이 대단해서 오줌과 정액나오는길을 싹 잘라 막음",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "보비지사 거습지대 익신고정",
+      "efficacyMnem": "연자육 검사실이 습지대야(?)"
     },
     {
       "id": "herb_1789200796660",
@@ -14008,18 +13326,16 @@ window.MASTER_DATA = {
       "name": "금앵자",
       "hanja": "金櫻子",
       "category": "삽정축뇨지대약",
-      "efficacy": "",
+      "efficacy": "固精縮尿 澀腸止瀉",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "금색앵무새자식이 내 고추를 꽉 쪼아서막음"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "금앵자 삽정축뇨지대약 - 금색앵무새자식이 내 고추를 꽉 쪼아서막음",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "고정축뇨 삽장지사",
+      "efficacyMnem": "고정된 축구하는 요일에 삽으로 장난치다 사고 난… 금요일에 엥? 하게 됨 / 유정활정 유뇨"
     },
     {
       "id": "herb_1789200796661",
@@ -14027,14 +13343,9 @@ window.MASTER_DATA = {
       "name": "상표초",
       "hanja": "桑螵蛸",
       "category": "삽정축뇨지대약",
-      "efficacy": "",
+      "efficacy": "補腎助陽 固精縮尿",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "상표를 보고 내가 쓰는게 아니라 정액이 멈춤"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "상표초 삽정축뇨지대약 - 상표를 보고 내가 쓰는게 아니라 정액이 멈춤",
       "images": [],
@@ -14046,7 +13357,10 @@ window.MASTER_DATA = {
           "hanja": "桑螵蛸",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "보신조양 고정축뇨",
+      "efficacyMnem": "상표 보고 정액 멈춤 삽정축뇨지대약"
     },
     {
       "id": "herb_1789200796662",
@@ -14054,18 +13368,16 @@ window.MASTER_DATA = {
       "name": "복분자",
       "hanja": "覆盆子",
       "category": "수삽약 삽정축뇨지대약",
-      "efficacy": "",
+      "efficacy": "益腎固精縮尿 養肝明目",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "복분자는 삽정축뇨지대약이다. ㅎㅎ"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "복분자 수삽약 삽정축뇨지대약 - 복분자는 삽정축뇨지대약이다. ㅎㅎ",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "익신고정축뇨 양간명목",
+      "efficacyMnem": "복분자는 삽정축뇨지대약"
     },
     {
       "id": "herb_1789200796663",
@@ -14073,18 +13385,16 @@ window.MASTER_DATA = {
       "name": "해표초",
       "hanja": "海螵蛸",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "收斂止血 固精止帶 制酸止痛 收濕斂瘡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "삽정축뇨지대약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "해표초 삽정축뇨지대약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "수렴지혈 고정지대 제산지통 수습렴창",
+      "efficacyMnem": "오징어배 타다 사고나서 지혈하는데에 고정 지대로 해놓은 제산을 지통장으로 빼서 수습했다 / 위산과다 위통, 패모 병용시 지통 증강"
     },
     {
       "id": "herb_1789200796664",
@@ -14092,18 +13402,16 @@ window.MASTER_DATA = {
       "name": "백반",
       "hanja": "白礬",
       "category": "삽정축뇨지대약",
-      "efficacy": "",
+      "efficacy": "解毒殺蟲 燥濕止癢 止血止瀉 清熱消痰",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "백반을 너무 많이 먹어서 좔좔싸는걸 막는다"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "백반 삽정축뇨지대약 - 백반을 너무 많이 먹어서 좔좔싸는걸 막는다",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "삽정축뇨지대약",
+      "efficacyKo": "해독살충 조습지양 지혈지사 청열소담",
+      "efficacyMnem": "해독살충해야하는 곳이 저 습지양 청소년들이 담소도 나누고 백반도먹고"
     },
     {
       "id": "herb_1789200796665",
@@ -14111,14 +13419,9 @@ window.MASTER_DATA = {
       "name": "산사",
       "hanja": "山楂",
       "category": "소도약",
-      "efficacy": "",
+      "efficacy": "消食化積 活血散瘀",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "산사태가 나서 막혔던 차들을 싹 시원하게 밀어버림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "산사 소도약 - 산사태가 나서 막혔던 차들을 싹 시원하게 밀어버림",
       "images": [],
@@ -14137,7 +13440,10 @@ window.MASTER_DATA = {
           "hanja": "山楂",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "소도약",
+      "efficacyKo": "소식화적 활혈산어",
+      "efficacyMnem": "산에 살던 사람이 소식하다 화가 쌓여서 활발히 상어를 잡으러 바다로 감 / 육적 유적 산후어혈복통 악로부진"
     },
     {
       "id": "herb_1789200796666",
@@ -14145,18 +13451,16 @@ window.MASTER_DATA = {
       "name": "신국",
       "hanja": "神麴",
       "category": "소도약",
-      "efficacy": "",
+      "efficacy": "消食化胃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "신곡을 내니 막혔던 커리어가 풀림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "신국 소도약 - 신곡을 내니 막혔던 커리어가 풀림",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "소도약",
+      "efficacyKo": "소식화위",
+      "efficacyMnem": "신곡을 부르려고 소식하고 화장실위에 있는 노래방으로 갔다 / 식적부화 완복창만식소"
     },
     {
       "id": "herb_1789200796667",
@@ -14164,18 +13468,16 @@ window.MASTER_DATA = {
       "name": "곡아",
       "hanja": "穀芽",
       "category": "소도약",
-      "efficacy": "",
+      "efficacy": "消食和中 健脾開胃",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "고가도로를 타니 안막힘"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "곡아 소도약 - 고가도로를 타니 안막힘",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "소도약",
+      "efficacyKo": "소식화중 건비개위",
+      "efficacyMnem": "건오의 비밀을 들으면 위를 개워내며 소식하는 와중에도…곡소리가 난다…"
     },
     {
       "id": "herb_1789200796668",
@@ -14183,14 +13485,9 @@ window.MASTER_DATA = {
       "name": "맥아",
       "hanja": "麥芽",
       "category": "소도약",
-      "efficacy": "",
+      "efficacy": "消食和中 回乳",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "맥아더 장군의 작전으로 막혔던 전쟁이 풀림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "맥아 소도약 - 맥아더 장군의 작전으로 막혔던 전쟁이 풀림",
       "images": [],
@@ -14209,7 +13506,10 @@ window.MASTER_DATA = {
           "hanja": "麥芽",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "소도약",
+      "efficacyKo": "소식화중 회유",
+      "efficacyMnem": "맥아더장군이 소식하는 화교 중국인에게 밥 좀 더먹으라고 회유했다 / 유즙분비 억제"
     },
     {
       "id": "herb_1789200796669",
@@ -14217,14 +13517,9 @@ window.MASTER_DATA = {
       "name": "내복자",
       "hanja": "萊菔子",
       "category": "소도약",
-      "efficacy": "",
+      "efficacy": "降氣化痰 消食",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "꽉 끼는 내복을 벗으니 체한게 싹 내려가며 소화됨"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "내복자 소도약 - 꽉 끼는 내복을 벗으니 체한게 싹 내려가며 소화됨",
       "images": [],
@@ -14243,7 +13538,10 @@ window.MASTER_DATA = {
           "hanja": "萊菔子",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "소도약",
+      "efficacyKo": "강기화담 소식",
+      "efficacyMnem": "내복을 입은 자식이 강가로 기어가 꽃이담! 한다 / 담옹기천 해수 다담"
     },
     {
       "id": "herb_1789200796670",
@@ -14251,18 +13549,16 @@ window.MASTER_DATA = {
       "name": "계내금",
       "hanja": "鷄內金",
       "category": "소도약",
-      "efficacy": "",
+      "efficacy": "運脾消食 固精止遺 化堅消石",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "계약서에 내가 금을 쏟아부었더니 막혔던 비즈니스가 싹 풀림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "계내금 소도약 - 계약서에 내가 금을 쏟아부었더니 막혔던 비즈니스가 싹 풀림",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "소도약",
+      "efficacyKo": "운비소식 고정지유 화견소석",
+      "efficacyMnem": "구름이랑 비소식이 있는데도 약속 고정해서 화나서 견과류랑 작은 돌을 던짐 / 소화불량 식적부화 소아감적 유뇨 유정 뇨로결석 담낭결석"
     },
     {
       "id": "herb_1789200796671",
@@ -14270,18 +13566,16 @@ window.MASTER_DATA = {
       "name": "사군자",
       "hanja": "使君子",
       "category": "군자 네명이서 캠핑가면 구충약",
-      "efficacy": "",
+      "efficacy": "殺蟲消積",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "부터"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "사군자 군자 네명이서 캠핑가면 구충약 - 부터",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "구충약",
+      "efficacyKo": "살충소적",
+      "efficacyMnem": "군자 네명이 만나서 캠핑가는데 살충제 뿌리고 소지품을 적재했다 / 소아감적 유식정체"
     },
     {
       "id": "herb_1789200796672",
@@ -14289,18 +13583,16 @@ window.MASTER_DATA = {
       "name": "고련피",
       "hanja": "苦楝皮",
       "category": "구충약",
-      "efficacy": "",
+      "efficacy": "殺蟲 療癬 清熱燥濕",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "고려시대엔 피자 먹기전 구충부터"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "고련피 구충약 - 고려시대엔 피자 먹기전 구충부터",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "구충약",
+      "efficacyKo": "살충 요선 청열조습",
+      "efficacyMnem": "고려시대엔 피자먹기전에 살충하는게 우선이다 / 청열조습하여 두선 개선창나 사용"
     },
     {
       "id": "herb_1789200796673",
@@ -14308,18 +13600,16 @@ window.MASTER_DATA = {
       "name": "빈랑자",
       "hanja": "檳榔子",
       "category": "구충약",
-      "efficacy": "",
+      "efficacy": "殺蟲 消積行氣 利水",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "빈티나는 낭자가 역시 머리에 이를 싹 데리고와서 구충"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "빈랑자 구충약 - 빈티나는 낭자가 역시 머리에 이를 싹 데리고와서 구충",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "구충약",
+      "efficacyKo": "살충 소적행기 리수",
+      "efficacyMnem": "부랑자의 소싯적여행기 바다갈땐 꼭 살충제를 챙겼다 / 조충 장기생충병 식적기체 복창편비 수종 각기종통"
     },
     {
       "id": "herb_1789200796674",
@@ -14327,18 +13617,16 @@ window.MASTER_DATA = {
       "name": "뇌환",
       "hanja": "雷丸",
       "category": "구충약",
-      "efficacy": "",
+      "efficacy": "殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "뇌모양 벌레 구충"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "뇌환 구충약 - 뇌모양 벌레 구충",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "구충약",
+      "efficacyKo": "살충",
+      "efficacyMnem": "뇌 모양 벌레 구충"
     },
     {
       "id": "herb_1789200796675",
@@ -14346,18 +13634,16 @@ window.MASTER_DATA = {
       "name": "학슬",
       "hanja": "鶴虱",
       "category": "구충약",
-      "efficacy": "",
+      "efficacy": "殺蟲消積",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "학으로 슬기롭게 구충해야지"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "학슬 구충약 - 학으로 슬기롭게 구충해야지",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "구충약",
+      "efficacyKo": "소아감적",
+      "efficacyMnem": "학술제는 천명의 정이 모여 만들어진다 소아과 / 천명정 이명"
     },
     {
       "id": "herb_1789200796676",
@@ -14365,18 +13651,16 @@ window.MASTER_DATA = {
       "name": "비자",
       "hanja": "榧子",
       "category": "구충약",
-      "efficacy": "",
+      "efficacy": "殺蟲消積 潤燥通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "비자내고 날아온 외국벌레들 구충"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "비자 구충약 - 비자내고 날아온 외국벌레들 구충",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "구충약",
+      "efficacyKo": "살충소적 윤조통변",
+      "efficacyMnem": "비자 내고 날아온 외국 벌레 구충"
     },
     {
       "id": "herb_1789200796677",
@@ -14384,18 +13668,16 @@ window.MASTER_DATA = {
       "name": "무이",
       "hanja": "蕪荑",
       "category": "구충약",
-      "efficacy": "",
+      "efficacy": "殺蟲消積",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "이가 없을정도로 열심히 구충 무이"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "무이 구충약 - 이가 없을정도로 열심히 구충 무이",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "구충약",
+      "efficacyKo": "살충소적",
+      "efficacyMnem": "이가 없을 정도로 구충"
     },
     {
       "id": "herb_1789200796678",
@@ -14403,18 +13685,16 @@ window.MASTER_DATA = {
       "name": "관중",
       "hanja": "貫衆",
       "category": "구충약",
-      "efficacy": "",
+      "efficacy": "殺蟲 清熱解毒 涼血止血",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "공연관중들을 벌레취급"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "관중 구충약 - 공연관중들을 벌레취급",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "구충약",
+      "efficacyKo": "살충 청열해독 량혈지혈",
+      "efficacyMnem": "공연 관중 벌레 취급 구충"
     },
     {
       "id": "herb_1789200796679",
@@ -14422,18 +13702,16 @@ window.MASTER_DATA = {
       "name": "과체",
       "hanja": "瓜蒂",
       "category": "용토약",
-      "efficacy": "",
+      "efficacy": "湧吐痰食 吹鼻中 祛濕熱",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "영토 너 왜 과제 안했냐"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "과체 용토약 - 영토 너 왜 과제 안했냐",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "용토약",
+      "efficacyKo": "용토담식 취비중 거습열",
+      "efficacyMnem": "참외열매꼭지, 쓰벌 취해서 비틀거리는 중인 고영토 다음에 시킬 과제 / 열담 황달 습사두통"
     },
     {
       "id": "herb_1789200796680",
@@ -14441,18 +13719,16 @@ window.MASTER_DATA = {
       "name": "상산",
       "hanja": "常山",
       "category": "용토약",
-      "efficacy": "",
+      "efficacy": "湧吐痰飲 截瘧",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "난이도 상급 산을 등산하는데 너무 힘들어서 토함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "상산 용토약 - 난이도 상급 산을 등산하는데 너무 힘들어서 토함",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "용토약",
+      "efficacyKo": "용토담음 절학",
+      "efficacyMnem": "영토가 담으면서 절하는 상급 산리오"
     },
     {
       "id": "herb_1789200796681",
@@ -14460,18 +13736,16 @@ window.MASTER_DATA = {
       "name": "담반",
       "hanja": "膽礬",
       "category": "용토약",
-      "efficacy": "",
+      "efficacy": "湧吐風痰 解毒殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "담배를 반쯤 피다가 토했어"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "담반 용토약 - 담배를 반쯤 피다가 토했어",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "용토약",
+      "efficacyKo": "용토 풍담 해독살충",
+      "efficacyMnem": "담배 반 피다 토함 용토"
     },
     {
       "id": "herb_1789200796682",
@@ -14479,18 +13753,16 @@ window.MASTER_DATA = {
       "name": "여로",
       "hanja": "藜蘆",
       "category": "용토약",
-      "efficacy": "",
+      "efficacy": "湧吐風痰 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "여행로드맵보다가 멀미나서 토함"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "여로 용토약 - 여행로드맵보다가 멀미나서 토함",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "용토약",
+      "efficacyKo": "용토풍담 살충",
+      "efficacyMnem": "여행 로드맵 멀미 용토"
     },
     {
       "id": "herb_1789200796683",
@@ -14498,18 +13770,16 @@ window.MASTER_DATA = {
       "name": "유황",
       "hanja": "硫黃",
       "category": "외용약",
-      "efficacy": "",
+      "efficacy": "外用解毒殺蟲 補火助陽 通便",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "유황 바르기"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "유황 외용약 - 유황 바르기",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 해독살충 보화조양 통변",
+      "efficacyMnem": "장양통편 유황 바르기"
     },
     {
       "id": "herb_1789200796684",
@@ -14517,18 +13787,16 @@ window.MASTER_DATA = {
       "name": "비석",
       "hanja": "砒石",
       "category": "외용약",
-      "efficacy": "",
+      "efficacy": "祛痰平喘 蝕瘡去腐",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "바깥에 두는 비석"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "비석 외용약 - 바깥에 두는 비석",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 거담평천 식창거부",
+      "efficacyMnem": "바깥에 두는 비석 외용"
     },
     {
       "id": "herb_1789200796685",
@@ -14536,14 +13804,9 @@ window.MASTER_DATA = {
       "name": "웅황",
       "hanja": "雄黃",
       "category": "외용약",
-      "efficacy": "",
+      "efficacy": "解毒殺蟲 燥濕祛痰 截瘧",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "웅장한 황제를 만나니 몸이 떨리지도않는다 여기는 벌레한마리없넹"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "웅황 외용약 - 웅장한 황제를 만나니 몸이 떨리지도않는다 여기는 벌레한마리없넹",
       "images": [],
@@ -14555,7 +13818,10 @@ window.MASTER_DATA = {
           "hanja": "雄黃",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "외용약",
+      "efficacyKo": "외용 해독살충 조습거담 절학",
+      "efficacyMnem": "웅장한 황제를 만나니 몸이 떨리지도않는다 여기는 벌레한마리없넹"
     },
     {
       "id": "herb_1789200796686",
@@ -14563,18 +13829,16 @@ window.MASTER_DATA = {
       "name": "경분",
       "hanja": "輕粉",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "殺蟲攻毒 斂瘡",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "외용약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "경분 외용약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 살충공독 렴창",
+      "efficacyMnem": "경분 외용약"
     },
     {
       "id": "herb_1789200796687",
@@ -14582,18 +13846,16 @@ window.MASTER_DATA = {
       "name": "연단",
       "hanja": "鉛丹",
       "category": "외용약",
-      "efficacy": "",
+      "efficacy": "拔毒生肌 清熱止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "연고 단단히 발라라"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "연단 외용약 - 연고 단단히 발라라",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 발독생기 청열지통",
+      "efficacyMnem": "연고 단단히 발라라"
     },
     {
       "id": "herb_1789200796688",
@@ -14601,18 +13863,16 @@ window.MASTER_DATA = {
       "name": "노감석",
       "hanja": "爐甘石",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "解毒明目 退翳 潤膚止癢",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "외용약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "노감석 외용약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 해독명목 퇴예 윤부지양",
+      "efficacyMnem": "노감석 외용약"
     },
     {
       "id": "herb_1789200796689",
@@ -14620,18 +13880,16 @@ window.MASTER_DATA = {
       "name": "붕사",
       "hanja": "硼砂",
       "category": "외용약",
-      "efficacy": "",
+      "efficacy": "清熱解毒 消腫防腐",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "붕대아래에 바름"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "붕사 외용약 - 붕대아래에 바름",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 청열해독 소종방부",
+      "efficacyMnem": "붕대 아래 바름 외용"
     },
     {
       "id": "herb_1789200796690",
@@ -14639,18 +13897,16 @@ window.MASTER_DATA = {
       "name": "반묘",
       "hanja": "斑蝥",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "攻毒蝕瘡 破血散結",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "외용약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "반묘 외용약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 공독식창 파혈산결",
+      "efficacyMnem": "반묘 외용약"
     },
     {
       "id": "herb_1789200796691",
@@ -14658,18 +13914,16 @@ window.MASTER_DATA = {
       "name": "노봉방",
       "hanja": "露蜂房",
       "category": "본초 분류",
-      "efficacy": "",
+      "efficacy": "攻毒殺蟲 祛風止痛",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "외용약"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "노봉방 외용약",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 공독살충 거풍지통",
+      "efficacyMnem": "말벌집 외용약"
     },
     {
       "id": "herb_1789200796692",
@@ -14677,18 +13931,16 @@ window.MASTER_DATA = {
       "name": "대풍자",
       "hanja": "大風子",
       "category": "외용약",
-      "efficacy": "",
+      "efficacy": "祛風燥濕 殺蟲",
       "indication": "",
-      "mnemonics": [
-        {
-          "tag": "목차암기",
-          "text": "풍습을 몰아내고 살충해 나병 옴을 다스림"
-        }
-      ],
+      "mnemonics": [],
       "poje": [],
       "rawHtml": "대풍자 외용약 - 풍습을 몰아내고 살충해 나병 옴을 다스림",
       "images": [],
-      "formulas": []
+      "formulas": [],
+      "subcat": "외용약",
+      "efficacyKo": "외용 거풍조습 살충",
+      "efficacyMnem": "풍습 몰아내고 나병 옴 다스림 외용"
     },
     {
       "id": "herb_auto_작약",
@@ -15412,7 +14664,7 @@ window.MASTER_DATA = {
       "name": "산약",
       "hanja": "山藥",
       "category": "처방 등장 약재",
-      "efficacy": "",
+      "efficacy": "益氣養陰 補脾肺腎 固精止帶",
       "indication": "",
       "mnemonics": [],
       "poje": [],
@@ -15461,7 +14713,10 @@ window.MASTER_DATA = {
           "hanja": "山藥",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "보기약",
+      "efficacyKo": "익기양음 보비폐신 고정지대",
+      "efficacyMnem": "산에 약국차리려고 익산가는 기차에서 양손에 음료수 들고 보리밥 비빔밥집 폐업 신고(새로운사업도모) / 수삽 효능, 비위허약 폐허 유정 빈뇨"
     },
     {
       "id": "herb_auto_복신",
@@ -15724,7 +14979,7 @@ window.MASTER_DATA = {
       "name": "오약",
       "hanja": "烏藥",
       "category": "처방 등장 약재",
-      "efficacy": "",
+      "efficacy": "行氣止痛 溫腎散寒",
       "indication": "",
       "mnemonics": [],
       "poje": [],
@@ -15752,7 +15007,10 @@ window.MASTER_DATA = {
           "hanja": "烏藥",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "이기약",
+      "efficacyKo": "행기지통 온신산한",
+      "efficacyMnem": "썸녀와 오후에 약속으로 행복한 기분에 온신경이 산만한"
     },
     {
       "id": "herb_auto_당귀미",
@@ -15913,7 +15171,7 @@ window.MASTER_DATA = {
       "name": "몰약",
       "hanja": "沒藥",
       "category": "처방 등장 약재",
-      "efficacy": "",
+      "efficacy": "活血止痛 消腫生肌",
       "indication": "",
       "mnemonics": [],
       "poje": [],
@@ -15934,7 +15192,10 @@ window.MASTER_DATA = {
           "hanja": "沒藥",
           "isProcessed": false
         }
-      ]
+      ],
+      "subcat": "활혈거어약",
+      "efficacyKo": "활혈지통 소종생기",
+      "efficacyMnem": "몰래 가는 약속 활발히 걸어가기"
     },
     {
       "id": "herb_auto_인진",

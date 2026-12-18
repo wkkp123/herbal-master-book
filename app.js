@@ -297,6 +297,14 @@
         : "";
 
     let bodyHtml = "";
+      if (item.efficacy || item.efficacyKo || item.efficacyMnem) {
+        bodyHtml += `<div class="efficacy-box blindable-efficacy">
+          <div class="section-label">📌 효능·주치</div>
+          ${item.efficacy ? `<div class="eff-hanja">${escapeHtml(item.efficacy)}</div>` : ""}
+          ${item.efficacyKo ? `<div class="eff-ko">${escapeHtml(item.efficacyKo)}</div>` : ""}
+          ${item.efficacyMnem ? `<div class="eff-mnem">💡 ${escapeHtml(item.efficacyMnem)}</div>` : ""}
+        </div>`;
+      }
 
     if (item.type === "herb") {
       const matchedPoje = DATA.poje.filter(
