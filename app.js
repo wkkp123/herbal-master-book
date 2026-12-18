@@ -74,6 +74,21 @@
       .trim();
   }
 
+  function resolveImageSrc(src, category) {
+    const raw = String(src || "").trim();
+    if (!raw) return "";
+    if (/^(https?:|data:|\/|extracted_anki\/)/i.test(raw)) return raw;
+    const cleanName = raw.split("/").pop();
+    const folder = encodeURIComponent(category || "");
+    return folder
+      ? `extracted_anki/images/${folder}/${encodeURIComponent(cleanName)}`
+      : `extracted_anki/images/${encodeURIComponent(cleanName)}`;
+  }
+
+  function sanitizeContentHtml(html) {
+    return String(html || "").replace(/<img[^>]*>/gi, "");
+  }
+
   function getItemTitle(item) {
     return (item && (item.name || item.title)) || "이름 없음";
   }
@@ -207,6 +222,7 @@
           item.subcat || "",
           (item.mnemonics || []).map((m) => m.text).join(" "),
           stripTags(item.contentHtml || ""),
+          stripTags(item.rawHtml || ""),
           saved.memos[item.id] || "",
         ]
           .join(" ")
@@ -226,14 +242,22 @@
     return out;
   }
 
-  function renderImagesAccordion(images) {
+  function renderImagesAccordion(images, category) {
     if (!Array.isArray(images) || !images.length) return "";
+    const resolved = images
+      .map((src) => resolveImageSrc(src, category))
+      .filter(Boolean);
+    if (!resolved.length) return "";
+
     return `
       <details class="orig-img-details">
-        <summary>원본 이미지 (${images.length}장)</summary>
+        <summary>원본 이미지 (${resolved.length}장)</summary>
         <div class="orig-img-grid">
-          ${images
-            .map((src) => `<img src="${escapeHtml(src)}" alt="원본 카드 이미지" loading="lazy" />`)
+          ${resolved
+            .map(
+              (src) =>
+                `<img src="${escapeHtml(src)}" alt="원본 카드 이미지" loading="lazy" onerror="this.closest('.orig-img-details').insertAdjacentHTML('beforeend','<div class=&quot;img-err&quot;>이미지 로드 실패: ${escapeHtml(src)}</div>');this.remove();" />`
+            )
             .join("")}
         </div>
       </details>
@@ -275,7 +299,6 @@
     let bodyHtml = "";
 
     if (item.type === "herb") {
-      // 1. 관련 포제 개념 박스
       const matchedPoje = DATA.poje.filter(
         (p) =>
           (p.title && p.title.includes(item.name)) ||
@@ -298,7 +321,6 @@
         </div>`;
       }
 
-      // 2. 출전 방제 그룹 박스 (포제 형태별)
       const grouped = new Map();
       (item.formulas || []).forEach((f) => {
         const key = f.isProcessed ? `${f.usedAs} (포제)` : `${f.usedAs} (생용/기본)`;
@@ -332,7 +354,8 @@
       }
 
       if (item.rawHtml) {
-        bodyHtml += `<div class="section-block rich-html blindable-efficacy">${item.rawHtml}</div>`;
+        const cleanRawHtml = sanitizeContentHtml(item.rawHtml);
+        bodyHtml += `<div class="section-block rich-html blindable-efficacy">${cleanRawHtml}</div>`;
       }
     } else if (item.type === "formula") {
       if (item.herbs && item.herbs.length) {
@@ -353,12 +376,14 @@
           </div>
         </div>`;
       }
-      bodyHtml += `<div class="section-block rich-html blindable-efficacy">${item.contentHtml || ""}</div>`;
+      const cleanContentHtml = sanitizeContentHtml(item.contentHtml);
+      bodyHtml += `<div class="section-block rich-html blindable-efficacy">${cleanContentHtml}</div>`;
     } else {
-      bodyHtml += `<div class="section-block rich-html blindable-efficacy">${item.contentHtml || ""}</div>`;
+      const cleanContentHtml = sanitizeContentHtml(item.contentHtml);
+      bodyHtml += `<div class="section-block rich-html blindable-efficacy">${cleanContentHtml}</div>`;
     }
 
-    bodyHtml += renderImagesAccordion(item.images);
+    bodyHtml += renderImagesAccordion(item.images, item.category);
 
     return `
       <article class="concept-card ${typeClass}" id="card-${escapeHtml(item.id)}">
@@ -499,7 +524,6 @@
     bindCardEvents(body);
   }
 
-  // Tabs
   document.querySelectorAll(".tab-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
@@ -510,7 +534,6 @@
     });
   });
 
-  // Home brand click
   if ($("brandHome")) {
     $("brandHome").addEventListener("click", () => {
       currentTab = "herbs";
@@ -525,7 +548,6 @@
     });
   }
 
-  // Check filters
   document.querySelectorAll(".chk-filter-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".chk-filter-btn").forEach((b) => b.classList.remove("active"));
@@ -535,7 +557,6 @@
     });
   });
 
-  // Search
   if ($("globalSearch")) {
     $("globalSearch").addEventListener("input", (e) => {
       currentQuery = e.target.value.trim();
@@ -552,7 +573,6 @@
     });
   }
 
-  // Sort & Image toggle
   if ($("sortSelect")) {
     $("sortSelect").addEventListener("change", (e) => {
       currentSort = e.target.value;
@@ -570,7 +590,6 @@
     });
   }
 
-  // Sidebar collapse
   if ($("toggleSidebarBtn")) {
     $("toggleSidebarBtn").addEventListener("click", () => {
       const sb = $("categorySidebar");
@@ -580,7 +599,6 @@
     });
   }
 
-  // Peek drawer
   if ($("peekCloseBtn")) {
     $("peekCloseBtn").addEventListener("click", () => {
       $("peekDrawer").classList.add("hidden");
@@ -595,7 +613,6 @@
     });
   }
 
-  // Blind toggles
   [
     ["toggleBlindEfficacy", "blind-efficacy"],
     ["toggleBlindMnemonic", "blind-mnemonic"],
@@ -609,7 +626,6 @@
     });
   });
 
-  // Label modal
   if ($("editCheckLabelsBtn")) {
     $("editCheckLabelsBtn").addEventListener("click", () => {
       $("inputLabel1").value = saved.labels[1] || "체크 1";
@@ -640,7 +656,6 @@
     });
   }
 
-  // Backup Export / Import
   if ($("exportStateBtn")) {
     $("exportStateBtn").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(saved, null, 2)], { type: "application/json" });
@@ -673,7 +688,6 @@
     });
   }
 
-  // Shortcuts
   document.addEventListener("keydown", (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
