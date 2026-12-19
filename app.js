@@ -262,12 +262,12 @@
 
     return `
       <details class="orig-img-details" open>
-        <summary>원본 이미지 (${resolved.length}장)</summary>
+        <summary>원본 이미지 (${resolved.length}장 · 클릭 시 확대)</summary>
         <div class="orig-img-grid">
           ${resolved
             .map(
               (src) =>
-                `<img src="${escapeHtml(src)}" alt="원본 카드 이미지" loading="lazy" onerror="this.closest('.orig-img-details').insertAdjacentHTML('beforeend','<div class=&quot;img-err&quot;>이미지 로드 실패: ${escapeHtml(src)}</div>');this.remove();" />`
+                `<img src="${escapeHtml(src)}" alt="원본 카드 이미지" title="클릭해서 크게 보기" loading="lazy" onerror="this.closest('.orig-img-details').insertAdjacentHTML('beforeend','<div class=&quot;img-err&quot;>이미지 로드 실패: ${escapeHtml(src)}</div>');this.remove();" />`
             )
             .join("")}
         </div>
