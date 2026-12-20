@@ -3,6 +3,7 @@
   const DATA = {
     herbs: Array.isArray(RAW_MASTER.herbs) ? RAW_MASTER.herbs : [],
     formulas: Array.isArray(RAW_MASTER.formulas) ? RAW_MASTER.formulas : [],
+    fmnem: Array.isArray(window.FORMULA_MNEMONICS) ? window.FORMULA_MNEMONICS : [],
     poje: Array.isArray(RAW_MASTER.poje) ? RAW_MASTER.poje : [],
     theory: Array.isArray(RAW_MASTER.theory) ? RAW_MASTER.theory : [],
   };
@@ -104,7 +105,7 @@
   }
 
   function getAllItems() {
-    return [...DATA.herbs, ...DATA.formulas, ...DATA.poje, ...DATA.theory];
+    return [...DATA.herbs, ...DATA.formulas, ...DATA.fmnem, ...DATA.poje, ...DATA.theory];
   }
 
   function findItemById(id) {
@@ -139,6 +140,7 @@
   function updateCounts() {
     if ($("countHerbs")) $("countHerbs").textContent = DATA.herbs.length;
     if ($("countFormulas")) $("countFormulas").textContent = DATA.formulas.length;
+    if ($("countFmnem")) $("countFmnem").textContent = DATA.fmnem.length;
     if ($("countTheory")) $("countTheory").textContent = DATA.poje.length + DATA.theory.length;
 
     let c1 = 0,
@@ -191,6 +193,7 @@
   function getBaseList() {
     if (currentTab === "herbs") return DATA.herbs;
     if (currentTab === "formulas") return DATA.formulas;
+    if (currentTab === "fmnem") return DATA.fmnem;
     if (currentTab === "theory") return [...DATA.poje, ...DATA.theory];
     if (currentTab === "checked") {
       return getAllItems().filter((x) => getChecks(x.id).length > 0);
@@ -314,6 +317,8 @@
         ? "badge-herb"
         : item.type === "formula"
         ? "badge-formula"
+        : item.type === "fmnem"
+        ? "badge-fmnem"
         : item.type === "poje"
         ? "badge-poje"
         : "badge-theory";
@@ -450,6 +455,38 @@
           </details>
         `;
       }
+    } else if (item.type === "fmnem") {
+      if (item.ingredients && item.ingredients.length) {
+        bodyHtml += `
+          <div class="section-block">
+            <div class="section-label">🌿 구성 약재 · 기본방 (클릭하면 본초/방제 미니 카드 열림)</div>
+            <div class="chip-grid">
+              ${item.ingredients
+                .map((ing) => {
+                  const cls = ing.kind === "formula" ? "chip-formula" : "chip-herb";
+                  const attr = ing.targetId ? `data-peek-id="${escapeHtml(ing.targetId)}"` : "";
+                  const titleAttr = ing.baseName && ing.baseName !== ing.label ? `title="본초 연결: ${escapeHtml(ing.baseName)}"` : "";
+                  return `<button class="entity-chip ${cls}" ${attr} ${titleAttr}>${escapeHtml(ing.label)}</button>`;
+                })
+                .join("")}
+            </div>
+          </div>`;
+      }
+      if (item.mnemonic) {
+        bodyHtml += `
+          <div class="mnemonic-box blindable-mnemonic">
+            <div class="mnemonic-item">
+              <span class="mnemonic-tag tag-formula">💡 구성 암기법</span>
+              <div class="mnemonic-content">${escapeHtml(item.mnemonic)}</div>
+            </div>
+          </div>`;
+      }
+      if (item.formulaId) {
+        bodyHtml += `
+          <div class="section-block" style="display:flex;justify-content:flex-end;margin-top:8px;">
+            <button class="fmnem-detail-btn" data-peek-id="${escapeHtml(item.formulaId)}">📜 방제 원문·주치 바로보기 ↗</button>
+          </div>`;
+      }
     } else {
       const cleanContentHtml = sanitizeContentHtml(item.contentHtml);
       bodyHtml += `<div class="section-block rich-html blindable-efficacy">${cleanContentHtml}</div>`;
@@ -466,6 +503,7 @@
             <span class="badge ${badgeClass}">
               ${escapeHtml(item.category || "")}${item.subcat ? " · " + escapeHtml(item.subcat) : ""}
             </span>
+            ${item.tag ? `<span class="fmnem-tag">${escapeHtml(item.tag)}</span>` : ""}
           </div>
           <div class="card-check-group">
             ${[1, 2, 3]

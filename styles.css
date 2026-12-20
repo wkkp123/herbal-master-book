@@ -1283,6 +1283,31 @@ mark.hl-3 { background: #bae6fd; }
 }
 .hl-remove-btn:hover { background: #dc2626; }
 
+/* Formula Composition Mnemonics Cards */
+.card-type-fmnem { border-left: 4px solid #d97706; }
+.badge-fmnem { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+.fmnem-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+.fmnem-detail-btn {
+  margin-left: auto;
+  border: 1px solid var(--formula-border);
+  background: var(--formula-bg);
+  color: var(--formula-primary);
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 99px;
+  cursor: pointer;
+}
+.fmnem-detail-btn:hover { background: var(--formula-primary); color: #fff; }
+
 @media (max-width: 960px) {
   .sidebar {
     position: absolute;
