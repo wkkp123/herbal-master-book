@@ -19,6 +19,7 @@
   let currentTab = "herbs";
   let currentCat = "ALL";
   let currentChkFilter = "all";
+  let currentHlFilter = "all";
   let currentQuery = "";
   let currentSort = "order";
   let peekHistory = [];
@@ -156,11 +157,19 @@
     if ($("filterCnt1")) $("filterCnt1").textContent = c1;
     if ($("filterCnt2")) $("filterCnt2").textContent = c2;
     if ($("filterCnt3")) $("filterCnt3").textContent = c3;
-    let hlCnt = 0;
-    for (const arr of Object.values(saved.highlights || {})) {
-      hlCnt += (arr || []).length;
+    let hlAny = 0, h1 = 0, h2 = 0, h3 = 0;
+    for (const [id, arr] of Object.entries(saved.highlights || {})) {
+      if (!arr || !arr.length) continue;
+      hlAny++;
+      const cols = new Set(arr.map((h) => h.color));
+      if (cols.has(1)) h1++;
+      if (cols.has(2)) h2++;
+      if (cols.has(3)) h3++;
     }
-    if ($("hlTotalCnt")) $("hlTotalCnt").textContent = hlCnt;
+    if ($("countHighlighted")) $("countHighlighted").textContent = hlAny;
+    if ($("hlFilterCnt1")) $("hlFilterCnt1").textContent = h1;
+    if ($("hlFilterCnt2")) $("hlFilterCnt2").textContent = h2;
+    if ($("hlFilterCnt3")) $("hlFilterCnt3").textContent = h3;
 
     if ($("statsSubtitle")) {
       $("statsSubtitle").textContent =
@@ -174,12 +183,20 @@
     });
   }
 
+  function getHighlightColors(id) {
+    const arr = (saved.highlights && saved.highlights[id]) || [];
+    return new Set(arr.map((h) => h.color));
+  }
+
   function getBaseList() {
     if (currentTab === "herbs") return DATA.herbs;
     if (currentTab === "formulas") return DATA.formulas;
     if (currentTab === "theory") return [...DATA.poje, ...DATA.theory];
     if (currentTab === "checked") {
       return getAllItems().filter((x) => getChecks(x.id).length > 0);
+    }
+    if (currentTab === "highlighted") {
+      return getAllItems().filter((x) => getHighlightColors(x.id).size > 0);
     }
     return [];
   }
@@ -227,6 +244,10 @@
       if (currentChkFilter === "3" && !chks.includes(3)) return false;
       if (currentChkFilter === "any" && chks.length === 0) return false;
       if (currentChkFilter === "none" && chks.length > 0) return false;
+
+      if (currentHlFilter !== "all") {
+        if (!getHighlightColors(item.id).has(Number(currentHlFilter))) return false;
+      }
 
       if (q) {
         const hay = [
@@ -798,6 +819,21 @@
       document.querySelectorAll(".chk-filter-btn").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       currentChkFilter = btn.dataset.chk;
+      render();
+    });
+  });
+
+  document.querySelectorAll(".hl-filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.dataset.hlFilter;
+      if (currentHlFilter === target) {
+        currentHlFilter = "all";
+        btn.classList.remove("active");
+      } else {
+        currentHlFilter = target;
+        document.querySelectorAll(".hl-filter-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+      }
       render();
     });
   });
