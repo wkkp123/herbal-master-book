@@ -6,6 +6,9 @@
     fmnem: Array.isArray(window.FORMULA_MNEMONICS) ? window.FORMULA_MNEMONICS : [],
     poje: Array.isArray(RAW_MASTER.poje) ? RAW_MASTER.poje : [],
     theory: Array.isArray(RAW_MASTER.theory) ? RAW_MASTER.theory : [],
+    categoryGuides: (RAW_MASTER.categoryGuides && typeof RAW_MASTER.categoryGuides === "object")
+      ? RAW_MASTER.categoryGuides
+      : {},
   };
 
   const STORAGE_KEY = "hanui_master_state_v1";
@@ -258,6 +261,9 @@
           item.hanja || "",
           item.category || "",
           item.subcat || "",
+          item.propertyMeridian || "",
+          item.efficacyCore || "",
+          item.cautionDiff || "",
           item.efficacy || "",
           item.efficacyKo || "",
           item.efficacyMnem || "",
@@ -342,14 +348,27 @@
         : "";
 
     let bodyHtml = "";
-      if (item.efficacy || item.efficacyKo || item.efficacyMnem) {
-        bodyHtml += `<div class="efficacy-box blindable-efficacy">
-          <div class="section-label">📌 효능·주치</div>
-          ${item.efficacy ? `<div class="eff-hanja">${escapeHtml(item.efficacy)}</div>` : ""}
-          ${item.efficacyKo ? `<div class="eff-ko">${escapeHtml(item.efficacyKo)}</div>` : ""}
-          ${item.efficacyMnem ? `<div class="eff-mnem">💡 ${escapeHtml(item.efficacyMnem)}</div>` : ""}
-        </div>`;
-      }
+    if (item.efficacyCore || item.cautionDiff) {
+      bodyHtml += `<div class="efficacy-box blindable-efficacy">
+        ${
+          item.efficacyCore
+            ? `<div class="eff-core-row"><span class="eff-pill">효능·주치</span><div class="eff-core-text">${escapeHtml(item.efficacyCore).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</div></div>`
+            : ""
+        }
+        ${
+          item.cautionDiff
+            ? `<div class="caution-row"><span class="caution-pill">주의·구분</span><div class="caution-text">${escapeHtml(item.cautionDiff).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</div></div>`
+            : ""
+        }
+      </div>`;
+    } else if (item.efficacy || item.efficacyKo || item.efficacyMnem) {
+      bodyHtml += `<div class="efficacy-box blindable-efficacy">
+        <div class="section-label">📌 효능·주치</div>
+        ${item.efficacy ? `<div class="eff-hanja">${escapeHtml(item.efficacy)}</div>` : ""}
+        ${item.efficacyKo ? `<div class="eff-ko">${escapeHtml(item.efficacyKo)}</div>` : ""}
+        ${item.efficacyMnem ? `<div class="eff-mnem">💡 ${escapeHtml(item.efficacyMnem)}</div>` : ""}
+      </div>`;
+    }
 
     if (item.type === "herb") {
       const exactRevPoje = DATA.poje.filter((p) => p.targetHerb && p.targetHerb === item.name);
@@ -421,7 +440,7 @@
         </div>`;
       }
 
-      if (item.rawHtml && !item.efficacy && !item.efficacyKo) {
+      if (item.rawHtml && !item.efficacyCore && !item.efficacy && !item.efficacyKo) {
         const cleanRawHtml = sanitizeContentHtml(item.rawHtml);
         bodyHtml += `<div class="section-block rich-html blindable-efficacy">${cleanRawHtml}</div>`;
       }
@@ -504,6 +523,11 @@
               ${escapeHtml(item.category || "")}${item.subcat ? " · " + escapeHtml(item.subcat) : ""}
             </span>
             ${item.tag ? `<span class="fmnem-tag">${escapeHtml(item.tag)}</span>` : ""}
+            ${
+              item.propertyMeridian
+                ? `<span class="badge badge-prop">${escapeHtml(item.propertyMeridian).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</span>`
+                : ""
+            }
           </div>
           <div class="card-check-group">
             ${[1, 2, 3]
@@ -781,7 +805,17 @@
       return;
     }
 
-    container.innerHTML = items.map(renderCard).join("");
+    let guideBannerHtml = "";
+    if (currentTab === "herbs" && currentCat !== "ALL" && DATA.categoryGuides[currentCat]) {
+      guideBannerHtml = `
+        <details class="cat-guide-card" open>
+          <summary>📘 ${escapeHtml(currentCat)} 핵심 개념 · 시험 포인트 · 헷갈림 정리</summary>
+          <div class="cat-guide-body rich-html">${DATA.categoryGuides[currentCat]}</div>
+        </details>
+      `;
+    }
+
+    container.innerHTML = guideBannerHtml + items.map(renderCard).join("");
     bindCardEvents(container);
   }
 

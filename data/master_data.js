@@ -3,14 +3,22 @@ window.MASTER_DATA = {
     {
       "id": "herb_1789200796317",
       "type": "herb",
+      "order": 1,
       "name": "마황",
       "hanja": "麻黃",
-      "category": "발한해표약",
-      "efficacy": "發汗解表 宣肺平喘 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신미온·폐방광",
+      "efficacyCore": "발한해표, 선폐평천, 리수소종. 풍한표실 무한, 천해, 수종",
+      "cautionDiff": "표허자한·음허도한 금, 심장·고혈압 주의. 마황근은 지한으로 반대",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "지옥불의 마황, 너무 뜨거워 땀내고 한기 빠짐 / 발한해표+선폐+리수소종"
+        }
+      ],
       "poje": [],
-      "rawHtml": "마황 발한해표약 - 지옥불의 마황 너무 뜨거워서 땀내고 한기 빠짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-46615982919848c0e6369507f688bd3ce71fa6dd.jpg",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.23.27.png",
@@ -102,22 +110,27 @@ window.MASTER_DATA = {
           "hanja": "麻黃",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표약",
-      "efficacyKo": "발한해표 선폐평천 리수소종",
-      "efficacyMnem": "발열악한 두통비색 마진투발부해 해수기천 풍수부종"
+      ]
     },
     {
       "id": "herb_1789200796319",
       "type": "herb",
+      "order": 2,
       "name": "계지",
       "hanja": "桂枝",
-      "category": "발한해표 신온해표약",
-      "efficacy": "發汗解肌 溫經通陽",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신감온·심폐방광",
+      "efficacyCore": "발한해기, 온통경맥, 조양화기. 풍한표증, 한습비통, 담음·수종",
+      "cautionDiff": "열병·음허화왕·혈열출혈 주의, 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "쟤가 저번에 말한 걔지? 가슴이 뜨거워진다 / 발기(발한해기)·온신경통이 A양에게"
+        }
+      ],
       "poje": [],
-      "rawHtml": "계지 발한해표 신온해표약 - 쟤가 저번에 말한 걔지? 가슴이 뜨거워진다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.11.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.24.png"
@@ -242,22 +255,27 @@ window.MASTER_DATA = {
           "hanja": "桂枝",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "발한해기 온경통양",
-      "efficacyMnem": "걔지? 하면서 온신경통이 ㅇㅇㅇ양에게 집중 발한해기 / 풍한표증, 담음과 축수 치료, 온경"
+      ]
     },
     {
       "id": "herb_1789200796320",
       "type": "herb",
+      "order": 3,
       "name": "자소엽",
       "hanja": "紫蘇葉",
-      "category": "발한해표 신온해표약",
-      "efficacy": "解表散寒 行氣寬中 安胎 解魚蟹毒",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신온·폐비",
+      "efficacyCore": "발산풍한, 행기관중, 안태. 풍한감모, 비위기체 흉민구토, 임신오조",
+      "cautionDiff": "자소경=행기안태, 자소자=강기화담지해로 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "자기소개하는데 부끄러워 얼굴 뜨겁고 땀난다 / 해표약 중 하기관중·안태"
+        }
+      ],
       "poje": [],
-      "rawHtml": "자소엽 발한해표 신온해표약 - 자기소개하는데 너무 부끄러워 얼굴이 뜨겁고 땀이난다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.51.png"
       ],
@@ -283,22 +301,27 @@ window.MASTER_DATA = {
           "hanja": "紫蘇葉",
           "isProcessed": true
         }
-      ],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "해표산한 행기관중 안태 해어해독",
-      "efficacyMnem": "행복한기분으로 관중앞에 서려는데 헤어해도 안태워줘 직접 표를 산 한 남자의 자기소개 / 임신오조 태동부안"
+      ]
     },
     {
       "id": "herb_1789200796321",
       "type": "herb",
+      "order": 4,
       "name": "형개",
       "hanja": "荊芥",
-      "category": "발한해표 신온해표약",
-      "efficacy": "祛風解表 祛風解痙 祛風透疹 炒炭止血",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신미온·간폐",
+      "efficacyCore": "거풍해표, 투진소창. 외감표증, 풍진·마진, 창양초기",
+      "cautionDiff": "초탄하면 지혈 작용이 생긴다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "형의 개를 안으면 몸이 따뜻해지면서 마음이 풀려"
+        }
+      ],
       "poje": [],
-      "rawHtml": "형개 발한해표 신온해표약 - 형의 개를 안으면 몸이 따뜻해지면서 마음이 풀려",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -357,22 +380,27 @@ window.MASTER_DATA = {
           "hanja": "荊芥",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "거풍해표 거풍해경 거풍투진 초탄지혈",
-      "efficacyMnem": "해군 대표 해경 투쟁 초탄하면 지혈 / 해표 해경 투진"
+      ]
     },
     {
       "id": "herb_1789200796322",
       "type": "herb",
+      "order": 5,
       "name": "강활",
       "hanja": "羌活",
-      "category": "발한해표약",
-      "efficacy": "解表散寒 祛風勝濕 止痛",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신고온·방광간신",
+      "efficacyCore": "거풍승습, 지통. 풍한습비, 두항견배통, 태양두통",
+      "cautionDiff": "상반신 위주. 음허·혈허 주의. 독활은 하반신",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "강한놈만 보면 피가 뜨거워지며 발한해표"
+        }
+      ],
       "poje": [],
-      "rawHtml": "강활 발한해표약 - 나는 강한놈만 보면 피가 뜨거워지며 발한해표한다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.25.59.png"
       ],
@@ -426,22 +454,27 @@ window.MASTER_DATA = {
           "hanja": "羌活",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표약",
-      "efficacyKo": "해표산한 거풍승습 지통",
-      "efficacyMnem": "강한놈은 해표산한 허풍없이 승리하는 습관을 들인다. 이기고 나서 지통한다 / 족태양방광경의 풍한표증에 의한 두신통, 상반신의 기육풍습통 치료"
+      ]
     },
     {
       "id": "herb_1789200796323",
       "type": "herb",
+      "order": 6,
       "name": "백지",
       "hanja": "白芷",
-      "category": "발한해표 신온해표약",
-      "efficacy": "散風除濕 通竅止痛 消腫排膿",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신온·위대장폐",
+      "efficacyCore": "거풍산한, 통규지통, 조습지대, 소종배농. 양명·미릉골통, 비연, 치통, 대하, 창양",
+      "cautionDiff": "음허혈열 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백지로 낼까봐 부끄러워 뜨겁고 땀남 / 꼴통이라 머릿속이 백지, 산에서 제습·구멍 테스트·소중한 백지 완성"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백지 발한해표 신온해표약 - 시험지를 받았는데 아는게 하나도 없어 백지로 낼까봐 부끄러워 뜨겁고 땀이남",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.29.04.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.29.16.png"
@@ -510,22 +543,27 @@ window.MASTER_DATA = {
           "hanja": "白芷",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "산풍제습 통규지통 소종배농",
-      "efficacyMnem": "산에서 제습해서 만든 백지 통규지통 구멍이 잘 뚫리는 백지 소종배농 소중한 과목을 배신하고 시험지를 백지로 냄 / 외감풍사로 인한 두통 미릉골통 아통 비연 치료"
+      ]
     },
     {
       "id": "herb_1789200796324",
       "type": "herb",
+      "order": 7,
       "name": "방풍",
       "hanja": "防風",
-      "category": "발한해표약",
-      "efficacy": "祛風解表 勝濕止痛 祛風止痙",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신감미온·방광간비",
+      "efficacyCore": "거풍해표, 승습지통, 지경. 외감두통, 풍습비통, 풍진, 파상풍",
+      "cautionDiff": "조하지 않아 풍약 중 윤제로 불린다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "방풍 바람막이 입으니 땀나고 덥네 / 거풍·거풍승습"
+        }
+      ],
       "poje": [],
-      "rawHtml": "방풍 발한해표약 - 방풍되는 바람막이를 입으니 땀이나고 덥네",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.31.48.png"
       ],
@@ -628,22 +666,27 @@ window.MASTER_DATA = {
           "hanja": "防風",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "거풍해표 승습지통 거풍지경",
-      "efficacyMnem": "거풍(바람) 해치우고, 승습(습기) 이겨서 통증 잡고, 지경(경련)도 잠재우는 / 외감풍한 또는 풍열표증, 풍신소양증, 풍한으로 인한 풍습비통, 파상풍 추휵경련"
+      ]
     },
     {
       "id": "herb_1789200796325",
       "type": "herb",
+      "order": 8,
       "name": "고본",
       "hanja": "藁本",
-      "category": "발한해표약",
-      "efficacy": "發表散寒 祛風勝濕 止痛",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신고온·방광",
+      "efficacyCore": "거풍산한, 승습지통. 전정두통, 풍한습비",
+      "cautionDiff": "혈허두통 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "높은곳 경치 보니 마음이 뜨거워진다 / 발표를 산 정상에서, 높은곳은 습기도 없음"
+        }
+      ],
       "poje": [],
-      "rawHtml": "고본 발한해표약 - 높은곳에서 경치를 보니 성공해야겠다는 마음이 뜨거워진다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.33.21.png"
       ],
@@ -655,22 +698,27 @@ window.MASTER_DATA = {
           "hanja": "藁本",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표약",
-      "efficacyKo": "발표산한 거풍승습 지통",
-      "efficacyMnem": "발표(발표산한) 망치고, 바람 맞고 비 젖어(거풍승습) 삭신이 쑤시는 통(지통)에... (Go)할지 스톱할지 근본(고본)부터 고민되네"
+      ]
     },
     {
       "id": "herb_1789200796326",
       "type": "herb",
+      "order": 9,
       "name": "생강",
       "hanja": "生薑",
-      "category": "발한해표약",
-      "efficacy": "發汗解表 溫中止嘔 溫肺止咳 解毒",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신미온·폐비위",
+      "efficacyCore": "해표산한, 온중지구, 온폐지해, 해독. 풍한감모, 위한구토, 한담해수, 반하독",
+      "cautionDiff": "열증·음허 주의. 건강=온중, 포강=온경지혈 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "성공할 생각에 마음이 뜨거워진다 / 온통 지구(온중지구) 생각, 어해독·반하독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "생강 발한해표약 - 성공할 생각에 마음이 뜨거워진다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.41.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.51.png"
@@ -942,41 +990,51 @@ window.MASTER_DATA = {
           "hanja": "生薑",
           "isProcessed": true
         }
-      ],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "발한해표 온중지구 온폐지해 해독",
-      "efficacyMnem": "매운 맛으로 땀내고 토멈추고 기침멈추고 해독하던게 생각나 / 풍한표증의 풍한감모 오심구토 해수 어해독 반하독 , 구가의 성약으로 위한이나 담습이 비위에 조체된 것 치료"
+      ]
     },
     {
       "id": "herb_1789200796327",
       "type": "herb",
+      "order": 10,
       "name": "신이",
       "hanja": "辛夷",
-      "category": "발한해표약",
-      "efficacy": "散風寒 通鼻竅",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신온·폐",
+      "efficacyCore": "거풍산한, 통비규. 비연·비색·두통",
+      "cautionDiff": "솜털 자극 때문에 포전해 달인다. 음허화왕 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "신이나게 땀나게 노니 발한 / 답답했는데 신나게 뛰어노니 뻥 뚫린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "신이 발한해표약 - 신이나게 땀나게 노니 발한",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.08.png"
       ],
-      "formulas": [],
-      "subcat": "발한해표약",
-      "efficacyKo": "산풍한 통비규",
-      "efficacyMnem": "바람과 추위(산풍한) 싹 날리고 꽉 막힌 코 구멍(통비규) 뻥 뚫리니, 아이 신나(신이)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796328",
       "type": "herb",
+      "order": 11,
       "name": "세신",
       "hanja": "細辛",
-      "category": "발한해표 신온해표약",
-      "efficacy": "散寒解表 溫肺化痰 祛風 散寒止痛 通竅",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신온·심폐신",
+      "efficacyCore": "거풍산한, 통규지통, 온폐화음. 풍한두통·치통·비연, 한담천해",
+      "cautionDiff": "소독, 용량 주의. 여로와 상반. 기허다한·음허 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "세신사가 같은곳만 밀어서 뜨겁다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "세신 발한해표 신온해표약 - 세신사가 너무 같은곳만 밀어서 뜨겁다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.22.png"
       ],
@@ -1058,22 +1116,27 @@ window.MASTER_DATA = {
           "hanja": "細辛",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "산한해표 온폐화담 거풍 산한지통 통규",
-      "efficacyMnem": "폐(온폐화담), 구멍(통규), 뼈마디 통증(산한지통)까지 찬 기운(산한) 싹 털어내는 세(細)상 매운(辛) 맛"
+      ]
     },
     {
       "id": "herb_1789200796329",
       "type": "herb",
+      "order": 12,
       "name": "향유",
       "hanja": "香薷",
-      "category": "발한해표약",
-      "efficacy": "發汗解表 化中化濕 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신미온·폐위",
+      "efficacyCore": "발한해표, 화습화중, 리수소종. 여름 외감풍한·내상습체, 수종",
+      "cautionDiff": "표허자한 주의. 하계에 마황처럼 쓴다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "향유 촛불로 뜨겁게 발한해표 / 여름에 쓰는 마황, 중초 습열 제거"
+        }
+      ],
       "poje": [],
-      "rawHtml": "향유 발한해표약 - 향유를 쓴 촛불로 뜨겁게 발한해표시킨다",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -1083,76 +1146,96 @@ window.MASTER_DATA = {
           "hanja": "香薷",
           "isProcessed": false
         }
-      ],
-      "subcat": "발한해표약",
-      "efficacyKo": "발한해표 화중화습 이수소종",
-      "efficacyMnem": "발안에 불이 붙으면 물을 부어야지 기름을 붓냐"
+      ]
     },
     {
       "id": "herb_1789200796330",
       "type": "herb",
+      "order": 13,
       "name": "총백",
       "hanja": "蔥白",
-      "category": "발한해표약",
-      "efficacy": "發汗解表 通陽散結 解毒殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신온·폐위",
+      "efficacyCore": "발한해표, 산한통양. 풍한감모, 음한복통, 옹종",
+      "cautionDiff": "표허다한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "총을 백방 쐈더니 총열이 뜨거워져 한기 사라짐"
+        }
+      ],
       "poje": [],
-      "rawHtml": "총백 발한해표약 - 총을 백방을 쐇더니 총열이 뜨거워져 한기가 사라짐",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "발한해표약",
-      "efficacyKo": "발한해표 통양산결 해독살충",
-      "efficacyMnem": "총을 백방 쏘아 뜨거워진 열로 발한해표"
+      "formulas": []
     },
     {
       "id": "herb_1789200796331",
       "type": "herb",
+      "order": 14,
       "name": "정류",
       "hanja": "檉柳",
-      "category": "발한해표 신온해표약",
-      "efficacy": "疏風散寒 透疹解毒",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신고평·간위폐",
+      "efficacyCore": "거풍해표, 투진, 지양. 마진불투, 풍진소양",
+      "cautionDiff": "이명 서하류(西河柳)",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "정류장 버스 놓쳐 전력질주하니 후끈 땀남"
+        }
+      ],
       "poje": [],
-      "rawHtml": "정류 발한해표 신온해표약 - 정류장에서 버스 놓쳐서 다음 정류장까지 전력질주하니 몸이 후끈 달아오르고 땀남",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "소풍산한 투진해독",
-      "efficacyMnem": "정류장에서 전력질주하여 땀내고 한기를 날림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796332",
       "type": "herb",
+      "order": 15,
       "name": "창이자",
       "hanja": "蒼耳子",
-      "category": "발한해표약",
-      "efficacy": "通鼻竅 散風濕 止痛",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신온해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신고온·유독·폐",
+      "efficacyCore": "거풍습, 통비규, 지통. 비연, 두통, 풍습비통, 풍진",
+      "cautionDiff": "유독, 과량 간손상 주의. 명목약이 아니다(코 담당)",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "창석이집 잔디가 햇빛 뜨겁게 땀나도록 받겠지 / 창으로 구멍뚫기"
+        }
+      ],
       "poje": [],
-      "rawHtml": "창이자 발한해표약 - 창석이집 자가 잔디(창이자 생약명)들은 햇빛을 뜨겁게 땀나도록 받겠지",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.50.05.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.50.38.png"
       ],
-      "formulas": [],
-      "subcat": "발한해표 신온해표약",
-      "efficacyKo": "통비규 산풍습 지통",
-      "efficacyMnem": "구멍을 뚫는 창을쓰는게 이 산의 풍습이다"
+      "formulas": []
     },
     {
       "id": "herb_1789200796333",
       "type": "herb",
+      "order": 16,
       "name": "박하",
       "hanja": "薄荷",
-      "category": "발산풍열약",
-      "efficacy": "疏散風熱 清利頭目 利咽透疹 疏肝解郁 辟穢氣",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신량·폐간",
+      "efficacyCore": "소산풍열, 청리두목, 이인, 투진, 소간행기. 풍열감모, 두통목적, 인후종통, 마진, 간울",
+      "cautionDiff": "후하. 표허자한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "박하 너무 시원해 열이 싹 날아가 / 벽예기, 시원하게 두통 없앰"
+        }
+      ],
       "poje": [],
-      "rawHtml": "박하 발산풍열약 - 박하 너무 시원해 열이 싹 날아가",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 7.58.44.png"
       ],
@@ -1234,22 +1317,27 @@ window.MASTER_DATA = {
           "hanja": "薄荷",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "소산풍열 청리두통 이인투진 소해간울 벽예기",
-      "efficacyMnem": "소풍 총리 이인투쟁 소간 벽을 두고 얘기 마지막으로 박하사탕"
+      ]
     },
     {
       "id": "herb_1789200796334",
       "type": "herb",
+      "order": 17,
       "name": "국화",
       "hanja": "菊花",
-      "category": "발산풍열약",
-      "efficacy": "疏風清熱 平肝明目",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "감고미한·폐간",
+      "efficacyCore": "소산풍열, 평간명목, 청열해독. 풍열감모, 두통현훈, 목적, 간양상항",
+      "cautionDiff": "백국화=평간명목, 황국화=소산풍열",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "국화 꽂고 시원하게 보내주자"
+        }
+      ],
       "poje": [],
-      "rawHtml": "국화 발산풍열약 - 국화 꽂고 시원하게 보내주자",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -1266,22 +1354,27 @@ window.MASTER_DATA = {
           "hanja": "菊花",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "소풍청열 평간명목",
-      "efficacyMnem": "국화빵 직원 열받았어 미워 차가운 바람이 사장님이 인건비도 안주고 구걸해야돼이제 / 발열 미오풍한 인건구갈"
+      ]
     },
     {
       "id": "herb_1789200796335",
       "type": "herb",
+      "order": 18,
       "name": "갈근",
       "hanja": "葛根",
-      "category": "발산풍열약",
-      "efficacy": "發表解肌 透發麻疹 解熱生津 升陽止瀉",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "감신량·비위",
+      "efficacyCore": "해표퇴열, 투진, 생진지갈, 승양지사, 통경활락. 외감발열, 항배강통, 마진, 열병구갈, 설사",
+      "cautionDiff": "갈화는 해주독",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "갈증나니 갈근탕 먹고 시원하게 / 발표해기·해열·항배강통"
+        }
+      ],
       "poje": [],
-      "rawHtml": "갈근 발산풍열약 - 갈증나니 갈근탕 먹고 시원하게 해결",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.02.42.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.08.png"
@@ -1308,22 +1401,27 @@ window.MASTER_DATA = {
           "hanja": "葛根",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "발표해기 투발마진 해열생진 승양지사",
-      "efficacyMnem": "발표하기 투덜거리며 발표하려 마이크쥔 승진해서 양복입고 지사 발령 갈구 / 주치 항배 뻐근 - 항구에 배타고 지사 발령"
+      ]
     },
     {
       "id": "herb_1789200796336",
       "type": "herb",
+      "order": 19,
       "name": "시호",
       "hanja": "柴胡",
-      "category": "발산풍열약",
-      "efficacy": "和解退熱 疏肝解郁 升舉陽氣",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "고신미한·간담폐",
+      "efficacyCore": "소산퇴열, 소간해울, 승양거함. 한열왕래 소양증, 간울, 월경부조, 장기하함",
+      "cautionDiff": "음허화왕·간양상항 주의. 초시호=소간, 생시호=해표퇴열",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "서커스 쇼(시호)에 날아다니는 사람들 보니 시원 / 반표반리 반반 나눠 싸움, 화해"
+        }
+      ],
       "poje": [],
-      "rawHtml": "시호 발산풍열약 - 서커스 쇼(시호~)에 날아다니는 사람들을 보니 시원하게 열이 풀린다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.30.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-04 오후 2.25.22.png"
@@ -1434,22 +1532,27 @@ window.MASTER_DATA = {
           "hanja": "柴胡",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "화해퇴열 소간해울 승거양기",
-      "efficacyMnem": "화해하고 열빼기 속안 풀기 승강기에서 뽀뽀하시호~ / 반표반리의 사기 소산, 간기울결의 흉협창통 월경부조, 기허하함의 구사탈항"
+      ]
     },
     {
       "id": "herb_1789200796337",
       "type": "herb",
+      "order": 20,
       "name": "승마",
       "hanja": "升麻",
-      "category": "발산풍열약",
-      "efficacy": "升陽舉陷 發表透疹 清熱解毒",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신감미한·폐비위대장",
+      "efficacyCore": "해표투진, 청열해독, 승양거함. 양명두통, 위화 치통·구창, 인후종통, 마진, 장기하함",
+      "cautionDiff": "음허양부 주의. 시호와 배합 승제, 갈근과 배합 투진 증강",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "승마장 가서 말타면서 시원시원"
+        }
+      ],
       "poje": [],
-      "rawHtml": "승마 발산풍열약 - 승마장 가서 말타면서 시원 시원",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.05.19.png"
       ],
@@ -1489,22 +1592,27 @@ window.MASTER_DATA = {
           "hanja": "升麻",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "승양거함 발표투진 청열해독",
-      "efficacyMnem": "말 해독이 끝났다고 발표돼서 승마양껏함"
+      ]
     },
     {
       "id": "herb_1789200796338",
       "type": "herb",
+      "order": 21,
       "name": "우방자",
       "hanja": "牛蒡子",
-      "category": "발산풍열약",
-      "efficacy": "疏散風熱 宣肺祛痰 利咽散腫 解毒透疹",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신고한·폐위",
+      "efficacyCore": "소산풍열, 선폐거담, 이인투진, 해독소종. 풍열감모, 해수담다, 인후종통, 마진, 옹종",
+      "cautionDiff": "볶아 부수어 쓴다. 기허변당 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "우~ 방자한놈 노는건 시원시원 / 이인삼조로 소풍, 선폐거담·해독투진"
+        }
+      ],
       "poje": [],
-      "rawHtml": "우방자 발산풍열약 - 우~~ 방자한놈 노는건 시원시원하긴하네",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.00.01.png"
       ],
@@ -1523,22 +1631,27 @@ window.MASTER_DATA = {
           "hanja": "牛蒡子",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "소산풍열 선폐거담 리인산종 해독투진",
-      "efficacyMnem": "소풍간 청소년 열명이 이인삼조로 담배피고 성병 해독추진"
+      ]
     },
     {
       "id": "herb_1789200796339",
       "type": "herb",
+      "order": 22,
       "name": "상엽",
       "hanja": "桑葉",
-      "category": "발산풍열약",
-      "efficacy": "疏散風熱 平肝明目 清肺潤燥 涼血止血",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "감고한·폐간",
+      "efficacyCore": "소산풍열, 청폐윤조, 평간명목, 양혈지혈. 풍열감모, 폐열조해, 두통목적",
+      "cautionDiff": "밀자하면 윤폐 강화",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "위쪽 잎들은 시원하겠당 / 맨위 잎이라 멀리 봐 명목, 맑은 공기·촉촉한 비로 청폐윤조"
+        }
+      ],
       "poje": [],
-      "rawHtml": "상엽 발산풍열약 - 나무에서 위쪽에 위치한 잎들은 시원하겠당",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.00.28.png"
       ],
@@ -1550,22 +1663,27 @@ window.MASTER_DATA = {
           "hanja": "桑葉",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "소산풍열 평간명목 청폐윤조 량혈지혈",
-      "efficacyMnem": "소풍에서 청소년 폐기능과 시력을 평가해서 상줌"
+      ]
     },
     {
       "id": "herb_1789200796340",
       "type": "herb",
+      "order": 23,
       "name": "만형자",
       "hanja": "蔓荊子",
-      "category": "발산풍열약",
-      "efficacy": "清利頭目 疏散風熱",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신고미한·방광간위",
+      "efficacyCore": "소산풍열, 청리두목. 풍열두통, 목현·목적, 이명",
+      "cautionDiff": "혈허두통 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "만난 형이랑 드라이브 시원하게 고고"
+        }
+      ],
       "poje": [],
-      "rawHtml": "만형자 발산풍열약 - 만난 형이랑 자동차 드라이브 시원하게 고고",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 7.38.24.png"
       ],
@@ -1577,22 +1695,27 @@ window.MASTER_DATA = {
           "hanja": "蔓荊子",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "청리두목 소산풍열",
-      "efficacyMnem": "청량리 두목은 소풍가는걸 열살부터 좋아했지만 지금은 만살먹은 형이다 / 청리두목 - 풍열목적 종통 다루, 소산풍열 - 외감풍열로 인한 두통 치간종통"
+      ]
     },
     {
       "id": "herb_1789200796341",
       "type": "herb",
+      "order": 24,
       "name": "담두시",
       "hanja": "淡豆豉",
-      "category": "발산풍열 신량해표약",
-      "efficacy": "解表 宣發郁熱",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "고신량·폐위",
+      "efficacyCore": "해표제번, 선발울열. 외감표증, 흉중번민",
+      "cautionDiff": "마황과 발한, 치자와 제번으로 배합이 갈린다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "담임이 두시까지 풍선 열개 불라고 시킴"
+        }
+      ],
       "poje": [],
-      "rawHtml": "담두시 발산풍열 신량해표약 - 담임이 두시까지 풍선열개불라고 시킴 신랑 해피하게 하려고",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -1602,22 +1725,27 @@ window.MASTER_DATA = {
           "hanja": "淡豆豉",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열 신량해표약",
-      "efficacyKo": "해표 선발울열",
-      "efficacyMnem": "담임이 두시까지 울열을 밖으로 선발하게 시킴"
+      ]
     },
     {
       "id": "herb_1789200796342",
       "type": "herb",
+      "order": 25,
       "name": "선퇴",
       "hanja": "蟬蛻",
-      "category": "발산풍열약",
-      "efficacy": "疏散風熱 利咽開音 透疹息風 解痙",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "감한·폐간",
+      "efficacyCore": "소산풍열, 이인, 명목퇴예, 식풍지경. 풍열감모, 인후종통·음아, 마진, 목예, 소아경풍·파상풍",
+      "cautionDiff": "임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "매미가 허물 벗으니 아주 시원해하네"
+        }
+      ],
       "poje": [],
-      "rawHtml": "선퇴 발산풍열약 - 매미가 허물을 벗으니 아주 시원해하네",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -1627,56 +1755,71 @@ window.MASTER_DATA = {
           "hanja": "蟬蛻",
           "isProcessed": false
         }
-      ],
-      "subcat": "발산풍열약",
-      "efficacyKo": "소산풍열 리인개음 투진식풍 해경",
-      "efficacyMnem": "매미 허물 벗고 목소리 트이며 시원하게 风 열을 날림"
+      ]
     },
     {
       "id": "herb_1789200796343",
       "type": "herb",
+      "order": 26,
       "name": "부평",
       "hanja": "浮萍",
-      "category": "발산풍열약",
-      "efficacy": "宣散風熱 透疹止癢 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "신한·폐방광",
+      "efficacyCore": "선산풍열, 투진, 지양, 선폐행수. 풍열표증, 마진·풍진, 수종·소변불리",
+      "cautionDiff": "표허자한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "부평 양아치들 노는건 시원시원하다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "부평 발산풍열약 - 부평 양아치들이 노는건 시원시원하다",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "발산풍열약",
-      "efficacyKo": "선산풍열 투진지양 이수소종",
-      "efficacyMnem": "부평 양아치들 풍열 흩트리고 땀내며 이수소종"
+      "formulas": []
     },
     {
       "id": "herb_1789200796344",
       "type": "herb",
+      "order": 27,
       "name": "목적",
       "hanja": "木賊",
-      "category": "발산풍열약",
-      "efficacy": "疏散風熱 明目退翳 涼血止血",
-      "indication": "",
-      "mnemonics": [],
+      "category": "신량해표약",
+      "subcat": "해표약",
+      "propertyMeridian": "감고평·간폐",
+      "efficacyCore": "소산풍열, 명목퇴예, 지혈. 풍열목적, 예막, 풍열두통, 장풍하혈",
+      "cautionDiff": "명목약(창이자와 반대)",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "여름휴가 오는 목적=시원하게 발산풍열"
+        }
+      ],
       "poje": [],
-      "rawHtml": "목적 발산풍열약 - 우리가 여름 휴가를 오는 목적 = 시원하게 발산풍열하려고",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "발산풍열약",
-      "efficacyKo": "소산풍열 명목퇴예 량혈지혈",
-      "efficacyMnem": "휴가 목적은 눈 맑아지고 시원하게 피 식히기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796345",
       "type": "herb",
+      "order": 28,
       "name": "석고",
       "hanja": "石膏",
       "category": "청열사화약",
-      "efficacy": "清熱瀉火 除煩止渴 清熱收斂",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감신대한·폐위",
+      "efficacyCore": "청열사화, 제번지갈. 기분실열 고열번갈, 폐열천해, 위화치통",
+      "cautionDiff": "선전. 생석고=청열, 숙석고=외용 수렴생기. 비위허한 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "돌덩이 같은 고등학생이 사와라는데 / 제번지갈, 번지 갈기기 전 석고로 보호, 공사현장 석고로 폐 안좋아짐"
+        }
+      ],
       "poje": [],
-      "rawHtml": "석고 청열사화약 - 돌덩이 같은 고등학생이 사와라는데",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.05.31.png"
       ],
@@ -1737,22 +1880,27 @@ window.MASTER_DATA = {
           "hanja": "石膏",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열사화약",
-      "efficacyKo": "청열사화 제번지갈 청열수렴",
-      "efficacyMnem": "번지점프갈 청소년 열명 사오렴 (석고로 만든 헬멧) / 폐열천해 위열구토 구설생창 치간종통"
+      ]
     },
     {
       "id": "herb_1789200796346",
       "type": "herb",
+      "order": 29,
       "name": "지모",
       "hanja": "知母",
       "category": "청열사화약",
-      "efficacy": "清熱瀉火 滋陰潤燥",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고감한·폐위신",
+      "efficacyCore": "청열사화, 자음윤조. 기분실열, 골증조열, 내열소갈, 장조변비",
+      "cautionDiff": "비허변당 주의. 염지모=자음강화. 석고와 상수",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "빵사와 그러지 뭐(지모) / 기분이 열받아도 쿨하게, 자음=음 보충"
+        }
+      ],
       "poje": [],
-      "rawHtml": "지모 청열사화약 - 빵사와 그러지 뭐 (지모)",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.06.56.png"
       ],
@@ -1813,22 +1961,27 @@ window.MASTER_DATA = {
           "hanja": "知母",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열사화약",
-      "efficacyKo": "청열사화 자음윤조",
-      "efficacyMnem": "기분실열로 인한 고열번갈에 석고와 배합시 상수작용을 한다"
+      ]
     },
     {
       "id": "herb_1789200796347",
       "type": "herb",
+      "order": 30,
       "name": "괄루근",
       "hanja": "栝樓根",
-      "category": "본초 분류",
-      "efficacy": "清熱生津 消腫排膿",
-      "indication": "",
-      "mnemonics": [],
+      "category": "청열사화약",
+      "subcat": "청열약",
+      "propertyMeridian": "감미고한·폐위",
+      "efficacyCore": "청열사화, 생진지갈, 소종배농. 열병번갈, 소갈, 폐열조해, 옹종",
+      "cautionDiff": "천화분과 같다. 괄루(열매)는 청화열담. 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "괄루괄루거리는 초딩 빵셔틀 / 청열생진, 치갈의 요약, 청열생진=노근·죽엽·괄루근"
+        }
+      ],
       "poje": [],
-      "rawHtml": "괄루근 - 청열사화<br><br>괄루는 청화열담약 - 인데 괄루근은 청열사화 괄루괄루거리는 초딩 빵셔틀시키기",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.27.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.43.png"
@@ -1841,22 +1994,27 @@ window.MASTER_DATA = {
           "hanja": "天花粉",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열사화약",
-      "efficacyKo": "청열생진 소종배농",
-      "efficacyMnem": "청소년 열명이 생즙이 나오는 소중한 배노 하면서 괄호를 침 / 본초회언에 오장울열을 쫓아낸다고 함, 치갈의 요약 (이를 갈며 키운 소중한 배)"
+      ]
     },
     {
       "id": "herb_1789200796348",
       "type": "herb",
+      "order": 31,
       "name": "치자",
       "hanja": "梔子",
       "category": "청열사화약",
-      "efficacy": "瀉火除煩 清熱利濕 涼血解毒",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·심폐삼초",
+      "efficacyCore": "청열사화, 제번, 이습퇴황, 량혈해독, 소종. 열병심번, 황달, 임증, 혈열토뉵, 목적, 창양",
+      "cautionDiff": "비허변당 주의. 초치자=지혈",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "한대 치면서 빵사와 / 사와라는 쟤 습관을 해독해주자, 삼초화 제거·량혈지혈"
+        }
+      ],
       "poje": [],
-      "rawHtml": "치자 청열사화약 - 한대 치면서 빵사와",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.16.23.png"
       ],
@@ -1973,22 +2131,27 @@ window.MASTER_DATA = {
           "hanja": "梔子",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열사화약",
-      "efficacyKo": "사화제번 청열이습 량혈해독",
-      "efficacyMnem": "사화라는 쟤 뻔뻔한 습관을 보니 청소년이 이 습관이 안들도록 해독해주자 / 사화제번 - 열병의 심번 고열황달, 량혈해독 - 혈열출혈"
+      ]
     },
     {
       "id": "herb_1789200796349",
       "type": "herb",
+      "order": 32,
       "name": "노근",
       "hanja": "蘆根",
       "category": "청열사화약",
-      "efficacy": "清熱生津 止嘔除煩",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감한·폐위",
+      "efficacyCore": "청열사화, 생진지갈, 제번지구, 이뇨. 열병번갈, 위열구토, 폐옹, 열림",
+      "cautionDiff": "비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "노가다 근육맨까지 빵 사와래 / 한여름 노가다 열병, 지구에서 제일 많이 버는 근육맨"
+        }
+      ],
       "poje": [],
-      "rawHtml": "노근 청열사화약 - 노가다 근육맨까지 나한테 빵 사와래",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.09.25.png"
       ],
@@ -2007,22 +2170,27 @@ window.MASTER_DATA = {
           "hanja": "蘆根",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열사화약",
-      "efficacyKo": "청열생진 지구제번",
-      "efficacyMnem": "지구 burn again 생즙이 나오는 녹은 지구 / 열병으로 인한 상진 번열구갈 위열구토 폐열해수"
+      ]
     },
     {
       "id": "herb_1789200796350",
       "type": "herb",
+      "order": 33,
       "name": "죽엽",
       "hanja": "竹葉",
       "category": "청열사화약",
-      "efficacy": "清熱生津 除煩利尿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감담한·심위소장",
+      "efficacyCore": "청열사화, 제번, 생진, 이뇨. 열병번갈, 구설생창, 소변적삽",
+      "cautionDiff": "담죽엽보다 제번·생진 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "빵 사와 죽여버린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "죽엽 청열사화약 - 빵 사와 (사화) 죽여버린다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.12.31.png"
       ],
@@ -2062,95 +2230,120 @@ window.MASTER_DATA = {
           "hanja": "竹葉",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열사화약",
-      "efficacyKo": "청열생진 제번리뇨",
-      "efficacyMnem": "빵 사와 안 오면 죽여버리고 이뇨시켜버림"
+      ]
     },
     {
       "id": "herb_1789200796351",
       "type": "herb",
+      "order": 34,
       "name": "담죽엽",
       "hanja": "淡竹葉",
       "category": "청열사화약",
-      "efficacy": "清熱除煩 利尿通淋",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감담한·심위소장",
+      "efficacyCore": "청열사화, 제번, 이뇨통림. 심화이소장 구창, 소변불리·임삽동통",
+      "cautionDiff": "죽엽보다 이뇨가 강하다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "죽엽과 같은 스토리 [보완] 담죽엽은 소변까지 담아낸다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "담죽엽 청열사화약 - 죽엽과 같은 스토리",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.12.47.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.13.52.png"
       ],
-      "formulas": [],
-      "subcat": "청열사화약",
-      "efficacyKo": "청열제번 리뇨통림",
-      "efficacyMnem": "죽엽이라 제번리뇨 도둑이 숲을 지나 도망가서 담에 죽여"
+      "formulas": []
     },
     {
       "id": "herb_1789200796352",
       "type": "herb",
+      "order": 35,
       "name": "하고초",
       "hanja": "夏枯草",
       "category": "청열사화약",
-      "efficacy": "清肝火 散郁結 降血壓",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "신고한·간담",
+      "efficacyCore": "청간사화, 명목, 산결소종. 간화목적, 두통현훈, 나력·영류, 유옹",
+      "cautionDiff": "비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "하이고 또 빵사오라네 / 청간화, 하이고 종간나, 하 고혈압"
+        }
+      ],
       "poje": [],
-      "rawHtml": "하고초 청열사화약 - 하이고 또 빵사오라네<br>",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.17.31.png"
       ],
-      "formulas": [],
-      "subcat": "청열사화약",
-      "efficacyKo": "청간화 산울결 강혈압",
-      "efficacyMnem": "하이고 산에서 울고 풀어라 혈압 낮추고 / 청간화 - 간열에 속하는 고혈압병증을 치료"
+      "formulas": []
     },
     {
       "id": "herb_1789200796353",
       "type": "herb",
+      "order": 36,
       "name": "밀몽화",
       "hanja": "密蒙花",
       "category": "청열사화약",
-      "efficacy": "清熱瀉火 養肝明目 退翳",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감미한·간",
+      "efficacyCore": "청열사화, 양간명목, 퇴예. 목적종통, 수명다루, 예막",
+      "cautionDiff": "간허목혼에 양간 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년들이 몰래 몽정함 싼 느낌 청열싸화 [보완] 몽(蒙)을 걷어 눈을 밝힌다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "밀몽화 청열사화약 - 청소년들이 몰래 몽정함 싼 느낌 청열 싸화",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열사화약",
-      "efficacyKo": "청열사화 양간명목 퇴예",
-      "efficacyMnem": "몰래 몽정하고 눈 맑아지게 청열사화"
+      "formulas": []
     },
     {
       "id": "herb_1789200796354",
       "type": "herb",
+      "order": 37,
       "name": "청상자",
       "hanja": "靑葙子",
       "category": "청열사화약",
-      "efficacy": "清肝瀉火 明目退翳",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고미한·간",
+      "efficacyCore": "청간사화, 명목퇴예. 간열목적, 예막",
+      "cautionDiff": "청광안(녹내장) 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년 상급 자녀(일진) 야 빵 사와 / 저 상자만 치우면 명목상 퇴근 예"
+        }
+      ],
       "poje": [],
-      "rawHtml": "청상자 청열사화약 - 청소년 상급 자녀 (일진) 야 빵 사와",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열사화약",
-      "efficacyKo": "청간사화 명목퇴예",
-      "efficacyMnem": "저 상자만 치우면 명목상 퇴근 예~~~"
+      "formulas": []
     },
     {
       "id": "herb_1789200796355",
       "type": "herb",
+      "order": 38,
       "name": "황금",
       "hanja": "黃芩",
       "category": "청열조습약",
-      "efficacy": "清熱燥濕 瀉火解毒 止血 安胎",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·폐담비대장소장",
+      "efficacyCore": "청열조습, 사화해독, 지혈, 안태. 습온·서습 흉민, 폐열해수, 습열사리, 황달, 태열출혈",
+      "cautionDiff": "비위허한 주의. 주황금=상초, 초탄=지혈",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "황금을 보니 조급해짐"
+        }
+      ],
       "poje": [],
-      "rawHtml": "황금 청열조습약 - 황금을 보니 조급해짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.21.00.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.22.31.png"
@@ -2331,22 +2524,27 @@ window.MASTER_DATA = {
           "hanja": "黃芩",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열조습약",
-      "efficacyKo": "청열조습 사화해독 지혈 안태",
-      "efficacyMnem": "지 혀를 넣는 저 습관을 사과해도 안태워"
+      ]
     },
     {
       "id": "herb_1789200796356",
       "type": "herb",
+      "order": 39,
       "name": "황련",
       "hanja": "黃連",
       "category": "청열조습약",
-      "efficacy": "清熱燥濕 瀉火解毒",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·심비위간담대장",
+      "efficacyCore": "청열조습, 사화해독. 습열사리, 심화항성 심번실면, 위화구토, 옹종·습진",
+      "cautionDiff": "비위허한·음허 주의. 강황련=지구, 주황련=상초·목적",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "황당한 년과 있으려니 조급해짐 / 수유했는데 탄산구토하는 황당한련, 심장이 뜨겁다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "황련 청열조습약 - 황당한 년과 같이 있으려니 조급해짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.23.37.png"
       ],
@@ -2435,22 +2633,27 @@ window.MASTER_DATA = {
           "hanja": "黃連",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열조습약",
-      "efficacyKo": "청열조습 사화해독",
-      "efficacyMnem": "심화를 사하고 중초의 열을 청한다"
+      ]
     },
     {
       "id": "herb_1789200796357",
       "type": "herb",
+      "order": 40,
       "name": "황백",
       "hanja": "黃柏",
       "category": "청열조습약",
-      "efficacy": "清熱燥濕 瀉火解毒 清退虛熱",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·신방광",
+      "efficacyCore": "청열조습, 사화해독, 제골증. 하초습열 대하·열림·각기·위증, 골증도한",
+      "cautionDiff": "비위허한 주의. 염황백=자음강화, 지모와 상수",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "황제였다가 백수 되니 조급해짐"
+        }
+      ],
       "poje": [],
-      "rawHtml": "황백 청열조습약 - 황제였다가 백수가 되니 조급해짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.37.41.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.37.52.png"
@@ -2498,22 +2701,27 @@ window.MASTER_DATA = {
           "hanja": "黃柏",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열조습약",
-      "efficacyKo": "청열조습 사화해독 청퇴허열",
-      "efficacyMnem": "퇴출당해서 헐… 황당하게 백수됨"
+      ]
     },
     {
       "id": "herb_1789200796358",
       "type": "herb",
+      "order": 41,
       "name": "용담초",
       "hanja": "龍膽草",
       "category": "청열조습약",
-      "efficacy": "清熱燥濕 瀉肝定驚",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·간담",
+      "efficacyCore": "청열조습, 사간담화. 간경습열 황달·음종·대하, 간화두통·목적·경간",
+      "cautionDiff": "비위허한·음허 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "용의 쓸개 훔치려다 용이 깨어나 조급해짐 / 용감한 초딩 싹안정형"
+        }
+      ],
       "poje": [],
-      "rawHtml": "용담초 청열조습약 - 용의 쓸개(용담)를 훔치려다 용이 깨어나서 엄청 조급해짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.25.13.png"
       ],
@@ -2525,22 +2733,27 @@ window.MASTER_DATA = {
           "hanja": "龍膽草",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열조습약",
-      "efficacyKo": "청열조습 사간정경",
-      "efficacyMnem": "용감한 싹안정형 / 청열조습 - 습열황달, 간경의 열성 하초습열을 치료하는 약물"
+      ]
     },
     {
       "id": "herb_1789200796359",
       "type": "herb",
+      "order": 42,
       "name": "고삼",
       "hanja": "苦蔘",
       "category": "청열조습약",
-      "efficacy": "清熱燥濕 殺蟲 利尿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·심간위대장방광",
+      "efficacyCore": "청열조습, 거풍살충, 이뇨. 습열사리, 황달, 대하, 음양, 습진·개선",
+      "cautionDiff": "비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "고삼들이 조급해 / 조급한 고삼이 독서실 벌레보고 오줌쌈"
+        }
+      ],
       "poje": [],
-      "rawHtml": "고삼 청열조습약 - 고삼들이 조급해",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -2550,58 +2763,73 @@ window.MASTER_DATA = {
           "hanja": "苦參",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열조습약",
-      "efficacyKo": "청열조습 살충 리뇨",
-      "efficacyMnem": "고삼이 독서실에 벌레 잡다가 오줌 쌈 / 하초습열 치료"
+      ]
     },
     {
       "id": "herb_1789200796360",
       "type": "herb",
+      "order": 43,
       "name": "백선피",
       "hanja": "白鮮皮",
       "category": "청열조습약",
-      "efficacy": "清熱燥濕 祛風解毒",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·비위방광",
+      "efficacyCore": "청열조습, 거풍해독. 습열창독, 습진·개선, 황달, 풍습열비",
+      "cautionDiff": "피부 습열이 핵심",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "허옇게 피말릴때까지 조습해버리기 [보완] 백선피로 피부를 하얗게 선명하게"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백선피 청열조습약 - 허옇게 피말릴때까지 조습해버리기",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열조습약",
-      "efficacyKo": "청열조습 거풍해독",
-      "efficacyMnem": "허얗게 피말릴 때까지 습기 제거하고 풍 해독"
+      "formulas": []
     },
     {
       "id": "herb_1789200796361",
       "type": "herb",
+      "order": 44,
       "name": "대두황권",
       "hanja": "大豆黃卷",
       "category": "청열조습약",
-      "efficacy": "清熱利濕 解表祛暑",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감평·비위",
+      "efficacyCore": "청열이습, 해표. 서습표증, 습온초기 흉민",
+      "cautionDiff": "우황청심환에 가해 현훈번울·담연옹색",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "대두 청년한테 시술을 황급히 권함, 조급해짐"
+        }
+      ],
       "poje": [],
-      "rawHtml": "대두황권 청열조습약 - 대두 청년한테 시술을 황급히 권함 그래서 조급해짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.26.57.png"
       ],
-      "formulas": [],
-      "subcat": "청열조습약",
-      "efficacyKo": "청열이습 해표거서",
-      "efficacyMnem": "대두 청년 조급하게 해표하고 거서"
+      "formulas": []
     },
     {
       "id": "herb_1789200796362",
       "type": "herb",
+      "order": 45,
       "name": "생지황",
       "hanja": "生地黃",
       "category": "청열양혈약",
-      "efficacy": "清熱涼血 生津止渴",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감고한·심간신",
+      "efficacyCore": "청열량혈, 양음생진. 열입영혈 발반·토뉵, 열병상음, 소갈",
+      "cautionDiff": "비허습체·복만변당 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "지가 황제 핏줄인줄 아는 양"
+        }
+      ],
       "poje": [],
-      "rawHtml": "생지황 청열양혈약 - 지가 황제의 핏줄(혈통)인줄 아는 양",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-178ebe32940e0fa07ea7edbc8647757c2bb9de4c.jpg"
       ],
@@ -2746,22 +2974,27 @@ window.MASTER_DATA = {
           "hanja": "生地黃",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열양혈약",
-      "efficacyKo": "청열량혈 생진지갈",
-      "efficacyMnem": "생쥐인지가 … 차갑게 얼어붙음… 생쥐면 황당하다"
+      ]
     },
     {
       "id": "herb_1789200796363",
       "type": "herb",
+      "order": 46,
       "name": "건지황",
       "hanja": "乾地黃",
       "category": "청열양혈약",
-      "efficacy": "清熱涼血 養陰生津",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감고한·심간신",
+      "efficacyCore": "청열량혈, 자음. 음허내열, 골증, 소갈",
+      "cautionDiff": "생지황보다 량혈 약하고 자음 강함. 숙지황은 보혈",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "지가 황제 핏줄인줄 아는 양 [보완] 건지황은 말려서 음을 채운다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "건지황 청열양혈약 - 지가 황제의 핏줄(혈통)인줄 아는 양",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -2778,22 +3011,27 @@ window.MASTER_DATA = {
           "hanja": "乾地黃",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열양혈약",
-      "efficacyKo": "청열량혈 양음생진",
-      "efficacyMnem": "양고기는 음 생으로 먹는게 진짜다"
+      ]
     },
     {
       "id": "herb_1789200796364",
       "type": "herb",
+      "order": 47,
       "name": "현삼",
       "hanja": "玄蔘",
-      "category": "본초 분류",
-      "efficacy": "清熱養陰 解毒散結",
-      "indication": "",
-      "mnemonics": [],
+      "category": "청열양혈약",
+      "subcat": "청열약",
+      "propertyMeridian": "감고함미한·폐위신",
+      "efficacyCore": "청열량혈, 자음강화, 해독산결. 열입영혈 발반, 인후종통, 나력, 변비",
+      "cautionDiff": "비허변당 주의. 여로와 상반",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "[보완] 현(검은)삼은 까만 음을 채우고 뭉친 걸 녹인다 / 청열양음·자음강화(음·까만), 연견산결(삼)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "현삼 청열양혈약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-532aa17d7c0f00a31980df3d91c8d80a0427dacf.jpg"
       ],
@@ -2833,22 +3071,27 @@ window.MASTER_DATA = {
           "hanja": "玄參",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열양혈약",
-      "efficacyKo": "청열양음 해독산결",
-      "efficacyMnem": "스크럽 산걸 해도 음양이(어둡고 밝은게) 안지워져 / 자음강화 연견산결"
+      ]
     },
     {
       "id": "herb_1789200796365",
       "type": "herb",
+      "order": 48,
       "name": "목단피",
       "hanja": "牡丹皮",
       "category": "청열양혈약",
-      "efficacy": "清熱涼血 活血散瘀",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고신미한·심간신",
+      "efficacyCore": "청열량혈, 활혈산어. 열입혈분 발반·토뉵, 음허골증, 혈체경폐·징가·타박",
+      "cautionDiff": "임신·월경과다 주의. 생목단피=량혈, 주목단피=활혈, 탄=지혈",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "양의 피 빼려 목 매달아 피 뺐다 / 활혈산어 물고기를 목매달아 피 빼 차갑게(량혈)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "목단피 청열양혈약 - 양의 피를 빼기 위해 목을 매달아 피를 뺐다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-958d6405787b4e07cdebcd623e3dd563e5b7ea11.jpg"
       ],
@@ -2944,39 +3187,49 @@ window.MASTER_DATA = {
           "hanja": "牡丹皮",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열양혈약",
-      "efficacyKo": "청열량혈 활혈산어",
-      "efficacyMnem": "아직 활발한 산 물고기를 열을 빼고 피를 차갑게 목매달아 피를 뺀다"
+      ]
     },
     {
       "id": "herb_1789200796366",
       "type": "herb",
+      "order": 49,
       "name": "자초",
       "hanja": "紫草",
       "category": "청열양혈약",
-      "efficacy": "清熱涼血 活血解毒 透疹",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감함한·심간",
+      "efficacyCore": "량혈활혈, 해독투진. 혈열독성 발반, 마진불투, 창양·습진·화상",
+      "cautionDiff": "비허변당 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "자초만 뜯어먹는 양 / 노동조합 투쟁은 자기들이 자초한것, 량혈활혈·해독투진"
+        }
+      ],
       "poje": [],
-      "rawHtml": "자초 청열양혈약 - 자초가 푸른느낌 자초만뜯어먹는 양",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열양혈약",
-      "efficacyKo": "청열량혈 활혈해독 투진",
-      "efficacyMnem": "자초 뜯어먹는 양이 피 식히고 해독"
+      "formulas": []
     },
     {
       "id": "herb_1789200796367",
       "type": "herb",
+      "order": 50,
       "name": "금은화",
       "hanja": "金銀花",
       "category": "청열해독약",
-      "efficacy": "疏散風熱 清熱解毒 涼血止痢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감한·폐심위",
+      "efficacyCore": "청열해독, 소산풍열. 옹종정창, 인후종통, 열독혈리, 풍열감모·온병초기",
+      "cautionDiff": "비위허한·기허창양 주의. 인동화라고도 함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "돈만 탐하는건 독이된다 / 소풍가서 돈땀, 도박 중독 해독, 위를 상하지 않게 청열"
+        }
+      ],
       "poje": [],
-      "rawHtml": "금은화 청열해독약 - 너무 금은화처럼 돈만 탐하는건 독이된다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.53.29.png"
       ],
@@ -3002,39 +3255,49 @@ window.MASTER_DATA = {
           "hanja": "金銀花",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열해독약",
-      "efficacyKo": "소산풍열 청열해독 량혈지리",
-      "efficacyMnem": "소풍가서 청소년 도박중독이 도박중에 차가운피로 지리게 잘함 / 소산풍열 - 외감풍열 온병초기의 발열, 청열해독 - 창옹절정, 량혈지리 - 혈리혈변"
+      ]
     },
     {
       "id": "herb_1789200796368",
       "type": "herb",
+      "order": 51,
       "name": "인동등",
       "hanja": "忍冬藤",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 疏風通絡",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감한·폐위",
+      "efficacyCore": "청열해독, 소풍통락. 옹종, 풍습열비 관절홍종",
+      "cautionDiff": "금은화보다 통락 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "인터넷 동영상 쇼츠 릴스 중독 해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "인동등 청열해독약 - 인터넷 동영상 쇼츠 릴스 중독 해독",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 소풍통락",
-      "efficacyMnem": "동영상 중독 해독하고 바람통하게 통락"
+      "formulas": []
     },
     {
       "id": "herb_1789200796369",
       "type": "herb",
+      "order": 52,
       "name": "연교",
       "hanja": "連翹",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 消癰散結",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고미한·폐심소장",
+      "efficacyCore": "청열해독, 소종산결, 소산풍열. 옹종·나력, 인후종통, 풍열감모, 열림",
+      "cautionDiff": "창가성약. 비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "해독 위해 배 갈라서 연교 / 창가의 성약 창문을 연교, 소옹산결"
+        }
+      ],
       "poje": [],
-      "rawHtml": "연교 청열해독약 - 해독을 위해 배를 갈라서 연교",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.53.42.png"
       ],
@@ -3102,111 +3365,141 @@ window.MASTER_DATA = {
           "hanja": "連翹",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 소옹산결",
-      "efficacyMnem": "소 오늘 산걸 해독하려고 배를 연교 창가의 문을 연교 / 청열해독 - 외감풍열 혹은 온병의 초기, 소옹산결 - 외상내옹, 라력을 치료"
+      ]
     },
     {
       "id": "herb_1789200796370",
       "type": "herb",
+      "order": 53,
       "name": "포공영",
       "hanja": "蒲公英",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 消腫散結 利濕通淋 消乳通乳",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고감한·간위",
+      "efficacyCore": "청열해독, 소종산결, 이습통림. 유옹, 정창, 목적·인후종통, 습열황달·열림",
+      "cautionDiff": "과량 설사",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "공영방송에서 유해가스 해독 긴급방송 / 유옹 초기에 적합"
+        }
+      ],
       "poje": [],
-      "rawHtml": "포공영 청열해독약 - 4대 공영방송 sbs kbs mbc 등등에서 유해가스 해독하라는 긴급방송을 한다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-630d132e7da91120ab4074cc698ba86acfbc7fe4.jpg"
       ],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 소종산결 리습통림 소울통유",
-      "efficacyMnem": "진솔이의 화를 풀려고 네가지 공을 들였다"
+      "formulas": []
     },
     {
       "id": "herb_1789200796371",
       "type": "herb",
+      "order": 54,
       "name": "자화지정",
       "hanja": "紫花地丁",
-      "category": "본초 분류",
-      "efficacy": "清熱解毒 涼血消腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "청열해독약",
+      "subcat": "청열약",
+      "propertyMeridian": "고신한·심간",
+      "efficacyCore": "청열해독, 량혈소종. 정창옹종, 나력, 독사교상, 목적",
+      "cautionDiff": "정창의 대표약",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "[보완] 보라꽃 지정(地丁), 땅의 정창을 지정해 뽑는다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "자화지정 청열해독약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-4496c197bff6e9190c0c5f89f93f39daf7dfe5db.jpg"
       ],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 량혈소종",
-      "efficacyMnem": "자지정화하고 독 풀고 소종"
+      "formulas": []
     },
     {
       "id": "herb_1789200796372",
       "type": "herb",
+      "order": 55,
       "name": "대청엽",
       "hanja": "大靑葉",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 涼血消斑",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고대한·심위",
+      "efficacyCore": "청열해독, 량혈소반. 온병고열·신혼·발반, 인후종통, 단독",
+      "cautionDiff": "비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "대왕 청개구리의 독을 해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "대청엽 청열해독약 - 대왕 청개구리의 독을 해독",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 량혈소반",
-      "efficacyMnem": "대청개구리 독 해독하고 피 식힘"
+      "formulas": []
     },
     {
       "id": "herb_1789200796373",
       "type": "herb",
+      "order": 56,
       "name": "판람근",
       "hanja": "板藍根",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 涼血利咽",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·심위",
+      "efficacyCore": "청열해독, 량혈이인. 온역발반, 인후종통, 이하선염, 옹종",
+      "cautionDiff": "비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "마약을 판 사람 해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "판람근 청열해독약 - 마약을 판 사람 해독",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 량혈리인",
-      "efficacyMnem": "마약 판 사람 독 해독하고 목구멍 리인"
+      "formulas": []
     },
     {
       "id": "herb_1789200796374",
       "type": "herb",
+      "order": 57,
       "name": "청대",
       "hanja": "靑黛",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 涼血消斑 清肝瀉火 定驚",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "함한·간",
+      "efficacyCore": "청열해독, 량혈소반, 청간사화, 정경. 온독발반, 토뉵, 경간, 간화목적, 해수담혈",
+      "cautionDiff": "난용이라 포전·환산. 비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년 대표가 불법약물에 손 대 해독해야함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "청대 청열해독약 - 청소년 대표 출신이 성인이 되고 불법약물에 손을 대 해독해야함",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 량혈소반 청간사화 정경",
-      "efficacyMnem": "청대표 약물 중독 해독하고 간화 내림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796375",
       "type": "herb",
+      "order": 58,
       "name": "우황",
       "hanja": "牛黃",
       "category": "청열해독약",
-      "efficacy": "清心解毒 化痰開竅 息風止痙",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고량·심간",
+      "efficacyCore": "청열해독, 식풍지경, 화담개규. 열병신혼, 경간, 담열전간, 인후종통, 옹종",
+      "cautionDiff": "임신 신중, 비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "우황청심원 먹고 숙취해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "우황 청열해독약 - 우황청심원 먹고 숙취해독",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -3223,39 +3516,49 @@ window.MASTER_DATA = {
           "hanja": "牛黃",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열해독약",
-      "efficacyKo": "청심해독 화담개규 식풍지경",
-      "efficacyMnem": "우황 먹고 마음 청정 해독하고 구멍 개규"
+      ]
     },
     {
       "id": "herb_1789200796376",
       "type": "herb",
+      "order": 59,
       "name": "마치현",
       "hanja": "馬齒莧",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 涼血止血 止痢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "산한·간대장",
+      "efficacyCore": "청열해독, 량혈지혈, 지리. 열독혈리, 옹종·습진, 붕루",
+      "cautionDiff": "임신금기, 활장 작용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "말 이빨에 물려 독 퍼지기 전에 해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "마치현 청열해독약 - 말의 이빨에 물려 독이 퍼지기 전에 해독",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 량혈지혈 지리",
-      "efficacyMnem": "말 이빨 독 해독하고 피 지혈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796377",
       "type": "herb",
+      "order": 60,
       "name": "백두옹",
       "hanja": "白頭翁",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 涼血止痢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·위대장",
+      "efficacyCore": "청열해독, 량혈지리. 열독혈리, 아메바리질, 음양",
+      "cautionDiff": "허한사리 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백두산 옹달샘물 마시고 해독 / 차가운피 늙은 지혜로운 노인"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백두옹 청열해독약 - 백두산 옹달샘물 마시고 해독~!",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-9f651e6011242b8389553f9c853bb910183a97f4.jpg"
       ],
@@ -3267,231 +3570,27 @@ window.MASTER_DATA = {
           "hanja": "白頭翁",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 량혈지리",
-      "efficacyMnem": "열독하리 치료 / 젊은 뜨거운피 반대 차가운피 청소년때의 독기까지 빠짐"
-    },
-    {
-      "id": "herb_1789200796471",
-      "type": "herb",
-      "name": "진피",
-      "hanja": "陳皮",
-      "category": "이기약",
-      "efficacy": "理氣健脾 燥濕化痰",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "진피 이기약 - 이기적인놈을 진짜 피날때까지 팸",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-f5dd2216055b98ae7c42ba5fd489d427fee7fbb1.jpg"
-      ],
-      "formulas": [
-        {
-          "id": "formula_1795324386277",
-          "name": "삼소음",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386296",
-          "name": "청간해울탕(淸肝解鬱湯)은 화해제(和解",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386297",
-          "name": "백출작약산",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386311",
-          "name": "백두옹탕",
-          "usedAs": "진피",
-          "hanja": "秦皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386326",
-          "name": "오적산",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386328",
-          "name": "육군자탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386329",
-          "name": "향사육군자탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386331",
-          "name": "보중익기탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386350",
-          "name": "자음강화탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386366",
-          "name": "완대탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386371",
-          "name": "후박온중탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386372",
-          "name": "소자강기탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386375",
-          "name": "오약순기산",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386402",
-          "name": "평위산",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386403",
-          "name": "불환금정기산",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386404",
-          "name": "시평탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386405",
-          "name": "곽향정기산",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386409",
-          "name": "위령탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386415",
-          "name": "분심기음",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386421",
-          "name": "이진탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386422",
-          "name": "금수육군전",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386423",
-          "name": "온담탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386428",
-          "name": "반하백출천마탕",
-          "usedAs": "귤홍",
-          "hanja": "橘紅",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386429",
-          "name": "자음건비탕",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386432",
-          "name": "보화환",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386433",
-          "name": "건비환",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386434",
-          "name": "선방활명음",
-          "usedAs": "진피",
-          "hanja": "陳皮",
-          "isProcessed": false
-        }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "리기조중 조습화담",
-      "efficacyMnem": "존나습하다 비가 조준해서 오는거처럼 진짜 피하기 힘들다 / 비폐경의 기분약으로 방향성비, 생강죽여 반하복령 창출후박 배합"
+      ]
     },
     {
       "id": "herb_1789200796379",
       "type": "herb",
+      "order": 62,
       "name": "패장초",
       "hanja": "敗醬草",
       "category": "청열해독약",
-      "efficacy": "排膿祛瘀 清熱解毒",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "신고미한·간위대장",
+      "efficacyCore": "청열해독, 소옹배농, 거어지통. 장옹·폐옹, 산후어체복통",
+      "cautionDiff": "비위허약·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "패배한 장수의 화병을 해독 / 폐옹 장옹 폐장옹 패장초, 화어배농"
+        }
+      ],
       "poje": [],
-      "rawHtml": "패장초 청열해독약 - 패배한 장수의 화병을 해독해",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -3501,302 +3600,387 @@ window.MASTER_DATA = {
           "hanja": "敗醬草",
           "isProcessed": false
         }
-      ],
-      "subcat": "청열해독약",
-      "efficacyKo": "배농거어 청열해독",
-      "efficacyMnem": "배신한놈 생기사라질때까지 패장 / 배농 생기"
+      ]
     },
     {
       "id": "herb_1789200796380",
       "type": "herb",
+      "order": 63,
       "name": "백화사설초",
       "hanja": "白花蛇舌草",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 利濕通淋",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "미고감한·위대장소장",
+      "efficacyCore": "청열해독, 이습통림. 옹종, 인후종통, 독사교상, 열림, 습열황달",
+      "cautionDiff": "임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백화 뱀한테 물린 독 해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백화사설초 청열해독약 - 백화 뱀 한테 물린 독 해독",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 이습통림",
-      "efficacyMnem": "뱀독 해독하고 이습통림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796381",
       "type": "herb",
+      "order": 64,
       "name": "웅담",
       "hanja": "熊膽",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 止痙 明目退翳",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·간담심",
+      "efficacyCore": "청열해독, 식풍지경, 청간명목. 열독옹종·치질, 경간, 목적예막",
+      "cautionDiff": "비위허한 주의, 환산해 복용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "웅담은 곰의 해독 작용 / 명목퇴예, 명목상 퇴근 예 웅담에봐"
+        }
+      ],
       "poje": [],
-      "rawHtml": "웅담 청열해독약 - 웅담은 곰의 해독 작용을 한다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-fedcf727ec6e8a6e7ad4b9bf7897841e21d34512.jpg"
       ],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 지경 명목퇴예",
-      "efficacyMnem": "너무 집가고싶은 지경 명목상 퇴근 나 간담 ~ 웅 담에봐 / 청열해독 - 열독창옹 치창종통, 지경 - 간담경에 들어가 울열을 청설하고 경련을 억제, 명목퇴예 - 목적종통 수명(눈부심)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796382",
       "type": "herb",
+      "order": 65,
       "name": "백렴",
       "hanja": "白蘞",
       "category": "청열해독약",
-      "efficacy": "斂瘡生肌 清熱解毒",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고신미한·심위",
+      "efficacyCore": "청열해독, 소종산결, 생기렴창. 옹저발배, 나력, 화상",
+      "cautionDiff": "반변련과 공통 효능은 소종. 오두와 상반",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "독버섯을 백마리 염소가 먹고 폐사, 해독해야해"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백렴 청열해독약 - 독버섯을 백마리 염소가 먹고 싹다 폐사 해독해야해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-d1a8767c19b11dc29b75c5c043e9de25f6bc1bb0.jpg"
       ],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "렴창생기 청열해독",
-      "efficacyMnem": "창세기 백번 정독 (청독) / 열독옹종 수화탕상(화상) 치료"
+      "formulas": []
     },
     {
       "id": "herb_1789200796383",
       "type": "herb",
+      "order": 66,
       "name": "누로",
       "hanja": "漏蘆",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 排膿通乳 舒筋通絡",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·위",
+      "efficacyCore": "청열해독, 소옹산결, 통유. 유옹, 나력, 유즙불통, 습비구련",
+      "cautionDiff": "기혈허 옹저평탑·임신 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오줌 누러 가서 독을 다 뺀다 [보완] 누로는 젖이 새도록(누) 통유"
+        }
+      ],
       "poje": [],
-      "rawHtml": "누로 청열해독약 - 오줌 누러 가서 독을 다 뺀다",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 배농통유 서근통락",
-      "efficacyMnem": "오줌 누러 가서 독 빼고 배농통유"
+      "formulas": []
     },
     {
       "id": "herb_1789200796384",
       "type": "herb",
+      "order": 67,
       "name": "산자고",
       "hanja": "山慈菇",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 化痰散結",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감미신량·유독·간비",
+      "efficacyCore": "청열해독, 소종산결. 옹종정창, 나력, 징가",
+      "cautionDiff": "유독, 과량 주의, 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "산에서 자란 고딩은 자체 해독능력 있어"
+        }
+      ],
       "poje": [],
-      "rawHtml": "산자고 청열해독약 - 산에서 자란 고딩은 자체적으로 해독능력이 있어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 화담산결",
-      "efficacyMnem": "산 고딩 독 해독하고 뭉친 것 산결"
+      "formulas": []
     },
     {
       "id": "herb_1789200796385",
       "type": "herb",
+      "order": 68,
       "name": "녹두",
       "hanja": "綠豆",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 消暑利水",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감한·심위",
+      "efficacyCore": "청열해독, 소서, 이수. 서열번갈, 옹종, 약물중독",
+      "cautionDiff": "비위허한·활장 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "독때문에 대가리가 초록색이 됨"
+        }
+      ],
       "poje": [],
-      "rawHtml": "녹두 청열해독약 - 독때문에 대가리가 초록색이 됨",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 소서리수",
-      "efficacyMnem": "독 풀고 더위 식히는 녹두"
+      "formulas": []
     },
     {
       "id": "herb_1789200796386",
       "type": "herb",
+      "order": 69,
       "name": "위릉채",
       "hanja": "委陵菜",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 涼血止痢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·간위대장",
+      "efficacyCore": "청열해독, 량혈지리. 열독혈리, 옹종",
+      "cautionDiff": "백두옹·마치현과 지리 계열",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "위험한 왕릉 채굴하다 미이라 독에 걸려 해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "위릉채 청열해독약 - 위험한 왕릉 채굴하다가 미이라의 독에 걸려 해독",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 량혈지리",
-      "efficacyMnem": "왕릉 미이라 독 해독하고 이질 멈춤"
+      "formulas": []
     },
     {
       "id": "herb_1789200796387",
       "type": "herb",
+      "order": 70,
       "name": "야국화",
       "hanja": "野菊花",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 疏風平肝",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고신미한·간심",
+      "efficacyCore": "청열해독, 사화평간. 정창옹종, 목적·인후종통, 두통현훈",
+      "cautionDiff": "국화보다 해독이 강하다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "야밤에 국화차먹고 염증해독하기"
+        }
+      ],
       "poje": [],
-      "rawHtml": "야국화 청열해독약 - 야밤에 국화차먹고 염증해독하기",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 소풍평간",
-      "efficacyMnem": "야밤에 독 해독하고 간 평정"
+      "formulas": []
     },
     {
       "id": "herb_1789200796388",
       "type": "herb",
+      "order": 71,
       "name": "조휴",
       "hanja": "蚤休",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 消腫止痛 息風定驚",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고미한·유독·간",
+      "efficacyCore": "청열해독, 소종지통, 량간정경. 옹종정창, 독사교상, 경간",
+      "cautionDiff": "유독, 임신 주의. 중루라고도 함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "조휴일 노래 들으면 청소년 귀가 해독된다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "조휴 청열해독약 - 조휴일의 노래를 들으면 청소년들의 귀가 해독된다",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 소종지통 식풍정경",
-      "efficacyMnem": "휴일 노래 듣고 해독하고 지통"
+      "formulas": []
     },
     {
       "id": "herb_1789200796389",
       "type": "herb",
+      "order": 72,
       "name": "반변련",
       "hanja": "半邊蓮",
       "category": "청열해독약",
-      "efficacy": "利尿消腫 清熱解毒",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "신평·심소장폐",
+      "efficacyCore": "청열해독, 이뇨소종. 옹종, 독사교상, 수종, 황달, 습진",
+      "cautionDiff": "백렴과 공통은 소종. 황달·독사는 반변련 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "마약 중독돼 반병신련 된놈 해독 / 퉁퉁부은 퉁퉁이, 열증과 부종"
+        }
+      ],
       "poje": [],
-      "rawHtml": "반변련 청열해독약 - 마약 중독돼 반병신련이 된놈을 해독해주자",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "이뇨소종 청열해독",
-      "efficacyMnem": "소중이를 차서 반병신련을 만듦 / 소종"
+      "formulas": []
     },
     {
       "id": "herb_1789200796390",
       "type": "herb",
+      "order": 73,
       "name": "토복령",
       "hanja": "土茯苓",
       "category": "청열해독약",
-      "efficacy": "解毒 除濕 通利關節",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감담평·간위",
+      "efficacyCore": "청열해독, 제습통리. 매독, 습열임탁·대하, 습진, 옹종",
+      "cautionDiff": "간신허·음허 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "토하는게 복어독때문인거같으니 해독하자"
+        }
+      ],
       "poje": [],
-      "rawHtml": "토복령 청열해독약 - 토하는게 복어독때문인거같으니 해독하자",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "해독 제습 통리관절",
-      "efficacyMnem": "복어독 해독하고 습 제거 관절 통리"
+      "formulas": []
     },
     {
       "id": "herb_1789200796391",
       "type": "herb",
+      "order": 74,
       "name": "어성초",
       "hanja": "魚腥草",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 排膿 利尿通淋",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "신미한·폐",
+      "efficacyCore": "청열해독, 소옹배농, 이뇨통림. 폐옹, 해수담황, 옹종, 열림, 습열사리",
+      "cautionDiff": "후하. 허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "물고기 비린내 풀먹고 식중독 해독 / 해독했으니까 어서 싸, 배농·이뇨, 폐옹"
+        }
+      ],
       "poje": [],
-      "rawHtml": "어성초 청열해독약 - 물고기 비린내나는 풀먹고 식중독 해독",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-04 오후 3.19.55.png"
       ],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 배농 이뇨통림",
-      "efficacyMnem": "폐경의 열독 청해 / 배농 이뇨"
+      "formulas": []
     },
     {
       "id": "herb_1789200796392",
       "type": "herb",
+      "order": 75,
       "name": "사간",
       "hanja": "射干",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 消痰利咽",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·폐",
+      "efficacyCore": "청열해독, 거담이인. 인후종통, 담성해천, 나력",
+      "cautionDiff": "비허변당·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "해독하러 약을 사간"
+        }
+      ],
       "poje": [],
-      "rawHtml": "사간 청열해독약 - 해독하러 약을 사간",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 소담리인",
-      "efficacyMnem": "약 사가서 독 해독하고 가래 삭힘"
+      "formulas": []
     },
     {
       "id": "herb_1789200796393",
       "type": "herb",
+      "order": 76,
       "name": "산두근",
       "hanja": "山豆根",
       "category": "청열해독약",
-      "efficacy": "清熱解毒 消腫利咽",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·유독·폐위",
+      "efficacyCore": "청열해독, 이인소종. 인후종통, 치은종통, 옹종",
+      "cautionDiff": "유독, 과량 구토. 비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년 연애는 독이다 두근두근 해독해"
+        }
+      ],
       "poje": [],
-      "rawHtml": "산두근 청열해독약 - 청소년시절 연애는 독이다 두근두근 해독해",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청열해독약",
-      "efficacyKo": "청열해독 소종리인",
-      "efficacyMnem": "두근거리는 독 해독하고 목구멍 리인"
+      "formulas": []
     },
     {
       "id": "herb_1789200796394",
       "type": "herb",
+      "order": 77,
       "name": "청호",
       "hanja": "靑蒿",
       "category": "청허열약",
-      "efficacy": "清熱截瘧 退虛熱 涼血 解暑",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고신한·간담",
+      "efficacyCore": "청허열, 제골증, 해열, 절학. 온병후기 야열조량, 음허발열, 골증노열, 서열, 학질",
+      "cautionDiff": "후하. 비위허약·변당 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "호랑이 연못에서 허열 싹 뺌 / 해서·양혈·퇴허열·청열·절학, 청허열제 대표"
+        }
+      ],
       "poje": [],
-      "rawHtml": "청호 청허열약 - 호랑이 연못에서 허열 싹 뺌",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-d91be91d4994cf7a9a0a012485f64c51c320f377.jpg"
       ],
-      "formulas": [],
-      "subcat": "청허열약",
-      "efficacyKo": "청열절학 퇴허열 양혈 해서",
-      "efficacyMnem": "호랑이 연못에서 허열 퇴장시키고 해서"
+      "formulas": []
     },
     {
       "id": "herb_1789200796395",
       "type": "herb",
+      "order": 78,
       "name": "백미",
       "hanja": "白薇",
       "category": "청허열약",
-      "efficacy": "清熱涼血 利尿通淋 解毒療瘡",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고함한·위간신",
+      "efficacyCore": "청열량혈, 이뇨통림, 해독요창. 음허발열, 산후허열, 열림·혈림, 옹종, 인후종통",
+      "cautionDiff": "비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백미러에 귀신보고 허열 싹 사라짐"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백미 청허열약 - 백미러에 귀신보고 허열 싹 사라짐",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청허열약",
-      "efficacyKo": "청열량혈 이뇨통림 해독료창",
-      "efficacyMnem": "귀신 보고 허열 싹 사라지고 이뇨"
+      "formulas": []
     },
     {
       "id": "herb_1789200796396",
       "type": "herb",
+      "order": 79,
       "name": "지골피",
       "hanja": "地骨皮",
       "category": "청허열약",
-      "efficacy": "涼血退蒸 清熱肺熱",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감한·폐간신",
+      "efficacyCore": "량혈제증, 청폐강화. 음허조열, 골증도한, 폐열해천, 혈열토뉵, 소갈",
+      "cautionDiff": "외감풍한·비허변당 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "땅보고 걷다 뼈와 피 보고 허열 사라짐 / 땅에 뼈랑 피 있는지 청소년들이 살펴요(설폐열)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "지골피 청허열약 - 땅보고 걷다 뼈와 피가 있는걸 보고 허열 싹 사라짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.29.34.png"
       ],
@@ -3815,56 +3999,71 @@ window.MASTER_DATA = {
           "hanja": "地骨皮",
           "isProcessed": false
         }
-      ],
-      "subcat": "청허열약",
-      "efficacyKo": "량혈퇴증 - 골증조열 혈열토뉵, 청설폐열 - 폐열해천",
-      "efficacyMnem": ""
+      ]
     },
     {
       "id": "herb_1789200796397",
       "type": "herb",
+      "order": 80,
       "name": "은시호",
       "hanja": "銀柴胡",
       "category": "청허열약",
-      "efficacy": "清熱涼血 退虛熱",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "감미한·간위",
+      "efficacyCore": "청허열, 제감열. 음허발열, 골증노열, 소아감열",
+      "cautionDiff": "외감표증·혈허무열 금. 해표약이 아니다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "은색 시베리아 호랑이 마주치니 허열 사라짐"
+        }
+      ],
       "poje": [],
-      "rawHtml": "은시호 청허열약 - 은색 시베리아 호랑이를 마주치니 허열이 싹 사라짐",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청허열약",
-      "efficacyKo": "청열량혈 퇴허열",
-      "efficacyMnem": "은호랑이 보고 허열 싹 퇴장"
+      "formulas": []
     },
     {
       "id": "herb_1789200796398",
       "type": "herb",
+      "order": 81,
       "name": "호황련",
       "hanja": "胡黃連",
       "category": "청허열약",
-      "efficacy": "退虛熱 清濕熱 除骨蒸",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "청열약",
+      "propertyMeridian": "고한·간위대장",
+      "efficacyCore": "청허열, 제감열, 청습열. 골증조열, 소아감열, 습열사리, 치질",
+      "cautionDiff": "비위허한 주의. 황련과 분류가 다르다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "호랑이 황제가 푸른 연못에서 시원하게 허열"
+        }
+      ],
       "poje": [],
-      "rawHtml": "호황련 청허열약 - 호랑이 황제가 푸른 연못에서 시원하게 허열",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청허열약",
-      "efficacyKo": "퇴허열 청습열 제골증",
-      "efficacyMnem": "황제 연못에서 허열 퇴장 습열 청소"
+      "formulas": []
     },
     {
       "id": "herb_1789200796399",
       "type": "herb",
+      "order": 82,
       "name": "대황",
       "hanja": "大黃",
-      "category": "사하약 공하약",
-      "efficacy": "瀉下通便 瀉火解毒 活血祛瘀 清熱利濕",
-      "indication": "",
-      "mnemonics": [],
+      "category": "공하약",
+      "subcat": "사하약",
+      "propertyMeridian": "고한·비위대장간심포",
+      "efficacyCore": "공하공적, 청열사화, 량혈해독, 축어통경. 실열변비, 혈열토뉵, 목적·인후종통, 장옹, 어혈경폐, 황달·림증",
+      "cautionDiff": "후하·포자. 생대황 사하 강, 주대황 활혈, 탄 지혈. 임신·월경·수유·비위허약 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "큰 황금똥을 싸게함 / 오래 끓이면 사하력 감소, 우리나라 장군풀"
+        }
+      ],
       "poje": [],
-      "rawHtml": "대황 사하약 공하약 - 큰 황금똥을 싸게함",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-6d706ba19010af2088fd6afacfbd6dc5c16c6d15.jpg",
         "extracted_anki/images/본초_국시_이론~5장/paste-bd820c5d0891c0021165ad3f22893f81f01baa82.jpg"
@@ -3996,22 +4195,27 @@ window.MASTER_DATA = {
           "hanja": "大黃",
           "isProcessed": false
         }
-      ],
-      "subcat": "사하약 공하약",
-      "efficacyKo": "사하공적 이담 사화 청열해독 활혈거어",
-      "efficacyMnem": "대황님 뵈러 사하라 사막에 공무 볼적에 활발하게 걸어가는데 이담배좀 사화 / 사하공적 - 적체실증 적체편비, 사화 - 실화두통 목적, 활혈거어 - 경폐 징가"
+      ]
     },
     {
       "id": "herb_1789200796400",
       "type": "herb",
+      "order": 83,
       "name": "망초",
       "hanja": "芒硝",
-      "category": "사하약",
-      "efficacy": "瀉下通便 潤燥軟堅 清熱瀉火",
-      "indication": "",
-      "mnemonics": [],
+      "category": "공하약",
+      "subcat": "사하약",
+      "propertyMeridian": "함고대한·위대장",
+      "efficacyCore": "사하공적, 윤조연견, 청화소종. 실열변비 조시견결, 인후종통·구창·목적·옹종",
+      "cautionDiff": "충복해 녹여 마신다. 임신·비위허약 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "시험 망친 이유는 폭풍 설사때문에"
+        }
+      ],
       "poje": [],
-      "rawHtml": "망초 사하약 - 시험 망친 이유는 폭풍 설사때문에ㅜㅜ",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-6a0c6d664b1ac9891d666266554904f74217b9be.jpg"
       ],
@@ -4065,41 +4269,51 @@ window.MASTER_DATA = {
           "hanja": "芒硝",
           "isProcessed": false
         }
-      ],
-      "subcat": "사하약",
-      "efficacyKo": "사하 연견 청열사화 외용",
-      "efficacyMnem": "김연경선수가 경기망초 외용? 사하약 먹고 청열한테 지사약 사화 / 사하 연견 - 변비 적체복통, 외용 - 아간종통"
+      ]
     },
     {
       "id": "herb_1789200796401",
       "type": "herb",
+      "order": 84,
       "name": "노회",
       "hanja": "蘆薈",
-      "category": "사하약 공하약",
-      "efficacy": "瀉下通便 清肝火 殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "category": "공하약",
+      "subcat": "사하약",
+      "propertyMeridian": "고한·간위대장",
+      "efficacyCore": "사하통변, 청간사화, 살충. 열결변비, 간화두통·목적, 소아감적·충적복통",
+      "cautionDiff": "임신·비위허약 금, 소량 사용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "너 회만 먹으면 설사싼다며 / 청간화 종간나새끼가 노(no)해, 살충"
+        }
+      ],
       "poje": [],
-      "rawHtml": "노회 사하약 공하약 - 너 회만 먹으면 설사싼다며",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-4f1d8859b631a2e5f678548f110ce3f852c91f0c.jpg"
       ],
-      "formulas": [],
-      "subcat": "사하약 공하약",
-      "efficacyKo": "사하통변 청간화 살충",
-      "efficacyMnem": "너 회먹기전에 살충약 먹어 안그럼 사하 똥변 지려 청어에 간을 해? 화내면서 노회 / 사하통변 청간화 - 치열결변비 부녀경폐, 살충 - 완선(피부질환)에 외용"
+      "formulas": []
     },
     {
       "id": "herb_1789200796402",
       "type": "herb",
+      "order": 85,
       "name": "화마인",
       "hanja": "火麻仁",
       "category": "윤하약",
-      "efficacy": "潤腸通便 滋養補虛 殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "사하약",
+      "propertyMeridian": "감평·비위대장",
+      "efficacyCore": "윤장통변, 자양보허. 장조변비, 노인·산후·허약 변비",
+      "cautionDiff": "과량 설사",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "똥 안나와 화 마이 났다, 화마인 먹고 윤하 / 노인 자네가 양보좀 혀(자양보허)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "화마인 윤하약 - 똥이 안나와서 화 마이 났다 화마인 먹고 윤하",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.37.49.png",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.38.28.png"
@@ -4119,39 +4333,49 @@ window.MASTER_DATA = {
           "hanja": "麻仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "윤하약",
-      "efficacyKo": "윤장통편 윤조 살충",
-      "efficacyMnem": "윤석열나오는장면 통편집하고 윤조 나와 = 모두 살충시킴 화마이나서"
+      ]
     },
     {
       "id": "herb_1789200796403",
       "type": "herb",
+      "order": 86,
       "name": "욱리인",
       "hanja": "郁李仁",
-      "category": "사하약 윤하약",
-      "efficacy": "潤腸通便 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "윤하약",
+      "subcat": "사하약",
+      "propertyMeridian": "신고감평·비대장소장",
+      "efficacyCore": "윤장통변, 하기행기, 이수소종. 장조변비, 수종복만, 각기",
+      "cautionDiff": "임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "욱!!!하고 똥을 쑥 싸버려 / 오줌싸개라 놀리니까 욱했어"
+        }
+      ],
       "poje": [],
-      "rawHtml": "욱리인 사하약 윤하약 - 욱!!!하고 똥을 쑥 싸버려",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "사하약 윤하약",
-      "efficacyKo": "윤장통편 이수소종",
-      "efficacyMnem": "줄서는데 노인이 자양보허 자네가 양보혀~ 욱함"
+      "formulas": []
     },
     {
       "id": "herb_1789200796404",
       "type": "herb",
+      "order": 87,
       "name": "감수",
       "hanja": "甘遂",
-      "category": "사하약",
-      "efficacy": "瀉水逐飲 消腫散結",
-      "indication": "",
-      "mnemonics": [],
+      "category": "준하축수약",
+      "subcat": "사하약",
+      "propertyMeridian": "고한·유독·폐신대장",
+      "efficacyCore": "사수축음, 소종산결. 수종고창, 흉협정음, 담음적취, 옹종",
+      "cautionDiff": "초제해 쓴다. 감초와 상반. 임신·기허 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "감당안되게 수돗물처럼 설사 쏟아진다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "감수 사하약 - 감당안되게 수돗물처럼 설사가 쏟아진다",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -4168,22 +4392,27 @@ window.MASTER_DATA = {
           "hanja": "甘遂",
           "isProcessed": false
         }
-      ],
-      "subcat": "사하약",
-      "efficacyKo": "사수축음 소종산결",
-      "efficacyMnem": "감당 안 되게 수돗물 설사 쏟아짐"
+      ]
     },
     {
       "id": "herb_1789200796405",
       "type": "herb",
+      "order": 88,
       "name": "대극",
       "hanja": "大戟",
-      "category": "사하약",
-      "efficacy": "瀉水逐飲 消腫散結",
-      "indication": "",
-      "mnemonics": [],
+      "category": "준하축수약",
+      "subcat": "사하약",
+      "propertyMeridian": "고신한·유독·폐비신",
+      "efficacyCore": "사수축음, 소종산결. 수종, 흉협정음, 옹종·나력",
+      "cautionDiff": "초제. 감초와 상반, 임신 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "설사때매 약속 늦어 여친 극대노"
+        }
+      ],
       "poje": [],
-      "rawHtml": "대극 사하약 - 설사때매 약속에 늦어서 여친이 극대노",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -4193,22 +4422,27 @@ window.MASTER_DATA = {
           "hanja": "大戟",
           "isProcessed": false
         }
-      ],
-      "subcat": "사하약",
-      "efficacyKo": "사수축음 소종산결",
-      "efficacyMnem": "늦어서 극대노 설사 사수"
+      ]
     },
     {
       "id": "herb_1789200796406",
       "type": "herb",
+      "order": 89,
       "name": "원화",
       "hanja": "芫花",
-      "category": "사하약",
-      "efficacy": "瀉水逐飲 祛痰止咳 殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "category": "준하축수약",
+      "subcat": "사하약",
+      "propertyMeridian": "신고온·유독·폐비신",
+      "efficacyCore": "사수축음, 거담지해, 살충요창. 수종, 흉협정음, 해수담천, 두창·개선",
+      "cautionDiff": "초제. 감초와 상반, 임신 금. 팥꽃나무과",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "푸른주스 원샷 화장실 직행 / 살충해도 안시드는 꽃"
+        }
+      ],
       "poje": [],
-      "rawHtml": "원화 사하약 - 푸른주스 원샷하고 화장실에서 설사",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-3f4972b283c972eb078f327cdcbb298e8fcb9d05.jpg"
       ],
@@ -4220,56 +4454,71 @@ window.MASTER_DATA = {
           "hanja": "芫花",
           "isProcessed": false
         }
-      ],
-      "subcat": "사하약",
-      "efficacyKo": "사화축수 해독살충",
-      "efficacyMnem": "꽃좀 사화축수있곘어? 살충해도 괜찮은놈으로"
+      ]
     },
     {
       "id": "herb_1789200796407",
       "type": "herb",
+      "order": 90,
       "name": "견우자",
       "hanja": "牽牛子",
-      "category": "사하약",
-      "efficacy": "瀉下逐水 消積殺蟲",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "견우자 사하약 - 설사때매 직녀만나러 못감",
-      "images": [],
-      "formulas": [],
+      "category": "준하축수약",
       "subcat": "사하약",
-      "efficacyKo": "사하축수 소적살충",
-      "efficacyMnem": "견우 설사 때문에 직녀 못 만남"
+      "propertyMeridian": "고한·유독·폐신대장",
+      "efficacyCore": "사하축수, 거적살충. 수종고창, 변비식적, 충적복통",
+      "cautionDiff": "임신 금. 파두와 상외",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "설사때매 직녀 만나러 못감"
+        }
+      ],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": []
     },
     {
       "id": "herb_1789200796408",
       "type": "herb",
+      "order": 91,
       "name": "상륙",
       "hanja": "商陸",
-      "category": "사하약",
-      "efficacy": "瀉水消腫 通利二便",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "상륙 사하약 - 상륙작전 시작인데 너 어디가냐? 설사하러",
-      "images": [],
-      "formulas": [],
+      "category": "준하축수약",
       "subcat": "사하약",
-      "efficacyKo": "사수소종 통리어변",
-      "efficacyMnem": "상륙작전 중 설사하러 어변 통리"
+      "propertyMeridian": "고한·유독·폐비신대장",
+      "efficacyCore": "사하축수, 해독산결. 수종고창, 옹종창독",
+      "cautionDiff": "초제. 임신·비위허약 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "상륙작전 시작인데 설사하러"
+        }
+      ],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": []
     },
     {
       "id": "herb_1789200796409",
       "type": "herb",
+      "order": 92,
       "name": "파두",
       "hanja": "巴豆",
-      "category": "사하약",
-      "efficacy": "峻下冷積 祛痰利咽 外用蝕瘡 殺蟲 逐水 止瀉",
-      "indication": "",
-      "mnemonics": [],
+      "category": "준하축수약",
+      "subcat": "사하약",
+      "propertyMeridian": "신열대한·유독·위대장",
+      "efficacyCore": "준하냉적, 축수퇴종, 거담이인. 한적변비, 복만, 수종고창, 후비담조, 옹종",
+      "cautionDiff": "거유제상해 쓴다. 임신·체허 금. 견우자와 상외",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "똥꼬를 파도파도 또 싸네 / 사한적, 거담 파도파도 이야기(담) 나온다, 참관탈문"
+        }
+      ],
       "poje": [],
-      "rawHtml": "파두 사하약 - 똥꼬를 파도파도 또 싸네",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-93cbff7b4ac89d56ae7a8025cbab01387eb78770.jpg"
       ],
@@ -4288,42 +4537,52 @@ window.MASTER_DATA = {
           "hanja": "巴豆",
           "isProcessed": false
         }
-      ],
-      "subcat": "사하약",
-      "efficacyKo": "사한적 거담 외용 식창 살충 축수 지사",
-      "efficacyMnem": "참 관찰하면 문종민의 매력이 파두파두 나와 / 축사하는 사람이 거기서 담배피던데 … 파두 상한적 있어? 외용? 식장 살충할려고 배탈은 지사정아니예여? (참관탈문 효능)"
+      ]
     },
     {
       "id": "herb_1789200796410",
       "type": "herb",
+      "order": 93,
       "name": "속수자",
       "hanja": "續隨子",
       "category": "준하축수약",
-      "efficacy": "瀉下逐水 破血消癥 殺蟲 攻毒",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "사하약",
+      "propertyMeridian": "신온·유독·간신대장",
+      "efficacyCore": "사하축수, 파혈소징. 수종고창, 담음적취, 징가·경폐, 옹종·독사교상",
+      "cautionDiff": "거유제상. 임신·체허 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "속수무책으로 설사 쏟아져내려버린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "속수자 준하축수약 - 속수무책으로 설사가 쏟아져내려버린다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-7abd2e878c0ad1cf04faa0148f5d204eefb4fc3e.jpg",
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.46.34.png"
       ],
-      "formulas": [],
-      "subcat": "준하축수약",
-      "efficacyKo": "사하축수 파혈소징 살충 공독",
-      "efficacyMnem": "속수무책으로 팍 혈당스파이크 와서 쓰러짐 혼자라 고독하니 살충하게 사화줄수 있겠어? / 어혈적취 공하, 어혈경폐 징하비괴 치료"
+      "formulas": []
     },
     {
       "id": "herb_1789200796411",
       "type": "herb",
+      "order": 94,
       "name": "독활",
       "hanja": "獨活",
       "category": "거풍습지통약",
-      "efficacy": "祛風濕 止痛 解表",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "신·고, 온 / 신·방광",
+      "efficacyCore": "거풍제습·통비지통. 풍한습비, 요슬·하지 동통, 소음복풍두통",
+      "cautionDiff": "강활은 상체·해표, 독활은 하체·요슬. 음허·혈허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "독하게 싸워봤지만 졌어 지통 / 독하게 싸운 뒤 거풍습지비통, 해군 대표"
+        }
+      ],
       "poje": [],
-      "rawHtml": "독활 거풍습지통약 - 독하게 싸워봤지만 졌어 지통",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.49.06.png",
         "extracted_anki/images/본초_국시_이론~5장/paste-95dc73c6e9a412e34afe2c5b79e62d032c9e987c.jpg",
@@ -4365,41 +4624,51 @@ window.MASTER_DATA = {
           "hanja": "獨活",
           "isProcessed": false
         }
-      ],
-      "subcat": "거풍습지통약",
-      "efficacyKo": "거풍습 지통 해표",
-      "efficacyMnem": "족소음경에 작용하여 복풍두통치료 / 풍습 거부 지가 통이래 내가 해군대표다"
+      ]
     },
     {
       "id": "herb_1789200796412",
       "type": "herb",
+      "order": 95,
       "name": "위령선",
       "hanja": "威靈仙",
       "category": "거풍습지통약",
-      "efficacy": "祛風濕 通經絡 止痺痛 消痰逐飲 治骨鯁",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "신·함, 온 / 방광",
+      "efficacyCore": "거풍습·통경락·소담·연골경. 풍습비통, 마목구련, 담음적취, 골경 인후",
+      "cautionDiff": "주산성이 강해 기혈을 모상하므로 과량·장기 사용 주의, 체허·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "위로를 해주며 눈물을 닦고 아픈 마음 사라지게 / 소담축음, 유령선 보고 깜짝 놀라 소 담 와서 죽음, 골프 치고 올경=치골경"
+        }
+      ],
       "poje": [],
-      "rawHtml": "위령선 거풍습지통약 - 위로를 해주며 눈물을 닦고 아픈마음 사라지게",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-c3dd04f114eb23475f39ec75407f2f22045a9b84.jpg"
       ],
-      "formulas": [],
-      "subcat": "거풍습지통약",
-      "efficacyKo": "거풍습 통경락 지비통 소담축음 치골경",
-      "efficacyMnem": "풍습으로 통경 락페스티벌에 지각한 비의 통곡소리에 소가 담을 넘어 축사로 음메하며 가는걸 시골 경찰들이 위력적인 경비선 (위령선)을 쳤다 / 풍습비통 관절굴신불리 제골경"
+      "formulas": []
     },
     {
       "id": "herb_1789200796413",
       "type": "herb",
+      "order": 96,
       "name": "방기",
       "hanja": "防己",
       "category": "거풍습지통약",
-      "efficacy": "祛風濕 止痛 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "고·신, 한 / 방광·폐",
+      "efficacyCore": "거풍지통·이수소종. 풍습비통, 수종, 각기, 소변불리",
+      "cautionDiff": "한성이 있어 풍습열비·습열 수종에 적합. 비위허한 주의. 광방기는 마두령산 독성 문제로 목방기와 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "습한 똥방귀에 머리 아플 정도… 풍습하고 지통 [보완] 방귀(방기) 뀌며 물(수종)까지 빼는 한성 방기"
+        }
+      ],
       "poje": [],
-      "rawHtml": "방기 거풍습지통약 - 습한 똥방귀에 머리아플정도… 풍습하고 지통",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -4409,22 +4678,27 @@ window.MASTER_DATA = {
           "hanja": "防己",
           "isProcessed": false
         }
-      ],
-      "subcat": "거풍습지통약",
-      "efficacyKo": "거풍습 지통 리수소종",
-      "efficacyMnem": "거풍습 지통에 물방귀낌 / 풍습박통 수종각기"
+      ]
     },
     {
       "id": "herb_1789200796414",
       "type": "herb",
+      "order": 97,
       "name": "진교",
       "hanja": "秦艽",
       "category": "거풍습지통약",
-      "efficacy": "祛風除濕 舒筋通絡 清虛熱 除蒸 利濕退黃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "신·고, 평 / 위·간·담",
+      "efficacyCore": "거풍습·서근락·청허열·이습퇴황. 풍습비통, 근맥구련, 골증조열, 소아감열, 황달",
+      "cautionDiff": "풍약 중의 윤제, 발산약 중의 보제. 조하지 않아 음허·허열에 비교적 적합. 변당 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "싸움에서 진교.. 지통 / 너 싸움 진교? 열 빼고 황제 퇴출이다, 풍약 중의 윤제"
+        }
+      ],
       "poje": [],
-      "rawHtml": "진교 거풍습지통약 - 싸움에서 진교.. 지통",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-5801ffb68c102e37f622f3263ba70ae1b6a499ff.jpg",
         "extracted_anki/images/본초_국시_이론~5장/paste-5d0408c157dd65f7c455274f45d7f257f360731d.jpg"
@@ -4444,41 +4718,51 @@ window.MASTER_DATA = {
           "hanja": "秦艽",
           "isProcessed": false
         }
-      ],
-      "subcat": "거풍습지통약",
-      "efficacyKo": "거풍제습 서근통락 청허열 제증 이습퇴황",
-      "efficacyMnem": "청소년 무섭게 청허열 하던 너도 싸움에서 졌으니 퇴물이다…  / 거풍제습 서근통락(풍습비통), 청허열 제증(골증조열), 이습퇴황(습열황달)"
+      ]
     },
     {
       "id": "herb_1789200796415",
       "type": "herb",
+      "order": 98,
       "name": "해동피",
       "hanja": "海桐皮",
       "category": "거풍습지통약",
-      "efficacy": "祛風濕 通經絡 殺蟲止癢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "고·신, 평 / 간·비",
+      "efficacyCore": "거풍습·통락지통·살충지양. 풍습비통, 사지구련, 요슬동통, 습진·개선",
+      "cautionDiff": "엄나무 수피. 풍습양통·사지구련·요슬동통·습진에 사용. 사용자 카드의 외용 불가 표기 확인 필요",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "고기 해동할 때 피 안 나오도록 거습하고 아프지 않게 빠르게 죽여줌 [보완] 해동피로 가려운 피부(습진)까지 긁어줌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "해동피 거풍습지통약 - 고기해동할때 피안나오도록 거습하고 아프지않게 빠르게 죽여줌",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-66aa4e3452ba19940806175c975170cc37fbbd39.jpg"
       ],
-      "formulas": [],
-      "subcat": "거풍습지통약",
-      "efficacyKo": "거풍습 통경락 살충지양",
-      "efficacyMnem": "모든 경락에서 습기를 제거하고 살충제는 쓰지마라 해동할때 피 안나오게 하려면"
+      "formulas": []
     },
     {
       "id": "herb_1789200796416",
       "type": "herb",
+      "order": 99,
       "name": "초오",
       "hanja": "草烏",
       "category": "거풍습지통약",
-      "efficacy": "祛風除濕 溫經止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "신·고, 열, 대독 / 심·간·비·신",
+      "efficacyCore": "거풍제습·온경지통. 풍한습비, 관절동통, 심복냉통, 마취지통",
+      "cautionDiff": "🔴 대독. 반드시 포제 후 사용, 과량 시 심장독성·부정맥 위험. 임신 금기, 반하·과루·패모·백급·백렴과 상반",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "초등학교 오학년 뛰어놀다 다친 놈 땀을 식혀주고 지통약 줌 / 초딩 5학년이 지통장 들고 온경지통"
+        }
+      ],
       "poje": [],
-      "rawHtml": "초오 거풍습지통약 - 초등학교 오학년 뛰어놀다 다친놈 땀을 식혀주고 지통약줌",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-fe4281e723334e5021e25859d7b75216e8c0deac.jpg"
       ],
@@ -4490,221 +4774,281 @@ window.MASTER_DATA = {
           "hanja": "草烏",
           "isProcessed": false
         }
-      ],
-      "subcat": "거풍습지통약",
-      "efficacyKo": "거풍제습 온경지통",
-      "efficacyMnem": "거제풍습대로 놀아줬더니 온경지가 아프다… 초오 / 풍한습비 관절동통 심복냉통 한산작통"
+      ]
     },
     {
       "id": "herb_1789200796417",
       "type": "herb",
+      "order": 100,
       "name": "잠사",
       "hanja": "蠶沙",
       "category": "거풍습지통약",
-      "efficacy": "祛風除濕 和胃化濁",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "감·신, 온 / 간·비·위",
+      "efficacyCore": "거풍제습·화위화탁. 풍습비통, 사지불수, 풍진소양, 습진, 토사전근",
+      "cautionDiff": "누에 똥. 비통뿐 아니라 피부 소양과 중초 습탁을 함께 본다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "자면서 죽으려고 제습기 틀어놓고 거풍습 후 아프지 않게 사망 [보완] 잠(누에)사, 가려운 피부까지 제습"
+        }
+      ],
       "poje": [],
-      "rawHtml": "잠사 거풍습지통약 - 자면서 죽으려고 제습기 틀어놓고 거풍습 후 아프지않게 사망",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "거풍습지통약",
-      "efficacyKo": "거풍제습 화위화탁",
-      "efficacyMnem": "누에 똥으로 풍습 날리고 위장 화합"
+      "formulas": []
     },
     {
       "id": "herb_1789200796418",
       "type": "herb",
+      "order": 101,
       "name": "마전자",
       "hanja": "馬錢子",
       "category": "거풍습지통약",
-      "efficacy": "通絡止痛 散結消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "고, 온, 대독 / 간·비",
+      "efficacyCore": "통락지통·산결소종. 풍습난비, 지체마목, 질타손상, 옹저종독",
+      "cautionDiff": "🔴 대독, 스트리크닌 함유. 포제 후 극소량만 사용, 과량 시 경련·중추흥분. 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "말이 전자발찌 찬 발에 습기 빼고 지통약 맥임 [보완] 전자발찌 찬 말, 너무 세게 차면 경련=독성 주의"
+        }
+      ],
       "poje": [],
-      "rawHtml": "마전자 거풍습지통약 - 말이 전자발찌 찬 발에 습기빼고 지통약 맥임",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "거풍습지통약",
-      "efficacyKo": "통락지통 산결소종",
-      "efficacyMnem": "마비된 경락 통하게 하고 지통"
+      "formulas": []
     },
     {
       "id": "herb_1789200796419",
       "type": "herb",
+      "order": 102,
       "name": "모과",
       "hanja": "木瓜",
       "category": "거풍습서근활락약",
-      "efficacy": "舒筋活絡 和濕化胃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "산, 온 / 간·비",
+      "efficacyCore": "서근활락·화위화습. 풍습비통, 근맥구련, 각기수종, 토사전근",
+      "cautionDiff": "중초 습사로 식사가 힘들 때 사용. 위산 과다·소변적삽 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "모가지(모과)를 비틀어도 유연하네 / 모과 뭐가 문젤까, 화살이 습 위로 가네=화위화습"
+        }
+      ],
       "poje": [],
-      "rawHtml": "모과 거풍습서근활락약 - 모가지(모과)를 비틀어도 유연하네",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-ca966a00a06587ce8de2430b61aaac91576a73a3.jpg"
       ],
-      "formulas": [],
-      "subcat": "거풍습서근활락약",
-      "efficacyKo": "서근활락 화습화위",
-      "efficacyMnem": "써근활로 떨어짐 화습… 화살이 위로 가네… 머가 잘못된걸까 / 서근활락(풍습비통 근맥구련 각기종통), 중초습사 토사전근"
+      "formulas": []
     },
     {
       "id": "herb_1789200796420",
       "type": "herb",
+      "order": 103,
       "name": "낙석등",
       "hanja": "絡石藤",
       "category": "거풍습서근활락약",
-      "efficacy": "祛風通絡 涼血消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "고, 미한 / 심·간·신",
+      "efficacyCore": "거풍통락·량혈소종. 풍습열비, 근맥구련, 인후종통, 창양종독, 질타손상",
+      "cautionDiff": "미한해 열비와 인후종통에 적합. 비위허한·변당 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "낙석을 피해 유연히 움직임 [보완] 낙석등 덩굴이 목(인후)까지 감아 종통을 풀어줌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "낙석등 거풍습서근활락약 - 낙석을 피해 유연히 움직임",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "거풍습서근활락약",
-      "efficacyKo": "거풍통락 량혈소종",
-      "efficacyMnem": "낙석 피해서 유연하게 통락"
+      "formulas": []
     },
     {
       "id": "herb_1789200796421",
       "type": "herb",
+      "order": 104,
       "name": "사과락",
       "hanja": "絲瓜絡",
       "category": "거풍습서근활락약",
-      "efficacy": "祛風 通絡 化痰",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "감, 평 / 폐·위·간",
+      "efficacyCore": "거풍통락·해독화담. 풍습비통, 흉협통, 유옹, 담열해수",
+      "cautionDiff": "수세미 열매의 망상 섬유. 경락을 통하게 하는 형상 연상이 핵심",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "사과가 떨어지는 걸 유연하게 피하기 [보완] 사과락 그물망이 막힌 경락·흉협을 뚫음"
+        }
+      ],
       "poje": [],
-      "rawHtml": "사과락 거풍습서근활락약 - 사과가 떨어지는걸 유연하게 피하기",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "거풍습서근활락약",
-      "efficacyKo": "거풍 통락 화담",
-      "efficacyMnem": "수생 사과 떨어지는 것 유연하게 통락"
+      "formulas": []
     },
     {
       "id": "herb_1789200796422",
       "type": "herb",
+      "order": 105,
       "name": "상지",
       "hanja": "桑枝",
       "category": "거풍습서근활락약",
-      "efficacy": "祛風濕 利關節",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "미고, 평 / 간",
+      "efficacyCore": "거풍습·이관절·행수소종. 풍습비통, 견비통, 수종, 각기",
+      "cautionDiff": "특히 상지·견비통에 사용. 상엽(발산풍열·청폐윤조), 상백피(사폐평천·이수소종)와 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "상체지방 마사지로 유연하고 부드럽게 하기 [보완] 상지=상체 가지, 어깨·팔 견비통"
+        }
+      ],
       "poje": [],
-      "rawHtml": "상지 거풍습서근활락약 - 상체지방 마사지로 유연하고 부드럽게하기",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "거풍습서근활락약",
-      "efficacyKo": "거풍습 이관절",
-      "efficacyMnem": "상체 지방 마사지 유연하게 이관절"
+      "formulas": []
     },
     {
       "id": "herb_1789200796423",
       "type": "herb",
+      "order": 106,
       "name": "백화사",
       "hanja": "白花蛇",
       "category": "거풍습서근활락약",
-      "efficacy": "祛風 通絡 定驚",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "감·함, 온, 유독 / 간",
+      "efficacyCore": "거풍통락·정경지경. 풍습완비, 마목구련, 소아경풍, 파상풍, 나력·개선",
+      "cautionDiff": "유독하고 작용이 강함. 음허내열·혈허생풍·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "흰 꽃뱀이 똬리 트는 게 아주 유연해 보인다 [보완] 흰 꽃뱀이 경련(정경)까지 휘감아 멈춤"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백화사 거풍습서근활락약 - 흰 꽃뱀이 똬리 트는게 아주 유연해보인다",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "거풍습서근활락약",
-      "efficacyKo": "거풍 통락 정경",
-      "efficacyMnem": "꽃뱀 똬리 유연하게 통락"
+      "formulas": []
     },
     {
       "id": "herb_1789200796424",
       "type": "herb",
+      "order": 107,
       "name": "희렴",
       "hanja": "豨薟",
-      "category": "본초 분류",
-      "efficacy": "祛風濕 通經絡 清熱解毒",
-      "indication": "",
-      "mnemonics": [],
+      "category": "거풍습서근활락약",
+      "subcat": "거풍습약",
+      "propertyMeridian": "신·고, 한, 소독 / 간·신",
+      "efficacyCore": "거풍습·이관절·해독·강압. 풍습비통, 사지마목, 반신불수, 고혈압, 습진창양",
+      "cautionDiff": "생용은 해독·강압, 주증하면 거풍습·강근골 쪽 강화. 취오동과 상수",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "[보완] 희희거리는 마약중독자 해독, 고혈압·중풍으로 몸이 삐그덕거리는 것 치료하니 희희 웃음이 나온다 / 희렴초 주증"
+        }
+      ],
       "poje": [],
-      "rawHtml": "희렴 거풍습서근활락약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-b1bab629efa2e262420a606f33e80ced364f3618.jpg",
         "extracted_anki/images/본초_국시_이론~5장/paste-76808d8deae11a1b08d9ad30cd0f60fd1a393e90.jpg"
       ],
-      "formulas": [],
-      "subcat": "거풍습서근활락약",
-      "efficacyKo": "거풍습 통경락 청열해독",
-      "efficacyMnem": "힐신어서 염증 / 습해진 무좀 발을 경락마사지 & 청열해독"
+      "formulas": []
     },
     {
       "id": "herb_1789200796425",
       "type": "herb",
+      "order": 108,
       "name": "오초사",
       "hanja": "烏梢蛇",
       "category": "거풍습서근활락약",
-      "efficacy": "祛風濕 通經絡 定驚抽",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "감, 평, 무독 / 간",
+      "efficacyCore": "거풍통락·정경. 풍습완비, 마목구련, 소아경풍, 파상풍, 나력·개선",
+      "cautionDiff": "백화사보다 완만하고 무독. 관절 굴신불리·정경에 사용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오초 만에 마사지 완료 / 관절굴신불리, 훅에 오초 만에 사망=정경"
+        }
+      ],
       "poje": [],
-      "rawHtml": "오초사 거풍습서근활락약 - 오초만에 마사지 완료",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-5fd025ea5f4da5435b099c9963724c925e68cdf8.jpg"
       ],
-      "formulas": [],
-      "subcat": "거풍습서근활락약",
-      "efficacyKo": "거풍습 통경락 정경휵",
-      "efficacyMnem": "정말 놀랐다 훅이 날아와서. 오초만에 사망 / 관절굴신부리 구급 지체마목 옹탄 치료"
+      "formulas": []
     },
     {
       "id": "herb_1789200796426",
       "type": "herb",
+      "order": 109,
       "name": "취오동",
       "hanja": "臭梧桐",
       "category": "거풍습서근활락약",
-      "efficacy": "祛風除濕 止痛降壓",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "신·고, 량 / 간·비",
+      "efficacyCore": "거풍습·통경락·강압. 풍습비통, 반신불수, 고혈압, 습진",
+      "cautionDiff": "희렴과 배합하면 상수작용. 량성이라 한비에는 배합 조정 필요",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "취해서 오들오들 얼어버린 놈 마사지로 풀어줌 / 취해서 떨어져 반신불수됨, 취했을 땐 진통제 먹는 걸 지양해라"
+        }
+      ],
       "poje": [],
-      "rawHtml": "취오동 거풍습서근활락약 - 취해서 오들오들 얼어버린놈 마사지로 풀어줌",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-ea14a43521724b8b660541f91855b35d30a30c0e.jpg"
       ],
-      "formulas": [],
-      "subcat": "거풍습서근활락약",
-      "efficacyKo": "거풍제습 지통지양",
-      "efficacyMnem": "취해서 떨어진 반신불수 / 취했을땐 진통제먹는걸 지양해라 라는 거제풍습이 있다. (희렴과 상수작용)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796427",
       "type": "herb",
+      "order": 110,
       "name": "오가피",
       "hanja": "五加皮",
       "category": "거풍습강근골약",
-      "efficacy": "祛風濕 強筋骨 補肝腎 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "신·고, 온 / 간·신",
+      "efficacyCore": "거풍습·보간신·강근골·이수소종. 풍습비통, 요슬연약, 소아행지, 수종·각기",
+      "cautionDiff": "음허화왕 신중. 강근골약 중 이수소종이 있는 것이 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "헬스장 오고 가며 피나게 노력하니 강근골됨 / 거풍습강근골 중 리수소종"
+        }
+      ],
       "poje": [],
-      "rawHtml": "오가피 거풍습강근골약 - 헬스장 오고 가며 피나게 노력하니 강근골됨",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-6b495ca87cb27bba348b0b8a9a959444588bd9b8.jpg",
         "extracted_anki/images/본초_국시_이론~5장/paste-57b1fc5d82dfe0f973c8210f88b820d116364c68.jpg"
       ],
-      "formulas": [],
-      "subcat": "거풍습강근골약",
-      "efficacyKo": "거풍습 강근골 보간신 리수소종",
-      "efficacyMnem": "하루에 헬스장피날때까지 다섯번가는게 풍습 강근골 리스한 소중한 차를 보관 신차 / 요슬연약 소아행지"
+      "formulas": []
     },
     {
       "id": "herb_1789200796428",
       "type": "herb",
+      "order": 111,
       "name": "상기생",
       "hanja": "桑寄生",
       "category": "거풍습강근골약",
-      "efficacy": "祛風濕 補肝腎 強筋骨 安胎",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "고·감, 평 / 간·신",
+      "efficacyCore": "거풍습·보간신·강근골·안태. 풍습비통, 요슬산통, 태동불안, 붕루",
+      "cautionDiff": "간신에 작용. 안태가 핵심 부가 효능",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "상급 기생과 매일밤 운동하니 강근골해짐 / 기생 임신 시킴, 거풍습강근골약 중 안태"
+        }
+      ],
       "poje": [],
-      "rawHtml": "상기생 거풍습강근골약 - 상급 기생과 매일밤 운동하니 강근골해짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-9775b8dc6618281e679c97a7eabb7b1c15666ca5.jpg"
       ],
@@ -4723,39 +5067,49 @@ window.MASTER_DATA = {
           "hanja": "桑寄生",
           "isProcessed": false
         }
-      ],
-      "subcat": "거풍습강근골약",
-      "efficacyKo": "거풍습 보간신 강근골 안태",
-      "efficacyMnem": "상기생이기때문에 아까 그 차에 안태움"
+      ]
     },
     {
       "id": "herb_1789200796429",
       "type": "herb",
+      "order": 112,
       "name": "곡기생",
       "hanja": "槲寄生",
       "category": "거풍습강근골약",
-      "efficacy": "祛風濕 補肝腎 強筋骨",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "거풍습약",
+      "propertyMeridian": "고, 평 / 간·신",
+      "efficacyCore": "거풍습·보간신·강근골·안태·양혈. 풍습비통, 요슬산통, 태동불안",
+      "cautionDiff": "상기생과 효능이 유사. 둘을 한 쌍으로 암기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "밤마다 기생과 곡소리 나게 하니 강해짐 [보완] 곡기생도 상기생처럼 안태·강근골"
+        }
+      ],
       "poje": [],
-      "rawHtml": "곡기생 거풍습강근골약 - 밤마다 기생과 곡소리나게 하니 강해짐",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "거풍습강근골약",
-      "efficacyKo": "거풍습 보간신 강근골",
-      "efficacyMnem": "밤마다 곡소리 내며 강근골"
+      "formulas": []
     },
     {
       "id": "herb_1789200796430",
       "type": "herb",
+      "order": 113,
       "name": "창출",
       "hanja": "蒼朮",
       "category": "방향화습약",
-      "efficacy": "燥濕健脾 發汗 祛風濕 明目",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·고, 온 / 비·위·간",
+      "efficacyCore": "조습건비·거풍산한·명목. 습조중초, 완복창만, 설사, 수종, 각기, 풍습비통, 야맹",
+      "cautionDiff": "음액을 모손하기 쉬워 음허내열·다한 금기. 백출은 건비익기·조습이수·지한·안태",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "창으로 출구를 뚫으니 환기되며 습기 빠짐 / 방향화습하면서 안과질환 치료"
+        }
+      ],
       "poje": [],
-      "rawHtml": "창출 방향화습약 - 창으로 출구를 뚫으니 환기되며 습기빠짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-681d54221f5a0cda6311d92eefd2bcc127b9cdf0.jpg"
       ],
@@ -4837,22 +5191,27 @@ window.MASTER_DATA = {
           "hanja": "蒼朮",
           "isProcessed": false
         }
-      ],
-      "subcat": "방향화습약",
-      "efficacyKo": "조습건비 발한 거풍습 제장명목",
-      "efficacyMnem": "비와서 졸라 습해서 쇼핑데이트 제가짱이다 명목상 저걸 사길 바란다"
+      ]
     },
     {
       "id": "herb_1789200796431",
       "type": "herb",
+      "order": 114,
       "name": "후박",
       "hanja": "厚朴",
       "category": "방향화습약",
-      "efficacy": "燥濕行氣 下氣 消痰平喘",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고·신, 온 / 비·위·폐·대장",
+      "efficacyCore": "조습소담·하기제만. 습체상중, 완복창만, 식적기체, 담음천해",
+      "cautionDiff": "사하실만·강역평천·평위조중·소담화식. 기허·진액휴·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "냄새가 너무 심해서 후.. 밖으로 나가야겠어 / 행기조습, 하기=기를 내려 밖으로 환기"
+        }
+      ],
       "poje": [],
-      "rawHtml": "후박 방향화습약 - 냄새가 너무 심해서 후.. 밖으로 나가야겠어",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-0a0f92288330339b3709f0f6b60b1cbb53537f59.jpg"
       ],
@@ -4962,22 +5321,27 @@ window.MASTER_DATA = {
           "hanja": "厚朴",
           "isProcessed": false
         }
-      ],
-      "subcat": "방향화습약",
-      "efficacyKo": "소적 행기조습 하기 소담평천",
-      "efficacyMnem": "소싯적에 후나밖에 몰라 행복한기분좋습니다 소담평천 하기 소싯적 / 장위적체 습조기체 담음해천"
+      ]
     },
     {
       "id": "herb_1789200796432",
       "type": "herb",
+      "order": 115,
       "name": "곽향",
       "hanja": "藿香",
       "category": "방향화습약",
-      "efficacy": "化濕 解表祛暑 止嘔",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 미온 / 비·위·폐",
+      "efficacyCore": "방향화습·화중지구·해표해서. 습탁중조, 완복창민, 구토·설사, 서습표증",
+      "cautionDiff": "화습성비·성비개위. 음허화왕 신중. 패란보다 해표·지구가 뚜렷",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "곽범 향기 [보완] 곽향 향기로 막힌 비위 깨우고 구토 멈춤"
+        }
+      ],
       "poje": [],
-      "rawHtml": "곽향 방향화습약 - 곽범 향기",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-ccb21d8730115a983a510e0c9148f43924683114.jpg"
       ],
@@ -4996,22 +5360,27 @@ window.MASTER_DATA = {
           "hanja": "藿香",
           "isProcessed": false
         }
-      ],
-      "subcat": "방향화습약",
-      "efficacyKo": "곽향 해표거서 지구 치선",
-      "efficacyMnem": "곽범형이 해군대표랑 싸우는데 해군대표가 치사하게 먼저 발포해서 지구 거기서 하면서 쫓아감 곽범 해군대표 둘다 남자라 성비가 개위태롭다 / 서습으로 인한 두혼흉민 오심구니 식욕부진"
+      ]
     },
     {
       "id": "herb_1789200796433",
       "type": "herb",
+      "order": 116,
       "name": "사인",
       "hanja": "砂仁",
       "category": "방향화습약",
-      "efficacy": "行氣 化濕 健脾 溫中止嘔止瀉 理氣安胎",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 비·위·신",
+      "efficacyCore": "화습행기·온중지사·안태. 습탁중조, 완비불기, 비위허한 구토·설사, 임신오조, 태동불안",
+      "cautionDiff": "방향화습약 중 안태는 사인뿐. 음허혈조·실열 신중, 후하",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "사인이 고독사였어… 방에 향기가 와우 / 니가 안태운 게 사인이다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "사인 방향화습약 - 사인이 고독사였어… 방에 향기가 와우 …",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-82e61eb2db330b03a4cff4f629440ae93e9ddf1e.jpg"
       ],
@@ -5044,59 +5413,74 @@ window.MASTER_DATA = {
           "hanja": "砂仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "방향화습약",
-      "efficacyKo": "행기 화습 건비 온중지구지사 리기안태",
-      "efficacyMnem": "임신한 환자를 이기안태운게 사인이다 / 임신악조 태동부안"
+      ]
     },
     {
       "id": "herb_1789200796434",
       "type": "herb",
+      "order": 117,
       "name": "패란",
       "hanja": "佩蘭",
       "category": "방향화습약",
-      "efficacy": "解暑 化濕",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 평 / 비·위·폐",
+      "efficacyCore": "방향화습·해표해서. 습탁중조, 완비구토, 구중감니, 서습",
+      "cautionDiff": "곽향과 유사하나 화습·제탁이 중심이고 해표는 약한 편. 기허·음허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "냄새난다고 팸 [보완] 패란 향으로 입안 단맛·탁한 습을 팸"
+        }
+      ],
       "poje": [],
-      "rawHtml": "패란 방향화습약 - 냄새난다고 팸",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "방향화습약",
-      "efficacyKo": "해서 화습",
-      "efficacyMnem": "냄새 난다고 패서 습기 날림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796435",
       "type": "herb",
+      "order": 118,
       "name": "백두구",
       "hanja": "白豆蔲",
       "category": "방향화습약",
-      "efficacy": "行氣 化濕 健胃 溫胃止嘔",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 폐·비·위",
+      "efficacyCore": "화습행기·온중지구. 상·중초 한습기체, 흉민불기, 완복창통, 한습구역, 습열초기",
+      "cautionDiff": "상·중이초가 핵심. 음허혈조 신중, 후하",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백두산을 올라갔더니 공기의 향이 아주 좋아 / 백두산은 지구 꼭대기, 상·중이초=상반신"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백두구 방향화습약 - 백두산을 올라갔더니 공기의 향이 아주좋아",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-e26850b9e73b0d3f6adc2ab17d016ae0599a0026.jpg",
         "extracted_anki/images/본초_국시_이론~5장/paste-4c1e443a52413401b12531c9b98e59007d078eb5.jpg"
       ],
-      "formulas": [],
-      "subcat": "방향화습약",
-      "efficacyKo": "행기 화습 건위 온위지구",
-      "efficacyMnem": "지구위로(우주)로 가고싶어서 백두산 등반"
+      "formulas": []
     },
     {
       "id": "herb_1789200796436",
       "type": "herb",
+      "order": 119,
       "name": "초두구",
       "hanja": "草豆蔲",
       "category": "방향화습약",
-      "efficacy": "燥濕行氣 溫中止嘔",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 비·위",
+      "efficacyCore": "조습행기·온중지구. 한습내조, 완복창통, 구토·설사",
+      "cautionDiff": "백두구보다 조습·온중이 강하고 중초 중심. 음허혈조 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "양키캔들(초) 두고(두구) 방에 향기 좀 놔 / 온 지구에서 가장 행복한 기분인 초딩 두 마리"
+        }
+      ],
       "poje": [],
-      "rawHtml": "초두구 방향화습약 - 양키캔들(초) 두고 (두구) 방에 향기좀 놔",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -5106,22 +5490,27 @@ window.MASTER_DATA = {
           "hanja": "草豆蔻",
           "isProcessed": true
         }
-      ],
-      "subcat": "방향화습약",
-      "efficacyKo": "조습행기 온중지구",
-      "efficacyMnem": "초딩두명의 조는 습관 기여워 온중지구 머리가 지구 내핵까지 들어가겠어"
+      ]
     },
     {
       "id": "herb_1789200796437",
       "type": "herb",
+      "order": 120,
       "name": "초과",
       "hanja": "草果",
       "category": "방향화습약",
-      "efficacy": "燥濕溫中 截瘧 特異惡臭",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 비·위",
+      "efficacyCore": "조습온중·제담절학·소식. 한습내조, 완복창통, 학질한열, 식적",
+      "cautionDiff": "조습온중이 강함. 기혈허·음허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "니 악취는 내 인내심을 초과했다 (애매) [보완] 초과한 한습·학질까지 말려버리는 초과"
+        }
+      ],
       "poje": [],
-      "rawHtml": "초과 방향화습약 - 니 악취는 내 인내심을 초과했다 (애매)",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -5131,22 +5520,27 @@ window.MASTER_DATA = {
           "hanja": "草果",
           "isProcessed": false
         }
-      ],
-      "subcat": "방향화습약",
-      "efficacyKo": "조습온중 절학",
-      "efficacyMnem": "내 인내심 초과한 악취 조습"
+      ]
     },
     {
       "id": "herb_1789200796438",
       "type": "herb",
+      "order": 121,
       "name": "복령",
       "hanja": "茯苓",
       "category": "이수소종약",
-      "efficacy": "利水滲濕 健脾 安神",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감·담, 평 / 심·폐·비·신",
+      "efficacyCore": "이수삼습·건비·녕심안신. 수종, 소변불리, 설사, 담음, 심계·실면",
+      "cautionDiff": "이수소종약 중 안신·건비가 구분점. 음허·무습 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "소중한 그녀를 보고 오렴 / 보고 싶은데 이건 비밀로 해줄 테니까 안심하고 보고 와"
+        }
+      ],
       "poje": [],
-      "rawHtml": "복령 이수소종약 - 소중한 그녀를 보고 오렴",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-ba0b2657a0295b3792441a4dd04d13036fff409e.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-e1337c1e41994308f197742be98624e913f71922.jpg"
@@ -5509,22 +5903,27 @@ window.MASTER_DATA = {
           "hanja": "茯苓",
           "isProcessed": false
         }
-      ],
-      "subcat": "이수소종약",
-      "efficacyKo": "리수삼습 건비 안신",
-      "efficacyMnem": "소변부리 비허설사 심계실면"
+      ]
     },
     {
       "id": "herb_1789200796439",
       "type": "herb",
+      "order": 122,
       "name": "저령",
       "hanja": "豬苓",
       "category": "이수소종약",
-      "efficacy": "利水滲濕",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감·담, 평 / 신·방광",
+      "efficacyCore": "이수삼습. 수종, 소변불리, 설사, 임탁·대하",
+      "cautionDiff": "복령보다 이수가 강하고 건비·안신은 없음. 무습·신허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "저놈의 영혼까지 소중하게 대해야지 / 저수지 만들 급으로 빼기 때문에 조심"
+        }
+      ],
       "poje": [],
-      "rawHtml": "저령 이수소종약 - 저놈의 영혼까지 소중하게 대해야지",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-b7d0ac9539a08064b9a9b89b8fd1399aadf5f48b.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-144c6c2f2b28d767513028867f955a3cf15a6ae3.jpg"
@@ -5551,22 +5950,27 @@ window.MASTER_DATA = {
           "hanja": "猪苓",
           "isProcessed": false
         }
-      ],
-      "subcat": "이수소종약",
-      "efficacyKo": "이수삼습 이수소종",
-      "efficacyMnem": "저놈 소중하게 영혼까지 소종"
+      ]
     },
     {
       "id": "herb_1789200796440",
       "type": "herb",
+      "order": 123,
       "name": "택사",
       "hanja": "澤瀉",
       "category": "이수소종약",
-      "efficacy": "利水滲濕 清熱",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감, 한 / 신·방광",
+      "efficacyCore": "이수삼습·설열. 수종, 소변불리, 설사, 임증, 유정, 현훈",
+      "cautionDiff": "신화를 청설해 상화편왕 유정에 사용. 신허정활·무습 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "내 소중한 돈을 다 택스로 내야 한다니 / 삼습억(30억) 택스로 냈다는 신화=청신화"
+        }
+      ],
       "poje": [],
-      "rawHtml": "택사 이수소종약 - 내 소중한 돈을 다 택스로 내야한다니",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-f3465701e5ed635611f85ce95b2697ad979d42ca.jpg"
       ],
@@ -5641,22 +6045,27 @@ window.MASTER_DATA = {
           "hanja": "澤瀉",
           "isProcessed": false
         }
-      ],
-      "subcat": "이수소종약",
-      "efficacyKo": "이수삼습 청열 이수소종",
-      "efficacyMnem": "소중한 돈 택스 내고 이수삼습"
+      ]
     },
     {
       "id": "herb_1789200796441",
       "type": "herb",
+      "order": 124,
       "name": "의이인",
       "hanja": "薏苡仁",
       "category": "이수소종약",
-      "efficacy": "健脾滲濕 除痺 清熱 排膿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감·담, 량 / 비·위·폐",
+      "efficacyCore": "이수삼습·건비지사·제비배농·서근제비. 수종, 각기, 비허설사, 습비구련, 폐옹·장옹",
+      "cautionDiff": "생용은 청열·배농, 초용은 건비지사. 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "이 시대는 의인이 별로 없어 소중해 / 의인 중 청소년의 비율이 열배농=배농"
+        }
+      ],
       "poje": [],
-      "rawHtml": "의이인 이수소종약 - 이 시대는 의인이 별로 없어 소중해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-1752c0410f9528d248c5b65eef52a27fa738a6a2.jpg"
       ],
@@ -5675,56 +6084,71 @@ window.MASTER_DATA = {
           "hanja": "薏苡仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "이수소종약",
-      "efficacyKo": "이습건비 이습제비 청열 배농",
-      "efficacyMnem": "비밀이 없는 의인 이습건비 이습제비 청열 배농 배를 넣었농"
+      ]
     },
     {
       "id": "herb_1789200796442",
       "type": "herb",
+      "order": 125,
       "name": "동과피",
       "hanja": "冬瓜皮",
       "category": "이수소종약",
-      "efficacy": "利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감, 량 / 비·소장",
+      "efficacyCore": "이수소종·청열해서. 수종, 소변불리, 서열",
+      "cautionDiff": "동과자는 청폐화담·배농이라 껍질과 씨를 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "돈과 피는 매우 소중 [보완] 동과 껍질로 수종·서열을 벗겨냄"
+        }
+      ],
       "poje": [],
-      "rawHtml": "동과피 이수소종약 - 돈과 피는 매우 소중",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이수소종약",
-      "efficacyKo": "이수소종",
-      "efficacyMnem": "돈과 피 소중하게 부종 뺌"
+      "formulas": []
     },
     {
       "id": "herb_1789200796443",
       "type": "herb",
+      "order": 126,
       "name": "옥미수",
       "hanja": "玉米鬚",
       "category": "이수소종약",
-      "efficacy": "利水消腫 利膽退黃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감, 평 / 방광·간·담",
+      "efficacyCore": "이수소종·이습퇴황. 수종, 임증, 황달, 고혈압·당뇨 보조",
+      "cautionDiff": "옥수수 수염. 완만해 장기 보조 사용이 많음",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "섬섬옥수 내 소중한 이쁜 손 [보완] 옥미수 수염으로 황달·수종을 쓸어냄"
+        }
+      ],
       "poje": [],
-      "rawHtml": "옥미수 이수소종약 - 섬섬옥수 내 소중한 이쁜 손",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이수소종약",
-      "efficacyKo": "이수소종 이담퇴황",
-      "efficacyMnem": "섬섬옥수 손으로 이수소종"
+      "formulas": []
     },
     {
       "id": "herb_1789200796444",
       "type": "herb",
+      "order": 127,
       "name": "차전자",
       "hanja": "車前子",
       "category": "이뇨통림약",
-      "efficacy": "清熱利尿 通淋 明目 祛痰",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감, 한 / 간·신·폐·소장",
+      "efficacyCore": "청열이뇨통림·삼습지사·명목·거담. 열림삽통, 수종, 설사, 목적종통, 담열해수",
+      "cautionDiff": "포전. 신허정활·내상노권 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "전기차 타고 가는데 오줌 마려워 휴게소 가자 / 전기차는 빨라서 멀리 봐야 돼=명목, 거담, 30km 제한은 지사"
+        }
+      ],
       "poje": [],
-      "rawHtml": "차전자 이뇨통림약 - 전기차 타고 가는데 오줌마려워 휴게소가자",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-093bd0994f23f5832af8641c1268c3ca7f78c667.jpg"
       ],
@@ -5757,22 +6181,27 @@ window.MASTER_DATA = {
           "hanja": "車前子",
           "isProcessed": false
         }
-      ],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "청열이뇨 통림 명목 거담",
-      "efficacyMnem": "전기차 오줌 참다 휴게소 이뇨통림"
+      ]
     },
     {
       "id": "herb_1789200796445",
       "type": "herb",
+      "order": 128,
       "name": "목통",
       "hanja": "木通",
       "category": "이뇨통림약",
-      "efficacy": "瀉心火 利尿通淋 通乳 通血脈",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "고, 한 / 심·소장·방광",
+      "efficacyCore": "이뇨통림·청심사화·통유. 열림삽통, 수종, 심번·구설생창, 유즙불하",
+      "cautionDiff": "임신 신중, 신기능 주의. 관목통은 마두령산 독성으로 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "나무통에 오줌 갈김 / 사심을 가지고 통유, 키스를 너무 많이 해서 구설생창에 목통, 심장이 뜨거웠던 거 쌌다=청심사화"
+        }
+      ],
       "poje": [],
-      "rawHtml": "목통 이뇨통림약 - 나무통에 오줌갈김",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-73ced1362d52b4d1d022516f8947d84b451fe322.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-23f87ea4c4a7c6830a78df0dcae7ca9b3fa2dfd4.jpg"
@@ -5813,22 +6242,27 @@ window.MASTER_DATA = {
           "hanja": "木通",
           "isProcessed": false
         }
-      ],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "사심화 이수통림 통유 통혈맥",
-      "efficacyMnem": "사심을 가지고 숲으로 들어가 통유 통 혈맥 사심화 이수통림"
+      ]
     },
     {
       "id": "herb_1789200796446",
       "type": "herb",
+      "order": 129,
       "name": "활석",
       "hanja": "滑石",
       "category": "이뇨통림약",
-      "efficacy": "利尿通淋 清熱解暑 祛濕斂瘡",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감·담, 한 / 방광·폐·위",
+      "efficacyCore": "이뇨통림·청열해서, 외용 수습렴창. 열림·석림, 뇨열삽통, 서습번갈, 습진·습창",
+      "cautionDiff": "선전포전. 비허·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오줌발이 활 모양으로 날아감 / 이뇨통림이라 결석 없애고 습 없앰, 청열해서·청서습"
+        }
+      ],
       "poje": [],
-      "rawHtml": "활석 이뇨통림약 - 오줌발이 활모양으로 날아감",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-3804db1eb62e5036c38064e6df52023f003f0e72.jpg"
       ],
@@ -5861,22 +6295,27 @@ window.MASTER_DATA = {
           "hanja": "滑石",
           "isProcessed": false
         }
-      ],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "이뇨통림 청열해서 거습렴창",
-      "efficacyMnem": "활모양 오줌발 이뇨통림"
+      ]
     },
     {
       "id": "herb_1789200796447",
       "type": "herb",
+      "order": 130,
       "name": "통초",
       "hanja": "通草",
       "category": "이뇨통림약",
-      "efficacy": "利尿通淋 通乳",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감·담, 미한 / 폐·위",
+      "efficacyCore": "청열이뇨·통유. 열림삽통, 수종, 유즙불하",
+      "cautionDiff": "목통보다 완만하고 청심사화는 약함. 임신·기음양허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "통에 오줌이 썩어서 초록색이 됨 [보완] 통초 통로로 젖(통유)과 오줌이 함께 통함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "통초 이뇨통림약 - 통에 오줌이 썩어서 초록색이 됨 ;;;;;",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -5893,94 +6332,119 @@ window.MASTER_DATA = {
           "hanja": "通草",
           "isProcessed": false
         }
-      ],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "이뇨통림 통유",
-      "efficacyMnem": "초록 오줌 통에 이뇨통림"
+      ]
     },
     {
       "id": "herb_1789200796448",
       "type": "herb",
+      "order": 131,
       "name": "해금사",
       "hanja": "海金沙",
       "category": "이뇨통림약",
-      "efficacy": "清熱利尿 通淋排石",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감·함, 한 / 방광·소장",
+      "efficacyCore": "청열이뇨통림·지통. 열림·석림·혈림·고림, 뇨도삽통",
+      "cautionDiff": "포전. 신음허 신중. 석림·고림 지통이 포인트",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "해변의 금빛 모래밭에 오줌 갈기기 [보완] 금빛 모래(해금사)가 돌(석림)을 갈아냄"
+        }
+      ],
       "poje": [],
-      "rawHtml": "해금사 이뇨통림약 - 해변의 금빛 모래밭에 오줌갈기기",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "청열이뇨 통림배석",
-      "efficacyMnem": "금빛 모래밭 오줌 이뇨통림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796449",
       "type": "herb",
+      "order": 132,
       "name": "석위",
       "hanja": "石葦",
       "category": "이뇨통림약",
-      "efficacy": "清熱利尿 通淋 涼血止血",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "고·감, 미한 / 폐·방광",
+      "efficacyCore": "이뇨통림·청폐지해·량혈지혈. 열림·혈림·석림, 폐열해수, 토혈·육혈·붕루",
+      "cautionDiff": "폐와 방광을 함께 본다. 음허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "돌담 위에서 오줌 갈기기 [보완] 돌 위 석위, 폐해수와 혈림을 함께 잡음"
+        }
+      ],
       "poje": [],
-      "rawHtml": "석위 이뇨통림약 - 돌담 위에서 오줌갈기기",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "청열이뇨 통림 량혈지혈",
-      "efficacyMnem": "돌담 위 오줌 이뇨통림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796450",
       "type": "herb",
+      "order": 133,
       "name": "비해",
       "hanja": "萆薢",
       "category": "이뇨통림약",
-      "efficacy": "利濕去濁 祛風除濕",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "고, 평 / 신·위",
+      "efficacyCore": "이습거탁·거풍제비. 고림·백탁, 대하, 풍습비통, 요슬동통",
+      "cautionDiff": "탁한 소변·대하를 맑게 하는 거탁이 핵심. 신음허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "비 오는 해변에 몰래 오줌 갈김 / 비 오는 해변에서 오줌 싸니까 바다가 탁한 게 사라졌다=거탁"
+        }
+      ],
       "poje": [],
-      "rawHtml": "비해 이뇨통림약 - 비오는 해변에 몰래 오줌갈김",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-d4fd57d128afa31a2b6588c01f92c3023ca13461.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-7a815a23f9baa9f9e6da70de76913aa914992348.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-62bc8b33a7894e8a2356e68e97161bda929bdecb.jpg"
       ],
-      "formulas": [],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "이습거탁 거풍제습",
-      "efficacyMnem": "분칠을 청초하게 한거에 비해 거지처럼 탁하다"
+      "formulas": []
     },
     {
       "id": "herb_1789200796451",
       "type": "herb",
+      "order": 134,
       "name": "지부자",
       "hanja": "地膚子",
       "category": "이뇨통림약",
-      "efficacy": "清熱利尿 祛風止癢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "신·고, 한 / 신·방광",
+      "efficacyCore": "청열이습·거풍지양. 열림삽통, 대하, 음양, 습진, 풍진소양",
+      "cautionDiff": "하초 습열과 피부 소양을 함께 본다",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "땅부자 땅에 오줌 싸기 / 바닥부터 시작한 청소년부터 열심히 하면 땅부자가 될 수 있다, 하초로 들어가 청열"
+        }
+      ],
       "poje": [],
-      "rawHtml": "지부자 이뇨통림약 - 땅부자 땅에 오줌싸기",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "청열이뇨 거풍지양",
-      "efficacyMnem": "땅부자 땅에 이뇨통림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796452",
       "type": "herb",
+      "order": 135,
       "name": "편축",
       "hanja": "萹蓄",
       "category": "이뇨통림약",
-      "efficacy": "利尿通淋 殺蟲 止癢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "고, 미한 / 방광",
+      "efficacyCore": "이뇨통림·살충지양. 열림삽통, 습진·음양, 충적복통",
+      "cautionDiff": "비허·변당 신중. 살충이 부가 효능",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "편하게 축구 보는데 움직이기 귀찮아 그냥 오줌 싸버림 [보완] 편축으로 기생충까지 편하게 내보냄"
+        }
+      ],
       "poje": [],
-      "rawHtml": "편축 이뇨통림약 - 편하게 축구보는데 움직이기 귀찮아 그냥 오줌싸버림",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -5990,22 +6454,27 @@ window.MASTER_DATA = {
           "hanja": "萹蓄",
           "isProcessed": false
         }
-      ],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "이뇨통림 살충 지양",
-      "efficacyMnem": "축구 보다 귀찮아서 이뇨통림"
+      ]
     },
     {
       "id": "herb_1789200796453",
       "type": "herb",
+      "order": 136,
       "name": "구맥",
       "hanja": "瞿麥",
       "category": "이뇨통림약",
-      "efficacy": "利尿通淋 破血通經",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "고, 한 / 심·소장",
+      "efficacyCore": "이뇨통림·활혈통경. 열림·혈림·석림, 경폐, 월경부조",
+      "cautionDiff": "활혈통경 때문에 임신 금기. 비신기허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "맥주를 아홉 잔이나 마시면 당연히 오줌 갈기지 [보완] 구맥 맥주 아홉 잔, 경혈까지 통함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "구맥 이뇨통림약 - 맥주를 아홉잔이나 마시면 당연히 오줌갈기지",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -6015,75 +6484,95 @@ window.MASTER_DATA = {
           "hanja": "瞿麥",
           "isProcessed": false
         }
-      ],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "이뇨통림 파혈통경",
-      "efficacyMnem": "맥주 9잔 마시고 이뇨통림"
+      ]
     },
     {
       "id": "herb_1789200796454",
       "type": "herb",
+      "order": 137,
       "name": "동규자",
       "hanja": "冬葵子",
       "category": "이뇨통림약",
-      "efficacy": "利尿通淋 下乳 潤腸",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감, 한 / 대장·소장·방광",
+      "efficacyCore": "이뇨통림·하유·윤장통변. 임증, 수종, 유즙불통, 장조변비",
+      "cautionDiff": "임신·비허변당 신중. 윤장통변이 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오줌 누는데 동규멍에서 똥도 나오넹 [보완] 동규자, 오줌·젖·똥 세 통로를 윤활"
+        }
+      ],
       "poje": [],
-      "rawHtml": "동규자 이뇨통림약 - 오줌누는데 동규멍에서 똥도 나오넹",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "이뇨통림 하유 윤장",
-      "efficacyMnem": "동구멍에서 오줌 똥 이뇨통림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796455",
       "type": "herb",
+      "order": 138,
       "name": "등심초",
       "hanja": "燈心草",
       "category": "이뇨통림약",
-      "efficacy": "清心火 利尿通淋",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감·담, 미한 / 심·폐·소장",
+      "efficacyCore": "청심강화·이뇨통림. 열림삽통, 심번·실면, 구창",
+      "cautionDiff": "심화를 내리는 것이 구분점. 허한·소변다 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "등신 같은 놈이 바지에 오줌 갈김 / 청소년의 마음을 강화해주기 위해 등신이라고 놀리지 마=청심"
+        }
+      ],
       "poje": [],
-      "rawHtml": "등심초 이뇨통림약 - 등신같은놈이 바지에 오줌갈김",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-ad2a7b170f74b62ee1f75978304cb7bafd1d5465.jpg"
       ],
-      "formulas": [],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "청심화 이뇨통림",
-      "efficacyMnem": "바지에 오줌 싼 등신 이뇨통림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796456",
       "type": "herb",
+      "order": 139,
       "name": "삼백초",
       "hanja": "三白草",
       "category": "이뇨통림약",
-      "efficacy": "清熱解毒 利尿消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "신, 미한 / 폐·방광",
+      "efficacyCore": "청열해독·이뇨소종. 열림삽통, 수종, 각기, 황달, 습진창독",
+      "cautionDiff": "청열해독이 붙어 창독·습진에도 사용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "삼백초나 오줌 참다가 질질 쌈 [보완] 삼백초로 독·습·황달을 씻어냄"
+        }
+      ],
       "poje": [],
-      "rawHtml": "삼백초 이뇨통림약 - 삼백초나 오줌참다가 질질쌈",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이뇨통림약",
-      "efficacyKo": "청열해독 이뇨소종",
-      "efficacyMnem": "300초 참다 터진 이뇨통림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796457",
       "type": "herb",
+      "order": 140,
       "name": "인진호",
       "hanja": "茵蔯蒿",
       "category": "이습퇴황약",
-      "efficacy": "清熱利濕 退黃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "고·신, 미한 / 비·위·간·담",
+      "efficacyCore": "청리습열·이담퇴황. 황달, 뇨소, 습창소양",
+      "cautionDiff": "황달 대표약. 혈허위황에는 사용 금지",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "빈지노는 지금은 퇴물인 황제였다(한국힙합 황제) [보완] 인진호로 황달 황제를 퇴출"
+        }
+      ],
       "poje": [],
-      "rawHtml": "인진호 이습퇴황약 - 빈지노는 지금은 퇴물인 황제였다(한국힙합 황제)",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-89b818467dfa46a2abe87ee44eea35c370f72d58.jpg"
       ],
@@ -6102,39 +6591,49 @@ window.MASTER_DATA = {
           "hanja": "茵陳蒿",
           "isProcessed": false
         }
-      ],
-      "subcat": "이습퇴황약",
-      "efficacyKo": "이습퇴황",
-      "efficacyMnem": "빈지노는 지금은 퇴물인 황제였다(한국힙합 황제)"
+      ]
     },
     {
       "id": "herb_1789200796458",
       "type": "herb",
+      "order": 141,
       "name": "금전초",
       "hanja": "金錢草",
       "category": "이습퇴황약",
-      "efficacy": "清熱解毒 利尿通淋 排除結石",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "이수삼습약",
+      "propertyMeridian": "감·함, 미한 / 간·담·신·방광",
+      "efficacyCore": "이습퇴황·이뇨통림·해독소종. 습열황달, 담석, 석림·열림, 옹종창독, 독사교상",
+      "cautionDiff": "퇴황에 결석·해독까지 붙는 것이 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "금전 문제로 퇴출된 황제 [보완] 금전초 동전으로 담석·요석까지 사서 내보냄"
+        }
+      ],
       "poje": [],
-      "rawHtml": "금전초 이습퇴황약 - 금전문제로 퇴출된 황제",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이습퇴황약",
-      "efficacyKo": "이습퇴황 해독 배석",
-      "efficacyMnem": "금전문제로 퇴출된 황제 이습퇴황"
+      "formulas": []
     },
     {
       "id": "herb_1789200796459",
       "type": "herb",
+      "order": 142,
       "name": "부자",
       "hanja": "附子",
       "category": "온리약",
-      "efficacy": "回陽救逆 補火助陽 散寒止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신감, 대열, 유독 / 심·신·비",
+      "efficacyCore": "회양구역, 보화조양, 산한지통. 망양궐역, 신양허, 한습비통",
+      "cautionDiff": "**대독, 선전 필수, 임신 금기**, 반하·과루·패모·백렴·백급과 상반(십팔반)",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "부자지간은 이세상에 하나밖에없다 하나밖에없는 우리아빠 / 회양구역은 온리약에서 부자 뿐, 이 구역을 꽉 잡고 있는 부자, 보화조양-좋아보여"
+        }
+      ],
       "poje": [],
-      "rawHtml": "부자 온리약 - 부자지간은 이세상에 하나밖에없다 하나밖에없는. 우리아빠",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-531576dd31cb23577513cd7ea2d72a88d4690d4e.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-e26a2e5485ae5b68db057557cc07e2ab95e069fc.jpg",
@@ -6235,39 +6734,49 @@ window.MASTER_DATA = {
           "hanja": "附子",
           "isProcessed": false
         }
-      ],
-      "subcat": "온리약",
-      "efficacyKo": "회양구역 보화조양 산한지통",
-      "efficacyMnem": "하나뿐인 우리 아빠 보화조양"
+      ]
     },
     {
       "id": "herb_1789200796460",
       "type": "herb",
+      "order": 143,
       "name": "천오두",
       "hanja": "川烏頭",
       "category": "온리약",
-      "efficacy": "祛風除濕 溫經止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 열, 대독 / 심·간·신·비",
+      "efficacyCore": "거풍습, 온경지통. 풍한습비통, 한산, 타박",
+      "cautionDiff": "**대독, 포제·선전, 임신 금기**. 부자보다 거풍·지통 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "단 하나뿐인 천국같은 오두막집 / 천국의 오두막은 습해선 절대 안돼(거풍습)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천오두 온리약 - 단 하나뿐인 천국같은 오두막집",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "온리약",
-      "efficacyKo": "거풍제습 온경지통",
-      "efficacyMnem": "천국 오두막 단 하나 뿐 온경지통"
+      "formulas": []
     },
     {
       "id": "herb_1789200796461",
       "type": "herb",
+      "order": 144,
       "name": "건강",
       "hanja": "乾薑",
       "category": "온리약",
-      "efficacy": "溫中散寒 回陽通脈 溫肺化飲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 열 / 비·위·심·폐",
+      "efficacyCore": "온중산한, 회양통맥, 온폐화음. 비위허한 완복냉통·구토·설사, 한음천해",
+      "cautionDiff": "생강(해표·지구)과 구분. 음허·혈열 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오직 건강만이 제일 중요하다 / 건강해서 온 폐와 장기가 화음을 쌓는다, 건강해야 능수능란하게 운동을한다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "건강 온리약 - 오직 건강만이 제일 중요하다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.25.30.png",
         "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.24.13.png"
@@ -6378,22 +6887,27 @@ window.MASTER_DATA = {
           "hanja": "乾薑",
           "isProcessed": true
         }
-      ],
-      "subcat": "온리약",
-      "efficacyKo": "온중산한 회양통맥 온폐화음 온경지혈",
-      "efficacyMnem": "중국가수들이 온… 회랑 양으로 회식 후 온전한폐로 화음 지혀를 잘 놀려서 노래를 부름."
+      ]
     },
     {
       "id": "herb_1789200796462",
       "type": "herb",
+      "order": 145,
       "name": "육계",
       "hanja": "肉桂",
       "category": "온리약",
-      "efficacy": "補火助陽 引火歸元 散寒止痛 溫通經脈",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신감, 대열 / 신·비·심·간",
+      "efficacyCore": "보화조양, 인화귀원, 산한지통, 온경통맥. 신양허, 명문화쇠, 한산, 경폐통경",
+      "cautionDiff": "임신 신중, 음허화왕 금기. 계지보다 하초·온보 강함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "진짜 맛집 육개장은 여기가 유일하다 / [보완] 육계장 먹고 하초까지 후끈, 불을 아래로 끌어내림(인화귀원)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "육계 온리약 - 진짜 맛집 육개장은 여기가 유일하다",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -6480,22 +6994,27 @@ window.MASTER_DATA = {
           "hanja": "桂心",
           "isProcessed": false
         }
-      ],
-      "subcat": "온리약",
-      "efficacyKo": "보화조양 인화귀원 산한지통 온통경락",
-      "efficacyMnem": "육개장을 보면한식문화를 알수 있다. ‘비’계는 한덩이도 안들어간다"
+      ]
     },
     {
       "id": "herb_1789200796463",
       "type": "herb",
+      "order": 146,
       "name": "오수유",
       "hanja": "吳茱萸",
       "category": "온리약",
-      "efficacy": "散寒止痛 降逆止嘔 助陽止瀉",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 열, 소독 / 간·비·위·신",
+      "efficacyCore": "산한지통, 강역지구, 조양지사. 궐음두통, 위한구토, 비신양허 오경설사",
+      "cautionDiff": "소독, 임신 신중. 좌금환(황련6:오수유1)",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "우리학과에 오수생은 저사람이 유일하다 / 소간하기 온중지사, 추운 겨울에 수능치느라 한사 온거 산한, 오수하느라 속안이 시꺼멓게 고생했다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "오수유 온리약 - 우리학과에 오수생은 저사람이 유일하다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.33.39.png"
       ],
@@ -6535,22 +7054,27 @@ window.MASTER_DATA = {
           "hanja": "吳茱萸",
           "isProcessed": false
         }
-      ],
-      "subcat": "온리약",
-      "efficacyKo": "산한 행기 조습 지통 소간하기 온중지사 외용 인화하행",
-      "efficacyMnem": "오수생 유일하게 한기 날리고 오심 멈춤"
+      ]
     },
     {
       "id": "herb_1789200796464",
       "type": "herb",
+      "order": 147,
       "name": "필발",
       "hanja": "蓽撥",
       "category": "온리약",
-      "efficacy": "溫中散寒 下氣止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 열 / 위·대장",
+      "efficacyCore": "온중산한, 하기지통. 위한복통·구토·설사, 외용 치통",
+      "cautionDiff": "음허화왕·실열 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "필살기 발차기는 저 사람만 쓸수있다 / [보완] 필살 발차기로 위 속 찬 기운을 걷어차 지통"
+        }
+      ],
       "poje": [],
-      "rawHtml": "필발 온리약 - 필살기 발차기는 저 사람만 쓸수있다",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -6560,39 +7084,49 @@ window.MASTER_DATA = {
           "hanja": "蓽茇",
           "isProcessed": false
         }
-      ],
-      "subcat": "온리약",
-      "efficacyKo": "온중산한 하기지통",
-      "efficacyMnem": "필살기 발차기 유일하게 지통"
+      ]
     },
     {
       "id": "herb_1789200796465",
       "type": "herb",
+      "order": 148,
       "name": "필징가",
       "hanja": "蓽澄茄",
       "category": "온리약",
-      "efficacy": "溫中散寒 行氣止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 비·위·신·방광",
+      "efficacyCore": "온중산한, 행기지통. 위한구토, 한산복통, 한습소변불리",
+      "cautionDiff": "필발보다 행기·소변 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "내 주변에 꼴통은 너밖에 없어 넌 필수로 징역을 가야돼 / [보완] 징역 가기 전 한산복통·소변불리부터 풀고 가"
+        }
+      ],
       "poje": [],
-      "rawHtml": "필징가 온리약 - 내 주변에 꼴통은 너밖에 없어 넌 필수로 징역을 가야돼",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "온리약",
-      "efficacyKo": "온중산한 행기지통",
-      "efficacyMnem": "징역 갈 꼴통 유일하게 온중"
+      "formulas": []
     },
     {
       "id": "herb_1789200796466",
       "type": "herb",
+      "order": 149,
       "name": "정향",
       "hanja": "丁香",
       "category": "온리약",
-      "efficacy": "溫中降逆 補腎助陽",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 비·위·신",
+      "efficacyCore": "온중강역, 보신조양. 위한구토·애역, 완복냉통, 양위",
+      "cautionDiff": "울금과 상외(십구외). 열병·음허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "똑바른 방향은 오직 여기로만 가야한다 / 위한구토애역, 강력한 선배의 중지 뻐큐(온중)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "정향 온리약 - 똑바른 방향은 오직 여기로만 가야한다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-77eda0e244bdf56b26ce851bc7f5ec0735f4e053.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-a212af769b6fcbef40459a6f0f52f9ba61a21c20.jpg"
@@ -6612,22 +7146,27 @@ window.MASTER_DATA = {
           "hanja": "丁香",
           "isProcessed": false
         }
-      ],
-      "subcat": "온리약",
-      "efficacyKo": "온중지통 강역",
-      "efficacyMnem": "강력한 뻐큐닮은 정향 온’중지’통 누가 뻐큐해도 그냥 흘역~"
+      ]
     },
     {
       "id": "herb_1789200796467",
       "type": "herb",
+      "order": 150,
       "name": "고량강",
       "hanja": "高良薑",
       "category": "온리약",
-      "efficacy": "溫中散寒 止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 열 / 비·위",
+      "efficacyCore": "온중산한, 지통지구. 비위허한 위완냉통·구토·설사, 한응기체 동통",
+      "cautionDiff": "건강보다 지통·위한 중심",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "고량주에 강한놈은 너밖에 없다 / 고량주를 잘마시는게 비위가 좋다, 고량주마시고 지통"
+        }
+      ],
       "poje": [],
-      "rawHtml": "고량강 온리약 - 고량주에 강한놈은 너밖에 없다",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -6637,22 +7176,27 @@ window.MASTER_DATA = {
           "hanja": "良薑",
           "isProcessed": true
         }
-      ],
-      "subcat": "온리약",
-      "efficacyKo": "온중산한 지통",
-      "efficacyMnem": "고량주 강한 놈 유일 배 차가울 때 토함"
+      ]
     },
     {
       "id": "herb_1789200796468",
       "type": "herb",
+      "order": 151,
       "name": "소회향",
       "hanja": "小茴香",
       "category": "온리약",
-      "efficacy": "散寒止痛 理氣和胃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 간·신·비·위",
+      "efficacyCore": "산한지통, 이기화위. 한산복통, 고환편추, 소복냉통, 위한구토",
+      "cautionDiff": "**난간·한산·고환**이 키워드",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "회향한 소가 오직 한마리 뿐… / 난간 고환편타 한산, 소의 고환이 안좋아서 회향함, 그 우직한 소가 회향할 정도면 개 위기인 상황"
+        }
+      ],
       "poje": [],
-      "rawHtml": "소회향 온리약 - 회향한 소가 오직 한마리 뿐…",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-fcb14054bc83c814e809e2353dd9aecfbcb42bb6.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-f94452c401aa4866ec102f66f1a21c29307cbc2b.jpg"
@@ -6672,39 +7216,49 @@ window.MASTER_DATA = {
           "hanja": "小茴香",
           "isProcessed": false
         }
-      ],
-      "subcat": "온리약",
-      "efficacyKo": "산한 난간 온신 지통 리기개위",
-      "efficacyMnem": "산한가운데 간난 아기를 은신했다. 이거 개 위기다. 일단 집으로 회향하자"
+      ]
     },
     {
       "id": "herb_1789200796469",
       "type": "herb",
+      "order": 152,
       "name": "호초",
       "hanja": "胡椒",
       "category": "온리약",
-      "efficacy": "溫中散寒 下氣消痰",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 열 / 위·대장",
+      "efficacyCore": "온중산한, 하기소담. 위한복통·구토·설사, 담식적",
+      "cautionDiff": "과량 위 자극, 음허·실열 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "후추를 이딴식으로 많이 넣는사람은 너밖에 못봣어 / [보완] 후추 팍팍 넣어 위를 덥혀 구토·설사 멈춤"
+        }
+      ],
       "poje": [],
-      "rawHtml": "호초 온리약 - 후추를 이딴식으로 많이 넣는사람은 너밖에 못봣어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "온리약",
-      "efficacyKo": "온중산한 하기소담",
-      "efficacyMnem": "후추 테러 유일하게 온중산한"
+      "formulas": []
     },
     {
       "id": "herb_1789200796470",
       "type": "herb",
+      "order": 153,
       "name": "촉초",
       "hanja": "蜀椒",
       "category": "온리약",
-      "efficacy": "溫中止痛 殺蟲止癢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온, 소독 / 비·위·신",
+      "efficacyCore": "온중지통, 살충지양. 완복냉통·구토·설사, 회충복통, 습진소양",
+      "cautionDiff": "소독, 임신 신중. 호초보다 살충·지양",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "이런 촉새같이 말이 많은 초딩은 너밖에 못봤어 / [보완] 촉새 초딩이 벌레 잡고 가려움 긁어줌(살충지양)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "촉초 온리약 - 이런 촉새같이 말이 많은 초딩은 너밖에 못봤어",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -6714,22 +7268,241 @@ window.MASTER_DATA = {
           "hanja": "蜀椒",
           "isProcessed": false
         }
+      ]
+    },
+    {
+      "id": "herb_1789200796471",
+      "type": "herb",
+      "order": 154,
+      "name": "진피",
+      "hanja": "陳皮",
+      "category": "이기약",
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 비·폐",
+      "efficacyCore": "이기건비, 조습화담. 비위기체 완복창만, 담습해수",
+      "cautionDiff": "성숙 과실의 과피. 청피보다 완만",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "이기적인놈을 진짜 피날때까지 팸 / 진피 vs 청피=성숙과실 과피 vs 미성숙 과실 과피"
+        }
       ],
-      "subcat": "온리약",
-      "efficacyKo": "온중지통 살충지양",
-      "efficacyMnem": "촉새 초딩 유일하게 온중지통"
+      "poje": [],
+      "rawHtml": "",
+      "images": [
+        "extracted_anki/images/본초_국시_6~11장/paste-f5dd2216055b98ae7c42ba5fd489d427fee7fbb1.jpg"
+      ],
+      "formulas": [
+        {
+          "id": "formula_1795324386277",
+          "name": "삼소음",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386296",
+          "name": "청간해울탕(淸肝解鬱湯)은 화해제(和解",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386297",
+          "name": "백출작약산",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386311",
+          "name": "백두옹탕",
+          "usedAs": "진피",
+          "hanja": "秦皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386326",
+          "name": "오적산",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386328",
+          "name": "육군자탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386329",
+          "name": "향사육군자탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386331",
+          "name": "보중익기탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386350",
+          "name": "자음강화탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386366",
+          "name": "완대탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386371",
+          "name": "후박온중탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386372",
+          "name": "소자강기탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386375",
+          "name": "오약순기산",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386402",
+          "name": "평위산",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386403",
+          "name": "불환금정기산",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386404",
+          "name": "시평탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386405",
+          "name": "곽향정기산",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386409",
+          "name": "위령탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386415",
+          "name": "분심기음",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386421",
+          "name": "이진탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386422",
+          "name": "금수육군전",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386423",
+          "name": "온담탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386428",
+          "name": "반하백출천마탕",
+          "usedAs": "귤홍",
+          "hanja": "橘紅",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386429",
+          "name": "자음건비탕",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386432",
+          "name": "보화환",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386433",
+          "name": "건비환",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386434",
+          "name": "선방활명음",
+          "usedAs": "진피",
+          "hanja": "陳皮",
+          "isProcessed": false
+        }
+      ]
     },
     {
       "id": "herb_1789200796472",
       "type": "herb",
+      "order": 155,
       "name": "청피",
       "hanja": "靑皮",
       "category": "이기약",
-      "efficacy": "疏肝破氣 消積化滯",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고신, 온 / 간·담·위",
+      "efficacyCore": "소간파기, 소식화체. 간울기체 흉협창통, 산기, 식적복통",
+      "cautionDiff": "미성숙 과실·유과 과피. 파기 강해 기허·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "혼자만 푸른색 피를 흘리는 이기적인놈 / [보완] 푸른(미성숙) 피는 간을 세게 뚫음(소간파기)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "청피 이기약 - 혼자만 푸른색 피를 흘리는 이기적인놈",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -6739,22 +7512,27 @@ window.MASTER_DATA = {
           "hanja": "青皮",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "소간파기 소적화체",
-      "efficacyMnem": "푸른 피 혼자만 흘리는 이기적인 놈 파기소적"
+      ]
     },
     {
       "id": "herb_1789200796473",
       "type": "herb",
+      "order": 156,
       "name": "지실",
       "hanja": "枳實",
       "category": "이기약",
-      "efficacy": "破氣消積 化痰除痞",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고신산, 미한 / 비·위·대장",
+      "efficacyCore": "파기소적, 화담제비. 식적·담체 흉완비만, 변비, 장위적체",
+      "cautionDiff": "탱자 유과. 지각보다 파기 강함, 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "지 실속만 챙겨서 도망간 천하의 이기적인 놈 / 화담제비, 제비였던 지 실체를 파기함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "지실 이기약 - 지 실속만 챙겨서 도망간 천하의 이기적인 놈",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오전 12.09.53.png",
         "extracted_anki/images/본초_국시_6~11장/paste-fe529bb25e5fa4d98b4a16f0f56d24a6135c38e5.jpg"
@@ -6816,22 +7594,27 @@ window.MASTER_DATA = {
           "hanja": "枳實",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "파기소적 화담제비",
-      "efficacyMnem": "소싯적 실체를 파기했다. 지 실체는 마담들을 위한 제비였다…. / 사리후중 대변부통 치료"
+      ]
     },
     {
       "id": "herb_1789200796474",
       "type": "herb",
+      "order": 157,
       "name": "지각",
       "hanja": "枳殼",
       "category": "이기약",
-      "efficacy": "理氣寬中 行滯消脹",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고신산, 미한 / 비·위",
+      "efficacyCore": "리기관중, 행체소창. 흉협기체, 완복창만, 식적",
+      "cautionDiff": "성숙에 가까운 과실. 지실보다 완만",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "맨날 지각하는 이기적인놈 / 리기관중 행담 소적, 이기적으로 관중도 무시하고 지각, 행창"
+        }
+      ],
       "poje": [],
-      "rawHtml": "지각 이기약 - 맨날 지각하는 이기적인놈",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오전 12.11.20.png"
       ],
@@ -6899,22 +7682,27 @@ window.MASTER_DATA = {
           "hanja": "枳殼",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "이기관중 행체소창",
-      "efficacyMnem": "이기적인 가수가 관중들이 기다리는데 지각해놓고 행복한체하면서열창 / 흉협기체 창만동통 식적부화 담음내정"
+      ]
     },
     {
       "id": "herb_1789200796475",
       "type": "herb",
+      "order": 158,
       "name": "목향",
       "hanja": "木香",
       "category": "이기약",
-      "efficacy": "行氣止痛 健脾消食",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 비·위·대장·담·삼초",
+      "efficacyCore": "행기지통, 건비소식. 완복창통, 이급후중, 설사·이질",
+      "cautionDiff": "**이급후중** 키워드. 음허·혈허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "목에 향수를 너무 많이 뿌리는 이기적인놈 / 목에 향수를 이걸 급할때 뿌려 소개팅 후나 소개팅 중에(이급후중)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "목향 이기약 - 목에 향수를 너무 많이 뿌리는 이기적인놈",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-e8b421419dc9a55b64a11b8ac53e03439445c1c1.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-845c083bf104b3c9b91410e0c95b6bdb063ec26c.jpg"
@@ -6990,22 +7778,27 @@ window.MASTER_DATA = {
           "hanja": "木香",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "행기조중 지통",
-      "efficacyMnem": "행복한 기분이 조증까지 간다 지통 (마약 떠올리고 목향떠올리기) / 이급후중"
+      ]
     },
     {
       "id": "herb_1789200796476",
       "type": "herb",
+      "order": 159,
       "name": "향부자",
       "hanja": "香附子",
       "category": "이기약",
-      "efficacy": "疏肝理氣 調經止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신미고, 평 / 간·비·삼초",
+      "efficacyCore": "소간해울, 이기관중, 조경지통. 간울협통, 월경불조·통경, 완복창통",
+      "cautionDiff": "**이기약 대표, 조경지통**. 기허·음허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "이기적으로 향수를 싹쓰리한다고 소문난 향부자 / 기병-기가 막혀서 생긴 병, 조경지통-1조원 1경원이 지통장에 있는 향 부자, 향수뭐쓰냐 물어도 이기적으로 말안해줌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "향부자 이기약 - 이기적으로 향수를 싹쓰리한다고 소문난 향부자",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -7050,39 +7843,49 @@ window.MASTER_DATA = {
           "hanja": "香附子",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "소간리기 조경지통",
-      "efficacyMnem": "속안을 이기적으로 조경을 지가 통채로 꽃으로 함"
+      ]
     },
     {
       "id": "herb_1789200796477",
       "type": "herb",
+      "order": 160,
       "name": "토목향",
       "hanja": "土木香",
       "category": "이기약",
-      "efficacy": "健脾和胃 行氣止痛 驅蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 간·비",
+      "efficacyCore": "건비화담, 행기지통. 흉협창통, 완복창통, 구토·설사",
+      "cautionDiff": "목향과 기원 다름, 화담 겸함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "또 목에 향수를 이기적으로 / [보완] 토(흙) 묻은 목향은 비를 건하게 하고 담까지 화함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "토목향 이기약 - 또 목에 향수를 이기적으로",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이기약",
-      "efficacyKo": "건비화위 행기지통 구충",
-      "efficacyMnem": "또 목향 뿌리는 이기적인 놈 구충"
+      "formulas": []
     },
     {
       "id": "herb_1789200796478",
       "type": "herb",
+      "order": 161,
       "name": "침향",
       "hanja": "沈香",
-      "category": "이기약 향수좀 빌려달라햇더니 아깝다고 침발라주며 향수라 구라친 이기약",
-      "efficacy": "行氣止痛 溫中止嘔 納氣平喘",
-      "indication": "",
-      "mnemonics": [],
+      "category": "이기약",
+      "subcat": "",
+      "propertyMeridian": "신고, 미온 / 비·위·신",
+      "efficacyCore": "행기지통, 온중지구, 납기평천. 흉복창통, 위한구토, 신허천식",
+      "cautionDiff": "후하(後下), 기허하함 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "향수좀 빌려달라햇더니 아깝다고 침발라주며 향수라 구라친 이기적인놈 / [보완] 침향은 가라앉듯 기를 아래로 납(납기평천)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "침향 이기약 향수좀 빌려달라햇더니 아깝다고 침발라주며 향수라 구라친 이기약 - 적인놈",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -7106,22 +7909,27 @@ window.MASTER_DATA = {
           "hanja": "沈香",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "행기지통 온중지구 납기평천",
-      "efficacyMnem": "침 발라 구라친 이기적인 놈 납기평천"
+      ]
     },
     {
       "id": "herb_1789200796479",
       "type": "herb",
+      "order": 162,
       "name": "천련자",
       "hanja": "川楝子",
       "category": "이기약",
-      "efficacy": "行氣止痛 殺蟲療癬",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고, 한, 소독 / 간·소장·방광",
+      "efficacyCore": "소간사열, 행기지통, 살충. 간울화화 협통, 산기, 충적복통",
+      "cautionDiff": "**소독**, 간손상 주의, 임신 신중. 이기약 중 한성",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "천하의 이기적인련 / 충적복통 살충요선, 천하의 이기적인 벌레같은련 때문에 배아파 죽겠다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천련자 이기약 - 천하의 이기적인련",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-f74a8923c89b11ee8aae03aee45a534aa057629e.jpg"
       ],
@@ -7140,56 +7948,71 @@ window.MASTER_DATA = {
           "hanja": "川楝子",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "행기지통 살충요선",
-      "efficacyMnem": "구충을 하려면 살충약 뿌리는게 우선이다 해서 천번연속 뿌림 / 충적복통"
+      ]
     },
     {
       "id": "herb_1789200796480",
       "type": "herb",
+      "order": 163,
       "name": "여지핵",
       "hanja": "荔枝核",
       "category": "이기약",
-      "efficacy": "行氣散結 祛寒止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감미삽, 온 / 간·신",
+      "efficacyCore": "행기산결, 거한지통. 한산복통, 고환종통, 완복통",
+      "cautionDiff": "산기·고환 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "여친 지갑에서 핵폭탄급으로 돈 빼 쓰는 극도로 이기적인 놈 / [보완] 핵폭탄급으로 한산·고환 통증을 흩음"
+        }
+      ],
       "poje": [],
-      "rawHtml": "여지핵 이기약 - 여친 지갑에서 핵폭탄급으로 돈 빼 쓰는 극도로 이기적인 놈",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이기약",
-      "efficacyKo": "행기산결 거한지통",
-      "efficacyMnem": "여친 지갑 핵폭탄 이기적인 놈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796481",
       "type": "herb",
+      "order": 164,
       "name": "해백",
       "hanja": "薤白",
       "category": "이기약",
-      "efficacy": "通陽散結 行氣導滯",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 폐·위·대장",
+      "efficacyCore": "통양산결, 행기지통. 흉비심통, 완복창통, 이급후중",
+      "cautionDiff": "과루·반하와 흉비. 기허·음허 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "여행에서 해외 백화점만 돌아다니는 이기적인 여친 / [보완] 해백은 가슴 양기를 통하게 해 흉비를 엶"
+        }
+      ],
       "poje": [],
-      "rawHtml": "해백 이기약 - 여행에서 해외 백화점만 돌아다니는 이기적인 여친",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이기약",
-      "efficacyKo": "통양산결 행기도체",
-      "efficacyMnem": "해외 백화점만 가는 이기적인 여친"
+      "formulas": []
     },
     {
       "id": "herb_1789200796482",
       "type": "herb",
+      "order": 165,
       "name": "단향",
       "hanja": "檀香",
       "category": "이기약",
-      "efficacy": "行氣溫中 開胃止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 비·위·폐",
+      "efficacyCore": "행기지통, 산한조중. 흉복냉통, 완복창통, 구토",
+      "cautionDiff": "후하. 음허화왕 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "다이어트하는데 옆에서 단향을 풍기며 디저트먹는 이기적인 놈 / [보완] 단향 냄새로 흉복 냉통을 흩음"
+        }
+      ],
       "poje": [],
-      "rawHtml": "단향 이기약 - 다이어트하는데 옆에서 단향을 풍기며 디저트먹는 이기적인 놈",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -7199,56 +8022,71 @@ window.MASTER_DATA = {
           "hanja": "檀香",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "행기온중 개위지통",
-      "efficacyMnem": "단향 풍기며 먹는 이기적인 놈"
+      ]
     },
     {
       "id": "herb_1789200796483",
       "type": "herb",
+      "order": 166,
       "name": "시체",
       "hanja": "柿蒂",
       "category": "이기약",
-      "efficacy": "降氣止呃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고삽, 평 / 비·위",
+      "efficacyCore": "**강기지애**. 애역(딸꾹질) 전용",
+      "cautionDiff": "다른 효능 거의 없음이 포인트",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "시체처럼 누워서 손가락 하나 까딱 안 돕는 이기적인 놈 / 강기지애 이기약 중 강기지애 하는 약"
+        }
+      ],
       "poje": [],
-      "rawHtml": "시체 이기약 - 시체처럼 누워서 손가락 하나 까딱 안 돕는 이기적인 놈",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이기약",
-      "efficacyKo": "강기지애",
-      "efficacyMnem": "강가로 기어가는 지애를 놓쳐서 시체가 됐다"
+      "formulas": []
     },
     {
       "id": "herb_1789200796484",
       "type": "herb",
+      "order": 167,
       "name": "매괴화",
       "hanja": "玫瑰花",
       "category": "이기약",
-      "efficacy": "行氣解郁 和血止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감미고, 온 / 간·비",
+      "efficacyCore": "행기해울, 화혈지통. 간위기통, 월경불조, 타박",
+      "cautionDiff": "장미꽃 봉오리. 음허화왕 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "매가 이기적으로 괴롭힘 / [보완] 매괴화 꽃으로 간울을 풀고 월경을 고르게"
+        }
+      ],
       "poje": [],
-      "rawHtml": "매괴화 이기약 - 매가 이기적으로 괴롭힘",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이기약",
-      "efficacyKo": "행기해울 화혈지통",
-      "efficacyMnem": "매가 괴롭히는 이기적인 놈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796485",
       "type": "herb",
+      "order": 168,
       "name": "대복피",
-      "hanja": "大복皮",
+      "hanja": "大腹皮",
       "category": "이기약",
-      "efficacy": "下氣寬中 行水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 미온 / 비·위·대장·소장",
+      "efficacyCore": "행기관중, 행수소종. 습조기체 완복창만, 수종, 각기",
+      "cautionDiff": "**행수소종**이 이기약 중 특이점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "대놓고 복근 자랑하며 뚱뚱이들 피 말리는 이기적인 놈 / 하기 관중앞에서 복근 노출, 행수소종"
+        }
+      ],
       "poje": [],
-      "rawHtml": "대복피 이기약 - 대놓고 복근 자랑하며 뚱뚱이들 피 말리는 이기적인 놈",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-dbbe49d3f17aa44a75b3beeeae31b864c735c28a.jpg"
       ],
@@ -7267,94 +8105,119 @@ window.MASTER_DATA = {
           "hanja": "大腹皮",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "하기관중 행수소종",
-      "efficacyMnem": "학부생들 관중앞에서 수술하기 행수소종 (물뿌리고 종기뺴기) / 대자로 뻗어있는 환자 뱃가죽, 습조기체 치료"
+      ]
     },
     {
       "id": "herb_1789200796486",
       "type": "herb",
+      "order": 169,
       "name": "감송향",
       "hanja": "甘松香",
       "category": "이기약",
-      "efficacy": "理氣止痛 開郁醒脾",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신감, 온 / 비·위",
+      "efficacyCore": "이기지통, 개울성비. 완복창통, 식욕부진, 구토",
+      "cautionDiff": "외용 습진·각기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "감사할줄 모르는 이기적인놈 / [보완] 감송향 맡고 비가 깨어나 식욕이 돌아옴(개울성비)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "감송향 이기약 - 감사할줄 모르는 이기적인놈",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "이기약",
-      "efficacyKo": "리기지통 개울성비",
-      "efficacyMnem": "감사할 줄 모르는 이기적인 놈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796487",
       "type": "herb",
+      "order": 170,
       "name": "선학초",
       "hanja": "仙鶴草",
       "category": "수렴지혈약",
-      "efficacy": "收斂止血 截瘧 止痢 殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "고삽, 평 / 심·간",
+      "efficacyCore": "수렴지혈, 지리, 살충. 각종 출혈 광범위, 설사·이질",
+      "cautionDiff": "범용 수렴지혈이 포인트",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "선생님이 피흘리는 학생 지혈해줌 / 선생님이 학생의 다양한 출혈을 지혈"
+        }
+      ],
       "poje": [],
-      "rawHtml": "선학초 수렴지혈약 - 선생님이 피흘리는 학생 지혈해줌",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-b2f8b72dd97a79e55bf969a623f658a9ceb89bac.jpg"
       ],
-      "formulas": [],
-      "subcat": "수렴지혈약",
-      "efficacyKo": "수렴지혈 절학 지리 살충",
-      "efficacyMnem": "선생님이 피 흘리는 학생 지혈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796488",
       "type": "herb",
+      "order": 171,
       "name": "백급",
       "hanja": "白芨",
       "category": "수렴지혈약",
-      "efficacy": "收斂止血 消腫生肌",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "고감삽, 미한 / 폐·간·위",
+      "efficacyCore": "수렴지혈, 소종생기. 폐위 출혈(객혈·토혈), 창양·화상",
+      "cautionDiff": "오두류와 상반(십팔반)",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "피를 마니 흘려 급격하게 하얘진다 빨리 지혈해 / 수렴지혈약 중 소종생기"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백급 수렴지혈약 - 피를 마니 흘려 급격하게 하얘진다 빨리 지혈해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-9a99eb45880ecf266c757f6a65ce3329fc4ffbc2.jpg"
       ],
-      "formulas": [],
-      "subcat": "수렴지혈약",
-      "efficacyKo": "수렴지혈 소종생기",
-      "efficacyMnem": "백화점 vip급이 영수증을 수령했는데 피가 거꾸로 솟아 지혈이 안된다. 소주를 종이컵에 한잔하고서야 생기를 되찾았다 / 폐위출혈 치료"
+      "formulas": []
     },
     {
       "id": "herb_1789200796489",
       "type": "herb",
+      "order": 172,
       "name": "종려피",
-      "hanja": "棕櫚피",
+      "hanja": "棕櫚皮",
       "category": "수렴지혈약",
-      "efficacy": "收斂止血",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "고삽, 평 / 폐·간·대장",
+      "efficacyCore": "수렴지혈. 토혈·육혈·혈변·붕루 각종 출혈",
+      "cautionDiff": "초탄해 사용, 어혈 출혈 단독 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "피나는거 종료시켜 지혈해서 / 출혈 종료 지혈 완료 종려피"
+        }
+      ],
       "poje": [],
-      "rawHtml": "종려피 수렴지혈약 - 피나는거 종료시켜 지혈해서",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "수렴지혈약",
-      "efficacyKo": "수렴지혈",
-      "efficacyMnem": "피 나는 거 종료 수렴지혈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796490",
       "type": "herb",
+      "order": 173,
       "name": "우절",
       "hanja": "藕節",
       "category": "수렴지혈약",
-      "efficacy": "收斂止血 化瘀",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "감삽, 평 / 간·폐·위",
+      "efficacyCore": "수렴지혈, 화어. 각종 출혈, 특히 토혈·객혈",
+      "cautionDiff": "수렴이면서 화어 겸함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오른팔 절단났다 지혈해 / 수렴지혈이 메인이면서 화어도 하는, 화이어(fire)로 지혈 오른팔 절단"
+        }
+      ],
       "poje": [],
-      "rawHtml": "우절 수렴지혈약 - 오른팔 절단났다 지혈해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-15688a2ce710af6a86ee9acc15344a0b58468dc4.jpg"
       ],
@@ -7366,41 +8229,51 @@ window.MASTER_DATA = {
           "hanja": "藕節",
           "isProcessed": false
         }
-      ],
-      "subcat": "수렴지혈약",
-      "efficacyKo": "수렴지혈 화어",
-      "efficacyMnem": "지혈하기위에 화이어로 지짐 오른쪽 손 절단돼서"
+      ]
     },
     {
       "id": "herb_1789200796491",
       "type": "herb",
+      "order": 174,
       "name": "대계",
       "hanja": "大薊",
       "category": "양혈지혈약",
-      "efficacy": "涼血止血 散瘀消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "감고, 량 / 심·간",
+      "efficacyCore": "양혈지혈, 산어해독소옹. 혈열 출혈, 옹종창독, 황달",
+      "cautionDiff": "생용 양혈, 초탄 지혈 강화",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "소계 대계 연결 / 양혈지혈에 황달, 대황제"
+        }
+      ],
       "poje": [],
-      "rawHtml": "대계 양혈지혈약 - 소계 대계 연결",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-c506e2b407a884bde863c6942d5d857a099649cc.jpg"
       ],
-      "formulas": [],
-      "subcat": "양혈지혈약",
-      "efficacyKo": "량혈지혈 산어소종",
-      "efficacyMnem": "황달 치료"
+      "formulas": []
     },
     {
       "id": "herb_1789200796492",
       "type": "herb",
+      "order": 175,
       "name": "소계",
       "hanja": "小薊",
       "category": "양혈지혈약",
-      "efficacy": "涼血止血 祛瘀消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "감, 량 / 심·간",
+      "efficacyCore": "양혈지혈, 산어해독소옹. 혈열 소량·만성 출혈, 혈뇨·육혈",
+      "cautionDiff": "대계보다 소량·만성·혈뇨",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "소 걔 양 혀랑 지혀랑 섞어서 키스하던데 / 양혈지혈 중 소옹 소종 뭉친거 푸는거, 소량·만성"
+        }
+      ],
       "poje": [],
-      "rawHtml": "소계 양혈지혈약 - 소 걔 양 혀랑 지혀랑 섞어서 키스하던데",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -7410,42 +8283,52 @@ window.MASTER_DATA = {
           "hanja": "小薊",
           "isProcessed": false
         }
-      ],
-      "subcat": "양혈지혈약",
-      "efficacyKo": "량혈지혈 거어소종",
-      "efficacyMnem": "소 걔 양 혀 키스 량혈지혈"
+      ]
     },
     {
       "id": "herb_1789200796493",
       "type": "herb",
+      "order": 176,
       "name": "지유",
       "hanja": "地楡",
-      "category": "본초 분류",
-      "efficacy": "涼血止血 解毒斂瘡",
-      "indication": "",
-      "mnemonics": [],
+      "category": "양혈지혈약",
+      "subcat": "지혈약",
+      "propertyMeridian": "고산삽, 미한 / 간·대장",
+      "efficacyCore": "양혈지혈, 해독렴창. 하초 혈열 혈변·치혈·붕루, 화상·습진",
+      "cautionDiff": "**렴창** 키워드, 화상 외용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "[보완] 지유는 땅(하초)에서 피를 식히고 화상 창을 거둠(렴창)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "지유 양혈지혈약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-c08666552c4a22bcb5ced625b4e710f270905d58.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-51c61351cca8337a80d40f9a9dfbdbf62aebaa6c.jpg"
       ],
-      "formulas": [],
-      "subcat": "양혈지혈약",
-      "efficacyKo": "량혈지혈 해독렴창",
-      "efficacyMnem": "기름냄새때문에 창문 엶 / 객혈 붕루 탕상 옹종창독"
+      "formulas": []
     },
     {
       "id": "herb_1789200796494",
       "type": "herb",
+      "order": 177,
       "name": "괴화",
       "hanja": "槐花",
       "category": "양혈지혈약",
-      "efficacy": "涼血止血 清肝瀉火",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "고, 미한 / 간·대장",
+      "efficacyCore": "양혈지혈, 청간사화. 혈열 출혈 특히 치혈·혈변, 간화목적·두통",
+      "cautionDiff": "괴각과 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "괴도 루팡이 화려하게 등장해 양손으로 지혈을 함 / 양혈지혈약 중 청간사화, 청소년의 간을 사오라는 괴담"
+        }
+      ],
       "poje": [],
-      "rawHtml": "괴화 양혈지혈약 - 괴도 루팡이 화려하게 등장해 양손으로 지혈을 함",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-53356496a86366455fbb4c3bb71c63ce75f80c82.jpg"
       ],
@@ -7457,22 +8340,27 @@ window.MASTER_DATA = {
           "hanja": "槐花",
           "isProcessed": false
         }
-      ],
-      "subcat": "양혈지혈약",
-      "efficacyKo": "량혈지혈 청간사화",
-      "efficacyMnem": "청담동간 친구가 사오라고 했다 청간사화~ / 변혈 치출혈 붕루 객혈 토혈 뉵혈 두창두통 현운목적종통"
+      ]
     },
     {
       "id": "herb_1789200796495",
       "type": "herb",
+      "order": 178,
       "name": "측백엽",
       "hanja": "側柏葉",
       "category": "양혈지혈약",
-      "efficacy": "涼血止血 化痰止咳 生髮烏髮",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "고삽, 한 / 폐·간·대장",
+      "efficacyCore": "양혈지혈, 화담지해, 생발오발. 혈열 출혈, 폐열해수, 탈모",
+      "cautionDiff": "만성기관지염 포인트",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "측은한 백수형의 코피를 양쪽다 지혈 양혈지혈 / 노인의 만성기관지염, 측두부에 흰머리(측백) 치료"
+        }
+      ],
       "poje": [],
-      "rawHtml": "측백엽 양혈지혈약 - 측은한 백수형의 코피를 양쪽다 지혈 양혈지혈",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-4a81dbdcfad5edde0ca3c1d1ca2ade18d2ee2230.jpg"
       ],
@@ -7484,77 +8372,97 @@ window.MASTER_DATA = {
           "hanja": "側柏葉",
           "isProcessed": false
         }
-      ],
-      "subcat": "양혈지혈약",
-      "efficacyKo": "량혈지혈 수렴지혈 화담지해 생오발",
-      "efficacyMnem": "측면에 앉은 백발 노인이 가래랑 기침을 하며 생오리발을 끓여먹었다 / 병후탈모 조백 치료"
+      ]
     },
     {
       "id": "herb_1789200796496",
       "type": "herb",
+      "order": 179,
       "name": "백모근",
       "hanja": "白茅根",
       "category": "양혈지혈약",
-      "efficacy": "涼血止血 清熱生津 利尿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "감, 한 / 폐·위·방광",
+      "efficacyCore": "양혈지혈, 청열이뇨, 청폐위열. 혈열 출혈, 열림·수종, 번갈·구토",
+      "cautionDiff": "이뇨·생진 겸함이 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "양털 패딩 만든다고 모근 백개 뽑고 양한테서 피나는거 지혈 / [보완] 백모근은 뿌리째 뽑아 소변으로 열을 내보냄(청열이뇨)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백모근 양혈지혈약 - 양털 패딩 만든다고 모근 백개 뽑고 양한테서 피나는거 지혈",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "양혈지혈약",
-      "efficacyKo": "량혈지혈 청열생진 이뇨",
-      "efficacyMnem": "모근 백개 뽑고 양 피 지혈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796497",
       "type": "herb",
+      "order": 180,
       "name": "양제근",
       "hanja": "羊蹄根",
       "category": "양혈지혈약",
-      "efficacy": "涼血止血 解毒 殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "고삽, 한 / 심·간·대장",
+      "efficacyCore": "양혈지혈, 해독, 사하통변. 혈열 출혈, 옹종, 변비",
+      "cautionDiff": "사하 겸함 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "양 쟤 근데 피나는데 / [보완] 양제근은 피 식히고 변까지 내림"
+        }
+      ],
       "poje": [],
-      "rawHtml": "양제근 양혈지혈약 - 양 쟤 근데 피나는데",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "양혈지혈약",
-      "efficacyKo": "량혈지혈 해독 살충",
-      "efficacyMnem": "양 쟤 피 나는 거 양혈지혈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796498",
       "type": "herb",
+      "order": 181,
       "name": "삼칠",
       "hanja": "三七",
       "category": "화어지혈약",
-      "efficacy": "化瘀止血 活血定痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "감미고, 온 / 간·위",
+      "efficacyCore": "산어지혈, 소종정통. 각종 출혈, 질박종통, 창양종독",
+      "cautionDiff": "임신 신중. 지혈+지통 동시",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "산모의 산후 21일간 어혈을 풀며 지혈함 / 화어지혈약 중 질박종통 창양종독, 여드름이 삼주나 가네"
+        }
+      ],
       "poje": [],
-      "rawHtml": "삼칠 화어지혈약 - 산모의 산후 21일간 어혈을 풀며 지혈함",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-0ed08bd739f18de49c94241d997ac0e0263f2e54.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-a557fbe1661b175e512e8e0e74a3a678c9f78f03.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-5c03268e3006819fe9ec023270eaae4670291a44.jpg"
       ],
-      "formulas": [],
-      "subcat": "화어지혈약",
-      "efficacyKo": "화어지혈 활혈정통",
-      "efficacyMnem": "21일동안 화이어(불)로 지혈하고 마침내 지혈되니 피가 정통으로 돌았다 / 질박종통 창양종독"
+      "formulas": []
     },
     {
       "id": "herb_1789200796499",
       "type": "herb",
+      "order": 182,
       "name": "포황",
       "hanja": "蒲黃",
       "category": "화어지혈약",
-      "efficacy": "化瘀止血 利尿通淋",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "감, 평 / 간·심포",
+      "efficacyCore": "화어지혈, 행혈지통, 이뇨통림. 출혈, 어혈 복통·흉복통·산후통",
+      "cautionDiff": "**생용 행혈·자궁수축, 초탄 지혈**. 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "포항앞바다를 보며 묵힌거 풀고 병원가서 지혈함 / 포황 뿌황 뿡-방귀 뿡 시원하게 껴서 배안아파"
+        }
+      ],
       "poje": [],
-      "rawHtml": "포황 화어지혈약 - 포항앞바다를 보며 묵힌거 풀고 병원가서 지혈함",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -7564,22 +8472,27 @@ window.MASTER_DATA = {
           "hanja": "蒲黃",
           "isProcessed": false
         }
-      ],
-      "subcat": "화어지혈약",
-      "efficacyKo": "화어지혈 이뇨통림",
-      "efficacyMnem": "포항 앞바다에서 활어(화어) 한사바리"
+      ]
     },
     {
       "id": "herb_1789200796500",
       "type": "herb",
+      "order": 183,
       "name": "애엽",
       "hanja": "艾葉",
       "category": "온경지혈약",
-      "efficacy": "溫經止血 散寒止痛 祛濕止癢 外用",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "신고, 온, 소독 / 간·비·신",
+      "efficacyCore": "온경지혈, 산한지통, 안태. 허한 붕루·월경과다, 소복냉통, 태동불안",
+      "cautionDiff": "혈열·음허 금기, 소독",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "산모 배위에 따뜻한 애기 올려주며 지혈 / 온경지혈약 중에 애가 있으니까 제습기는 지양해"
+        }
+      ],
       "poje": [],
-      "rawHtml": "애엽 온경지혈약 - 산모 배위에 따뜻한 애기 올려주며 지혈",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-63c69cfaa13e9345db16c09a45786f054de6020b.jpg"
       ],
@@ -7591,22 +8504,27 @@ window.MASTER_DATA = {
           "hanja": "艾葉",
           "isProcessed": false
         }
-      ],
-      "subcat": "온경지혈약",
-      "efficacyKo": "온경지혈 산한지통 제습지양 외용",
-      "efficacyMnem": "애들이 옆에서 온경지로 피를 멈추고 산한가운데서 지통해주고 촉촉해야 한다며 제습기는 지양했다… / 충임허손(붕루 월경과다), 하초허한(복중냉통 궁랭불잉), 피부습진, 외용(온구)"
+      ]
     },
     {
       "id": "herb_1789200796501",
       "type": "herb",
+      "order": 184,
       "name": "복룡간",
       "hanja": "伏龍肝",
       "category": "온경지혈약",
-      "efficacy": "溫經止血 溫中止嘔 止瀉",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "지혈약",
+      "propertyMeridian": "신고, 온 / 비·위",
+      "efficacyCore": "온중지혈, 지구지사. 비위허한 변혈·붕루, 구토·설사",
+      "cautionDiff": "아궁이 흙. 혈열 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "용의 배에서 간을 빼고 뜨겁게 지혈해줌 / [보완] 복룡간은 아궁이 흙으로 비위를 덥혀 지혈·지사"
+        }
+      ],
       "poje": [],
-      "rawHtml": "복룡간 온경지혈약 - 용의 배에서 간을 빼고 뜨겁게 지혈해줌",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -7616,22 +8534,27 @@ window.MASTER_DATA = {
           "hanja": "竈心黃土",
           "isProcessed": false
         }
-      ],
-      "subcat": "온경지혈약",
-      "efficacyKo": "온경지혈 온중지구 지사",
-      "efficacyMnem": "용 간 빼고 뜨겁게 지혈"
+      ]
     },
     {
       "id": "herb_1789200796502",
       "type": "herb",
+      "order": 185,
       "name": "천궁",
       "hanja": "川芎",
       "category": "활혈거어약",
-      "efficacy": "活血行氣 祛風止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 간·담·심포",
+      "efficacyCore": "활혈행기, 거풍지통. 혈어기체 흉협·완복통, 두통, 경폐통경, 풍습비통",
+      "cautionDiff": "**혈중의 기약**, 임신 신중, 음허화왕 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "천국을 활발하게 걸어 / 혈중의 기약"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천궁 활혈거어약 - 천국을 활발하게 걸어",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-f88abbdec6b28704df1684d322299c77f4094065.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-481566a680e2423bb4614ee87254241911459d5b.jpg"
@@ -7840,22 +8763,27 @@ window.MASTER_DATA = {
           "hanja": "川芎",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈행기 거풍지통",
-      "efficacyMnem": "활발하게 비행기 타고 거센 바람을 맞아도 안아픔 천국갈생각에 / 두통 풍습비통"
+      ]
     },
     {
       "id": "herb_1789200796503",
       "type": "herb",
+      "order": 186,
       "name": "단삼",
       "hanja": "丹蔘",
       "category": "활혈거어약",
-      "efficacy": "活血祛瘀 調經止痛 涼血消癰 養血安神",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고, 미한 / 심·간",
+      "efficacyCore": "활혈거어, 통경지통, 청심제번, 량혈소옹. 경폐통경, 흉비심통, 심번실면, 옹종",
+      "cautionDiff": "량혈·안신 겸함, 임신 신중, 여로와 상반",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "단걸 사러 활발하게 걸어가는 모습 / 단걸 사올테니까 예민한거 안심좀해봐, 량혈 양혈"
+        }
+      ],
       "poje": [],
-      "rawHtml": "단삼 활혈거어약 - 단걸 사러 활발하게 걸어가는 모습",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-68f72dec2e270ed59ccd783b62be291f76b6698e.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-98a557bec25094627f209e32d90be50262fd964c.jpg",
@@ -7869,22 +8797,27 @@ window.MASTER_DATA = {
           "hanja": "丹參",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈거어 조경지통 량혈소옹 양혈안신",
-      "efficacyMnem": "단골 삼계탕집 작은 옹기에 담아주는데 조경도 이뻐서 활발하게 걸어감~ 맛있어서 안심"
+      ]
     },
     {
       "id": "herb_1789200796504",
       "type": "herb",
+      "order": 187,
       "name": "유향",
       "hanja": "乳香",
       "category": "활혈거어약",
-      "efficacy": "活血行氣止痛 消腫生肌",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 심·간·비",
+      "efficacyCore": "활혈정통, 소종생기. 타박·옹종·창양, 흉복통, 비통",
+      "cautionDiff": "몰약과 쌍. 위 자극, 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "너(you)를 향해 활발하게 걸어가 / 소중한새끼한테 젖향이 난다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "유향 활혈거어약 - 너(you)를 향해 활발하게 걸어가",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-d044678c8a193a72816860727aacc6ef1712b0c1.jpg"
       ],
@@ -7910,22 +8843,27 @@ window.MASTER_DATA = {
           "hanja": "乳香",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈지통 소종생기",
-      "efficacyMnem": "찌찌향 맡고 활혈 및 소중이에 생기가 돈다…. / 훈육향으로도 불림 (m성향 들키면 몰락)"
+      ]
     },
     {
       "id": "herb_1789200796505",
       "type": "herb",
+      "order": 188,
       "name": "현호색",
       "hanja": "玄胡索",
       "category": "활혈거어약",
-      "efficacy": "活血行氣 止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 간·비·심",
+      "efficacyCore": "활혈, 행기, 지통. 기체혈어 각종 동통",
+      "cautionDiff": "**지통 대표**, 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "현란한 호피무늬 색 바지를 입고 활발히 걸어가 / 활발하게 걷는데 자기혼자 이기적으로 화려하게 입음, 임신부는 화려하게 입으면 안됨"
+        }
+      ],
       "poje": [],
-      "rawHtml": "현호색 활혈거어약 - 현란한 호피무늬 색 바지를 입고 활발히 걸어가",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-e9f297d8870fdc33d841d2de729d0ba01def7662.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-2f0e418870254512ed193573879813aba7646c0e.jpg"
@@ -7945,22 +8883,27 @@ window.MASTER_DATA = {
           "hanja": "玄胡索",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈행기 지통",
-      "efficacyMnem": "현란하고 호화로운 색이 많은 야경을 보니(양귀비에 취해) 활발하고 행복한 기분 / 기체혈어 완복동통, 부인 혈체복통"
+      ]
     },
     {
       "id": "herb_1789200796506",
       "type": "herb",
+      "order": 189,
       "name": "울금",
       "hanja": "鬱金",
       "category": "활혈거어약",
-      "efficacy": "活血止痛 行氣解郁 清熱涼血 清心開竅 利膽退黃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 한 / 심·간·담",
+      "efficacyCore": "활혈지통, 행기해울, 청심량혈, 이담퇴황. 흉협통, 경폐, 열병신혼, 황달",
+      "cautionDiff": "정향과 상외. 한성이라 강황과 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "우는거 금지 웃으면서 활발하게 걸어~~ / 금요일에 울체된거 다 풀자, 청소년 마음을 열고 시원하게 놀기"
+        }
+      ],
       "poje": [],
-      "rawHtml": "울금 활혈거어약 - 우는거 금지 웃으면서 활발하게 걸어~~",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-5974ddd5c10fc0a48ebeff75c969456c2d138dc3.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-ea26266838571cc2b53ba3154eb53ee68f0b67eb.jpg"
@@ -7980,76 +8923,96 @@ window.MASTER_DATA = {
           "hanja": "鬱金",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈지통 행기해울 청열량혈 청심개규 이담퇴황",
-      "efficacyMnem": "우는 거 금지 웃으며 활발하게 걷기"
+      ]
     },
     {
       "id": "herb_1789200796507",
       "type": "herb",
+      "order": 190,
       "name": "강황",
       "hanja": "薑黃",
       "category": "활혈거어약",
-      "efficacy": "破血行氣 通經止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 간·비",
+      "efficacyCore": "파혈행기, 통경지통. 기체혈어 흉협통, 경폐, 풍습견비통",
+      "cautionDiff": "온성. 울금(한·량혈)과 구분",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "카레먹으러 맛집으로 활발히 걸어가 / 통경 행기, 강한 놈이랑 싸우는데 팍 피나게하니까 행복한 기분"
+        }
+      ],
       "poje": [],
-      "rawHtml": "강황 활혈거어약 - 카레먹으러 맛집으로 활발히 걸어가",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-5b88813caffe2f62410da7bfd84044f79d6dc704.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-4fc7cafef550c2ae583360699730573856da3021.jpg"
       ],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "파혈행기 통경지통",
-      "efficacyMnem": "강한 황소가 파괴하면서 피가 비행기까지 튐 투우사의 통증이 경쾌하게 지통됨."
+      "formulas": []
     },
     {
       "id": "herb_1789200796508",
       "type": "herb",
+      "order": 191,
       "name": "아출",
       "hanja": "莪朮",
       "category": "활혈거어약",
-      "efficacy": "破血行氣 消積止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온 / 간·비",
+      "efficacyCore": "파혈행기, 소적지통. 징가적취, 경폐통경, 식적완복창통",
+      "cautionDiff": "파혈약, 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "아침에 출발해서 활발히 걸어 / [보완] 아출은 아침부터 덩어리(징가)를 깨러 출발"
+        }
+      ],
       "poje": [],
-      "rawHtml": "아출 활혈거어약 - 아침에 출발해서 활발히 걸어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "파혈행기 소적지통",
-      "efficacyMnem": "아침 출발 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796509",
       "type": "herb",
+      "order": 192,
       "name": "삼릉",
       "hanja": "三稜",
       "category": "활혈거어약",
-      "efficacy": "破血行氣 消積止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 평 / 간·비",
+      "efficacyCore": "파혈행기, 소적지통. 징가적취, 경폐, 식적",
+      "cautionDiff": "아출과 쌍, 파혈 더 강함, 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "세개의 능선을 활발하게 걸어가~~~ / [보완] 세 능선 넘듯 징가를 세게 파혈"
+        }
+      ],
       "poje": [],
-      "rawHtml": "삼릉 활혈거어약 - 세개의 능선을 활발하게 걸어가~~~",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "파혈행기 소적지통",
-      "efficacyMnem": "세 능선 활발히 걸어가기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796510",
       "type": "herb",
+      "order": 193,
       "name": "익모초",
       "hanja": "益母草",
       "category": "활혈거어약",
-      "efficacy": "活血祛瘀 利尿消腫 清熱解毒 祛瘀生新",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 미한 / 심·간·방광",
+      "efficacyCore": "활혈조경, 이뇨소종, 청열해독. 경폐·통경·산후어혈, 수종소변불리, 옹종",
+      "cautionDiff": "**이뇨소종+거어생신**, 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "익산의 한 초등학생이 활발하게 걸어가는걸 봤다 / 이뇨소종 초딩이 오줌 쌈, 부녀의 어혈증 치료 거어생신, 걸어서 어머니 생신잔치까지 감"
+        }
+      ],
       "poje": [],
-      "rawHtml": "익모초 활혈거어약 - 익산의 한 초등학생이 활발하게 걸어가는걸 봤다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-25a6ef310183ba53b10034bf5b85e57186e018cd.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-ca0976a1f000bbb5e08c088f0d00dc5887e06faa.jpg",
@@ -8063,22 +9026,27 @@ window.MASTER_DATA = {
           "hanja": "益母草",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈거어 이뇨소종 청열해독 거어생신",
-      "efficacyMnem": "익산까지 활발히 걸어서 생신축하드리니까 이녀석 소중해~ / 부과경산 요약, 부녀 어혈증"
+      ]
     },
     {
       "id": "herb_1789200796511",
       "type": "herb",
+      "order": 194,
       "name": "도인",
       "hanja": "桃仁",
       "category": "활혈거어약",
-      "efficacy": "活血祛瘀 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고감, 평, 소독 / 심·간·대장",
+      "efficacyCore": "활혈거어, 윤장통변, 지해평천. 경폐통경, 징가, 타박, 장조변비, 해수",
+      "cautionDiff": "임신 금기, 소독",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "또잉또잉 활발하게 걷는 소리 / [보완] 도인은 복숭아씨로 장을 윤하게 하고 기침도 멈춤"
+        }
+      ],
       "poje": [],
-      "rawHtml": "도인 활혈거어약 - 또잉또잉 활발하게 걷는 소리",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-e84f87e73ddbaa56bd2bb5cb1200870744f96d73.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-691107cd19664f2c961e8a37370850b093b9f90f.jpg"
@@ -8147,22 +9115,27 @@ window.MASTER_DATA = {
           "hanja": "桃仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈거어 윤장통편",
-      "efficacyMnem": "활발히 걸어다니는 도인의 똥싸는 소리 또잉~"
+      ]
     },
     {
       "id": "herb_1789200796512",
       "type": "herb",
+      "order": 195,
       "name": "홍화",
       "hanja": "紅花",
       "category": "활혈거어약",
-      "efficacy": "活血通經 散瘀止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 심·간",
+      "efficacyCore": "활혈통경, 산어지통. 경폐통경, 산후어혈, 타박, 옹종",
+      "cautionDiff": "**소량 활혈·대량 파혈**, 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "빨간 꽃밭을 활발하게 걸어 / 대량 소량 구분, 임산부한테 꽃선물하면 너무 설레서안됨"
+        }
+      ],
       "poje": [],
-      "rawHtml": "홍화 활혈거어약 - 빨간 꽃밭을 활발하게 걸어",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-57e7d5874add6727e295b533175d922e4ab124b0.jpg"
       ],
@@ -8202,22 +9175,27 @@ window.MASTER_DATA = {
           "hanja": "紅花",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈거어통경",
-      "efficacyMnem": "꽃을 든 신부가 활발하게 걸어 신부입장길 / 대량복용 파혈통경, 소량복용 서간화혈"
+      ]
     },
     {
       "id": "herb_1789200796513",
       "type": "herb",
+      "order": 196,
       "name": "우슬",
       "hanja": "牛膝",
       "category": "활혈거어약",
-      "efficacy": "活血祛瘀 補肝腎強筋骨 利尿通淋 引血引火下行",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고산, 평 / 간·신",
+      "efficacyCore": "활혈통경, 보간신강근골, 이뇨통림, 인혈하행. 경폐, 요슬산통, 임증, 두통·현훈",
+      "cautionDiff": "임신 금기. 생용 활혈, 주자 보익·활혈통락",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "웃으면서 활발하게 걸어 / 인혈인화하행, 하체에 힘이 없어 오줌을 지렸더니 웃음거리가 됐다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "우슬 활혈거어약 - 웃으면서 활발하게 걸어",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-ba70c1ce0f50d478789d1302f566c2608466c592.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-16e4f4cf1dd32e7f4ccc9b8db615e5a3a4dd8d24.jpg"
@@ -8279,56 +9257,71 @@ window.MASTER_DATA = {
           "hanja": "牛膝",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈거어 보간신강근골 이뇨통림 인혈인화하행",
-      "efficacyMnem": "소 무릎! 활발하게 걸어 보간신강근골 산위쪽 숲을 지나 오줌 싸는데 혈과 화까지 다 하행한다… 시원하다.."
+      ]
     },
     {
       "id": "herb_1789200796514",
       "type": "herb",
+      "order": 197,
       "name": "호장근",
       "hanja": "虎杖根",
       "category": "활혈거어약",
-      "efficacy": "活血定痛 清熱利濕 解毒利膽",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "미고, 미한 / 간·담·폐",
+      "efficacyCore": "이습퇴황, 청열해독, 산어지통, 화담지해. 습열황달·임탁·대하, 경폐, 타박, 해수",
+      "cautionDiff": "임신 금기. 활혈약 중 리습열·지해 특이",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "호랑이 장군을 선두로 활발하게 걸어서 행군 / 리습열 하고 장군앞에 있으니까 기침하지마라"
+        }
+      ],
       "poje": [],
-      "rawHtml": "호장근 활혈거어약 - 호랑이 장군을 선두로 활발하게 걸어서 행군",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈정통 청열이습 해독이담",
-      "efficacyMnem": "호랑이 장군 선두 활발히 걸어 행군"
+      "formulas": []
     },
     {
       "id": "herb_1789200796515",
       "type": "herb",
+      "order": 198,
       "name": "오령지",
       "hanja": "五靈脂",
       "category": "활혈거어약",
-      "efficacy": "活血止痛 化瘀止血",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고감, 온 / 간",
+      "efficacyCore": "활혈지통, 화어지혈. 어혈 흉복·완복통, 통경, 산후어혈, 출혈",
+      "cautionDiff": "인삼과 상외. 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오천원짜리 영양제 세트 먹고 활발히 걷기 / [보완] 오령지는 어혈 통증 풀며 지혈도 겸함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "오령지 활혈거어약 - 오천원짜리 영양제 세트 먹고 활발히 걷기",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈지통 화어지혈",
-      "efficacyMnem": "5천원 영양제 먹고 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796516",
       "type": "herb",
+      "order": 199,
       "name": "천산갑",
       "hanja": "穿山甲",
       "category": "활혈거어약",
-      "efficacy": "活血通經 下乳 消腫排膿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "함, 미한 / 간·위",
+      "efficacyCore": "활혈소징, 통경하유, 소종배농. 경폐징가, 유즙불통, 옹종",
+      "cautionDiff": "임신 금기. 보호종이라 현대 사용 제한·대체 논의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "저사람은 천산가보다 따라가자~~!! 활발하게 걸어가는모습 / 소중한놈이 배신해도 젖을 내어주는 천사(하유)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천산갑 활혈거어약 - 저사람은 천산가보다 따라가자~~!! 활발하게 걸어가는모습",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-05887532fd1dcaf6bd6f02f81efc2965867f2984.jpg"
       ],
@@ -8340,130 +9333,165 @@ window.MASTER_DATA = {
           "hanja": "穿山甲",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈통경 하유 소종배농",
-      "efficacyMnem": "왕이 불리한대도 지지하는걸 보니 천산가보다… 막힌 길을 뚫고 젖을 주러 가는 천사 (소중하니 배신은 높)"
+      ]
     },
     {
       "id": "herb_1789200796517",
       "type": "herb",
+      "order": 200,
       "name": "자충",
       "hanja": "䗪蟲",
       "category": "활혈거어약",
-      "efficacy": "破血逐瘀 續筋接骨",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "함, 한, 소독 / 간",
+      "efficacyCore": "파혈축어, 속근접골. 징가, 경폐, 타박골절",
+      "cautionDiff": "파혈 강함, 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "자동차랑 충돌사고가 나도 활발하게 걸어 / [보완] 충돌로 부러진 뼈를 잇고 어혈을 파함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "자충 활혈거어약 - 자동차랑 충돌사고가 나도 활발하게 걸어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "파혈축어 속근접골",
-      "efficacyMnem": "자동차 충돌에도 활발히 걸어"
+      "formulas": []
     },
     {
       "id": "herb_1789200796518",
       "type": "herb",
+      "order": 201,
       "name": "수질",
       "hanja": "水蛭",
       "category": "활혈거어약",
-      "efficacy": "破血逐瘀 通經",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "함고, 평, 소독 / 간",
+      "efficacyCore": "파혈통경, 축어소징. 징가적취, 경폐, 타박",
+      "cautionDiff": "파혈 최강급, 임신 금기, 출혈 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오늘 수질이 좋다 호숫가를 활발하게 걸어 / [보완] 거머리 수질은 피를 빨듯 어혈 덩어리를 파함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "수질 활혈거어약 - 오늘 수질이 좋다 호숫가를 활발하게 걸어",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-b1a87fe631bc9f56347f38edcfcc10f096706b99.jpg"
       ],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "파혈축어 통경",
-      "efficacyMnem": "수질 좋은 호숫가 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796519",
       "type": "herb",
+      "order": 202,
       "name": "택란",
       "hanja": "澤蘭",
       "category": "활혈거어약",
-      "efficacy": "活血化瘀 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고신, 미온 / 간·비",
+      "efficacyCore": "활혈조경, 거어소옹, 이수소종. 경폐통경, 산후어혈, 타박, 수종",
+      "cautionDiff": "익모초와 비슷하나 행수소종 강조",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "테란(스타크래프트)의 마린(군대) 부대가 활발하게 행군한다 / [보완] 택란 부대가 물길 열어 붓기까지 뺌(행수소종)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "택란 활혈거어약 - 테란(스타크래프트)의 마린(군대) 부대가 활발하게 행군한다",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈화어 이수소종",
-      "efficacyMnem": "테란 부대 활발히 행군"
+      "formulas": []
     },
     {
       "id": "herb_1789200796520",
       "type": "herb",
+      "order": 203,
       "name": "능소화",
       "hanja": "凌霄花",
       "category": "활혈거어약",
-      "efficacy": "涼血祛風 活血祛瘀",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감산, 한 / 간·심포",
+      "efficacyCore": "활혈통경, 량혈거풍. 경폐징가, 산후유종, 풍진소양, 좌창",
+      "cautionDiff": "임신 금기. 량혈·거풍 겸함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "소화하려고 활발하게 걸어 / [보완] 능소화는 피 식히고 바람(풍진)까지 흩음"
+        }
+      ],
       "poje": [],
-      "rawHtml": "능소화 활혈거어약 - 소화하려고 활발하게 걸어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "량혈거풍 활혈거어",
-      "efficacyMnem": "소화시키려 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796521",
       "type": "herb",
+      "order": 204,
       "name": "자연동",
       "hanja": "自然銅",
       "category": "활혈거어약",
-      "efficacy": "散瘀止痛 接骨續筋",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 평 / 간",
+      "efficacyCore": "산어지통, 접골유상. 타박골절, 어혈종통",
+      "cautionDiff": "초취(醋淬)해 사용, 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "자연속을 활발하게 걸어 / [보완] 자연동은 구리처럼 단단히 뼈를 이어줌(접골)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "자연동 활혈거어약 - 자연속을 활발하게 걸어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "산어지통 접골속근",
-      "efficacyMnem": "자연 속 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796522",
       "type": "herb",
+      "order": 205,
       "name": "왕불류행",
       "hanja": "王不留行",
       "category": "활혈거어약",
-      "efficacy": "活血通經 下乳 消腫利尿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고, 평 / 간·위",
+      "efficacyCore": "활혈통경, 하유소종, 이뇨통림. 경폐, 유즙불통·유옹, 임증",
+      "cautionDiff": "임신 금기. **하유** 키워드",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "왕이 불륜하러가는길에 들키지 않도록 빠르게 걷는 모습 / 왕이 불륜하러 활발하게 걸어가는 이유는 하유 하러, 행혈맥 통유즙 활혈소옹 이뇨통림"
+        }
+      ],
       "poje": [],
-      "rawHtml": "왕불류행 활혈거어약 - 왕이 불륜하러가는길에 들키지 않도록 빠르게 걷는 모습",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-e1c3b8034756d73fc43722e7e1ab342014536662.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-effb9899e2949e0fb604547c720c33ac46a91a52.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-77aecf01d9caeaf7dfc694aafc533bdc437a8673.jpg"
       ],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈통경 하유 소종이뇨",
-      "efficacyMnem": "왕의 불륜길 빠르게 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796523",
       "type": "herb",
+      "order": 206,
       "name": "소목",
       "hanja": "蘇木",
       "category": "활혈거어약",
-      "efficacy": "活血祛瘀 消腫止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감함, 평 / 심·간·비",
+      "efficacyCore": "활혈거어, 소종지통. 타박, 경폐통경, 산후어혈, 옹종",
+      "cautionDiff": "임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "소나무 사이를 활발하게 걸어 / [보완] 소목은 타박 붓기와 통증을 흩음"
+        }
+      ],
       "poje": [],
-      "rawHtml": "소목 활혈거어약 - 소나무 사이를 활발하게 걸어",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -8473,39 +9501,49 @@ window.MASTER_DATA = {
           "hanja": "蘇木",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈거어 소종지통",
-      "efficacyMnem": "소나무 사이 활발히 걷기"
+      ]
     },
     {
       "id": "herb_1789200796524",
       "type": "herb",
+      "order": 207,
       "name": "건칠",
       "hanja": "乾漆",
       "category": "활혈거어약",
-      "efficacy": "破血祛瘀 殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 온, 소독 / 간·비",
+      "efficacyCore": "파혈축어, 살충. 징가, 경폐, 충적복통",
+      "cautionDiff": "파혈·소독, 임신 금기, 알레르기 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "건장하고 훤칠한남자의 비결이 뭐냐니까 러닝이래 / [보완] 건칠은 옻이라 독하게 덩어리와 벌레를 파함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "건칠 활혈거어약 - 건장하고 훤칠한남자의 비결이 뭐냐니까 러닝이래",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "파혈거어 살충",
-      "efficacyMnem": "훤칠한 남자의 비결 러닝 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796525",
       "type": "herb",
+      "order": 208,
       "name": "조각자",
       "hanja": "皂角刺",
       "category": "활혈거어약",
-      "efficacy": "消腫排膿 殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 간·위",
+      "efficacyCore": "소종탁독, 배농, 살충. 옹종초기·농성불궤, 나력, 개선",
+      "cautionDiff": "임신 신중. 활혈보다 소종배농",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "러닝조를 짜서 각자 활발하게 걷기~! / [보완] 조각자 가시로 옹종을 찔러 농을 냄"
+        }
+      ],
       "poje": [],
-      "rawHtml": "조각자 활혈거어약 - 러닝조를 짜서 각자 활발하게 걷기~!",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -8515,90 +9553,115 @@ window.MASTER_DATA = {
           "hanja": "皂角刺",
           "isProcessed": false
         }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "소종배농 살충",
-      "efficacyMnem": "러닝조 짜서 각자 활발히 걷기"
+      ]
     },
     {
       "id": "herb_1789200796526",
       "type": "herb",
+      "order": 209,
       "name": "혈갈",
       "hanja": "血竭",
       "category": "활혈거어약",
-      "efficacy": "斂瘡生肌 化瘀止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감함, 평 / 심·간",
+      "efficacyCore": "활혈정통, 화어지혈, 생기렴창. 타박, 창양불렴, 출혈",
+      "cautionDiff": "임신 신중. 생기렴창 겸함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "피토하고 갈증날때까지 러닝 / [보완] 혈갈은 피 멈추고 새살 돋게 함(생기렴창)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "혈갈 활혈거어약 - 피토하고 갈증날때까지 러닝",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "렴창생기 화어지통",
-      "efficacyMnem": "피 토하고 갈증 날 때까지 러닝"
+      "formulas": []
     },
     {
       "id": "herb_1789200796527",
       "type": "herb",
+      "order": 210,
       "name": "충울자",
       "hanja": "茺蔚子",
       "category": "활혈거어약",
-      "efficacy": "活血調經 清肝明目",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 미한 / 심·간",
+      "efficacyCore": "활혈조경, 청간명목. 경폐통경, 목적종통·예장",
+      "cautionDiff": "익모초 종자. 명목이 구분점, 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "충신이 울자 우울증엔 러닝이야 활발하게 걸어봐 / [보완] 충울자는 익모초 씨앗이라 눈에 좋음(청간명목)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "충울자 활혈거어약 - 충신이 울자 우울증엔 러닝이야 활발하게 걸어봐",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈조경 청간명목",
-      "efficacyMnem": "충신 우울증에 러닝 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796528",
       "type": "herb",
+      "order": 211,
       "name": "권백",
       "hanja": "卷柏",
       "category": "활혈거어약",
-      "efficacy": "活血通經",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신고, 평 / 간·심",
+      "efficacyCore": "활혈통경, 화어지혈. 경폐통경, 징가, 타박, 출혈",
+      "cautionDiff": "생용 파혈, 초탄 지혈. 임신 금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "권투선수 백키로 러닝 훈련 활발하게 걷기~! / [보완] 권백은 생으로 피 돌리고 태우면 지혈"
+        }
+      ],
       "poje": [],
-      "rawHtml": "권백 활혈거어약 - 권투선수 백키로 러닝 훈련 활발하게 걷기~!",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈통경",
-      "efficacyMnem": "권투선수 100kg 러닝 훈련 활발히 걷기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796529",
       "type": "herb",
+      "order": 212,
       "name": "계혈등",
       "hanja": "鷄血藤",
       "category": "활혈거어약",
-      "efficacy": "行血補血 舒筋活絡",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고감, 온 / 간·신",
+      "efficacyCore": "활혈보혈, 조경지통, 서근활락. 월경불조·통경·경폐, 혈허위황, 풍습비통·마목",
+      "cautionDiff": "보혈 겸해 혈허어혈에 좋음, 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "계 핏덩이 어혈이 등에 있더라 활혈거어 해야겠어 / [보완] 계혈등은 피 보충하며 돌려 근맥을 폄(서근활락)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "계혈등 활혈거어약 - 계 핏덩이 어혈이 등에 있더라 활혈거어 해야겠어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "활혈거어약",
-      "efficacyKo": "행혈보혈 서근활락",
-      "efficacyMnem": "닭 피 어혈 등에 있어 활혈거어"
+      "formulas": []
     },
     {
       "id": "herb_1789200796530",
       "type": "herb",
+      "order": 213,
       "name": "반하",
       "hanja": "半夏",
       "category": "온화한담약",
-      "efficacy": "燥濕化痰 降逆止嘔 消痞散結",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·온, 유독 / 비·위·폐",
+      "efficacyCore": "조습화담, 강역지구, 소비산결. 습담해수, 구토, 흉완비민, 매핵기",
+      "cautionDiff": "**유독, 포제 필수**(법반하·강반하·청반하 등). 오두와 상반. 음허조해·해혈 신중, 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "그 오빠가 너무 온화하다며 나 반했어 / 조습화담, 지구에서 가장 강력해서 반함, 소비 못하게 다 사줌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "반하 온화한담약 - 그 오빠가 너무 온화하다며 나 반했어",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-f202c626bc1036ae6fa76a365c0bcfdc763c7e00.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-4f6446205643544bce0956c2106b5b000a17330d.jpg",
@@ -8804,22 +9867,27 @@ window.MASTER_DATA = {
           "hanja": "半夏",
           "isProcessed": false
         }
-      ],
-      "subcat": "온화한담약",
-      "efficacyKo": "조습화담 강역지구 소비산결",
-      "efficacyMnem": "졸라 습하담 소비산걸 지구에서 가장 강역 / 습담 한음구토 위허구토 위열구토 임신구토 결흉 매핵기"
+      ]
     },
     {
       "id": "herb_1789200796531",
       "type": "herb",
+      "order": 214,
       "name": "천남성",
       "hanja": "天南星",
       "category": "온화한담약",
-      "efficacy": "燥濕化痰 祛風止痙 散結止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·신·온, 유독 / 폐·간·비",
+      "efficacyCore": "조습화담, 거풍해경, 산결소종. 완고한 담습, 풍담현훈, 중풍담궐, 나력·옹종",
+      "cautionDiff": "**유독, 포제 필수**. 담남성(담즙 포제)은 청열화담·식풍정경으로 성질이 바뀜. 임신 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "천국의 남성들은 다 온화하다며 / 유독 천남성이 심해, 거풍 허풍, 산결지통"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천남성 온화한담약 - 천국의 남성들은 다 온화하다며",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-e1d15be8d5c7228362fb76fcfaf3b2e25177cfe0.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-9b46bda913190110538db3f65033b64ae1cfb451.jpg",
@@ -8834,22 +9902,27 @@ window.MASTER_DATA = {
           "hanja": "天南星",
           "isProcessed": false
         }
-      ],
-      "subcat": "온화한담약",
-      "efficacyKo": "조습화담 거풍지경 산결지통",
-      "efficacyMnem": "첫남성(첫남친)이 졸라 습하다 거센태풍이 올 지경이야. 하면서 산에서 결별을 지가 통보했다 / 습담옹체 풍담(현훈 중풍담옹 전간 파상풍) 옹저담핵"
+      ]
     },
     {
       "id": "herb_1789200796532",
       "type": "herb",
+      "order": 215,
       "name": "백부자",
       "hanja": "白附子",
-      "category": "화담지해평천약 온화한담약",
-      "efficacy": "燥濕化痰 祛風止痙 解毒散結 燥濕止痛 止癢",
-      "indication": "",
-      "mnemonics": [],
+      "category": "온화한담약",
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·감·온, 유독 / 위·간",
+      "efficacyCore": "조습화담, 거풍담, 지경, 산결해독. 중풍담옹, 구안와사, 편두통, 나력",
+      "cautionDiff": "**유독, 포제 필수**. 회양구역하는 부자(附子)와 다른 약재. 임신 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백억 부자는 온화하다며 / 백억부자도 산게 구리면 해독한다, 산결해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백부자 화담지해평천약 온화한담약 - 백억 부자는 온화하다며",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -8859,22 +9932,27 @@ window.MASTER_DATA = {
           "hanja": "白附子",
           "isProcessed": false
         }
-      ],
-      "subcat": "온화한담약",
-      "efficacyKo": "조습화담 거풍지경 해독산결 조습지통 지양",
-      "efficacyMnem": "백억부자가 조용한 습격에 화답하지 못하고 지갑에 통증이 올정도. 거지풍이 될 지경이다. 계속 사는 습관은 독이다. 그것을 지양해야한다"
+      ]
     },
     {
       "id": "herb_1789200796533",
       "type": "herb",
+      "order": 216,
       "name": "백개자",
       "hanja": "白芥子",
       "category": "온화한담약",
-      "efficacy": "溫肺祛痰 利氣散結 通絡止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·온 / 폐",
+      "efficacyCore": "온폐화담, 이기산결, 통락지통. 한담천해, 흉협담음, 담핵·나력, 음저",
+      "cautionDiff": "외용 시 피부 발포·자극. 폐허해수·음허화왕 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "비트코인 백개를 가진 자는 온화하다며 / [보완] 백개 자루가 피리막외 담핵까지 뚫는다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백개자 온화한담약 - 비트코인 백개를 가진 자는 온화하다며",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -8884,39 +9962,49 @@ window.MASTER_DATA = {
           "hanja": "白芥子",
           "isProcessed": false
         }
-      ],
-      "subcat": "온화한담약",
-      "efficacyKo": "온폐거담 리기산결 통락지통",
-      "efficacyMnem": "백개 가진 자 온화하게 폐 거담"
+      ]
     },
     {
       "id": "herb_1789200796534",
       "type": "herb",
+      "order": 217,
       "name": "조협",
       "hanja": "皂莢",
       "category": "온화한담약",
-      "efficacy": "祛痰開竅 散結消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·함·온, 유독 / 폐·대장",
+      "efficacyCore": "거담개규, 산결소종. 완담조폐, 담궐신혼, 변비, 옹종·나력",
+      "cautionDiff": "**유독**, 임신·허약자 금. 작용이 준렬해 단기·소량",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "저사람은 조폭이 협박해도 온화하다며 / [보완] 조폭 협박에 막힌 담·규가 뻥 뚫린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "조협 온화한담약 - 저사람은 조폭이 협박해도 온화하다며",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "온화한담약",
-      "efficacyKo": "거담개규 산결소종",
-      "efficacyMnem": "조폭 협박에도 온화하게 거담개규"
+      "formulas": []
     },
     {
       "id": "herb_1789200796535",
       "type": "herb",
+      "order": 218,
       "name": "선복화",
       "hanja": "旋覆花",
       "category": "온화한담약",
-      "efficacy": "消痰行水 降氣止嘔",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·신·함·미온 / 폐·대장·비·위",
+      "efficacyCore": "강기화담, 강역지구. 담옹기역, 해천담다, 애기·구역, 흉비",
+      "cautionDiff": "솜털이 인후를 자극해 **포전**. 음허해수 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "독기가 가득했던 친구가 선생님께 복수하고 난뒤로는 온화하다며 / 소담·화담, 강기·지구, 선생님한테 복수"
+        }
+      ],
       "poje": [],
-      "rawHtml": "선복화 온화한담약 - 독기가 가득했던 친구가 선생님께 복수하고 난뒤로는 온화하다며",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-e86736b01199b567e0e16c82197324b75718874f.jpg"
       ],
@@ -8928,39 +10016,49 @@ window.MASTER_DATA = {
           "hanja": "旋覆花",
           "isProcessed": false
         }
-      ],
-      "subcat": "온화한담약",
-      "efficacyKo": "소담행수 강기지구",
-      "efficacyMnem": "먼저 복권에 당첨돼 화려하게 입었지만 소주담근 행주수건을 준비해 강가로 기어가 지구한바퀴 돌기"
+      ]
     },
     {
       "id": "herb_1789200796536",
       "type": "herb",
+      "order": 219,
       "name": "백전",
       "hanja": "白前",
       "category": "온화한담약",
-      "efficacy": "降氣祛痰 止咳",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·감·미온 / 폐",
+      "efficacyCore": "강기화담, 지해. 폐기옹실 해수담다, 천만",
+      "cautionDiff": "선폐승제하는 길경·전호와 달리 **강제** 방향. 폐허해수 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백전 백승하는 사람은 온화하다며 / [보완] 백전백승, 기를 아래로 눌러 기침을 이긴다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백전 온화한담약 - 백전 백승하는 사람은 온화하다며",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "온화한담약",
-      "efficacyKo": "강기거담 지해",
-      "efficacyMnem": "백전백승 온화하게 기를 내림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796537",
       "type": "herb",
+      "order": 220,
       "name": "전호",
       "hanja": "前胡",
       "category": "청화열담약",
-      "efficacy": "降氣祛痰 宣散風熱",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·신·미한 / 폐",
+      "efficacyCore": "강기화담, 선산풍열. 담열해천, 풍열해수",
+      "cautionDiff": "폐경 하강 주관. 한담·음허해수 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "쌤들한테 얘네 담넘어갔다고 전해 / 선산풍열, 선생님이 담넘어갔다고 전해듣고 열냄"
+        }
+      ],
       "poje": [],
-      "rawHtml": "전호 청화열담약 - 쌤들한테 얘네 담넘어갔다고 전해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-dd343eb011948c4b1dec301d2dc4932f63ab049a.jpg"
       ],
@@ -8986,22 +10084,27 @@ window.MASTER_DATA = {
           "hanja": "前胡",
           "isProcessed": false
         }
-      ],
-      "subcat": "청화열담약",
-      "efficacyKo": "강기거담 선산풍열",
-      "efficacyMnem": "강력한기운으로 거대한 담을 넘어 선산에서 풍악을 열었다는 소문 / 쌤들한테 얘네 담넘어갔다고 전해"
+      ]
     },
     {
       "id": "herb_1789200796538",
       "type": "herb",
+      "order": 221,
       "name": "길경",
       "hanja": "桔梗",
       "category": "청화열담약",
-      "efficacy": "宣肺祛痰 利咽 排膿 開提肺氣",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·신·평 / 폐",
+      "efficacyCore": "선폐거담, 이인, 배농. 해수담다, 인후종통, 폐옹",
+      "cautionDiff": "**승제(위로 끌어올림)**, 배농·인경약. 과량 구토, 음허구해·해혈 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년들이 길에서 경찰을 만나 담아래에 숨었다 / 길가는 경찰 쟤 개패기, 선폐거담 먼저 패 그담에 팰게"
+        }
+      ],
       "poje": [],
-      "rawHtml": "길경 청화열담약 - 청소년들이 길에서 경찰을 만나 담아래에 숨었다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/스크린샷 2025-12-30 오후 3.04.26.png",
         "extracted_anki/images/본초_국시_12~17장/paste-35074e3c44a3201184b819068a2c97b0c8223b9c.jpg",
@@ -9113,22 +10216,27 @@ window.MASTER_DATA = {
           "hanja": "桔梗",
           "isProcessed": false
         }
-      ],
-      "subcat": "청화열담약",
-      "efficacyKo": "선폐거담 리인 배농 개제폐기",
-      "efficacyMnem": "선착순 폐기물 반납이벤트 거대한 담배 압수 & 이인조 배구선수 농구선수 개인 제트기 폐기 / 외사범폐(해수담다 인후종통 실음 폐옹흉통 이질), 주즙지제 재제약생부"
+      ]
     },
     {
       "id": "herb_1789200796539",
       "type": "herb",
+      "order": 222,
       "name": "괄루",
       "hanja": "栝樓",
       "category": "청화열담약",
-      "efficacy": "化痰止咳 清熱散結",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·미고·한 / 폐·위·대장",
+      "efficacyCore": "청열척담, 관흉산결, 윤장통변. 담열해수, 흉비, 유옹, 변비",
+      "cautionDiff": "오두와 상반. 비위허한·설사 금. 과루인 윤장, 과루피 관흉",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년들이 담장 밑에서 괄루괄루 / 괄루괄루 초딩 패모 안대"
+        }
+      ],
       "poje": [],
-      "rawHtml": "괄루 청화열담약 - 청소년들이 담장 밑에서 괄루괄루",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-ff2c65624cb886375c26f385dd2e5f2737b35f5a.jpg"
       ],
@@ -9140,22 +10248,27 @@ window.MASTER_DATA = {
           "hanja": "瓜蔞仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "청화열담약",
-      "efficacyKo": "화담지해 청열산결",
-      "efficacyMnem": "확담지 헤헤 청바지 열개 산더미 결제 (비싸다고 괄호 누락)"
+      ]
     },
     {
       "id": "herb_1789200796540",
       "type": "herb",
+      "order": 223,
       "name": "천패모",
       "hanja": "川貝母",
       "category": "청화열담약",
-      "efficacy": "清熱化痰 潤肺止咳 散結消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·감·미한 / 폐·심",
+      "efficacyCore": "윤폐화담, 산결소종. 음허조해, 담열해수, 나력·유옹",
+      "cautionDiff": "오두와 상반. 절패모보다 윤하고 약해 허증·조해에 적합",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년 천 명이 패딩 입고 모여서 학교 담 밑에 쪼그려 앉음 / [보완] 천패모는 천천히 윤하게, 절패모는 절대 세게"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천패모 청화열담약 - 청소년 천 명이 패딩 입고 모여서 학교 담 밑에 쪼그려 앉음(",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -9179,58 +10292,73 @@ window.MASTER_DATA = {
           "hanja": "貝母",
           "isProcessed": false
         }
-      ],
-      "subcat": "청화열담약",
-      "efficacyKo": "청열화담 윤폐지해 산결소종",
-      "efficacyMnem": "청소년 1000명 패딩 입고 담 밑에 앉음"
+      ]
     },
     {
       "id": "herb_1789200796541",
       "type": "herb",
+      "order": 224,
       "name": "절패모",
       "hanja": "浙貝母",
       "category": "청화열담약",
-      "efficacy": "清熱化痰 散結消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·한 / 폐·심",
+      "efficacyCore": "청열화담, 산결소종. 실열담해, 나력·영류·옹종",
+      "cautionDiff": "오두와 상반. 천패모보다 청열·산결이 강하고 윤폐는 약함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년을 담밑에서 절대 패모 안돼 / [보완] 절패모는 절대 세게 청열산결"
+        }
+      ],
       "poje": [],
-      "rawHtml": "절패모 청화열담약 - 청소년을 담밑에서 절대 패모 안돼",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청화열담약",
-      "efficacyKo": "청열화담 산결소종",
-      "efficacyMnem": "절대 패면 안 돼 담 밑 청소년"
+      "formulas": []
     },
     {
       "id": "herb_1789200796542",
       "type": "herb",
+      "order": 225,
       "name": "천축황",
       "hanja": "天竺黃",
       "category": "청화열담약",
-      "efficacy": "清熱化痰 清心定驚",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·한 / 심·간",
+      "efficacyCore": "청열화담, 청심정경. 담열해수, 소아경풍, 중풍담미",
+      "cautionDiff": "대나무 마디 속 분비액 응결물. 비위허한 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "천재축구황제는 항상 수업을 안듣고 담을 넘어간다 / [보완] 천축황, 대나무 속 황금덩이로 담열경풍을 식힌다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천축황 청화열담약 - 천재축구황제는 항상 수업을 안듣고 담을 넘어간다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-9fd985d30ba8b68c33c64852747a89ecd3b3d5af.jpg"
       ],
-      "formulas": [],
-      "subcat": "청화열담약",
-      "efficacyKo": "청열화담 청심정경",
-      "efficacyMnem": "천재축구선수황선홍 청소년 열명과 화담 청소년의 심경을 정말 경청"
+      "formulas": []
     },
     {
       "id": "herb_1789200796543",
       "type": "herb",
+      "order": 226,
       "name": "죽여",
       "hanja": "竹茹",
       "category": "청화열담약",
-      "efficacy": "清熱化痰 除煩止嘔",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·미한 / 폐·위·담",
+      "efficacyCore": "청열화담, 제번지구. 담열해수, 위열구토, 번조실면",
+      "cautionDiff": "한담구토에는 부적합. 노근도 제번지구지만 청열사화약",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년들이 담밑에서 죽여 / 청화열담 약 중에 제번지구는 죽여"
+        }
+      ],
       "poje": [],
-      "rawHtml": "죽여 청화열담약 - 청소년들이 담밑에서 죽여",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-49ce987ef4d637c0ac67561b68b8dd500f3ce19f.jpg"
       ],
@@ -9242,39 +10370,49 @@ window.MASTER_DATA = {
           "hanja": "竹茹",
           "isProcessed": false
         }
-      ],
-      "subcat": "청화열담약",
-      "efficacyKo": "청열화담 제번지구",
-      "efficacyMnem": "청소년 열명과 화담을 나누는 제일 번화한 지구의 죽여주는 맛집"
+      ]
     },
     {
       "id": "herb_1789200796544",
       "type": "herb",
+      "order": 227,
       "name": "죽력",
       "hanja": "竹瀝",
       "category": "청화열담약",
-      "efficacy": "清熱滑痰 祛風通絡",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·한 / 심·폐·위",
+      "efficacyCore": "청열활담, 정경이기. 담열해천, 중풍담미, 전간",
+      "cautionDiff": "대나무를 구워 받은 액즙. 비위허한·설사 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "죽여죽력 / [보완] 죽여는 껍질 긁은 것, 죽력은 짜낸 즙이라 활담이 세다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "죽력 청화열담약 - 죽여죽력",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청화열담약",
-      "efficacyKo": "청열활담 거풍통락",
-      "efficacyMnem": "죽여죽력 청화열담"
+      "formulas": []
     },
     {
       "id": "herb_1789200796545",
       "type": "herb",
+      "order": 228,
       "name": "청몽석",
       "hanja": "靑礞石",
       "category": "청화열담약",
-      "efficacy": "墜痰下氣 平肝定驚",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·함·평 / 폐·간",
+      "efficacyCore": "추담하기, 평간진경. 완담고결, 전간, 경풍, 담적징가",
+      "cautionDiff": "광물이라 **선전**. 임신 금, 비위허약 신중, 단용보다 환산 배합",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "청소년들이 몰래 돌담을 넘어가 / [보완] 돌담처럼 굳은 완담을 몽석이 깨뜨린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "청몽석 청화열담약 - 청소년들이 몰래 돌담을 넘어가",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -9284,94 +10422,119 @@ window.MASTER_DATA = {
           "hanja": "青礞石",
           "isProcessed": false
         }
-      ],
-      "subcat": "청화열담약",
-      "efficacyKo": "추담하기 평간정경",
-      "efficacyMnem": "몰래 돌담 넘어 청화열담"
+      ]
     },
     {
       "id": "herb_1789200796546",
       "type": "herb",
+      "order": 229,
       "name": "해조",
       "hanja": "海藻",
       "category": "청화열담약",
-      "efficacy": "消痰軟堅 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·함·한 / 간·위·신",
+      "efficacyCore": "소담연견, 이수소종. 영류·나력, 고환종통, 수종",
+      "cautionDiff": "**감초와 상반**. 비위허한 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "해줘 허락해줘 뽀뽀해줘 담밑에서 담넘어가게 해줘, 뭐든 해줘 / 담에서 연경누나 뽀뽀해줘, 리수소종"
+        }
+      ],
       "poje": [],
-      "rawHtml": "해조 청화열담약 - 해줘 허락해줘 뽀뽀해줘 담밑에서 담넘어가게 해줘~~~ 뭐든 해줘~~~",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-f57a0c8613702517a1766727c72bd86a9e327b6f.jpg"
       ],
-      "formulas": [],
-      "subcat": "청화열담약",
-      "efficacyKo": "소담연견 리수소종",
-      "efficacyMnem": "지는 공포에 해줘 ~ 라고 소담이가 연경이한테 말함 / 해조: 리수소종"
+      "formulas": []
     },
     {
       "id": "herb_1789200796547",
       "type": "herb",
+      "order": 230,
       "name": "곤포",
       "hanja": "昆布",
       "category": "청화열담약",
-      "efficacy": "消痰軟堅 利水退腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "함·한 / 간·위·신",
+      "efficacyCore": "소담연견, 이수소종. 영류·나력, 수종",
+      "cautionDiff": "다시마. 해조와 상수(相須) 배합, 비위허한 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "공포스러운 선배들이 담밑에 항상 계셨다 / 공포스러운 선배 소담선배 연견선배, 무서워서 쌀뻔했다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "곤포 청화열담약 - 공포스러운 선배들이 담밑에 항상 계셨다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-b83c64b0eafefe19b279f88ac873099954cad49a.jpg"
       ],
-      "formulas": [],
-      "subcat": "청화열담약",
-      "efficacyKo": "소담연견 리수퇴종",
-      "efficacyMnem": "지는 공포에 해줘 ~ 라고 소담이가 연경이한테 말함 / 곤포: 리수퇴종"
+      "formulas": []
     },
     {
       "id": "herb_1789200796548",
       "type": "herb",
+      "order": 231,
       "name": "반대해",
       "hanja": "胖大海",
       "category": "청화열담약",
-      "efficacy": "清熱潤肺 利咽開音 通便",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·담·량 / 폐·대장",
+      "efficacyCore": "청열윤폐, 이인개음, 윤장통변. 인후종통, 실음, 조해, 변비",
+      "cautionDiff": "물에 불어 커짐. 비위허한·설사 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "학교째고 담넘는건 반대야 / [보완] 반대해는 물 먹으면 반대쪽까지 부풀어 목을 연다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "반대해 청화열담약 - 학교째고 담넘는건 반대야…",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청화열담약",
-      "efficacyKo": "청열윤폐 리인개음 통변",
-      "efficacyMnem": "담 넘는 건 반대야 청화열담"
+      "formulas": []
     },
     {
       "id": "herb_1789200796549",
       "type": "herb",
+      "order": 232,
       "name": "비파엽",
       "hanja": "枇杷葉",
       "category": "청화열담약",
-      "efficacy": "清肺止咳 降逆止嘔",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·미한 / 폐·위",
+      "efficacyCore": "청폐지해, 강역지구. 폐열해수, 위열구역",
+      "cautionDiff": "솜털 제거. 밀자하면 윤폐 강화. 한해 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "비파 악기 연주하는 예술고 청소년들이 담 넘어가다 걸림 / [보완] 비파엽은 폐열기침과 위열구역을 같이 내린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "비파엽 청화열담약 - 비파 악기 연주하는 예술고 청소년들이 담 넘어가다 걸림(",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "청화열담약",
-      "efficacyKo": "청폐지해 강역지구",
-      "efficacyMnem": "비파 연주 예고생 담 넘다 걸림"
+      "formulas": []
     },
     {
       "id": "herb_1789200796550",
       "type": "herb",
+      "order": 233,
       "name": "동과자",
       "hanja": "冬瓜子",
       "category": "청화열담약",
-      "efficacy": "清肺化痰 利濕排膿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·미한 / 폐·대장",
+      "efficacyCore": "청폐화담, 배농, 이습. 폐옹·장옹, 담열해수, 백대",
+      "cautionDiff": "배농이 핵심. 허한·설사 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "겨울 방학식 날 청소년들이 과자 까먹으며 담 밑에서 노닥거림 / 청폐화담, 리수배농, 이 새끼는 습관적으로 배신하농 전과자라"
+        }
+      ],
       "poje": [],
-      "rawHtml": "동과자 청화열담약 - 겨울 방학식 날 청소년들이 과자 까먹으며 담 밑에서 노닥거림(",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-ade401c6449aa4803f1b34903e08dc277809b6eb.jpg"
       ],
@@ -9383,22 +10546,27 @@ window.MASTER_DATA = {
           "hanja": "冬瓜仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "청화열담약",
-      "efficacyKo": "청폐화담 이습배농",
-      "efficacyMnem": "청소년을 팼다는 소식에 화가난 담임쌤이 찾아보니 이사람 수배노 전과자였다"
+      ]
     },
     {
       "id": "herb_1789200796551",
       "type": "herb",
+      "order": 234,
       "name": "행인",
       "hanja": "杏仁",
       "category": "지해평천약",
-      "efficacy": "降氣止咳平喘 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "고·미온, 소독 / 폐·대장",
+      "efficacyCore": "지해평천, 윤장통변. 해수천식, 장조변비",
+      "cautionDiff": "**소독, 과량 시 청산 중독**. 임신 신중, 설사 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "지나가는 행인이 치고가길래 평생 천벌받아라 / 윤장통편은 소자랑 행인, 소자는 강기화담 있음"
+        }
+      ],
       "poje": [],
-      "rawHtml": "행인 지해평천약 - 지나가는 행인이 치고가길래 평생 천벌받아라!",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-95d68a7746e252edf3d966cdaf57b78221ddaee4.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-78f05d771aa27db64c3d6d7196c53396d685347a.jpg"
@@ -9453,22 +10621,27 @@ window.MASTER_DATA = {
           "hanja": "杏仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "지해평천약",
-      "efficacyKo": "지해평천 윤장통편",
-      "efficacyMnem": "지해랑 평택 천변을 걷는 행인 산책중에 시원하게 윤장통변 / 풍한·풍열 해수 조열해수 폐열해천 장조변비"
+      ]
     },
     {
       "id": "herb_1789200796552",
       "type": "herb",
+      "order": 235,
       "name": "백과",
       "hanja": "白果",
       "category": "지해평천약",
-      "efficacy": "斂肺平喘 止帶縮尿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·고·삽·평, 소독 / 폐",
+      "efficacyCore": "렴폐정천, 지대축뇨. 천해담다, 대하, 유뇨·빈뇨",
+      "cautionDiff": "**소독, 과량 금**. 실사담옹 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "과일 백개 동시에 삼키려다 기침 / 렴폐평천, 수삽지대, 백개 과일 먹으면 속이 콱 막혀서 못싼다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백과 지해평천약 - 과일 백개 동시에 삼키려다 기침",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-2728da9557d3008e409310f527a2ebfa551a5c85.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-b14c1d7987eb3f75b6ef1250c922e765dfa713e2.jpg"
@@ -9481,60 +10654,75 @@ window.MASTER_DATA = {
           "hanja": "白果",
           "isProcessed": false
         }
-      ],
-      "subcat": "지해평천약",
-      "efficacyKo": "렴폐평천 수삽지대",
-      "efficacyMnem": "과일 100개 기침 지해평천 / 효천담수 폐열담천 대하 소변빈수"
+      ]
     },
     {
       "id": "herb_1789200796553",
       "type": "herb",
+      "order": 236,
       "name": "백부근",
       "hanja": "百部根",
       "category": "지해평천약",
-      "efficacy": "潤肺止咳 滅虱殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·고·미온 / 폐",
+      "efficacyCore": "윤폐지해, 살충멸슬. 신구해수, 백일해, 폐로해수, 요충·이",
+      "cautionDiff": "지해평천약 중 살충이 특징",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백두산 정상 부근에 오르니 산소가 부족해 기침 / 백두산 정상 부근에 가니까 벌레들이 많아 살충해야겠어"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백부근 지해평천약 - 백두산 정상 부근에 오르니 산소가 부족해 기침",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-ab43a196e5adf66ff798ab84abd0dd0f28d0c6b7.jpg"
       ],
-      "formulas": [],
-      "subcat": "지해평천약",
-      "efficacyKo": "윤폐지해 멸슬살충",
-      "efficacyMnem": "백명의 부하 근육맨들이 멸치들을 슬라이스 벌레취급 살충 하고 윤석열 폐지해!!! 소리침 / 폐로해수 치료"
+      "formulas": []
     },
     {
       "id": "herb_1789200796554",
       "type": "herb",
+      "order": 237,
       "name": "자완",
       "hanja": "紫菀",
       "category": "지해평천약",
-      "efficacy": "潤肺下氣 化痰止咳",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·고·온 / 폐",
+      "efficacyCore": "윤폐하기, 화담지해. 해수담다, 노수해혈",
+      "cautionDiff": "외감·내상 해수 모두 사용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "경기를 망친 좌완투수 평생 천벌받음 / 외감내상 상관없이, 좌우상관없이 좌완투수를 쓴다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "자완 지해평천약 - 경기를 망친 좌완투수 평생 천벌받음",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-01966ffd25ff0b664d9927dbf5efccd35015e3d5.jpg"
       ],
-      "formulas": [],
-      "subcat": "지해평천약",
-      "efficacyKo": "화담지해",
-      "efficacyMnem": "화담지해 화는 담에 내고 지금은 해결할때야 / 외감 내상 및 한열 막론 화담지해 요약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796555",
       "type": "herb",
+      "order": 238,
       "name": "관동화",
       "hanja": "款冬花",
       "category": "지해평천약",
-      "efficacy": "潤肺下氣 止咳化痰",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·미온 / 폐",
+      "efficacyCore": "윤폐하기, 지해화담. 해수천식, 노수",
+      "cautionDiff": "밀자하면 윤폐 강화",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "그 동화에서 악당은 평생 천벌받음 / 관동에서는 아직도 윤석열 폐하, 윤폐하기 관동화"
+        }
+      ],
       "poje": [],
-      "rawHtml": "관동화 지해평천약 - 그 동화에서 악당은 평생 천벌받음",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-f1f3bd4e1098d5d845e167623b196a379e60261a.jpg"
       ],
@@ -9546,22 +10734,27 @@ window.MASTER_DATA = {
           "hanja": "款冬花",
           "isProcessed": false
         }
-      ],
-      "subcat": "지해평천약",
-      "efficacyKo": "윤폐하기 지해화담",
-      "efficacyMnem": "윤폐하 지혜를 늘리려면 담화를 하는것보단 관련된 동화를 읽어보십시오"
+      ]
     },
     {
       "id": "herb_1789200796556",
       "type": "herb",
+      "order": 239,
       "name": "소자",
       "hanja": "蘇子",
-      "category": "화담지해평천약",
-      "efficacy": "降氣化痰 止咳平喘 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "category": "지해평천약",
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·온 / 폐",
+      "efficacyCore": "강기화담, 지해평천, 윤장통변. 담옹기역 해천, 장조변비",
+      "cautionDiff": "기허·설사 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "소가 자야되는데 기침을 계속 해서 못자요 / 기를 내려서 지해평천하게 해줌, 강기·윤장"
+        }
+      ],
       "poje": [],
-      "rawHtml": "소자 화담지해평천약 - 소가 자야되는데 기침을 계속 해서 못자요",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -9585,22 +10778,27 @@ window.MASTER_DATA = {
           "hanja": "紫蘇子",
           "isProcessed": true
         }
-      ],
-      "subcat": "지해평천약",
-      "efficacyKo": "강기화담 지해평천 윤장통편",
-      "efficacyMnem": "소가 기침 자야 되는데 못 자 지해평천"
+      ]
     },
     {
       "id": "herb_1789200796557",
       "type": "herb",
+      "order": 240,
       "name": "상백피",
       "hanja": "桑白皮",
       "category": "지해평천약",
-      "efficacy": "瀉肺平喘 利尿消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "감·한 / 폐",
+      "efficacyCore": "사폐평천, 이수소종. 폐열해천, 수종·소변불리",
+      "cautionDiff": "폐허무화 해수·한담 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "상대를 백프로 피나게 때린놈 평생 천벌받음 / 상대를 백프로 피나게 하는 싸패가 평균 천명, 쌀것같아 무서워서"
+        }
+      ],
       "poje": [],
-      "rawHtml": "상백피 지해평천약 - 상대를 백프로 피나게 때린놈 평생 천벌받음",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-066e829a0ca43af5182fada17d0b77477747ba86.jpg"
       ],
@@ -9619,39 +10817,49 @@ window.MASTER_DATA = {
           "hanja": "桑白皮",
           "isProcessed": false
         }
-      ],
-      "subcat": "지해평천약",
-      "efficacyKo": "사폐평천 리뇨소종",
-      "efficacyMnem": "사이코패스가 하루에 평균 천대는 때림 이녀석 소중이만 골라서 때림 상대 백프로 피남"
+      ]
     },
     {
       "id": "herb_1789200796558",
       "type": "herb",
+      "order": 241,
       "name": "정력자",
       "hanja": "葶藶子",
       "category": "지해평천약",
-      "efficacy": "瀉肺平喘 行水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "화담지해평천약",
+      "propertyMeridian": "신·고·대한 / 폐·방광",
+      "efficacyCore": "사폐평천, 이수소종. 담연옹폐 천해, 수종·흉복수",
+      "cautionDiff": "작용 준렬. 폐허천해·비허종만 금, 과량 심장 부담",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "정력을 잘못 자랑했다간 평생 천벌받음 / [보완] 정력자는 폐의 물을 강하게 빼서 천식을 내린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "정력자 지해평천약 - 정력을 잘못 자랑했다간 평생 천벌받음",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "지해평천약",
-      "efficacyKo": "사폐평천 행수소종",
-      "efficacyMnem": "정력 자랑 천벌 지해평천"
+      "formulas": []
     },
     {
       "id": "herb_1789200796559",
       "type": "herb",
+      "order": 242,
       "name": "산조인",
       "hanja": "酸棗仁",
-      "category": "양심안신약",
-      "efficacy": "養心安神 斂汗生津",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "감·산·평 / 심·간·담",
+      "efficacyCore": "양심안신, 렴한생진. 심간혈허 불면·심계, 자한·도한",
+      "cautionDiff": "초용하면 안신 강화. 실사울화 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "산에서 만난거 맞다니까 안심해 / 안신약 중에 땀 안 나게 하는 것, 산에서 등산하다가 만났으니까"
+        }
+      ],
       "poje": [],
-      "rawHtml": "산조인 양심안신약 - 산에서 만난거 맞다니까 안심해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-e3a26e44a1568781ec795be7cc018135610709b4.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-704af258030d21746c9b2406aded2592276c2515.jpg",
@@ -9686,22 +10894,27 @@ window.MASTER_DATA = {
           "hanja": "酸棗仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "양심안신약",
-      "efficacyKo": "양심안신 렴한생진",
-      "efficacyMnem": "산에서 조인한 맛집에 양심가격이니 안심하라더니 염치없이 한상가득 생맥주를 진열한다 / 체허다한 도한, 귀비탕 구성약물"
+      ]
     },
     {
       "id": "herb_1789200796560",
       "type": "herb",
+      "order": 243,
       "name": "원지",
       "hanja": "遠志",
-      "category": "양심안신약",
-      "efficacy": "寧心安神 祛痰開竅 消癰腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "고·신·온 / 심·신·폐",
+      "efficacyCore": "안신익지, 거담개규, 소옹산결. 불면건망, 담조심규, 옹저",
+      "cautionDiff": "음허화왕·위염·궤양 금. 감초수 포제로 자극 완화",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "멀리서 오셨구나 안심하세요 여긴 안전해요 / 멀리 시골에 오니까 거대한 개구리"
+        }
+      ],
       "poje": [],
-      "rawHtml": "원지 양심안신약 - 멀리서 오셨구나 안심하세요 여긴 안전해요",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-c17d4806edb3490764789e02a53f038bec01cfcf.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-40e7655a2c02b9944a794de90c09052a0e9e411a.jpg",
@@ -9743,22 +10956,27 @@ window.MASTER_DATA = {
           "hanja": "遠志",
           "isProcessed": false
         }
-      ],
-      "subcat": "양심안신약",
-      "efficacyKo": "령심안신 거담개규 소옹종",
-      "efficacyMnem": "먼지방으로 여행을 잘 도착해서 령심안신한 후에 거대한 담넘는 개구리도 보며 소주를 옹기종기 모여서 마심 / 심신부녕 경계실면 심신부교 미혹건망 경간 한담해수 옹저종독 유방창통"
+      ]
     },
     {
       "id": "herb_1789200796561",
       "type": "herb",
+      "order": 244,
       "name": "주사",
       "hanja": "朱砂",
-      "category": "중진안신약",
-      "efficacy": "鎮心安神 清熱解毒",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "감·미한, **유독** / 심",
+      "efficacyCore": "청심진경, 안신, 해독. 심신불안, 경계, 전간, 구창·인후종통",
+      "cautionDiff": "**수은 독성, 장기·대량 금, 임신 금**. 화제하면 수은이 나와 금하고 수비법으로 분말화",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "주사가 얌전하니 안심하고 마셔 / 진심안심해라 나 다 해독했다, 주사없어"
+        }
+      ],
       "poje": [],
-      "rawHtml": "주사 중진안신약 - 주사가 얌전하니 안심하고 마셔",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-a6013f03638ccb6cb63e1d6f2910c5b98f2670e0.jpg"
       ],
@@ -9784,41 +11002,51 @@ window.MASTER_DATA = {
           "hanja": "朱砂",
           "isProcessed": false
         }
-      ],
-      "subcat": "중진안신약",
-      "efficacyKo": "진심안신 청열해독",
-      "efficacyMnem": "주사부리는 친구에게 진심안신하라고 타이르고 청포도 열개 먹여 해독 / 심화항성 심신부안 경계 전간"
+      ]
     },
     {
       "id": "herb_1789200796562",
       "type": "herb",
+      "order": 245,
       "name": "자석",
       "hanja": "磁石",
-      "category": "안신약 중진안신약",
-      "efficacy": "潛陽安神 聰耳明目 納氣平喘",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "함·한 / 간·심·신",
+      "efficacyCore": "잠양안신, 총이명목, 납기평천. 간양현훈, 이명·이롱, 목혼, 신허천식",
+      "cautionDiff": "광물이라 **선전**, 초자 포제. 비위허약 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "자석이 있으니 나침반을 만들수있어 안심해 / 자석으로 나침반을 만드니 귀와 눈이 맑은 것처럼 어디든지 갈 수 있다, 인기가 많아져서 납기가 평균 천건"
+        }
+      ],
       "poje": [],
-      "rawHtml": "자석 안신약 중진안신약 - 자석이 있으니 나침반을 만들수있어 안심해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-1ec5a674c8c2f361ed19ef5d050a21518ff41a08.jpg"
       ],
-      "formulas": [],
-      "subcat": "중진안신약",
-      "efficacyKo": "잠양안신 총이명목 납기평천",
-      "efficacyMnem": "자석 수출 회사 총 두 회사에게 명목상으로 납기 하는데 평균 천만원치 계약 성공 잠시 양손을 모으고 안심하자…"
+      "formulas": []
     },
     {
       "id": "herb_1789200796563",
       "type": "herb",
+      "order": 246,
       "name": "용골",
       "hanja": "龍骨",
-      "category": "중진안신약",
-      "efficacy": "平肝潛陽 鎮靜安神 收斂固澀",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "감·삽·평 / 심·간·신",
+      "efficacyCore": "진경안신, 평간잠양, 수렴고삽. 경계실면, 현훈, 유정·붕루·자한",
+      "cautionDiff": "화석이라 **선전**. 습열적체 금. 단용하면 수렴 강화",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "용은 골로갔으니까 안심해 / 용은 골로갔으니 안심하고 쌀거같은거 참아, 용잡으러 평양까지"
+        }
+      ],
       "poje": [],
-      "rawHtml": "용골 중진안신약 - 용은 골로갔으니까 안심해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-3d777ed47ef31d08874230c5ac76a5f86864e3a3.jpg"
       ],
@@ -9844,39 +11072,49 @@ window.MASTER_DATA = {
           "hanja": "龍骨",
           "isProcessed": false
         }
-      ],
-      "subcat": "중진안신약",
-      "efficacyKo": "평간잠양 진정안신 수렴고삽",
-      "efficacyMnem": "용의 뼈를 찾으러 평택간잠수부 양반이 진정안신하고 수령한 고급 삽으로 뼈를 팠다 / 음허양항(두훈목현), 경광번조 심계실면 자한 도한 유정활정 소변부금 구사구리 혈변 대하불지"
+      ]
     },
     {
       "id": "herb_1789200796564",
       "type": "herb",
+      "order": 247,
       "name": "호박",
       "hanja": "琥珀",
-      "category": "중진안신약",
-      "efficacy": "鎮驚安神 散瘀止血 利尿通淋",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "감·평 / 심·간·방광",
+      "efficacyCore": "진경안신, 활혈산어, 이뇨통림. 경계실면, 경폐, 임통",
+      "cautionDiff": "**전탕 금, 연말 충복**. 음허내열·무어혈 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "너 뒤에서 호박씨 까진 않을테니 안심해 / [보완] 호박씨는 안 까고 갈아서 충복, 피와 소변까지 통한다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "호박 중진안신약 - 너 뒤에서 호박씨 까진 않을테니 안심해",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "중진안신약",
-      "efficacyKo": "진경안신 산어지혈 이뇨통림",
-      "efficacyMnem": "뒤에서 호박씨 안 까 안심해"
+      "formulas": []
     },
     {
       "id": "herb_1789200796565",
       "type": "herb",
+      "order": 248,
       "name": "백자인",
       "hanja": "柏子仁",
-      "category": "양심안신약",
-      "efficacy": "養心安神 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "감·평 / 심·신·대장",
+      "efficacyCore": "양심안신, 윤장통변, 지한. 심혈허 불면, 장조변비, 도한",
+      "cautionDiff": "변당·설사·담습 금. 거유하면 윤장 완화",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백자를 깬 사람이 누구냐 양심선언해라 / [보완] 백자인은 양심안신에 장까지 윤하게"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백자인 양심안신약 - 백자를 깬 사람이 누구냐 양심선언해라",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-810bb0584937f353b01a6cf2c8c4a2262ac82332.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-146f37b3fad465330bbcf38be14c20dc7d46c915.jpg"
@@ -9889,56 +11127,71 @@ window.MASTER_DATA = {
           "hanja": "柏子仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "양심안신약",
-      "efficacyKo": "양심안신 윤장통편",
-      "efficacyMnem": "백자만드는 장인이 양심가격이니 안심하라며 윤기나는 장독대를 통채로 편하게 볼수있게 해주셨다 / 혈허불면 경계정충 장조변비"
+      ]
     },
     {
       "id": "herb_1789200796566",
       "type": "herb",
+      "order": 249,
       "name": "합환피",
       "hanja": "合歡皮",
-      "category": "해울안신약",
-      "efficacy": "解郁安神 活血消腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "감·평 / 심·간",
+      "efficacyCore": "해울안신, 활혈소종. 심간해울 불면·우울, 타박·골절, 옹종",
+      "cautionDiff": "자귀나무 줄기껍질. 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "합격해서 환호하며 우울증이 풀리고 안심 / 합격한거 환영해, 속에 뭉친거 합격했으니까 이제 풀어, 소종까지"
+        }
+      ],
       "poje": [],
-      "rawHtml": "합환피 해울안신약 - 합격해서 환호하며 우울증이 풀리고 안심",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "해울안신약",
-      "efficacyKo": "해울안신 활혈소종",
-      "efficacyMnem": "합격 환호 우울증 풀리고 안심"
+      "formulas": []
     },
     {
       "id": "herb_1789200796567",
       "type": "herb",
+      "order": 250,
       "name": "영지",
       "hanja": "靈芝",
-      "category": "양심안신약",
-      "efficacy": "補氣安神 止咳平喘",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "감·평 / 심·폐·간·신",
+      "efficacyCore": "보심안신, 지해평천, 보익기혈. 불면, 해천, 허로",
+      "cautionDiff": "실증 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "영지는 양심적이니까 안심해 / [보완] 영지는 심·폐·간·신을 다 보하며 안신·평천"
+        }
+      ],
       "poje": [],
-      "rawHtml": "영지 양심안신약 - 영지는 양심적이니까 안심해",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "양심안신약",
-      "efficacyKo": "보기안신 지해평천",
-      "efficacyMnem": "영지 양심적 안심해"
+      "formulas": []
     },
     {
       "id": "herb_1789200796568",
       "type": "herb",
+      "order": 251,
       "name": "야교등",
       "hanja": "夜交藤",
-      "category": "양심안신약",
-      "efficacy": "養心安神 祛風通絡",
-      "indication": "",
-      "mnemonics": [],
+      "category": "안신약",
+      "subcat": "",
+      "propertyMeridian": "감·미평 / 심·간",
+      "efficacyCore": "양심안신, 거풍통락. 혈허불면, 지체산통, 풍습비통, 피부소양",
+      "cautionDiff": "하수오 줄기. 설사 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "밤에는 다리에 불이 들어오니 안심해 / [보완] 밤에 교차하는 등줄기, 잠과 경락을 같이 푼다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "야교등 양심안신약 - 밤에는 다리에 불이 들어오니 안심해",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -9948,39 +11201,49 @@ window.MASTER_DATA = {
           "hanja": "夜交藤",
           "isProcessed": false
         }
-      ],
-      "subcat": "양심안신약",
-      "efficacyKo": "양심안신 거풍통락",
-      "efficacyMnem": "밤 다리 불 안심해"
+      ]
     },
     {
       "id": "herb_1789200796569",
       "type": "herb",
+      "order": 252,
       "name": "영양각",
       "hanja": "羚羊角",
       "category": "평간식풍약",
-      "efficacy": "平肝息風 清熱解毒 明目",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "함·한 / 간·심",
+      "efficacyCore": "평간식풍, 청간명목, 청열해독. 고열경련, 간양현훈, 목적, 온병신혼·발반",
+      "cautionDiff": "**선전 또는 연말 충복**. 비위허한 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "영양 만점 음식사러 가는곳은 평양 식품마트 감 / 평간식풍 중에 청간명목 청열해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "영양각 평간식풍약 - 영양 만점 음식사러 가는곳은 평양 식품마트 감",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "평간식풍약",
-      "efficacyKo": "평간식풍 청열해독 명목",
-      "efficacyMnem": "영양 만점 음식 평양 식품마트 감"
+      "formulas": []
     },
     {
       "id": "herb_1789200796570",
       "type": "herb",
+      "order": 253,
       "name": "조구등",
       "hanja": "釣鉤藤",
       "category": "평간식풍약",
-      "efficacy": "息風止痙 清熱平肝",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "감·량 / 간·심포",
+      "efficacyCore": "청열평간, 식풍정경. 두통현훈, 소아경풍, 고혈압",
+      "cautionDiff": "**후입**해야 유효성분이 파괴되지 않음",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "평양갈때먹는식품이 마싯고 조크등 / 소아 + 고혈압"
+        }
+      ],
       "poje": [],
-      "rawHtml": "조구등 평간식풍약 - 평양갈때먹는식품이 마싯고 조크등",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-2a82073f5bba7157a28d6d83901b91903d70aa49.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-b9df96f057777a351cb931bad7b5881a4c5ab09c.jpg",
@@ -9994,22 +11257,27 @@ window.MASTER_DATA = {
           "hanja": "鉤藤",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간식풍약",
-      "efficacyKo": "식풍지경 청열평간",
-      "efficacyMnem": "조기축구등번호 7번 선수가 식겁할 풍채로 지고 있는 경기를 캐리한다. 총열골넣었는데 평가는? / 열성동풍, 소아경풍, 간열상항 고혈압"
+      ]
     },
     {
       "id": "herb_1789200796571",
       "type": "herb",
+      "order": 254,
       "name": "천마",
       "hanja": "天麻",
       "category": "평간식풍약",
-      "efficacy": "息風止痙 平肝潛陽",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "감·평 / 간",
+      "efficacyCore": "식풍지경, 평간잠양, 거풍통락. 경련, 현훈두통, 지체마목·비통",
+      "cautionDiff": "식풍과 잠양을 겸해 한열·허실 모두 사용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "천국의 말타고 평양 갈때 식품이 필요해 / 식풍 + 평간잠양, 평양의 대장 천마"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천마 평간식풍약 - 천국의 말타고 평양 갈때 식품이 필요해",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-bfff66ccc4e4700ea45a4fa7393e9a80dd2a4221.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-ce5636e96407e2d39f4b04e1d97b0d6603ff9d13.jpg"
@@ -10029,22 +11297,27 @@ window.MASTER_DATA = {
           "hanja": "天麻",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간식풍약",
-      "efficacyKo": "식풍지경 평간잠양",
-      "efficacyMnem": "하늘을 나는 말의 식겁한 풍채에 놀랄 지경이다. 평택간잠수부양반도 보고 놀라서 연락이 왔다 / 경계추육 지체마목 수족부수 현훈두통"
+      ]
     },
     {
       "id": "herb_1789200796572",
       "type": "herb",
+      "order": 255,
       "name": "백강잠",
       "hanja": "白殭蠶",
       "category": "평간식풍약",
-      "efficacy": "息風止痙 祛風止痛 化痰散結",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "함·신·평 / 간·폐",
+      "efficacyCore": "거풍정경, 화담산결. 소아경풍, 구안와사, 나력, 인후종통·풍진소양",
+      "cautionDiff": "하얗게 굳은 누에",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트 / 식풍약 중에 소아, 백프로 강한 잠"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백강잠 평간식풍약 - 하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-64821e896c3f08bb2205c7df025035733c19d561.jpg"
       ],
@@ -10056,22 +11329,27 @@ window.MASTER_DATA = {
           "hanja": "白殭蠶",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간식풍약",
-      "efficacyKo": "식풍지경 거풍지통 화담산결",
-      "efficacyMnem": "백번 강에 잠수한 사람이 외풍이 심한날 식겁한 풍채로 해경한테 잡힘. 설에 열번 더 할거래 / 간경 작용, 내풍 식풍해경, 외풍 설열, 소아 경풍, 풍열두통"
+      ]
     },
     {
       "id": "herb_1789200796573",
       "type": "herb",
+      "order": 256,
       "name": "전갈",
       "hanja": "全蝎",
       "category": "평간식풍약",
-      "efficacy": "息風止痙 攻毒散結 通絡止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "신·평, **유독** / 간",
+      "efficacyCore": "식풍진경, 통락지통, 공독산결. 경련, 구안와사, 편두통, 나력·옹종",
+      "cautionDiff": "**유독, 임신 금**, 용량 엄수",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트 / 해독+식풍, 식풍약 중에 해독해야하는건 전갈"
+        }
+      ],
       "poje": [],
-      "rawHtml": "전갈 평간식풍약 - 하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-245d3989916585368d9a7106bbc7b65df29c6be2.jpg"
       ],
@@ -10083,39 +11361,49 @@ window.MASTER_DATA = {
           "hanja": "全蝎",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간식풍약",
-      "efficacyKo": "식풍지경 공독산결 통락지통",
-      "efficacyMnem": "식겁한풍채의 놀랄지경인 전갈에게 쏘여서 해독하려고 산걸 꺼내 피가 통하는곳을 잠구고 지통했다"
+      ]
     },
     {
       "id": "herb_1789200796574",
       "type": "herb",
+      "order": 257,
       "name": "오공",
       "hanja": "蜈蚣",
       "category": "평간식풍약",
-      "efficacy": "息風止痙 攻毒散結 通絡止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "신·온, **유독** / 간",
+      "efficacyCore": "식풍진경, 통락지통, 공독산결. 경련, 완고한 두통·비통, 나력·옹종",
+      "cautionDiff": "**유독, 전갈보다 준렬, 임신 금**",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트 / [보완] 오공 지네는 전갈보다 세게 통락지통"
+        }
+      ],
       "poje": [],
-      "rawHtml": "오공 평간식풍약 - 하얗게 굳은 누에 전갈 지네구이 오만게 다 있는 평양 식품마트",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "평간식풍약",
-      "efficacyKo": "식풍지경 공독산결 통락지통",
-      "efficacyMnem": "오공 전갈 지네 평양 식품마트"
+      "formulas": []
     },
     {
       "id": "herb_1789200796575",
       "type": "herb",
+      "order": 258,
       "name": "구인",
       "hanja": "蚯蚓",
       "category": "평간식풍약",
-      "efficacy": "清熱息風 通絡 平喘 利尿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "함·한 / 간·비·방광",
+      "efficacyCore": "청열정경, 통락, 평천, 이뇨. 고열경련, 비통, 폐열천해, 소변불리",
+      "cautionDiff": "지렁이. 비위허한·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "구인 광고를 보고 갔더니 평양 식품마트였다 / [보완] 구인 지렁이는 열·경련·천식·소변을 같이 내린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "구인 평간식풍약 - 구인 광고를 보고 갔더니 평양 식품마트였다",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -10132,41 +11420,51 @@ window.MASTER_DATA = {
           "hanja": "地龍",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간식풍약",
-      "efficacyKo": "청열식풍 통락 평천 이뇨",
-      "efficacyMnem": "구인 광고 평양 식품마트"
+      ]
     },
     {
       "id": "herb_1789200796576",
       "type": "herb",
+      "order": 259,
       "name": "결명자",
       "hanja": "決明子",
-      "category": "본초 분류",
-      "efficacy": "清肝明目 平肝潛陽 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "category": "평간식풍약",
+      "subcat": "평간약",
+      "propertyMeridian": "감·고·함·미한 / 간·대장",
+      "efficacyCore": "청간명목, 윤장통변. 목적종통, 목혼, 변비",
+      "cautionDiff": "목차상 평간식풍에 있으나 실제 축은 청간명목·윤장. 기허설사·저혈압 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "[보완] 결명자는 눈을 결명하게, 장도 윤하게"
+        }
+      ],
       "poje": [],
-      "rawHtml": "결명자 평간식풍약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/스크린샷 2025-12-30 오후 5.34.37.png"
       ],
-      "formulas": [],
-      "subcat": "평간잠양약",
-      "efficacyKo": "청간명목 평간잠양 윤장통편",
-      "efficacyMnem": "윤석열이랑 같이 나오는 장면은 통편집 / 결국 유명해진 청담동간 유명 목사님과 평택간 잠수하는 양반 (간열·풍열 목적종통, 간양상항 두목현량, 열결 장조변비)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796577",
       "type": "herb",
+      "order": 260,
       "name": "석결명",
       "hanja": "石決明",
       "category": "평간잠양약",
-      "efficacy": "平肝潛陽 清肝明目",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "함·한 / 간",
+      "efficacyCore": "평간잠양, 청간명목. 간양현훈, 목적, 목혼·예장",
+      "cautionDiff": "전복 껍데기, **선전**. 비위허한·식욕부진 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "전복 껍질 주워 온 평택 간 잠수부 양반 / 잠양약 중에 명목, 결명"
+        }
+      ],
       "poje": [],
-      "rawHtml": "석결명 평간잠양약 - 전복 껍질(석결명) 주워 온 평택 간 잠수부 양반",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-15d6f17f195c90886ede2ef23672db2886dd328b.jpg"
       ],
@@ -10178,22 +11476,27 @@ window.MASTER_DATA = {
           "hanja": "石決明",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간잠양약",
-      "efficacyKo": "평간잠양 청간명목",
-      "efficacyMnem": "전복 껍질 평택 간 잠수부 양반"
+      ]
     },
     {
       "id": "herb_1789200796578",
       "type": "herb",
+      "order": 261,
       "name": "모려",
       "hanja": "牡蠣",
       "category": "평간잠양약",
-      "efficacy": "平肝潛陽 軟堅散結 收斂固澀 制酸止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "함·삽·미한 / 간·담·신",
+      "efficacyCore": "평간잠양, 연견산결, 수렴고삽, 제산지통. 현훈, 나력·담핵, 유정·붕루·자한, 위통탄산",
+      "cautionDiff": "굴 껍데기, **선전**. 생용은 잠양·연견, 단용은 수렴·제산",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "평택간잠수부양반이 잠수해서 따온 굴껍질 / 연견이가 산거야, 제가 산지도, 누가샀는지 몰라"
+        }
+      ],
       "poje": [],
-      "rawHtml": "모려 평간잠양약 - 평택간잠수부양반이 잠수해서 따온 굴껍질",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-61982536d4b3ca8f02c56f71303728393405c40f.jpg"
       ],
@@ -10226,22 +11529,27 @@ window.MASTER_DATA = {
           "hanja": "牡蠣",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간잠양약",
-      "efficacyKo": "평간잠양 연견산결 수렴고삽 제산지통",
-      "efficacyMnem": "평택간잠수부양반이 연예인과 견학가서 산더미 결제 모려 수령하고 삽시간에 다 먹어치우고 제가 산거예요 지갑 통통~"
+      ]
     },
     {
       "id": "herb_1789200796579",
       "type": "herb",
+      "order": 262,
       "name": "진주",
       "hanja": "珍珠",
       "category": "평간잠양약",
-      "efficacy": "鎮心定驚 清肝明目 解毒生肌",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "감·함·한 / 심·간",
+      "efficacyCore": "진심안신, 명목소예, 해독생기. 경계실면, 목적예장, 창양불렴",
+      "cautionDiff": "**연말 충복·외용**, 전탕보다 분말. 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "바다 깊이 잠수해 진주 건져 올린 평택 간 잠수부 양반 / [보완] 진주는 안신·명목·생기 세 가지"
+        }
+      ],
       "poje": [],
-      "rawHtml": "진주 평간잠양약 - 바다 깊이 잠수해 진주 건져 올린 평택 간 잠수부 양반",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -10251,22 +11559,27 @@ window.MASTER_DATA = {
           "hanja": "珍珠",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간잠양약",
-      "efficacyKo": "진심정경 청간명목 해독생肌",
-      "efficacyMnem": "바다 깊이 잠수 진주 평택 간 잠수부 양반"
+      ]
     },
     {
       "id": "herb_1789200796580",
       "type": "herb",
+      "order": 263,
       "name": "대자석",
       "hanja": "代赭石",
       "category": "평간잠양약",
-      "efficacy": "平肝潛陽 降逆止嘔 涼血止血",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "고·한 / 간·심·폐",
+      "efficacyCore": "평간잠양, 강역지구, 양혈지혈. 현훈, 애기·구역·천식, 토혈·육혈·붕루",
+      "cautionDiff": "광물이라 **선전**. 임신 신중, 비위허한 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "평택간 잠수부 양반 대단한 자식 / [보완] 대자석은 위로 치미는 기와 피를 아래로 누른다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "대자석 평간잠양약 - 평택간 잠수부 양반 대단한 자식",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -10283,41 +11596,51 @@ window.MASTER_DATA = {
           "hanja": "代赭石",
           "isProcessed": false
         }
-      ],
-      "subcat": "평간잠양약",
-      "efficacyKo": "평간잠양 강역지구 량혈지혈",
-      "efficacyMnem": "대단한 자식 평택 간 잠수부 양반"
+      ]
     },
     {
       "id": "herb_1789200796581",
       "type": "herb",
+      "order": 264,
       "name": "백질려",
       "hanja": "白蒺藜",
       "category": "평간잠양약",
-      "efficacy": "平肝潛陽 疏肝解郁 祛風明目 祛風止癢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "평간약",
+      "propertyMeridian": "신·고·미온, 소독 / 간",
+      "efficacyCore": "평간소간, 거풍명목. 간양현훈, 간울협통, 목적, 풍진소양",
+      "cautionDiff": "기혈허약·임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오빠 돈많이 벌잖아 백사줘 하는 여친한테 질린 평택 간 잠수부 양반 / 백사달라는 말 질려, 무슨 명목으로 사달라는거야, 그런말 이제 지양해"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백질려 평간잠양약 - 오빠 돈많이 벌잖아 백사줘 하는 여친한테 ㅈㄴ 질린평택 간 잠수부 양반",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-c2c0236efeea094df52c74228bdb167e9fb77a74.jpg"
       ],
-      "formulas": [],
-      "subcat": "평간잠양약",
-      "efficacyKo": "평간잠양 소간해울 거풍명목 거풍지양",
-      "efficacyMnem": "평택간 잠수부양반이랑 소간먹으며 해장하며 울컥 그거 명목상으론 바람이야 그거 바람은 이제 지양하자 질린다 질려"
+      "formulas": []
     },
     {
       "id": "herb_1789200796582",
       "type": "herb",
+      "order": 265,
       "name": "석창포",
       "hanja": "石菖蒲",
       "category": "개규약",
-      "efficacy": "開竅寧神 化濕和胃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·고·온 / 심·위",
+      "efficacyCore": "개규활담, 화습개위, 성신익지. 담몽심규 신혼, 건망·이명, 완복창통·설사",
+      "cautionDiff": "음허양항·다한·정활 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "창석이푸푸냄새에 코가 개규됨 / 개규 + 화습"
+        }
+      ],
       "poje": [],
-      "rawHtml": "석창포 개규약 - 창석이푸푸냄새에 코가 개규됨",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-bebe45ddc5b83a9bbde9b395685005d1d94adfd5.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-86768313c3d67c22f28fecbe778de887a093b226.jpg",
@@ -10338,22 +11661,27 @@ window.MASTER_DATA = {
           "hanja": "菖蒲",
           "isProcessed": false
         }
-      ],
-      "subcat": "개규약",
-      "efficacyKo": "개규영신 화습화위",
-      "efficacyMnem": "개그맨 어린 신입 창석이(영신) 하.. 습 … 하… 위로 올릴까?(1군) / 담습몽폐 신지혼미, 습탁중조 완비부기 금구하리"
+      ]
     },
     {
       "id": "herb_1789200796583",
       "type": "herb",
+      "order": 266,
       "name": "사향",
       "hanja": "麝香",
       "category": "개규약",
-      "efficacy": "開竅醒神 活血散結 止痛 催產",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·온 / 심·비",
+      "efficacyCore": "개규성신, 활혈통경, 소종지통, 최산. 신혼경궐, 경폐·징가, 옹종, 난산",
+      "cautionDiff": "**임신 금**. 환산·충복, 전탕 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "죽은사람의 향기를 맡으니 코가 뻥 뚫림 / 최산 출산촉진, 최선을 다했지만 사향 죽음의 냄새가 온다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "사향 개규약 - 죽은사람의 향기를 맡으니 코가 뻥 뚫림",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-10c713b233dad35de35c25c3104749bda0c7999b.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-5550917c577390c191d6f0aba40e4383f0cd9c8d.jpg",
@@ -10382,22 +11710,27 @@ window.MASTER_DATA = {
           "hanja": "麝香",
           "isProcessed": false
         }
-      ],
-      "subcat": "개규약",
-      "efficacyKo": "개규성신 활혈산결 지통 최산",
-      "efficacyMnem": "개규맨 성신여대 행사 사양합니다 지갑 텅텅 비는거 사양합니다 최산 배드 챌린지 사양합니다 산걸 활활 태우는거 사양합니다 정신혼미 사양합니다 / 사기가 심규를 몽폐, 심복폭통 질타손상"
+      ]
     },
     {
       "id": "herb_1789200796584",
       "type": "herb",
+      "order": 267,
       "name": "빙편",
       "hanja": "氷片",
       "category": "개규약",
-      "efficacy": "開竅醒神 清熱止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·고·미한 / 심·비·폐",
+      "efficacyCore": "개규성신, 청열지통. 열병신혼, 목적·인후종통·구창",
+      "cautionDiff": "용뇌·합성빙편. **임신 금**, 환산·외용, 전탕 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "아이스크림이 너무 시원해서 눈이 뜨였다 / [보완] 빙편은 차갑게 열어 청열지통, 사향은 따뜻하게 열어 활혈통경"
+        }
+      ],
       "poje": [],
-      "rawHtml": "빙편 개규약 - 아이스크림이 너무 시원해서 눈이 뜨였다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-9cba4b5b50c8c35e5f8a26266cd4a5824acb5ee9.jpg"
       ],
@@ -10423,22 +11756,27 @@ window.MASTER_DATA = {
           "hanja": "龍腦",
           "isProcessed": false
         }
-      ],
-      "subcat": "개규약",
-      "efficacyKo": "개규성신 청열지통",
-      "efficacyMnem": "빙수맛집 편의점에서 개규맨 성신여대 행사후에 청하열병먹고 지통 … 너무 힘들었어… / 신지경궐 인후종통 구창 창양종독"
+      ]
     },
     {
       "id": "herb_1789200796585",
       "type": "herb",
+      "order": 268,
       "name": "소합향",
       "hanja": "蘇合香",
       "category": "개규약",
-      "efficacy": "開竅辟穢 止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·온 / 심·비",
+      "efficacyCore": "개규벽예, 온산지통, 개울활담. 한폐신혼, 흉복냉통",
+      "cautionDiff": "열병신혼·음허화왕 신중, 임신 신중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "소나무 합판의 향기에 코가 뚫림 / 개규약 중 방향, 소나무향으로"
+        }
+      ],
       "poje": [],
-      "rawHtml": "소합향 개규약 - 소나무 합판의 향기에 코가 뚫림",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -10448,22 +11786,27 @@ window.MASTER_DATA = {
           "hanja": "蘇合香",
           "isProcessed": false
         }
-      ],
-      "subcat": "개규약",
-      "efficacyKo": "개규벽예 지통",
-      "efficacyMnem": "소나무 합판 향 코 뻥 개규"
+      ]
     },
     {
       "id": "herb_1789200796586",
       "type": "herb",
+      "order": 269,
       "name": "안식향",
       "hanja": "安息香",
-      "category": "개규약 온개약",
-      "efficacy": "開竅辟穢 行氣活血 止痛",
-      "indication": "",
-      "mnemonics": [],
+      "category": "개규약",
+      "subcat": "",
+      "propertyMeridian": "신·고·평 / 심·비",
+      "efficacyCore": "개규청신, 행기활혈, 지통. 신혼, 흉복통, 산후혈훈",
+      "cautionDiff": "음허화왕 금",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "음식안시켰는데 냄새가 킁킁 하며 콧구멍열림 / [보완] 안식향은 안심하고 쉬게 행기활혈까지"
+        }
+      ],
       "poje": [],
-      "rawHtml": "안식향 개규약 온개약 - 음식안시켰는데 냄새가 킁킁 하며 콧구멍열림",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -10473,58 +11816,73 @@ window.MASTER_DATA = {
           "hanja": "安息香",
           "isProcessed": false
         }
-      ],
-      "subcat": "온개약 개규약",
-      "efficacyKo": "개규벽예 행기활혈 지통",
-      "efficacyMnem": "음식 안 시켜도 냄새 콧구멍 개규"
+      ]
     },
     {
       "id": "herb_1789200796587",
       "type": "herb",
+      "order": 270,
       "name": "섬수",
       "hanja": "蟾酥",
       "category": "개규약",
-      "efficacy": "解毒消腫 開竅止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·온, **유독** / 심",
+      "efficacyCore": "개규성신, 해독소종, 강심지통. 신혼, 옹저정창, 인후종통",
+      "cautionDiff": "**유독, 임신 금**, 과량 시 심독성. 외용 시 피부·눈 자극",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "삼수를 하니 눈이 뜨여 통달하게 됐다 / [보완] 섬수는 두꺼비 독이라 개규·해독·강심, 과하면 심장이 위험"
+        }
+      ],
       "poje": [],
-      "rawHtml": "섬수 개규약 - 삼수를 하니 눈이 뜨여(개규) 통달하게 됐다",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "개규약",
-      "efficacyKo": "해독소종 개규지통",
-      "efficacyMnem": "삼수 눈 뜨여 통달 개규"
+      "formulas": []
     },
     {
       "id": "herb_1789200796588",
       "type": "herb",
+      "order": 271,
       "name": "장뇌",
       "hanja": "樟腦",
       "category": "개규약",
-      "efficacy": "祛濕殺蟲 溫散止痛 開竅辟穢",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·열, **유독** / 심",
+      "efficacyCore": "개규벽예, 온산지통, 제습살충. 신혼, 완복냉통, 개선·습창",
+      "cautionDiff": "**유독, 임신·기허 금**. 내복 신중, 주로 외용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "장난으로 뇌냄새를 맡았다가 콧구멍이 뚫렸다 / 살충온산지통, 온산에서 벌레를 뇌에 넣고 왔네"
+        }
+      ],
       "poje": [],
-      "rawHtml": "장뇌 개규약 - 장난으로 뇌냄새를 맡았다가 콧구멍이 뚫렸다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-4de412381ec5773e85633d42e628dc25aea972aa.jpg"
       ],
-      "formulas": [],
-      "subcat": "개규약",
-      "efficacyKo": "제습살충 온산지통 개규벽예",
-      "efficacyMnem": "걔 그 벽에 있는 장롱에 뇌물 숨겨놨어. 온산에 지 통장도 숨겨놨는데 제습하고 살충하고 찾아봐 / 온산지통(인후종통 창양종독), 개규벽예(신혼경궐)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796589",
       "type": "herb",
+      "order": 272,
       "name": "인삼",
       "hanja": "人蔘",
-      "category": "보익 보기약",
-      "efficacy": "大補元氣 補脾益肺 生津止渴 安神益智",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보기약",
+      "subcat": "",
+      "propertyMeridian": "감·미고, 미온 / 비·폐·심",
+      "efficacyCore": "대보원기, 보비익폐, 생진, 안신. 기탈·비폐기허·진액손상·심계실면",
+      "cautionDiff": "실열·음허화왕 주의, 여로 배합금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "너무 당연함 / 대보원기, 비폐 보비익폐. [보완] 사람(人) 셋(蔘)이 쓰러진 원기를 일으켜 비·폐·심을 다 받친다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "인삼 보익 보기약 - 너무 당연함",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-af4a0dc0e2aba6d38830ca24e0bbce2d2e1f8664.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-7cee9718703c68c0ece6ef27dfcd41da9e540c3d.jpg"
@@ -10789,22 +12147,27 @@ window.MASTER_DATA = {
           "hanja": "人參",
           "isProcessed": false
         }
-      ],
-      "subcat": "보기약",
-      "efficacyKo": "대보원기 보비익폐 생진지갈 안신증지",
-      "efficacyMnem": "대보원기 보기약 너무 당연함 / 모든 기허 병증, 비위기허 폐기불족 심신부안"
+      ]
     },
     {
       "id": "herb_1789200796590",
       "type": "herb",
+      "order": 273,
       "name": "백출",
       "hanja": "白朮",
-      "category": "보익 보기약",
-      "efficacy": "補氣健脾 燥濕利水 止汗 安胎",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보기약",
+      "subcat": "",
+      "propertyMeridian": "감·고, 온 / 비·위",
+      "efficacyCore": "보기건비, 조습이수, 지한, 안태. 비허설사·수종·자한·태동불안",
+      "cautionDiff": "음허내열·진액부족 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백번출제된 문제 보기를 다 외웠어 이제 / 보기약 중에 백점 출신은 안태워 버스에. [보완] 백점=안태, 출제=조습이수·지한"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백출 보익 보기약 - 백번출제된 문제 보기를 다 외웠어 이제",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-b0819ce71a4664029c8a15211c00c67d36882d4b.jpg"
       ],
@@ -11061,22 +12424,27 @@ window.MASTER_DATA = {
           "hanja": "白朮",
           "isProcessed": false
         }
-      ],
-      "subcat": "보기약",
-      "efficacyKo": "보기건비 조습이수 지한 안태",
-      "efficacyMnem": "올백 출신 학생 이랑 볼건데 이건 비밀이다. 조기학습을 이수한 친구야. 지한이는 안태웠어. (경쟁자라)"
+      ]
     },
     {
       "id": "herb_1789200796591",
       "type": "herb",
+      "order": 274,
       "name": "황기",
       "hanja": "黃芪",
-      "category": "보익 보기약",
-      "efficacy": "補氣升陽 益衛固表 托瘡生肌 利水消腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보기약",
+      "subcat": "",
+      "propertyMeridian": "감, 미온 / 비·폐",
+      "efficacyCore": "보기승양, 익위고표, 이수소종, 탁창생기. 기허하함·자한·수종·창양불렴",
+      "cautionDiff": "표실사성·음허양항 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "황당한 기행을 보기 / 보기승양, 익산에서 위고비 맞고 이수퇴종 오줌싸는 황당한 기행"
+        }
+      ],
       "poje": [],
-      "rawHtml": "황기 보익 보기약 - 황당한 기행을 보기",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-c99b596e75a052cde37fad5b48236a0d71151d7d.jpg"
       ],
@@ -11179,41 +12547,51 @@ window.MASTER_DATA = {
           "hanja": "黃芪",
           "isProcessed": false
         }
-      ],
-      "subcat": "보기약",
-      "efficacyKo": "보기승양 익위고표 탁창생기 이수퇴종",
-      "efficacyMnem": "황금기차 탑승 하는데 보기 승차 양보하는거. 익산에 위고비 처방 선착순 표받으러 기차탐. 딱 창석이가 생각남. 이수역에서 퇴근 종치자마자 창석이 옴 / 창상 사용"
+      ]
     },
     {
       "id": "herb_1789200796592",
       "type": "herb",
+      "order": 275,
       "name": "당삼",
       "hanja": "黨蔘",
-      "category": "보익 보기약",
-      "efficacy": "補中益氣 健脾益肺",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보기약",
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 비·폐",
+      "efficacyCore": "보기건비, 양혈생진. 비폐기허·기혈양허·진액부족",
+      "cautionDiff": "인삼보다 약해 중증 기탈에는 부족",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "보기중에 당연히 삼번으로 찍어야지 / 보기건비 인삼대체"
+        }
+      ],
       "poje": [],
-      "rawHtml": "당삼 보익 보기약 - 보기중에 당연히 삼번으로 찍어야지",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-a71c11bbc7577392393d8ca101f0147af25424ad.jpg"
       ],
-      "formulas": [],
-      "subcat": "보기약",
-      "efficacyKo": "보중익기 건비익폐",
-      "efficacyMnem": "당연히 3번 찍기 보기약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796593",
       "type": "herb",
+      "order": 276,
       "name": "백편두",
       "hanja": "白扁豆",
       "category": "보기약",
-      "efficacy": "健脾化中 消暑化濕",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 미온 / 비·위",
+      "efficacyCore": "건비화습, 소서. 비허습체·설사·서습토사",
+      "cautionDiff": "생용은 독성 우려, 볶아 쓰는 경우가 많음",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "영화를 하루에 백편두 보기 가능. [보완] 백편 영화 보며 더위(소서) 식히고 비위 습을 말린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백편두 보기약 - 영화를 하루에 백편두 보기 가능",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-f1d4e3dd22647fce179cb09db08c2c41bcb13ee7.jpg"
       ],
@@ -11232,22 +12610,27 @@ window.MASTER_DATA = {
           "hanja": "白扁豆",
           "isProcessed": false
         }
-      ],
-      "subcat": "보기약",
-      "efficacyKo": "건비화중 소서화습",
-      "efficacyMnem": "소설 백편두 읽을수있어 소설 서점에서 화려한 습작을 찾았다. 건비화중 그건 비밀스럽게 영화화 중이다."
+      ]
     },
     {
       "id": "herb_1789200796594",
       "type": "herb",
+      "order": 277,
       "name": "감초",
       "hanja": "甘草",
-      "category": "보익 보기약",
-      "efficacy": "補脾益氣 潤肺止咳 緩急止痛 清熱解毒 調和諸藥",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보기약",
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 심·폐·비·위",
+      "efficacyCore": "보기보중, 청열해독, 거담지해, 완급지통, 조화약성",
+      "cautionDiff": "감수·대극·원화·해조 배합금기, 장기복용 부종·고혈압 주의. 생용 해독, 자용 보중",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "감춰둔거 꺼내 ‘보기’. [보완] 감초는 약들 사이를 감싸 조화시키는 중재자"
+        }
+      ],
       "poje": [],
-      "rawHtml": "감초 보익 보기약 - 감춰둔거 꺼내 ‘보기’",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-defc0766825fd3f692b33c8aa600e536a2b29418.jpg"
       ],
@@ -11959,22 +13342,27 @@ window.MASTER_DATA = {
           "hanja": "甘草",
           "isProcessed": false
         }
-      ],
-      "subcat": "보기약",
-      "efficacyKo": "보비익기 윤폐지해 완급지통 청열해독",
-      "efficacyMnem": "(자리)보러 비행기타고 익산 기행 윤 폐지해 완전 급하게 지갑 텅비었어 계약하느라"
+      ]
     },
     {
       "id": "herb_1789200796595",
       "type": "herb",
+      "order": 278,
       "name": "대조",
       "hanja": "大棗",
       "category": "보기약",
-      "efficacy": "補中益氣 養血安神",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 비·위",
+      "efficacyCore": "보중익기, 양혈안신, 완하약성. 비허·혈허·장조불면",
+      "cautionDiff": "습성중만·적체 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "보기들을 대조해서 정답을 골라봐~ / 보기약중에 안신까지, 돈대줘 걱정마"
+        }
+      ],
       "poje": [],
-      "rawHtml": "대조 보기약 - 보기들을 대조해서 정답을 골라봐~",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -12201,41 +13589,51 @@ window.MASTER_DATA = {
           "hanja": "大棗",
           "isProcessed": false
         }
-      ],
-      "subcat": "보기약",
-      "efficacyKo": "보중익기 양혈안신",
-      "efficacyMnem": "보기 대조해서 정답 보기약"
+      ]
     },
     {
       "id": "herb_1789200796596",
       "type": "herb",
+      "order": 279,
       "name": "봉밀",
       "hanja": "蜂蜜",
       "category": "보기약",
-      "efficacy": "補中 緩急止痛 潤肺止咳 潤腸通便 解毒",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 폐·비·대장",
+      "efficacyCore": "보중, 윤폐지해, 활장통변, 해독. 폐조해수·장조변비",
+      "cautionDiff": "습체·설사 주의, 영아 보툴리누스 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "봉지 밀봉한거 열어 ‘보기’ / 윤폐·활장통편(미끌미끌), 해독은 벌독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "봉밀 보기약 - 봉지 밀봉한거 열어 ‘보기’",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-a74b0091e5bab2f4e0b70744ef7e59622f90d954.jpg"
       ],
-      "formulas": [],
-      "subcat": "보기약",
-      "efficacyKo": "보중 완급지통 윤폐지해 활장통편 해독",
-      "efficacyMnem": "꿀로 만든 윤활제 보는중 완급지통 완급조절해서 안아프게 윤폐지해 윤활제는 폐지해 꿀나오니 활장통편 해독"
+      "formulas": []
     },
     {
       "id": "herb_1789200796597",
       "type": "herb",
+      "order": 280,
       "name": "녹용",
       "hanja": "鹿茸",
-      "category": "보익 보양약",
-      "efficacy": "補腎陽 益精血 強筋骨",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "감·함, 온 / 간·신",
+      "efficacyCore": "보신장양, 익정혈, 강근골, 조충임, 탁창. 신양허·정혈부족·요슬무력",
+      "cautionDiff": "음허양항·실열·출혈 주의, 소량부터",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "너무 당연함. [보완] 어린 뿔(茸)이 자라듯 정혈·근골을 키우는 보양 대표"
+        }
+      ],
       "poje": [],
-      "rawHtml": "녹용 보익 보양약 - 너무 당연함",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-98233f9f3de9cbc18b7cf2acbdcc017b8af4b6f8.jpg"
       ],
@@ -12247,73 +13645,93 @@ window.MASTER_DATA = {
           "hanja": "鹿茸",
           "isProcessed": false
         }
-      ],
-      "subcat": "보양약",
-      "efficacyKo": "보신양 익정혈 강근건골",
-      "efficacyMnem": "사슴님이 보신 양은 익산 정통 혈통입니다. 강근건골로 유명합니다(결정사)"
+      ]
     },
     {
       "id": "herb_1789200796598",
       "type": "herb",
+      "order": 281,
       "name": "녹각",
       "hanja": "鹿角",
-      "category": "보익 보양약",
-      "efficacy": "溫腎陽 強筋骨 活血消腫",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "함, 온 / 간·신",
+      "efficacyCore": "보신장양, 활혈소종. 신양허·창양·유옹",
+      "cautionDiff": "녹용보다 보양은 약하고 소종 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "너무 당연함. [보완] 다 자란 뿔(角)은 키우기보다 뭉친 종기를 흩는다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "녹각 보익 보양약 - 너무 당연함",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "온신양 강근골 활혈소종",
-      "efficacyMnem": "녹용 녹각 너무 당연함"
+      "formulas": []
     },
     {
       "id": "herb_1789200796599",
       "type": "herb",
+      "order": 282,
       "name": "녹각교",
       "hanja": "鹿角膠",
-      "category": "보익 보양약",
-      "efficacy": "溫補肝腎 益精養血",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "감·함, 온 / 간·신",
+      "efficacyCore": "보신장양, 익정양혈, 지혈. 신양허·정혈부족·허한성 출혈",
+      "cautionDiff": "자니해 비위허약·담습 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "녹용 녹각 녹각교. [보완] 아교(膠)처럼 붙여 정혈을 채우고 피를 멈춘다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "녹각교 보익 보양약 - 녹용 녹각 녹각교",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "온보간신 익정양혈",
-      "efficacyMnem": "녹용 녹각 녹각교 보양약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796600",
       "type": "herb",
+      "order": 283,
       "name": "녹각상",
       "hanja": "鹿角霜",
       "category": "보양약",
-      "efficacy": "溫腎助陽 收斂止血",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "함, 온 / 간·신",
+      "efficacyCore": "보신조양, 익정, 수렴지혈. 신양허·붕루·대하",
+      "cautionDiff": "녹각교 추출 후 잔사로 보익력은 약함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "서리 맞은 사슴뿔까지 죄다 최고급 보양식. [보완] 서리(霜)처럼 남은 찌꺼기라 약하게 수렴"
+        }
+      ],
       "poje": [],
-      "rawHtml": "녹각상 보양약 - 서리 맞은 사슴뿔까지 죄다 최고급 보양식",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "온신조양 수렴지혈",
-      "efficacyMnem": "녹용, 녹각, 녹각교에 이어 서리 맞은 사슴뿔(녹각상)까지 죄다 최고급 보양식(보양약)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796601",
       "type": "herb",
+      "order": 284,
       "name": "파극천",
       "hanja": "巴戟天",
       "category": "보양약",
-      "efficacy": "補腎助陽 祛風除濕",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·신, 미온 / 신·간",
+      "efficacyCore": "보신장양, 거풍습, 강근골. 신양허·요슬냉통·풍습비통",
+      "cautionDiff": "음허화왕·습열 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "파국인 부부관계도 천국을 보여주는 보양식 / 보양 한 부부사이 너무 뜨거워 제습기틀어야해"
+        }
+      ],
       "poje": [],
-      "rawHtml": "파극천 보양약 - 파국인 부부관계도 천국을 보여주는 보양식",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-12c3df3a6a390990d80bf0bfd73c98bb3249a4f2.jpg"
       ],
@@ -12332,22 +13750,27 @@ window.MASTER_DATA = {
           "hanja": "巴戟天",
           "isProcessed": false
         }
-      ],
-      "subcat": "보양약",
-      "efficacyKo": "보신조양 거풍제습",
-      "efficacyMnem": "보온 신발 조은 양말 에 바람 막고 제습기 안틀면 태풍오면 파국이다 / 신경 작용, 신양 온보, 근골강장, 신허 풍습 요슬비통"
+      ]
     },
     {
       "id": "herb_1789200796602",
       "type": "herb",
+      "order": 285,
       "name": "육종용",
       "hanja": "肉蓯蓉",
-      "category": "보익 보양약",
-      "efficacy": "補腎陽 益精血 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "감·함, 온 / 신·대장",
+      "efficacyCore": "보신장양, 윤장통변. 신양허·정혈부족·장조변비",
+      "cautionDiff": "설사·음허화왕 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "보양을 위해 복날에는 꼭 고기를 종용한다 / 보신 양들은 정통혈통 들만 종용합니다 양고기집전문, 육종용이니까 윤장통변"
+        }
+      ],
       "poje": [],
-      "rawHtml": "육종용 보익 보양약 - 보양을 위해 복날에는 꼭 고기를 종용한다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-5309e64a5926f230edd525a40838346003c09858.jpg"
       ],
@@ -12380,41 +13803,51 @@ window.MASTER_DATA = {
           "hanja": "肉蓯蓉",
           "isProcessed": false
         }
-      ],
-      "subcat": "보양약",
-      "efficacyKo": "보신양익정혈 윤장통변",
-      "efficacyMnem": "육류 섭취 종용 보신양익정혈 (고기를 사러온거) 그래야 윤장통변한다 / 신양부족 양위부잉 요슬랭통 근골연약 장조편비"
+      ]
     },
     {
       "id": "herb_1789200796603",
       "type": "herb",
+      "order": 286,
       "name": "음양곽",
       "hanja": "淫羊藿",
       "category": "보양약",
-      "efficacy": "補腎壯陽 祛風除濕",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·감, 온 / 간·신",
+      "efficacyCore": "보신장양, 거풍습, 강근골. 신양허·요슬무력·풍습비통",
+      "cautionDiff": "음허화왕 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "저 음탕한 양 좀 봐 보양을 얼마나 많이 하길래 저렇게 음탕한거야 / 소경림경 치료"
+        }
+      ],
       "poje": [],
-      "rawHtml": "음양곽 보양약 - 저 음탕한 양 좀 봐 보양을 얼마나 많이 하길래 저렇게 음탕한거야",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-37ef0e96870bd5d5dc4775e21c6d6154c55a963b.jpg"
       ],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보신장양 거풍제습",
-      "efficacyMnem": "보신 하러 장어 양껏 먹고 음양의 기운 충전 / 신양부족 남자 양위부육 여자 자궁발육부전 풍한비통 풍한습비"
+      "formulas": []
     },
     {
       "id": "herb_1789200796604",
       "type": "herb",
+      "order": 287,
       "name": "두충",
       "hanja": "杜仲",
-      "category": "보익 보양약",
-      "efficacy": "補肝腎 強筋骨 安胎",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 간·신",
+      "efficacyCore": "보간신, 강근골, 안태. 간신부족 요슬산연·태동불안",
+      "cautionDiff": "음허화왕 주의, 볶으면 성분 용출 증가",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "양의 머리에 벌레가 꼬이는거 봐바. [보완] 두충 껍질 실타래가 허리·태를 붙잡아 안태"
+        }
+      ],
       "poje": [],
-      "rawHtml": "두충 보익 보양약 - 양의 머리에 벌레가 꼬이는거 봐바",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-73e7da6c7b01be7ffa9ddbfc341f85d511c324c5.jpg"
       ],
@@ -12454,43 +13887,53 @@ window.MASTER_DATA = {
           "hanja": "杜仲",
           "isProcessed": false
         }
-      ],
-      "subcat": "보양약",
-      "efficacyKo": "보간신 강근골 안태",
-      "efficacyMnem": "두 충신은 간신을 보고 강한 근육과 뼈밖에 없는 바보는 안태워야한다고 조언했다 / 요슬산통 근골무력 임신루혈 태동불안"
+      ]
     },
     {
       "id": "herb_1789200796605",
       "type": "herb",
+      "order": 288,
       "name": "속단",
       "hanja": "續斷",
       "category": "보양약",
-      "efficacy": "補肝腎 安胎止漏 活血 續筋骨",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고·신, 미온 / 간·신",
+      "efficacyCore": "보간신, 속근골, 조혈맥, 안태지루. 요슬산연·질타손상·붕루태루",
+      "cautionDiff": "풍습열비 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "속도 단속 도 피해가는 속도위반 한 커플 보양 비결은 / 안태지루, 속근골 - 속단 속속"
+        }
+      ],
       "poje": [],
-      "rawHtml": "속단 보양약 - 속도 단속 도 피해가는 속도위반 한 커플 보양 비결은",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-d356026b0dda31e4fd5fbf8dd40fc8c91406768a.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-6be60c5f1cf9de32bce93823e6fe5c2de7ec4049.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-a0b2951696d5cc6ea300f91c4811562ad890f26b.jpg"
       ],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보간신 안태지루 활혈 속근골",
-      "efficacyMnem": "간신을 보고 안태우면 지루할것이라고 활발한 젊은 피가 필요하다고 속은걸 / 충임부고 태루하혈 오배산통 족슬무력 외상성 근골손상"
+      "formulas": []
     },
     {
       "id": "herb_1789200796606",
       "type": "herb",
+      "order": 289,
       "name": "익지인",
       "hanja": "益智仁",
-      "category": "보익 보양약",
-      "efficacy": "溫脾開胃攝涎 溫腎固精 縮尿",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 비·신",
+      "efficacyCore": "온비지사, 섭연, 온신축뇨·고정. 비신양허 설사·유뇨·뇨빈",
+      "cautionDiff": "음허화왕·습열 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "익산 지인이 인삼 줌 보양하라고 / 지인. [보완] 지인(智仁)이 침·소변 새는 걸 지혜롭게 막는다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "익지인 보익 보양약 - 익산 지인이 인삼 줌 보양하라고",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-c67c02c7ff74f25374b6adccaff24fdddb7cc51a.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-802cccc8e92e78ec9c2d24fe0aa7b01843ead664.jpg"
@@ -12503,56 +13946,71 @@ window.MASTER_DATA = {
           "hanja": "益智仁",
           "isProcessed": false
         }
-      ],
-      "subcat": "보양약",
-      "efficacyKo": "온비개위섭연 온신고정 축뇨",
-      "efficacyMnem": "익산 지인이 온통 비계만 위에 있는걸 보고 섭섭해연 이라고 함. 온통 신고정신이 투철 … 지인 손절한거 축하요 / 비위허한 설사 완복랭통 구다타연, 신서 유닉유정 붕중루혈"
+      ]
     },
     {
       "id": "herb_1789200796607",
       "type": "herb",
+      "order": 290,
       "name": "선모",
       "hanja": "仙茅",
       "category": "보양약",
-      "efficacy": "補腎壯陽 祛風除濕",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 열, 유독 / 신·간",
+      "efficacyCore": "온신장양, 거한습, 강근골. 신양허·요슬냉통·한습비통",
+      "cautionDiff": "독성·조열 강해 음허화왕 금기, 과량 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "신선들이 지리산 풀밭에서 캐먹고 기운 펄펄 낸다는 신선 보양식"
+        }
+      ],
       "poje": [],
-      "rawHtml": "선모 보양약 - 신선들이 지리산 풀밭에서 캐먹고 기운 펄펄 낸다는 신선 보양식",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보신장양 거풍제습",
-      "efficacyMnem": "신선 보양식 거풍제습"
+      "formulas": []
     },
     {
       "id": "herb_1789200796608",
       "type": "herb",
+      "order": 291,
       "name": "호로파",
       "hanja": "葫蘆巴",
-      "category": "보익 보양약",
-      "efficacy": "溫腎助陽 祛寒止痛",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "고, 온 / 신",
+      "efficacyCore": "온신조양, 산한지통. 신양허·한산복통·요슬냉통",
+      "cautionDiff": "음허화왕·습열 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "호로(호로자식 소리 듣던 놈이) 파(파스를 부모님께 붙여드리고), 보양식 대접하며 따뜻하게 효도함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "호로파 보익 보양약 - 호로(호로자식 소리 듣던 놈이) 파(파스를 부모님께 붙여드리고), 보양식(보양) 대접하며 따뜻하게 효도함",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "온신조양 거한지통",
-      "efficacyMnem": "호로자식 파스 부모님 보양식"
+      "formulas": []
     },
     {
       "id": "herb_1789200796609",
       "type": "herb",
+      "order": 292,
       "name": "보골지",
       "hanja": "補骨脂",
-      "category": "본초 분류",
-      "efficacy": "補腎壯陽 固精縮尿 溫脾止瀉",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "신·고, 온 / 비·신",
+      "efficacyCore": "보신장양, 고정축뇨, 온비지사, 납기평천. 신양허·오경설·유뇨·천식",
+      "cautionDiff": "음허화왕 주의, 광과민·간손상 보고 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "보신장양 - 보양, 보고올지 왔다갔다 바쁘다, 평천하는 효능. [보완] 뼈(骨)를 보해 설사·유뇨를 고정하고 숨을 신으로 끌어내린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "보골지 보양약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-02486bbe53c3549aa911a58f938dcd52572fc3dc.jpg"
       ],
@@ -12564,272 +14022,347 @@ window.MASTER_DATA = {
           "hanja": "補骨脂",
           "isProcessed": false
         }
-      ],
-      "subcat": "보양약",
-      "efficacyKo": "보신장양 고정축뇨 온비지사",
-      "efficacyMnem": "온 비지한 사람들이 다 보신한다고 장어 양껏 먹고 맛있어서 몸이 고정돼 축제요~~ 이웃긴광경을 보고올지 고민중 / 하원부고 양위 활정 빈뇨 요슬랭통, 비허설사"
+      ]
     },
     {
       "id": "herb_1789200796610",
       "type": "herb",
+      "order": 293,
       "name": "구척",
       "hanja": "狗脊",
-      "category": "보익 보양약",
-      "efficacy": "補肝腎 強腰膝 祛風濕",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "고·감, 온 / 간·신",
+      "efficacyCore": "보간신, 강요슬, 거풍습. 요슬산연·풍습비통",
+      "cautionDiff": "신허유열·소변불리 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "키가 구척이네 보양을 잘했나보다 / 보양약중 키가 너무 커서 강요슬해야함, 너무 커서 간신같다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "구척 보익 보양약 - 키가 구척이네 보양을 잘했나보다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-eec938ba77ba615ec584e5501ee9a6cb5e4571b2.jpg"
       ],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보간신 강요슬 거풍습",
-      "efficacyMnem": "구척짜리 튀는 비주얼의 신입생이 간신들을 보고 술강요 풍습은 거부하겠다고 함"
+      "formulas": []
     },
     {
       "id": "herb_1789200796611",
       "type": "herb",
+      "order": 294,
       "name": "골쇄보",
       "hanja": "骨碎補",
       "category": "보양약",
-      "efficacy": "續傷止痛 補腎強骨",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고, 온 / 간·신",
+      "efficacyCore": "보신강골, 속상지통, 활혈. 질타골절·신허요통·이명",
+      "cautionDiff": "음허화왕·혈허 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "골을(뼈를) 쇠 처럼 단단하게 보양. [보완] 부서진(碎) 뼈를 보(補)한다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "골쇄보 보양약 - 골을(뼈를) 쇠 처럼 단단하게 보양",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "속상지통 보신강골",
-      "efficacyMnem": "뼈를 쇠처럼 보양"
+      "formulas": []
     },
     {
       "id": "herb_1789200796612",
       "type": "herb",
+      "order": 295,
       "name": "동충하초",
       "hanja": "冬蟲夏草",
       "category": "보양약",
-      "efficacy": "補腎益肺 止血化痰",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 폐·신",
+      "efficacyCore": "보신익폐, 지혈화담. 폐신양허·구해허천·노수담혈",
+      "cautionDiff": "표사·실열 주의, 고가·위품 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "겨울을 여름처럼 보낼수있게 팔팔하게 보양. [보완] 겨울 벌레가 여름 풀 되듯 폐·신을 함께 살린다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "동충하초 보양약 - 겨울을 여름처럼 보낼수있게 팔팔하게 보양",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보신익폐 지혈화담",
-      "efficacyMnem": "겨울 여름 팔팔 보양"
+      "formulas": []
     },
     {
       "id": "herb_1789200796613",
       "type": "herb",
+      "order": 296,
       "name": "합개",
       "hanja": "蛤蚧",
       "category": "보양약",
-      "efficacy": "補肺氣 助腎陽 益精血 定喘",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "함, 평 / 폐·신",
+      "efficacyCore": "보폐익신, 납기평천, 조양익정. 폐신허천·신양허",
+      "cautionDiff": "풍한·실열천식 주의, 보호종 규제 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "어제 총 몇번 했더라 합계해봐 보양이 효과가 좋았어 / 정천수 - 합개, 익산정통혈통 도마뱀판매자 점천수"
+        }
+      ],
       "poje": [],
-      "rawHtml": "합개 보양약 - 어제 총 몇번 했더라 합계해봐 보양이 효과가 좋았어",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-9c3c549fae67e872ad3f82b714fac3c7d8d8353f.jpg"
       ],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보폐기 조신양 익정혈 정천수",
-      "efficacyMnem": "조신한 양 익산 정통 혈통 보고 아닌건 폐기해서 정말 천마리 수컷 합계 맞나요?"
+      "formulas": []
     },
     {
       "id": "herb_1789200796614",
       "type": "herb",
+      "order": 297,
       "name": "호도인",
       "hanja": "胡桃仁",
       "category": "보양약",
-      "efficacy": "補腎益精 溫肺定喘 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 신·폐·대장",
+      "efficacyCore": "보신온폐, 윤장통변. 신양허 요슬산연·폐신허천·장조변비",
+      "cautionDiff": "담화·음허화왕·설사 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "불알모양 호두 호도인으로 보양했다간 불알이 호두처럼 딲딱해짐 / 보신적 있졍 보신익정 호두같은 불알, 씨 니까 윤장통변"
+        }
+      ],
       "poje": [],
-      "rawHtml": "호도인 보양약 - 불알모양 호두 호도인으로 보양했다간 불알이 호두처럼 딲딱해짐",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보신익정 온폐정천 윤장통변",
-      "efficacyMnem": "보신적 잇졍 온천 폐장한데서 정말 천개 파는 호두파는 도인 (씨는 윤장통변)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796615",
       "type": "herb",
+      "order": 298,
       "name": "자하거",
       "hanja": "紫河車",
       "category": "보양약",
-      "efficacy": "溫腎補精 益氣養血",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·함, 온 / 심·폐·신",
+      "efficacyCore": "보신익정, 양혈익기. 신양·정혈부족·폐신허천",
+      "cautionDiff": "현대 사용 주의: 감염·윤리·법적 규제, 임의 사용 금지",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "자기 아래꺼 보양좀 하자. [보완] 태반이라 정·혈·기를 한 번에 보한다는 고전 효능만 시험용으로"
+        }
+      ],
       "poje": [],
-      "rawHtml": "자하거 보양약 - 자기 아래꺼 보양좀 하자",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "온신보정 익기양혈",
-      "efficacyMnem": "자기 아래꺼 보양"
+      "formulas": []
     },
     {
       "id": "herb_1789200796616",
       "type": "herb",
+      "order": 299,
       "name": "토사자",
       "hanja": "菟絲子",
       "category": "보양약",
-      "efficacy": "補陽益陰 固精縮尿 明目 止瀉",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·감, 평 / 간·신·비",
+      "efficacyCore": "보신익정, 양간명목, 지사, 안태. 신허유정뇨빈·목혼·비신설사",
+      "cautionDiff": "음양 모두 보해 조하지 않음, 음허화왕·대변조결 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "또 싸자 또 싸자 최강 보양식 / 보양약 중에 또싸자 그만 고정축뇨해, 싸고 난 후 현자타임 - 명목"
+        }
+      ],
       "poje": [],
-      "rawHtml": "토사자 보양약 - 또 싸자 또 싸자 최강 보양식",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-18714798190ea3633a436aafebec9048253261c6.jpg"
       ],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보양익음 고정축뇨 명목 지사",
-      "efficacyMnem": "보양하는 익산 음식 지가 사자니까 축구하는 요일에 고정으로 먹게 또 사자"
+      "formulas": []
     },
     {
       "id": "herb_1789200796617",
       "type": "herb",
+      "order": 300,
       "name": "사원질려",
       "hanja": "沙苑蒺藜",
       "category": "보양약",
-      "efficacy": "補腎固精 養肝明目",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 간·신",
+      "efficacyCore": "보신조양, 고정축뇨, 양간명목. 신허유정·뇨빈·목혼",
+      "cautionDiff": "음허화왕·소변불리 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "사원에서 스님들까지 질릴때까지 할 수 있게만드는 미친보양식. [보완] 사원 스님이 눈(명목)까지 밝아져 고정축뇨"
+        }
+      ],
       "poje": [],
-      "rawHtml": "사원질려 보양약 - 사원에서 스님들까지 질릴때까지 할 수 있게만드는 미친보양식",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보신고정 양간명목",
-      "efficacyMnem": "사원 스님 질릴 때까지 보양"
+      "formulas": []
     },
     {
       "id": "herb_1789200796618",
       "type": "herb",
+      "order": 301,
       "name": "쇄양",
       "hanja": "鎖陽",
-      "category": "보익 보양약",
-      "efficacy": "補腎助陽 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 간·신·대장",
+      "efficacyCore": "보신장양, 윤장통변. 신양허·정혈부족·장조변비",
+      "cautionDiff": "설사·음허화왕 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "저 양좀 봐 쇠로 된 양이야 보양 / 보신 저양 쇠로 된 양이에요, 쇠로 된 장이라 윤장, 육두구와 효능 유사"
+        }
+      ],
       "poje": [],
-      "rawHtml": "쇄양 보익 보양약 - 저 양좀 봐 쇠로 된 양이야 보양",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-a4bede0456592fcc369729d6c06b04222f894158.jpg"
       ],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보신조양 윤장통편",
-      "efficacyMnem": "저양 보신적있어요? 장이 쇠(쇄)로 돼서 윤장통변하는 양"
+      "formulas": []
     },
     {
       "id": "herb_1789200796619",
       "type": "herb",
+      "order": 302,
       "name": "구자",
       "hanja": "韭子",
-      "category": "보익 보양약",
-      "efficacy": "補肝腎 暖腰膝 壯陽固精",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "신·감, 온 / 간·신",
+      "efficacyCore": "보간신, 온요슬, 장양고정. 신양허·유정뇨빈·요슬냉통",
+      "cautionDiff": "음허화왕 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "구십살인데도 자전거를 잘 타는건 보양을 해서임 / 보간신 - 보양, 난 요슬 요슬을 따뜻하게, 장양고정"
+        }
+      ],
       "poje": [],
-      "rawHtml": "구자 보익 보양약 - 구십살인데도 자전거를 잘 타는건 보양을 해서임",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-cf30252f14ed7c2c026228ce999e1c3dd750b126.jpg"
       ],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "보간신 난요슬 장양고정",
-      "efficacyMnem": "구남자친구 보고가니신난다 난요새슬슬 자기야 라고 애칭이 고정됐어(현남친)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796620",
       "type": "herb",
+      "order": 303,
       "name": "양기석",
       "hanja": "陽起石",
-      "category": "보익 보양약",
-      "efficacy": "溫腎壯陽",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보양약",
+      "subcat": "",
+      "propertyMeridian": "함, 미온 / 신",
+      "efficacyCore": "온신장양. 신양허·성기능저하·요슬냉통",
+      "cautionDiff": "광물약, 음허화왕 주의, 석면 함유 우려로 현대 사용 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "양기를 올려주는 돌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "양기석 보익 보양약 - 양기를 올려주는 돌",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "온신장양",
-      "efficacyMnem": "양기 올리는 돌 보양"
+      "formulas": []
     },
     {
       "id": "herb_1789200796621",
       "type": "herb",
+      "order": 304,
       "name": "해구신",
       "hanja": "海狗腎",
       "category": "보양약",
-      "efficacy": "暖腎壯陽 益精補髓",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "함, 열 / 신",
+      "efficacyCore": "온신장양, 익정. 신양허·성기능저하",
+      "cautionDiff": "현대 사용 주의: 보호종·윤리·법적 규제, 조열 강함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "물개 생식기(해구신)로 만든 말해 뭐해 정력 최강 보양식"
+        }
+      ],
       "poje": [],
-      "rawHtml": "해구신 보양약 - 물개 생식기(해구신)로 만든 말해 뭐해 정력 최강 보양식",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "난신장양 익정보수",
-      "efficacyMnem": "물개 생식기 정력 최강 보양"
+      "formulas": []
     },
     {
       "id": "herb_1789200796622",
       "type": "herb",
+      "order": 305,
       "name": "해마",
       "hanja": "海馬",
       "category": "보양약",
-      "efficacy": "溫腎壯陽 散結消腫",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 간·신",
+      "efficacyCore": "온신장양, 산결소종, 활혈. 신양허·징가·창양",
+      "cautionDiff": "임신 주의, 보호종 규제 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "바다의 정력의 왕 말같은 정력을 가지게되는 보양식. [보완] 바다 말(海馬)이 뭉친 것도 흩어 산결소종"
+        }
+      ],
       "poje": [],
-      "rawHtml": "해마 보양약 - 바다의 정력의 왕 말같은 정력을 가지게되는 보양식",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "온신장양 산결소종",
-      "efficacyMnem": "바다 말 정력 왕 보양"
+      "formulas": []
     },
     {
       "id": "herb_1789200796623",
       "type": "herb",
+      "order": 306,
       "name": "사상자",
       "hanja": "蛇床子",
       "category": "보양약",
-      "efficacy": "溫腎壯陽 散寒祛風 燥濕殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·고, 온, 유소독 / 신",
+      "efficacyCore": "온신장양, 거풍조습, 살충지양. 신양허·음부습양·개선",
+      "cautionDiff": "음허화왕·습열 주의, 외용이 많음",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "잘못먹었다가는 사상자를 만들수도있는 침대위의 미친 보양식 / 보양약중 살충약, 벌레들을 사상하라"
+        }
+      ],
       "poje": [],
-      "rawHtml": "사상자 보양약 - 잘못먹었다가는 사상자를 만들수도있는 침대위의 미친 보양식",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-1960f1a004c50acee94f7474ab104dc66b16fc19.jpg"
       ],
-      "formulas": [],
-      "subcat": "보양약",
-      "efficacyKo": "온신장양 산한거풍 조습살충",
-      "efficacyMnem": "산한가운데 거대한 폭탄이 풍덩 주변의 벌레들도 싹 죽고 온몸이 장애양 / 전쟁의 사상자들 (양위 궁냉불잉 한습대하 음양대하 풍습개선 피부소양)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796624",
       "type": "herb",
+      "order": 307,
       "name": "당귀",
       "hanja": "當歸",
       "category": "보혈약",
-      "efficacy": "補血 活血止痛 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·신, 온 / 간·심·비",
+      "efficacyCore": "보혈활혈, 조경지통, 윤장통변. 혈허·월경부조·혈허장조",
+      "cautionDiff": "습성중만·설사 주의, 출혈 경향 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "당연히 귀여운 여자를 보면 피가 끓지 / 윤장, 똥 나오라고 당기니까 윤장"
+        }
+      ],
       "poje": [],
-      "rawHtml": "당귀 보혈약 - 당연히 귀여운 여자를 보면 피가 끓지",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-bf735651dd8f29c040f57de4fed92ec64b3c64e3.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-2315546be339f9fd4123da12e156f48a8744551b.jpg"
@@ -13164,22 +14697,27 @@ window.MASTER_DATA = {
           "hanja": "當歸尾",
           "isProcessed": false
         }
-      ],
-      "subcat": "보혈약",
-      "efficacyKo": "보혈 활혈지통 윤장",
-      "efficacyMnem": "저혈압인사람 윤기나는 장어로 보혈 활혈지통 하고 당장귀가해"
+      ]
     },
     {
       "id": "herb_1789200796625",
       "type": "herb",
+      "order": 308,
       "name": "숙지황",
       "hanja": "熟地黃",
-      "category": "보익 보혈약",
-      "efficacy": "養血滋陰 補精益髓",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보혈약",
+      "subcat": "",
+      "propertyMeridian": "감, 미온 / 간·신",
+      "efficacyCore": "자음보혈, 익정전수. 혈허·신음허·요슬산연·도한유정",
+      "cautionDiff": "자니해 비허담습·복창 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "숙지황의 시꺼먼 색처럼 검붉은 피를 보혈 / 간신경 보익하는 요약. [보완] 쪄서 검어진(熟) 만큼 혈·정을 진하게 채운다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "숙지황 보익 보혈약 - 숙지황의 시꺼먼 색처럼 검붉은 피를 보혈",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-2b7f776871d7ca6868443994c726a0db140f1cc4.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-6a49de8be53465f7e4664e59d66fe43c9f4a26a7.jpg",
@@ -13354,59 +14892,74 @@ window.MASTER_DATA = {
           "hanja": "熟地黃",
           "isProcessed": true
         }
-      ],
-      "subcat": "보혈약",
-      "efficacyKo": "양혈자음 보정익수",
-      "efficacyMnem": "양의 혈이야 자 음미해봐 숙취의 황제야 보정익수 보정이란 있을수가없는 숙취에 좋아 / 간신경 보익 요약"
+      ]
     },
     {
       "id": "herb_1789200796626",
       "type": "herb",
+      "order": 309,
       "name": "하수오",
       "hanja": "何首烏",
       "category": "보혈약",
-      "efficacy": "補益精血 解毒截瘧 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "제용 감·삽 미온, 생용 고 평 / 간·신",
+      "efficacyCore": "제용 보익정혈, 생용 윤장통변·해독·절학. 정혈부족·수발조백·장조변비",
+      "cautionDiff": "간손상 보고 주의, 설사·담습 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "하수같이 게임하는 니 플레이를 보니가 열받아서 피가 끓어. [보완] 제용은 머리 검게(정혈), 생용은 장을 뚫고 해독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "하수오 보혈약 - 하수같이 게임하는 니 플레이를 보니가 열받아서 피가 끓어",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-3422cb54a34bcf1aad62979c27da882cac76f710.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-329682c7f58ea96092763e61c97c223a31cbdaab.jpg"
       ],
-      "formulas": [],
-      "subcat": "보혈약",
-      "efficacyKo": "보익정혈 해독절학 윤장통변",
-      "efficacyMnem": "보스가 익산 정통 혈통인데 해독해줘서 절하고 왔다 / 넌 하수요 하며 조언해줌 (제용: 보익정혈, 생용: 해독절학 윤장통변, 숙지황과 상수작용)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796627",
       "type": "herb",
+      "order": 310,
       "name": "백수오",
       "hanja": "白首烏",
-      "category": "보익약 보혈약",
-      "efficacy": "補肝腎 益精血",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보혈약",
+      "subcat": "",
+      "propertyMeridian": "감·삽, 미온 / 간·신",
+      "efficacyCore": "보간신, 익정혈, 강근골. 간신부족·정혈허",
+      "cautionDiff": "하수오와 기원 다름, 대용·혼용 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백수아들 볼때마다 피가 끓어 보혈. [보완] 흰(白) 수오는 하수오 흉내만, 기원이 다르다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백수오 보익약 보혈약 - 백수아들 볼때마다 피가 끓어 보혈",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보혈약",
-      "efficacyKo": "보간신 익정혈",
-      "efficacyMnem": "백수 아들 피 끓어 보혈"
+      "formulas": []
     },
     {
       "id": "herb_1789200796628",
       "type": "herb",
+      "order": 311,
       "name": "아교",
       "hanja": "阿膠",
-      "category": "보익 보혈약",
-      "efficacy": "補血止血 滋陰潤肺",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보혈약",
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 폐·간·신",
+      "efficacyCore": "보혈지혈, 자음윤폐. 혈허·출혈·음허조해",
+      "cautionDiff": "자니해 비위허약·담습 주의, 녹여 복용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "애교를 들으니 피가 싹 돈다 / 보혈약 중에 혈이 부족해서 허번실면까지가는, 애교많은 여친이랑 있으면 보혈이랑 잠도 잘 옴"
+        }
+      ],
       "poje": [],
-      "rawHtml": "아교 보익 보혈약 - 애교를 들으니 피가 싹 돈다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-16c4d9239d2d76ef483511763b3fea1b85c5e310.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-e929b58c81f7117fbf1a53d4444b6d833e550012.jpg",
@@ -13449,22 +15002,27 @@ window.MASTER_DATA = {
           "hanja": "阿膠",
           "isProcessed": false
         }
-      ],
-      "subcat": "보혈약",
-      "efficacyKo": "보혈지혈 자음윤폐",
-      "efficacyMnem": "보스(윤석열)혈통이 지혈통인듯 애교부리는 놈한테 자음윤폐 자..음.. 윤석열대통령은 폐위됐다. 수고해 / 토혈 뇨혈 객혈 혈허음휴 허번실면 허로객혈"
+      ]
     },
     {
       "id": "herb_1789200796629",
       "type": "herb",
+      "order": 312,
       "name": "용안육",
       "hanja": "龍眼肉",
       "category": "보혈약",
-      "efficacy": "補益心脾 養血安神",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 심·비",
+      "efficacyCore": "보익심비, 양혈안신. 심비양허·심계실면·건망",
+      "cautionDiff": "습체·담화 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "용안이 육감적이라 딱 봐도 피가 끓어여. [보완] 용 눈(龍眼)처럼 둥근 과육이 심비를 보해 잠을 재운다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "용안육 보혈약 - 용안이 육감적이라 딱 봐도 피가 끓어여",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -13474,22 +15032,27 @@ window.MASTER_DATA = {
           "hanja": "龍眼肉",
           "isProcessed": false
         }
-      ],
-      "subcat": "보혈약",
-      "efficacyKo": "보익심피 양혈안신",
-      "efficacyMnem": "용안 육감적 피 끓음 보혈"
+      ]
     },
     {
       "id": "herb_1789200796630",
       "type": "herb",
+      "order": 313,
       "name": "사삼",
       "hanja": "沙蔘",
       "category": "보음약",
-      "efficacy": "養陰清肺 祛痰 益胃生津",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 미한 / 폐·위",
+      "efficacyCore": "양음청폐, 익위생진, 거담. 폐음허 건해·위음허 구건",
+      "cautionDiff": "풍한해수·비위허한 주의, 여로 배합금기",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "사막의 모래(사) 속에서 인삼 캐는 걸 진짜 내가 봄! / 사막에서 인삼을 캠 - 생진, 양음 - 보음, 청폐 거담 (사막이라 목이 캑캑), 익위생진"
+        }
+      ],
       "poje": [],
-      "rawHtml": "사삼 보음약 - 사막의 모래(사) 속에서 인삼 캐는 걸 진짜 내가 봄!",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -13499,58 +15062,73 @@ window.MASTER_DATA = {
           "hanja": "北沙參",
           "isProcessed": false
         }
-      ],
-      "subcat": "보음약",
-      "efficacyKo": "양음청폐 거담 익위생진",
-      "efficacyMnem": "양심 음청 폐급이다. 거 다음에는 이거 위생 진짜 좋은거 사삼"
+      ]
     },
     {
       "id": "herb_1789200796631",
       "type": "herb",
+      "order": 314,
       "name": "옥죽",
       "hanja": "玉竹",
       "category": "보음약",
-      "efficacy": "滋陰潤肺 生津養胃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 미한 / 폐·위",
+      "efficacyCore": "양음윤조, 생진지갈. 폐위음허·조해·구건소갈",
+      "cautionDiff": "담습·비허설사 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "옥으로 만든 대나무숲이 진짜 있다고 내가 봄! [보완] 옥 대나무처럼 촉촉하게 폐위를 적신다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "옥죽 보음약 - 옥으로 만든 대나무숲이 진짜 있다고 내가 봄!",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-951901f5639889fccded4b7d00be352638dabfe1.jpg"
       ],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "자음윤폐 생진양위",
-      "efficacyMnem": "자 마시기 시작 윤성이 패배 생맥주 진짜 양이 많아 위가 다 찼다 오 쭉 ~구겨넣자"
+      "formulas": []
     },
     {
       "id": "herb_1789200796632",
       "type": "herb",
+      "order": 315,
       "name": "황정",
       "hanja": "黃精",
       "category": "보음약",
-      "efficacy": "補氣養陰 健脾潤肺 益腎",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 비·폐·신",
+      "efficacyCore": "자음윤폐, 보비익기, 익신. 폐음허·비위허약·신정부족",
+      "cautionDiff": "자니해 담습·설사 주의, 증제 사용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "나 어제 황정민 봄! / 자음윤폐, 보비익기, 윤폐익신"
+        }
+      ],
       "poje": [],
-      "rawHtml": "황정 보음약 - 나 어제 황정민 봄!",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "보기양음 건비윤폐 익신",
-      "efficacyMnem": "황정민 본 보음약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796633",
       "type": "herb",
+      "order": 316,
       "name": "맥문동",
       "hanja": "麥門冬",
       "category": "보음약",
-      "efficacy": "潤肺養陰 益胃生津 清心除熱 兼能潤腸",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·미고, 미한 / 심·폐·위",
+      "efficacyCore": "양음생진, 윤폐청심. 폐위음허·심번실면·건해구건",
+      "cautionDiff": "비위허한·설사 주의, 심을 거해 쓰는 경우 있음",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "맥주먹는 아이를 내가 어제 봤다니까!!!!!!!! / 둘다 폐 보음, 윤폐양음 - 보음, 청소년의 마음으로 제일 열심히 맥주마심"
+        }
+      ],
       "poje": [],
-      "rawHtml": "맥문동 보음약 - 맥주먹는 아이를 내가 어제 봤다니까!!!!!!!!",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-d778a2451abb92bd61f59498910f617dc3c47328.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-6697c58320ce2f4d1f0a057f1c64edb129339279.jpg"
@@ -13661,22 +15239,27 @@ window.MASTER_DATA = {
           "hanja": "麥門冬",
           "isProcessed": false
         }
-      ],
-      "subcat": "보음약",
-      "efficacyKo": "윤폐양음 익위생진 청심제열 겸능윤장",
-      "efficacyMnem": "익산위생과 진짜 빡셈 청소년들이 제일 열심히 신고함 수겸이는 윤성이랑 장난으로 신고함 윤성이때문에 폐업하는 곳이 음청많음"
+      ]
     },
     {
       "id": "herb_1789200796634",
       "type": "herb",
+      "order": 317,
       "name": "천문동",
       "hanja": "天門冬",
       "category": "보음약",
-      "efficacy": "清肺降火 滋陰潤燥",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·고, 대한 / 폐·신",
+      "efficacyCore": "자음윤조, 청폐강화. 폐신음허·조해·골증조열·장조변비",
+      "cautionDiff": "비위허한·설사 주의, 맥문동보다 한량하고 자니함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "천하에 문제있는 아이들만 모아놓음 (모음) / 청화열담 자음윤조, 천하의 문제많은 아이들, 청폐강화, 자음윤조"
+        }
+      ],
       "poje": [],
-      "rawHtml": "천문동 보음약 - 천하에 문제있는 아이들만 모아놓음 (모음)",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-78ba6b9099d5adac7524415ffaccededad86fd2d.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-ab65483934ad7102a604c51cc18820ea71cbff4d.jpg"
@@ -13710,22 +15293,27 @@ window.MASTER_DATA = {
           "hanja": "天門冬",
           "isProcessed": false
         }
-      ],
-      "subcat": "보음약",
-      "efficacyKo": "청폐강화 자음윤조",
-      "efficacyMnem": "천하의 문제있는 아이들 폐 강화한다고 담배 뻑뻑 자 음지로 … / 폐신음허 열증, 폐열상음 조해각혈"
+      ]
     },
     {
       "id": "herb_1789200796635",
       "type": "herb",
+      "order": 318,
       "name": "구기자",
       "hanja": "枸杞子",
-      "category": "보익약 보음약",
-      "efficacy": "滋陰潤肺 生津養胃 滋補肝腎 明目",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보음약",
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 간·신",
+      "efficacyCore": "자보간신, 익정명목. 간신음허·요슬산연·목혼",
+      "cautionDiff": "외감사열·비허설사 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "시험지를 구긴걸 교수님이 봄(보음) / 두충과 배합, 자보간신 익정명목 (눈을 뜨게해줌), 시험지를 구기자 교수가 눈을 뜨게 도와줌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "구기자 보익약 보음약 - 시험지를 구긴걸 교수님이 봄(보음)",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-f77ed31485b4cecd44b1a36ff6518f27a4480c29.jpg"
       ],
@@ -13758,22 +15346,27 @@ window.MASTER_DATA = {
           "hanja": "枸杞子",
           "isProcessed": false
         }
-      ],
-      "subcat": "보음약",
-      "efficacyKo": "자음윤폐 생진양위 자보간신 명목",
-      "efficacyMnem": "자 마시기 시작 윤성이 패배 생맥주 진짜 양이 많아 위가 다 찼다 오 쭉 ~구겨넣자"
+      ]
     },
     {
       "id": "herb_1789200796636",
       "type": "herb",
+      "order": 319,
       "name": "석곡",
       "hanja": "石斛",
-      "category": "보익 보음약",
-      "efficacy": "益胃生津 滋陰清熱",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보음약",
+      "subcat": "",
+      "propertyMeridian": "감, 미한 / 위·신",
+      "efficacyCore": "익위생진, 자음청열. 위음허 구건·음허발열·목혼",
+      "cautionDiff": "습온·비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "돌을 곡괭이로 파니 나오는 보석을 보충함 (봄) 보석을 모음(보음). [보완] 돌 틈에서 자라 위 진액을 캐낸다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "석곡 보익 보음약 - 돌을 곡괭이로 파니 나오는 보석을 보충함 (봄) 보석을 모음(보음)",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -13797,92 +15390,117 @@ window.MASTER_DATA = {
           "hanja": "石斛",
           "isProcessed": false
         }
-      ],
-      "subcat": "보음약",
-      "efficacyKo": "익위생진 자음청열",
-      "efficacyMnem": "돌 곡괭이 보석 모음 보음약"
+      ]
     },
     {
       "id": "herb_1789200796637",
       "type": "herb",
+      "order": 320,
       "name": "백합",
       "hanja": "百合",
       "category": "보음약",
-      "efficacy": "潤肺止咳 清心安神",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 미한 / 심·폐",
+      "efficacyCore": "양음윤폐, 청심안신. 폐음허 건해·허번실면",
+      "cautionDiff": "풍한해수·비위허한 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백합 백송이를 모아놓음(모음) 여친 선물로 줄려고. [보완] 백합 꽃처럼 마음을 가라앉혀 안신"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백합 보음약 - 백합 백송이를 모아놓음(모음) 여친 선물로 줄려고",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "윤폐지해 청심안신",
-      "efficacyMnem": "백합 백송이 모음 보음약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796638",
       "type": "herb",
+      "order": 321,
       "name": "상심자",
       "hanja": "桑椹子",
-      "category": "보익 보음약",
-      "efficacy": "滋陰補血 生津 潤腸",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보음약",
+      "subcat": "",
+      "propertyMeridian": "감·산, 한 / 심·간·신",
+      "efficacyCore": "자음보혈, 생진윤조. 간신음허·현훈이명·장조변비",
+      "cautionDiff": "비허설사 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "상심해서 보고 움 / 자음-보음, 윤양을 잃어서 상심"
+        }
+      ],
       "poje": [],
-      "rawHtml": "상심자 보익 보음약 - 상심해서 보고 움",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-d8bc93bdb9bd14c3fa964c65022c864c6d5fef02.jpg"
       ],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "자음보혈 생진 윤장",
-      "efficacyMnem": "자음퀴즈준비 피 보일때까지 했는데…탈락… 상심… 생맥주 진짜 윤성이 양만큼 마심…. ㅜㅜ"
+      "formulas": []
     },
     {
       "id": "herb_1789200796639",
       "type": "herb",
+      "order": 322,
       "name": "한련초",
       "hanja": "旱蓮草",
-      "category": "본초 분류",
-      "efficacy": "滋補肝腎 涼血止血",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보음약",
+      "subcat": "",
+      "propertyMeridian": "감·산, 한 / 간·신",
+      "efficacyCore": "자보간신, 양혈지혈. 간신음허·출혈·수발조백",
+      "cautionDiff": "비위허한·설사 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "[보완] 가뭄(旱)에도 연꽃(蓮)처럼 간신을 적시고 피를 식혀 지혈, 여정자와 이지환"
+        }
+      ],
       "poje": [],
-      "rawHtml": "한련초 보음약",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "자보간신 량혈지혈",
-      "efficacyMnem": "한련초 보고 봄 보음약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796640",
       "type": "herb",
+      "order": 323,
       "name": "여정자",
       "hanja": "女貞子",
-      "category": "보익 보음약",
-      "efficacy": "滋補肝腎 明目烏髮",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보음약",
+      "subcat": "",
+      "propertyMeridian": "감·고, 량 / 간·신",
+      "efficacyCore": "자보간신, 오수명목. 간신음허·현훈·목혼·수발조백",
+      "cautionDiff": "비위허한·설사 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "여기 정자 떨어져있는거 봄(보음). [보완] 여정자는 머리 검게·눈 밝게, 한련초와 이지환"
+        }
+      ],
       "poje": [],
-      "rawHtml": "여정자 보익 보음약 - 여기 정자 떨어져있는거 봄(보음)",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "자보간신 명목오발",
-      "efficacyMnem": "정자 떨어진 거 봄 보음약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796641",
       "type": "herb",
+      "order": 324,
       "name": "귀판",
       "hanja": "龜板",
       "category": "보음약",
-      "efficacy": "滋陰潛陽 益腎健骨 養血補心 止血",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "함·감, 한 / 간·신",
+      "efficacyCore": "자음잠양, 익신강골, 양혈보심. 음허양항·요슬무력·심계실면",
+      "cautionDiff": "비위허한 주의, 선전",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "어제 해변에서 거북이봄!!!!!!!! / 잠양약 중에 거북이 껍질 정도면 익산 신축 건물골조를 올릴수있다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "귀판 보음약 - 어제 해변에서 거북이봄!!!!!!!!",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-5b627c6adafb74066096aeac7eef59265904a2c5.jpg",
         "extracted_anki/images/본초_국시_12~17장/paste-7794f0a0055c708a13ed1a7fb86214eca3227b03.jpg"
@@ -13909,75 +15527,95 @@ window.MASTER_DATA = {
           "hanja": "龜板",
           "isProcessed": false
         }
-      ],
-      "subcat": "보음약",
-      "efficacyKo": "자음잠양 익신건골 양혈보심 지혈",
-      "efficacyMnem": "잠수부양반~ / 자음잠양 귀판 별갑"
+      ]
     },
     {
       "id": "herb_1789200796642",
       "type": "herb",
+      "order": 325,
       "name": "별갑",
       "hanja": "鱉甲",
-      "category": "보익 보음약",
-      "efficacy": "滋陰潛陽 軟堅散結",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보음약",
+      "subcat": "",
+      "propertyMeridian": "함, 미한 / 간·신",
+      "efficacyCore": "자음잠양, 연견산결. 음허발열·징가적취·간비종대",
+      "cautionDiff": "비위허한·임신 주의, 선전",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "별나게 깝치는거 봄 / 자음잠양 중에 연견이가 산거니까 깝치지마"
+        }
+      ],
       "poje": [],
-      "rawHtml": "별갑 보익 보음약 - 별나게 깝치는거 봄",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-9fbcae3c48850a95bd787afdc7837c56f56ea605.jpg"
       ],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "자음잠양 연견산결",
-      "efficacyMnem": "연견이가 산다한걸~ 별 꼴갑이야~ / 자음잠양 귀판 별갑"
+      "formulas": []
     },
     {
       "id": "herb_1789200796643",
       "type": "herb",
+      "order": 326,
       "name": "흑지마",
       "hanja": "黑芝麻",
-      "category": "보익약 보음약",
-      "efficacy": "補肝腎 益精血 潤腸通便",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보음약",
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 간·신·대장",
+      "efficacyCore": "보간신, 윤오장, 익정혈, 윤장통변. 정혈부족·장조변비",
+      "cautionDiff": "설사 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "흙먹는거 봄(보음) 흙먹지마. [보완] 검은 깨가 정혈을 채우고 장을 미끄럽게"
+        }
+      ],
       "poje": [],
-      "rawHtml": "흑지마 보익약 보음약 - 흙먹는거 봄(보음) 흙먹지마",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "보간신 익정혈 윤장통변",
-      "efficacyMnem": "흙 먹는 거 봄 흙먹지마"
+      "formulas": []
     },
     {
       "id": "herb_1789200796644",
       "type": "herb",
+      "order": 327,
       "name": "저실자",
       "hanja": "楮實子",
-      "category": "보익 보음약",
-      "efficacy": "滋陰補腎 清肝明目 利尿",
-      "indication": "",
-      "mnemonics": [],
+      "category": "보음약",
+      "subcat": "",
+      "propertyMeridian": "감, 한 / 간·신",
+      "efficacyCore": "자신청간, 명목, 이수소종. 간신음허·목혼·수종",
+      "cautionDiff": "비위허한·설사 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "저 사람이 실탄으로 자살시도하는걸 봄 / 저사람 실탄으로 자살하려고 실탄 모음(보음). [보완] 저실자는 간을 식혀 눈 밝히고 물도 뺀다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "저실자 보익 보음약 - 저 사람이 실탄으로 자살시도하는걸 봄 / 저사람 실탄으로 자살하려고 실탄 모음(보음)",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "보음약",
-      "efficacyKo": "자음보신 청간명목 이뇨",
-      "efficacyMnem": "실탄으로 자살 모음 보음약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796645",
       "type": "herb",
+      "order": 328,
       "name": "부소맥",
       "hanja": "浮小麥",
       "category": "지한약",
-      "efficacy": "益氣 除熱 止汗",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 량 / 심",
+      "efficacyCore": "수렴지한·익기·청열. 자한·도한, 골증노열",
+      "cautionDiff": "지한약 중 익기·청열 겸함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "식은땀 날때는 소맥한잔하고 진정하면 땀 안나 / 지한약 + 익기 기운보충 소맥"
+        }
+      ],
       "poje": [],
-      "rawHtml": "부소맥 지한약 - 식은땀 날때는 소맥한잔하고 진정하면 땀 안나",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-d44c1c02fd24e3e30a212d47e4e511a21c9d2d1f.jpg"
       ],
@@ -13996,22 +15634,27 @@ window.MASTER_DATA = {
           "hanja": "浮小麥",
           "isProcessed": false
         }
-      ],
-      "subcat": "지한약",
-      "efficacyKo": "익기 제열 지한",
-      "efficacyMnem": "식은땀 날 때 소맥 한 잔 지한"
+      ]
     },
     {
       "id": "herb_1789200796646",
       "type": "herb",
+      "order": 329,
       "name": "마황근",
       "hanja": "麻黃根",
       "category": "지한약",
-      "efficacy": "固表止汗",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 심·폐",
+      "efficacyCore": "수렴지한. 자한·도한",
+      "cautionDiff": "마황과 정반대. 보익·청열 없음",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "마황은 (근)데 발한이라 하지않았어 — 뿌리는 지한"
+        }
+      ],
       "poje": [],
-      "rawHtml": "마황근 지한약 - 마황은 (근)데 발한이라 하지않았어",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -14021,39 +15664,49 @@ window.MASTER_DATA = {
           "hanja": "麻黃根",
           "isProcessed": false
         }
-      ],
-      "subcat": "지한약",
-      "efficacyKo": "고표지한",
-      "efficacyMnem": "자한 도한 주리 고밀하지 않은 증, 수렴 성질"
+      ]
     },
     {
       "id": "herb_1789200796647",
       "type": "herb",
+      "order": 330,
       "name": "나도근",
       "hanja": "糯稻根",
       "category": "지한약",
-      "efficacy": "益胃生津 清虛熱 止汗",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 심·간·폐",
+      "efficacyCore": "수렴지한·청허열·익위생진. 도한·허열",
+      "cautionDiff": "청허열·익위생진이 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "나도 마황근 헷갈렷어 나도 소맥같이먹어 / 허열→허언증 구라쟁이, 허열+익위생진"
+        }
+      ],
       "poje": [],
-      "rawHtml": "나도근 지한약 - 나도 마황근 헷갈렷어 나도 소맥같이먹어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "지한약",
-      "efficacyKo": "익위생진 청허열 지한",
-      "efficacyMnem": "청허열 작용 지한약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796648",
       "type": "herb",
+      "order": 331,
       "name": "가자",
       "hanja": "訶子",
       "category": "삽장지사약",
-      "efficacy": "利咽 斂肺下氣 澀腸止瀉",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고·산·삽, 평 / 폐·대장",
+      "efficacyCore": "삽장지사·렴폐지해·이인. 구사·구리·탈항, 구해·실음",
+      "cautionDiff": "생용 렴폐이인, 외제(煨) 삽장지사",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "자꾸 화장실 가자는놈 한테 먹이니 조용해짐 / 두명이서 장난치다 사고내고 렴치없이 폐차 하러 가자고 함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "가자 삽장지사약 - 자꾸 화장실 가자는놈 한테 먹이니 조용해짐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-a77ecae295454e4fa3cfc614dc314737bd9015ed.jpg"
       ],
@@ -14072,22 +15725,27 @@ window.MASTER_DATA = {
           "hanja": "訶子",
           "isProcessed": false
         }
-      ],
-      "subcat": "삽장지사약",
-      "efficacyKo": "이인 염폐하기 삽장지사",
-      "efficacyMnem": "두명이서 염치없이 폐차하기 삽으로 장난치다 지가 사고내서 폐차장 가자~"
+      ]
     },
     {
       "id": "herb_1789200796649",
       "type": "herb",
+      "order": 332,
       "name": "육두구",
       "hanja": "肉豆蔲",
       "category": "삽장지사약",
-      "efficacy": "澀腸止瀉 溫中行氣",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 온 / 비·위·대장",
+      "efficacyCore": "삽장지사·온중행기. 비위허한 구사, 완복창통",
+      "cautionDiff": "온성이 있어 한성 설사에 적합. 과량 시 독성 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "설사가 안멈춰서 육두문자날리는놈한테 먹여서 조용히 시킴 / 따뜻하고 행복한기분으로 만들어줌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "육두구 삽장지사약 - 설사가 안멈춰서 육두문자날리는놈한테 먹여서 조용히 시킴",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-46e19d3a5132ab597f9a4f3a5e6dac95048ddc1b.jpg"
       ],
@@ -14106,41 +15764,51 @@ window.MASTER_DATA = {
           "hanja": "肉豆蔻",
           "isProcessed": false
         }
-      ],
-      "subcat": "삽장지사약",
-      "efficacyKo": "삽장지사 온중행기",
-      "efficacyMnem": "오는중에 행복한 기분이었지만 삽으로 장난치다 사고내서 육두문자욕을 들음 / 외용: 사리부지 치료"
+      ]
     },
     {
       "id": "herb_1789200796650",
       "type": "herb",
+      "order": 333,
       "name": "적석지",
       "hanja": "赤石脂",
-      "category": "수삽 삽장지사약",
-      "efficacy": "澀腸止瀉 收斂止血 生肌斂瘡",
-      "indication": "",
-      "mnemonics": [],
+      "category": "삽장지사약",
+      "subcat": "",
+      "propertyMeridian": "감·산·삽, 온 / 비·위·대장",
+      "efficacyCore": "삽장지사·수렴지혈·수습생기렴창. 구사, 붕루·대하, 창양",
+      "cautionDiff": "광물성. 습열적체 설사 금지",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "빨간 돌덩어리 똥 못나오게 막기 / 삽장지사도 하면서 지혈까지? 피도 나서 빨간색 똥 돌로 막기"
+        }
+      ],
       "poje": [],
-      "rawHtml": "적석지 수삽 삽장지사약 - 빨간 돌덩어리 똥 못나오게 막기",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-9369d5db1c66ae54e5728e934f008372dd9f8b57.jpg"
       ],
-      "formulas": [],
-      "subcat": "삽장지사약",
-      "efficacyKo": "삽장지사 수렴지혈 생기렴창",
-      "efficacyMnem": "붉은 돌을 판다고 삽으로 장난치다 사고 나서 지혈하고 생기가 없어 창문을 열었다"
+      "formulas": []
     },
     {
       "id": "herb_1789200796651",
       "type": "herb",
+      "order": 334,
       "name": "오매",
       "hanja": "烏梅",
       "category": "삽장지사약",
-      "efficacy": "斂肺澀腸 生津安蛔",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·삽, 평 / 간·비·폐·대장",
+      "efficacyCore": "삽장지사·렴폐지해·생진·안회. 구사, 허열소갈, 회충복통",
+      "cautionDiff": "생진·안회가 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오늘 매운거 먹었더니 피똥 / 삽장+생진(땀나고)+안회 — 오늘 매운거 먹자, 안해 안회"
+        }
+      ],
       "poje": [],
-      "rawHtml": "오매 삽장지사약 - 오늘 매운거 먹었더니 피똥",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-27c2bd2609a5a6cef9a654eb9732e73bba1cb1d5.jpg"
       ],
@@ -14152,22 +15820,27 @@ window.MASTER_DATA = {
           "hanja": "烏梅",
           "isProcessed": false
         }
-      ],
-      "subcat": "삽장지사약",
-      "efficacyKo": "렴폐삽장 생진안회",
-      "efficacyMnem": "염폐(렴폐) 나게 / 삽장(된장/쌈장) 찍었더니 / 생진(생짜로) / 안희(아니야)! / 오매!(매워) / 허열소갈 회궐구토복통"
+      ]
     },
     {
       "id": "herb_1789200796652",
       "type": "herb",
+      "order": 335,
       "name": "앵속각",
       "hanja": "罌粟殼",
       "category": "삽장지사약",
-      "efficacy": "斂肺 澀腸 止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·삽, 평, 유독 / 폐·대장·신",
+      "efficacyCore": "삽장지사·렴폐지해·지통. 구사·구해·심복통",
+      "cautionDiff": "**아편 알칼로이드 함유, 마약류 규제. 의존성·호흡억제, 임의 사용 금지**",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "엥 속았다 삽으로 장난치다 지가 사고낸걸"
+        }
+      ],
       "poje": [],
-      "rawHtml": "앵속각 삽장지사약 - 엥 속았다 삽으로 장난치다 지가 사고낸걸",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -14177,73 +15850,93 @@ window.MASTER_DATA = {
           "hanja": "罌粟殼",
           "isProcessed": false
         }
-      ],
-      "subcat": "삽장지사약",
-      "efficacyKo": "렴폐 삽장 지통",
-      "efficacyMnem": "엥 속았다 삽으로 사고 낸 걸 지사"
+      ]
     },
     {
       "id": "herb_1789200796653",
       "type": "herb",
+      "order": 336,
       "name": "우여량",
       "hanja": "禹餘粮",
       "category": "삽장지사약",
-      "efficacy": "澀腸止瀉 止血 止帶",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·삽, 평 / 비·위·대장",
+      "efficacyCore": "삽장지사·수렴지혈. 구사·구리, 붕루·대하",
+      "cautionDiff": "광물성. 적석지와 유사하나 생기렴창 약함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "우여곡절 끝에 바지에 지린 똥… 삽으로 퍼담고 똥꼬 틀어막아 지사"
+        }
+      ],
       "poje": [],
-      "rawHtml": "우여량 삽장지사약 - 우여곡절 끝에 바지에 지린 똥… 삽으로 퍼담고 똥꼬 틀어막아 지사",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "삽장지사약",
-      "efficacyKo": "삽장지사 지혈 지대",
-      "efficacyMnem": "우여곡절 끝 바지 지린 똥 틀어막아 지사"
+      "formulas": []
     },
     {
       "id": "herb_1789200796654",
       "type": "herb",
+      "order": 337,
       "name": "석류피",
       "hanja": "石榴皮",
       "category": "삽장지사약",
-      "efficacy": "澀腸止瀉 驅蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·삽, 온 / 대장",
+      "efficacyCore": "삽장지사·살충·지혈. 구사·구리, 충적복통, 붕루",
+      "cautionDiff": "**지사약 중 살충작용**이 포인트. 과량 독성 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "석류 먹고 피똥 싸는 놈 삽으로 똥구멍 쑤셔 막아 지사 / 석류에는 벌레가 안꼬인다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "석류피 삽장지사약 - 석류 먹고 피똥 싸는 놈 삽으로 똥구멍 쑤셔 막아 지사",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "삽장지사약",
-      "efficacyKo": "삽장지사 구충",
-      "efficacyMnem": "석류 피똥 싸는 놈 쑤셔 막아 지사 / 석류 피나게 한 벌레 살충"
+      "formulas": []
     },
     {
       "id": "herb_1789200796655",
       "type": "herb",
+      "order": 338,
       "name": "오배자",
       "hanja": "五倍子",
       "category": "삽장지사약",
-      "efficacy": "斂肺降火 澀腸止瀉 固精止汗 止血 斂瘡",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·삽, 한 / 폐·대장·신",
+      "efficacyCore": "삽장지사·렴폐강화·지혈·수습렴창. 구사, 구해, 자한·도한, 붕루, 창양",
+      "cautionDiff": "탄닌 풍부. 습열설사 금지",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "설사가 평소보다 다섯배 많이 나와서 지사약을 먹자 / [보완] 다섯 배로 새는 땀·피·똥을 다 막는 오배자"
+        }
+      ],
       "poje": [],
-      "rawHtml": "오배자 삽장지사약 - 설사가 평소보다 다섯배 많이 나와서 지사약을 먹자",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "삽장지사약",
-      "efficacyKo": "렴폐강화 삽장지사 고정지한 지혈 렴창",
-      "efficacyMnem": "설사 5배 많이 나와 지사약 먹자"
+      "formulas": []
     },
     {
       "id": "herb_1789200796656",
       "type": "herb",
+      "order": 339,
       "name": "오미자",
       "hanja": "五味子",
       "category": "삽정축뇨지대약",
-      "efficacy": "斂肺滋腎 生津斂汗 澀精止瀉 寧心安神",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·감, 온 / 폐·심·신",
+      "efficacyCore": "수렴고삽·익기생진·보신녕심. 구해허천, 자한·도한, 유정·활정, 구사, 심계·실면",
+      "cautionDiff": "렴폐자음·녕심 겸함. 표사미해·실열 금지",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "오 미친놈 자꾸 오줌 흘리네 / 삽정지사약 중에 자신을 패는 렴폐자신, 오미친자식이라 자책, 반성할테니까 안심해"
+        }
+      ],
       "poje": [],
-      "rawHtml": "오미자 삽정축뇨지대약 - 오 미친놈 자꾸 오줌 흘리네",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-9452ec1eb52d1df8d4fd95e873a8dbfbb63c26bd.jpg"
       ],
@@ -14304,22 +15997,27 @@ window.MASTER_DATA = {
           "hanja": "五味子",
           "isProcessed": false
         }
-      ],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "렴폐자신 생진렴한 삽정지사 녕심안신",
-      "efficacyMnem": "폐렴이 와 일할 자신이 없던 생쥐 한마리가 삽질을 정지하고 영심이가 안심하라고 준 오미자 한잔을 마시며 쉰다"
+      ]
     },
     {
       "id": "herb_1789200796657",
       "type": "herb",
+      "order": 340,
       "name": "연자육",
       "hanja": "蓮子肉",
       "category": "삽정축뇨지대약",
-      "efficacy": "補脾止瀉 益腎固精 養心安神",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·삽, 평 / 비·신·심",
+      "efficacyCore": "보비지사·익신고정·양심안신. 비허설사, 유정·대하, 심계·실면",
+      "cautionDiff": "**양심안신**이 검실과 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "연예인 육덕진 매력을 흘리고 다니는걸 싹 막기 / 보비지사·익신고정·양심안신이면 연자육, 고기가 연하니까 안심해?"
+        }
+      ],
       "poje": [],
-      "rawHtml": "연자육 삽정축뇨지대약 - 연예인 육덕진 매력을 흘리고 다니는걸 싹 막기",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-2dbc6bf22f8077ecc42451e4728e429fec72c9b6.jpg"
       ],
@@ -14338,22 +16036,27 @@ window.MASTER_DATA = {
           "hanja": "蓮子肉",
           "isProcessed": false
         }
-      ],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "보비지사 익신고정 양심안신",
-      "efficacyMnem": "뽀삐가 지사약을 먹을땐 익숙하게 고정적으로먹는 양심적이어서 안심하고 먹는 연한 고기가 있다 / 오래된 설사 유정 불안 불면"
+      ]
     },
     {
       "id": "herb_1789200796658",
       "type": "herb",
+      "order": 341,
       "name": "산수유",
       "hanja": "山茱萸",
       "category": "삽정축뇨지대약",
-      "efficacy": "補益肝腎 收斂固澀",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·삽, 미온 / 간·신",
+      "efficacyCore": "보익간신·수렴고삽. 유정·활정, 유뇨·뇨빈, 붕루, 허한",
+      "cautionDiff": "보익+수렴. **습열 소변불리 금지**",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "산에서 수유하다가 모유 자꾸 흘리는거 막기 / 수렴고삽+보익간신, 양위·유정·활정·유뇨·허한"
+        }
+      ],
       "poje": [],
-      "rawHtml": "산수유 삽정축뇨지대약 - 산에서 수유하다가 모유 자꾸 흘리는거 막기",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-6da75e59ef2e35fc307dc9ee527b2e8740e29fad.jpg"
       ],
@@ -14400,60 +16103,75 @@ window.MASTER_DATA = {
           "hanja": "山茱萸",
           "isProcessed": false
         }
-      ],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "보익간신 수렴고삽",
-      "efficacyMnem": "눈에 보이는 간신들을 다 수렴고삽 시켰다 산에서 수유하도록 / 간신휴손 현훈 양위 유정 활정유뇨 허한"
+      ]
     },
     {
       "id": "herb_1789200796659",
       "type": "herb",
+      "order": 342,
       "name": "검실",
       "hanja": "芡實",
       "category": "삽정축뇨지대약",
-      "efficacy": "補脾止瀉 祛濕止帶 益腎固精",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·삽, 평 / 비·신",
+      "efficacyCore": "익신고정·보비지사·거습지대. 유정·유뇨, 비허설사, 대하",
+      "cautionDiff": "**거습지대**가 연자육과 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "검도 실력이 대단해서 오줌과 정액나오는길을 싹 잘라 막음 / 보비거습·보비지사·거습지대·익신고정"
+        }
+      ],
       "poje": [],
-      "rawHtml": "검실 삽정축뇨지대약 - 검도 실력이 대단해서 오줌과 정액나오는길을 싹 잘라 막음",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-21ae5e950760ef208a3b5d263d42287837b78937.jpg"
       ],
-      "formulas": [],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "보비지사 거습지대 익신고정",
-      "efficacyMnem": "연자육 검사실이 습지대야(?)"
+      "formulas": []
     },
     {
       "id": "herb_1789200796660",
       "type": "herb",
+      "order": 343,
       "name": "금앵자",
       "hanja": "金櫻子",
       "category": "삽정축뇨지대약",
-      "efficacy": "固精縮尿 澀腸止瀉",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·삽, 평 / 신·방광·대장",
+      "efficacyCore": "고정축뇨·삽장지사. 유정·유뇨·대하, 구사",
+      "cautionDiff": "보익 없이 막기만 함. 거핵해 사용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "금색앵무새자식이 내 고추를 꽉 쪼아서막음 / 고정축뇨 고정으로 축구하는 요일 금요일"
+        }
+      ],
       "poje": [],
-      "rawHtml": "금앵자 삽정축뇨지대약 - 금색앵무새자식이 내 고추를 꽉 쪼아서막음",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-d4091b245a964244fa7510360b656865115973c1.jpg"
       ],
-      "formulas": [],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "고정축뇨 삽장지사",
-      "efficacyMnem": "고정된 축구하는 요일에 삽으로 장난치다 사고 난… 금요일에 엥? 하게 됨 / 유정활정 유뇨"
+      "formulas": []
     },
     {
       "id": "herb_1789200796661",
       "type": "herb",
+      "order": 344,
       "name": "상표초",
       "hanja": "桑螵蛸",
       "category": "삽정축뇨지대약",
-      "efficacy": "補腎助陽 固精縮尿",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·함, 평 / 간·신",
+      "efficacyCore": "고정축뇨·보신조양. 유정·유뇨·소변빈삭, 신허양위",
+      "cautionDiff": "보신조양 겸함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "상표를 보고 내가 쓰는게 아니라 정액이 멈춤 / [보완] 상표초는 보신해서 조양까지, 해표초는 지혈·제산"
+        }
+      ],
       "poje": [],
-      "rawHtml": "상표초 삽정축뇨지대약 - 상표를 보고 내가 쓰는게 아니라 정액이 멈춤",
+      "rawHtml": "",
       "images": [],
       "formulas": [
         {
@@ -14463,77 +16181,97 @@ window.MASTER_DATA = {
           "hanja": "桑螵蛸",
           "isProcessed": false
         }
-      ],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "보신조양 고정축뇨",
-      "efficacyMnem": "상표 보고 정액 멈춤 삽정축뇨지대약"
+      ]
     },
     {
       "id": "herb_1789200796662",
       "type": "herb",
+      "order": 345,
       "name": "복분자",
       "hanja": "覆盆子",
-      "category": "수삽약 삽정축뇨지대약",
-      "efficacy": "益腎固精縮尿 養肝明目",
-      "indication": "",
-      "mnemonics": [],
+      "category": "삽정축뇨지대약",
+      "subcat": "",
+      "propertyMeridian": "감·산, 온 / 간·신·방광",
+      "efficacyCore": "익신·고정축뇨·양간명목. 유정·유뇨, 신허양위, 목혼",
+      "cautionDiff": "양간명목이 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "복분자는 삽정축뇨지대약이다 ㅎㅎ / [보완] 복분자 한 잔에 신도 보하고 눈도 밝아지고 새는 것도 막는다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "복분자 수삽약 삽정축뇨지대약 - 복분자는 삽정축뇨지대약이다. ㅎㅎ",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "익신고정축뇨 양간명목",
-      "efficacyMnem": "복분자는 삽정축뇨지대약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796663",
       "type": "herb",
+      "order": 346,
       "name": "해표초",
       "hanja": "海螵蛸",
-      "category": "본초 분류",
-      "efficacy": "收斂止血 固精止帶 制酸止痛 收濕斂瘡",
-      "indication": "",
-      "mnemonics": [],
+      "category": "삽정축뇨지대약",
+      "subcat": "",
+      "propertyMeridian": "함·삽, 미온 / 간·신",
+      "efficacyCore": "고정지대·수렴지혈·제산지통·수습렴창. 유정·대하, 붕루, 위통탄산, 창양",
+      "cautionDiff": "제산지통·지혈이 상표초와 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "(목차 암기법 없음) / 해표초 상표초 삽정지대축뇨약, 해운대 대표 초등학생 피나게한거 지혈하고 수습해야돼"
+        }
+      ],
       "poje": [],
-      "rawHtml": "해표초 삽정축뇨지대약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-a3775fdc830a224530c9c4d91ba9550a0e0d88e7.jpg"
       ],
-      "formulas": [],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "수렴지혈 고정지대 제산지통 수습렴창",
-      "efficacyMnem": "오징어배 타다 사고나서 지혈하는데에 고정 지대로 해놓은 제산을 지통장으로 빼서 수습했다 / 위산과다 위통, 패모 병용시 지통 증강"
+      "formulas": []
     },
     {
       "id": "herb_1789200796664",
       "type": "herb",
+      "order": 347,
       "name": "백반",
       "hanja": "白礬",
       "category": "삽정축뇨지대약",
-      "efficacy": "解毒殺蟲 燥濕止癢 止血止瀉 清熱消痰",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·삽, 한 / 폐·비·간·대장",
+      "efficacyCore": "외용 해독살충·조습지양, 내복 지혈지사·거담. 창양·습진, 구사, 전간",
+      "cautionDiff": "명반. 내복 과량 시 위장 자극·독성 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "백반을 너무 많이 먹어서 좔좔싸는걸 막는다 / 조식으로 백반 먹는 습관은 지양해라, 상처에 백반바르고 설사에 멈추게 하기"
+        }
+      ],
       "poje": [],
-      "rawHtml": "백반 삽정축뇨지대약 - 백반을 너무 많이 먹어서 좔좔싸는걸 막는다",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-a49d03bac2312501ee427bc797f69649cfd61a50.jpg"
       ],
-      "formulas": [],
-      "subcat": "삽정축뇨지대약",
-      "efficacyKo": "해독살충 조습지양 지혈지사 청열소담",
-      "efficacyMnem": "해독살충해야하는 곳이 저 습지양 청소년들이 담소도 나누고 백반도먹고"
+      "formulas": []
     },
     {
       "id": "herb_1789200796665",
       "type": "herb",
+      "order": 348,
       "name": "산사",
       "hanja": "山楂",
       "category": "소도약",
-      "efficacy": "消食化積 活血散瘀",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·감, 미온 / 비·위·간",
+      "efficacyCore": "소식화적·행기산어. 육식적체, 완복창통, 산후어조복통",
+      "cautionDiff": "**육적** 전문. 활혈거어 겸함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "산사태가 나서 막혔던 차들을 싹 시원하게 밀어버림 / 산사는 소도약중에 고기때문에 막힌거, 활발하게 고기, 육적·소식화적"
+        }
+      ],
       "poje": [],
-      "rawHtml": "산사 소도약 - 산사태가 나서 막혔던 차들을 싹 시원하게 밀어버림",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-7bdab565b1067b3f895b184f1b2ed0658939425d.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-1987915020391c01c3ad6d0ca41eb03b3a6e5aba.jpg",
@@ -14554,61 +16292,76 @@ window.MASTER_DATA = {
           "hanja": "山楂",
           "isProcessed": false
         }
-      ],
-      "subcat": "소도약",
-      "efficacyKo": "소식화적 활혈산어",
-      "efficacyMnem": "산에 살던 사람이 소식하다 화가 쌓여서 활발히 상어를 잡으러 바다로 감 / 육적 유적 산후어혈복통 악로부진"
+      ]
     },
     {
       "id": "herb_1789200796666",
       "type": "herb",
+      "order": 349,
       "name": "신국",
       "hanja": "神麴",
       "category": "소도약",
-      "efficacy": "消食化胃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·신, 온 / 비·위",
+      "efficacyCore": "소식화위. 식적정체, 완복창만, 장명설사",
+      "cautionDiff": "곡주적. 금석약 소화를 도움",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "신곡을 내니 막혔던 커리어가 풀림 / 신곡발표하는 가수라서 새로운 소식 하이~"
+        }
+      ],
       "poje": [],
-      "rawHtml": "신국 소도약 - 신곡을 내니 막혔던 커리어가 풀림",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-3302273091f9a7017b8159bede101801607e970c.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-65f627a30682d9479c5f2f37b62f70c0996f4be2.jpg"
       ],
-      "formulas": [],
-      "subcat": "소도약",
-      "efficacyKo": "소식화위",
-      "efficacyMnem": "신곡을 부르려고 소식하고 화장실위에 있는 노래방으로 갔다 / 식적부화 완복창만식소"
+      "formulas": []
     },
     {
       "id": "herb_1789200796667",
       "type": "herb",
+      "order": 350,
       "name": "곡아",
       "hanja": "穀芽",
       "category": "소도약",
-      "efficacy": "消食和中 健脾開胃",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 비·위",
+      "efficacyCore": "소식화중·건비개위. 곡식적체, 비허식소",
+      "cautionDiff": "맥아보다 완만, 건비 쪽",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "고가도로를 타니 안막힘 / [보완] 곡아는 곡식 먹고 체한 것, 맥아는 회유까지"
+        }
+      ],
       "poje": [],
-      "rawHtml": "곡아 소도약 - 고가도로를 타니 안막힘",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-938bd1a055e021ce3c4dd2a03a64781ecf82b78e.jpg"
       ],
-      "formulas": [],
-      "subcat": "소도약",
-      "efficacyKo": "소식화중 건비개위",
-      "efficacyMnem": "건오의 비밀을 들으면 위를 개워내며 소식하는 와중에도…곡소리가 난다…"
+      "formulas": []
     },
     {
       "id": "herb_1789200796668",
       "type": "herb",
+      "order": 351,
       "name": "맥아",
       "hanja": "麥芽",
       "category": "소도약",
-      "efficacy": "消食和中 回乳",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 비·위·간",
+      "efficacyCore": "소식건위·회유소창. 미면적체, 유즙분비과다·유방창통",
+      "cautionDiff": "**회유**가 유일한 구분점. 수유부 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "맥아더 장군의 작전으로 막혔던 전쟁이 풀림 / 소식화중, 회유하는 맥아더 장군, 회유=유즙분비감소"
+        }
+      ],
       "poje": [],
-      "rawHtml": "맥아 소도약 - 맥아더 장군의 작전으로 막혔던 전쟁이 풀림",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-0e1520441f61655114cb8b5c7aede3a93654c759.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-8d723cad3415f67285bc9b98c263685e0d2847f8.jpg",
@@ -14629,22 +16382,27 @@ window.MASTER_DATA = {
           "hanja": "麥芽",
           "isProcessed": false
         }
-      ],
-      "subcat": "소도약",
-      "efficacyKo": "소식화중 회유",
-      "efficacyMnem": "맥아더장군이 소식하는 화교 중국인에게 밥 좀 더먹으라고 회유했다 / 유즙분비 억제"
+      ]
     },
     {
       "id": "herb_1789200796669",
       "type": "herb",
+      "order": 352,
       "name": "내복자",
       "hanja": "萊菔子",
       "category": "소도약",
-      "efficacy": "降氣化痰 消食",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·감, 평 / 폐·비·위",
+      "efficacyCore": "소식제창·강기화담. 식적기체, 완복창통, 담옹천해",
+      "cautionDiff": "강기화담·평천 겸함. 기허·무식적 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "꽉 끼는 내복을 벗으니 체한게 싹 내려가며 소화됨 / 소도약중 강기화담, 내복입은 아이가 강가로 지어가 꽃이담!"
+        }
+      ],
       "poje": [],
-      "rawHtml": "내복자 소도약 - 꽉 끼는 내복을 벗으니 체한게 싹 내려가며 소화됨",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-012f29c3f28786d4ad42ade3b2ac139be16e8dc5.jpg"
       ],
@@ -14663,82 +16421,102 @@ window.MASTER_DATA = {
           "hanja": "萊菔子",
           "isProcessed": false
         }
-      ],
-      "subcat": "소도약",
-      "efficacyKo": "강기화담 소식",
-      "efficacyMnem": "내복을 입은 자식이 강가로 기어가 꽃이담! 한다 / 담옹기천 해수 다담"
+      ]
     },
     {
       "id": "herb_1789200796670",
       "type": "herb",
+      "order": 353,
       "name": "계내금",
       "hanja": "鷄內金",
       "category": "소도약",
-      "efficacy": "運脾消食 固精止遺 化堅消石",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 비·위·소장·방광",
+      "efficacyCore": "소식건위·삽정지유·화견소석. 식적, 유정·유뇨, 석림·담석",
+      "cautionDiff": "**결석**까지 가는 게 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "계약서에 내가 금을 쏟아부었더니 막혔던 비즈니스가 싹 풀림 / 걔 내가 금요일에 만나자 했는데 비소식있네, 요로결석·담낭결석 내려줌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "계내금 소도약 - 계약서에 내가 금을 쏟아부었더니 막혔던 비즈니스가 싹 풀림",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-6315b9cddeb98735ad07e3a3e3b8c1f71250c4e0.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-8e671c89dddbdda73059698b501958d2e7105ebf.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-590184095626d5ebc1bae1d36313ded1c0ddfeaa.jpg"
       ],
-      "formulas": [],
-      "subcat": "소도약",
-      "efficacyKo": "운비소식 고정지유 화견소석",
-      "efficacyMnem": "구름이랑 비소식이 있는데도 약속 고정해서 화나서 견과류랑 작은 돌을 던짐 / 소화불량 식적부화 소아감적 유뇨 유정 뇨로결석 담낭결석"
+      "formulas": []
     },
     {
       "id": "herb_1789200796671",
       "type": "herb",
+      "order": 354,
       "name": "사군자",
       "hanja": "使君子",
-      "category": "군자 네명이서 캠핑가면 구충약",
-      "efficacy": "殺蟲消積",
-      "indication": "",
-      "mnemonics": [],
+      "category": "구충약",
+      "subcat": "",
+      "propertyMeridian": "감, 온 / 비·위",
+      "efficacyCore": "살충소적. 회충·요충, 소아감적",
+      "cautionDiff": "소아감적 대표. 과량 시 구토·딸꾹질",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "사군자 군자 네명이서 캠핑가면 구충약 / 사군자가 작은 애기들 잘 놀아줌"
+        }
+      ],
       "poje": [],
-      "rawHtml": "사군자 군자 네명이서 캠핑가면 구충약 - 부터",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-cd372a2e1f764ff1710270886110c7d4e3f719c9.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-9f4ae98a41b995545f209ea32f05e56620b510d2.jpg"
       ],
-      "formulas": [],
-      "subcat": "구충약",
-      "efficacyKo": "살충소적",
-      "efficacyMnem": "군자 네명이 만나서 캠핑가는데 살충제 뿌리고 소지품을 적재했다 / 소아감적 유식정체"
+      "formulas": []
     },
     {
       "id": "herb_1789200796672",
       "type": "herb",
+      "order": 355,
       "name": "고련피",
       "hanja": "苦楝皮",
       "category": "구충약",
-      "efficacy": "殺蟲 療癬 清熱燥濕",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고, 한, 유독 / 간·비·위",
+      "efficacyCore": "살충·료선. 회충·요충·구충, 개선·습창",
+      "cautionDiff": "유독. 간독성 주의, 임산부 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "고려시대엔 피자 먹기전 구충부터 / 요게 먼저다 요선(료선) 고려시대니까"
+        }
+      ],
       "poje": [],
-      "rawHtml": "고련피 구충약 - 고려시대엔 피자 먹기전 구충부터",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-4b3dbda6a5f6418df9a485c2a3bdcd5412a6e8a7.jpg"
       ],
-      "formulas": [],
-      "subcat": "구충약",
-      "efficacyKo": "살충 요선 청열조습",
-      "efficacyMnem": "고려시대엔 피자먹기전에 살충하는게 우선이다 / 청열조습하여 두선 개선창나 사용"
+      "formulas": []
     },
     {
       "id": "herb_1789200796673",
       "type": "herb",
+      "order": 356,
       "name": "빈랑자",
       "hanja": "檳榔子",
       "category": "구충약",
-      "efficacy": "殺蟲 消積行氣 利水",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고·신, 온 / 위·대장",
+      "efficacyCore": "살충소적·행기이수·절학. 조충·회충, 식적기체, 수종·각기",
+      "cautionDiff": "행기·이수 겸함. 장기 저작 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "빈티나는 낭자가 역시 머리에 이를 싹 데리고와서 구충 / 구충약 중에 소적행기 배가 꽉찬, 빈대있는 낭자 길거리에서 아무거나 주워먹다가 배아파"
+        }
+      ],
       "poje": [],
-      "rawHtml": "빈랑자 구충약 - 빈티나는 낭자가 역시 머리에 이를 싹 데리고와서 구충",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-66a784ab19d9e98050285925daa0f0a73afee349.jpg",
         "extracted_anki/images/본초_국시_6~11장/paste-7a1ba5367bac238fe5a3ca8b00109de93305703c.jpg"
@@ -14765,220 +16543,280 @@ window.MASTER_DATA = {
           "hanja": "檳榔",
           "isProcessed": false
         }
-      ],
-      "subcat": "구충약",
-      "efficacyKo": "살충 소적행기 리수",
-      "efficacyMnem": "부랑자의 소싯적여행기 바다갈땐 꼭 살충제를 챙겼다 / 조충 장기생충병 식적기체 복창편비 수종 각기종통"
+      ]
     },
     {
       "id": "herb_1789200796674",
       "type": "herb",
+      "order": 357,
       "name": "뇌환",
       "hanja": "雷丸",
       "category": "구충약",
-      "efficacy": "殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고, 한, 소독 / 위·대장",
+      "efficacyCore": "살충소적. 조충·회충·구충, 소아감적",
+      "cautionDiff": "고열에 유효성분 파괴, 산제·환제로 사용",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "뇌모양 벌레 구충 / [보완] 뇌환은 끓이면 죽는다, 가루로 먹어 조충을 친다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "뇌환 구충약 - 뇌모양 벌레 구충",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "구충약",
-      "efficacyKo": "살충",
-      "efficacyMnem": "뇌 모양 벌레 구충"
+      "formulas": []
     },
     {
       "id": "herb_1789200796675",
       "type": "herb",
+      "order": 358,
       "name": "학슬",
       "hanja": "鶴虱",
       "category": "구충약",
-      "efficacy": "殺蟲消積",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고·신, 평, 유독 / 비·위",
+      "efficacyCore": "살충소적. 회충·요충·조충, 소아감적",
+      "cautionDiff": "**이명 천명정**",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "학으로 슬기롭게 구충해야지 / 구충약중 소아감적은 사군자 학슬인데, 천명정이라면 학슬"
+        }
+      ],
       "poje": [],
-      "rawHtml": "학슬 구충약 - 학으로 슬기롭게 구충해야지",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 11.28.38.png",
         "extracted_anki/images/본초_국시_6~11장/paste-09fc1f2e0b2c8154112735ae34ee8a49db177316.jpg"
       ],
-      "formulas": [],
-      "subcat": "구충약",
-      "efficacyKo": "소아감적",
-      "efficacyMnem": "학술제는 천명의 정이 모여 만들어진다 소아과 / 천명정 이명"
+      "formulas": []
     },
     {
       "id": "herb_1789200796676",
       "type": "herb",
+      "order": 359,
       "name": "비자",
       "hanja": "榧子",
       "category": "구충약",
-      "efficacy": "殺蟲消積 潤燥通便",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 폐·위·대장",
+      "efficacyCore": "살충소적·윤폐지해·윤장통변. 구충, 폐조해수, 장조변비",
+      "cautionDiff": "**윤폐지해**가 구분점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "비자내고 날아온 외국벌레들 구충 / 구충약 중에 윤폐지해 비자안나옴, 윤석열 탄핵 시위 전과 있는 사람들"
+        }
+      ],
       "poje": [],
-      "rawHtml": "비자 구충약 - 비자내고 날아온 외국벌레들 구충",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "구충약",
-      "efficacyKo": "살충소적 윤조통변",
-      "efficacyMnem": "비자 내고 날아온 외국 벌레 구충"
+      "formulas": []
     },
     {
       "id": "herb_1789200796677",
       "type": "herb",
+      "order": 360,
       "name": "무이",
       "hanja": "蕪荑",
       "category": "구충약",
-      "efficacy": "殺蟲消積",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·고, 온 / 비·위",
+      "efficacyCore": "살충소적·제습지양. 충적복통, 소아감적, 개선·습창",
+      "cautionDiff": "피부 습양 겸함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "이가 없을정도로 열심히 구충 무이 / [보완] 무이는 벌레도 없애고 가려움도 없앤다, 무(無)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "무이 구충약 - 이가 없을정도로 열심히 구충 무이",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "구충약",
-      "efficacyKo": "살충소적",
-      "efficacyMnem": "이가 없을 정도로 구충"
+      "formulas": []
     },
     {
       "id": "herb_1789200796678",
       "type": "herb",
+      "order": 361,
       "name": "관중",
       "hanja": "貫衆",
       "category": "구충약",
-      "efficacy": "殺蟲 清熱解毒 涼血止血",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고, 미한, 소독 / 간·비·위",
+      "efficacyCore": "청열해독·량혈지혈·살충. 온병·역독, 토혈·뉵혈·붕루, 구충",
+      "cautionDiff": "해독·지혈이 주 출제점",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "공연관중들을 벌레취급 / 구충약 중 해독 지혈, 콘서트 보던 관중 벌레물린거 해독 하고 지혈"
+        }
+      ],
       "poje": [],
-      "rawHtml": "관중 구충약 - 공연관중들을 벌레취급",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "구충약",
-      "efficacyKo": "살충 청열해독 량혈지혈",
-      "efficacyMnem": "공연 관중 벌레 취급 구충"
+      "formulas": []
     },
     {
       "id": "herb_1789200796679",
       "type": "herb",
+      "order": 362,
       "name": "과체",
       "hanja": "瓜蒂",
       "category": "용토약",
-      "efficacy": "湧吐痰食 吹鼻中 祛濕熱",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고, 한, 유독 / 위",
+      "efficacyCore": "용토담연·거습퇴황. 담옹흉격, 식적, 습열황달",
+      "cautionDiff": "유독. 허약자·임산부 금지",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "영토 너 왜 과제 안했냐 / 용토약 중 취해서 해서 내는걸 깜빡한 과제 거 쓰벌~ 못냈네~"
+        }
+      ],
       "poje": [],
-      "rawHtml": "과체 용토약 - 영토 너 왜 과제 안했냐",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-f1c279073b44c341b931b6787067697b93cd8700.jpg"
       ],
-      "formulas": [],
-      "subcat": "용토약",
-      "efficacyKo": "용토담식 취비중 거습열",
-      "efficacyMnem": "참외열매꼭지, 쓰벌 취해서 비틀거리는 중인 고영토 다음에 시킬 과제 / 열담 황달 습사두통"
+      "formulas": []
     },
     {
       "id": "herb_1789200796680",
       "type": "herb",
+      "order": 363,
       "name": "상산",
       "hanja": "常山",
       "category": "용토약",
-      "efficacy": "湧吐痰飲 截瘧",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "고·신, 한, 유독 / 폐·간·심",
+      "efficacyCore": "용토담연·절학. 학질한열, 담음정체",
+      "cautionDiff": "**절학**이 구분점. 유독, 과량 구토 심함",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "난이도 상급 산을 등산하는데 너무 힘들어서 토함 / 영토가 산 정상까지 가서 절함(절학)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "상산 용토약 - 난이도 상급 산을 등산하는데 너무 힘들어서 토함",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-611119193fa56ed7e87666e42b8c420a6fe5a1e3.jpg"
       ],
-      "formulas": [],
-      "subcat": "용토약",
-      "efficacyKo": "용토담음 절학",
-      "efficacyMnem": "영토가 담으면서 절하는 상급 산리오"
+      "formulas": []
     },
     {
       "id": "herb_1789200796681",
       "type": "herb",
+      "order": 364,
       "name": "담반",
       "hanja": "膽礬",
       "category": "용토약",
-      "efficacy": "湧吐風痰 解毒殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산·신, 한, 유독 / 간담",
+      "efficacyCore": "용토담연·해독거부·거습. 담옹, 후비, 구창·습창",
+      "cautionDiff": "황산구리. 유독, 내복 극히 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "담배를 반쯤 피다가 토했어 / [보완] 담반은 담(痰)을 토하고 부식(거부)까지, 구리 성분이라 독하다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "담반 용토약 - 담배를 반쯤 피다가 토했어",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "용토약",
-      "efficacyKo": "용토 풍담 해독살충",
-      "efficacyMnem": "담배 반 피다 토함 용토"
+      "formulas": []
     },
     {
       "id": "herb_1789200796682",
       "type": "herb",
+      "order": 365,
       "name": "여로",
       "hanja": "藜蘆",
       "category": "용토약",
-      "efficacy": "湧吐風痰 殺蟲",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·고, 한, 유독 / 폐·위·간",
+      "efficacyCore": "용토풍담·살충. 중풍담옹·전간, 개선·독창",
+      "cautionDiff": "유독. 인삼 등 보약과 상반(십팔반) 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "여행로드맵보다가 멀미나서 토함 / [보완] 여로는 풍담을 토하고 벌레도 죽인다, 인삼과 싸운다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "여로 용토약 - 여행로드맵보다가 멀미나서 토함",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "용토약",
-      "efficacyKo": "용토풍담 살충",
-      "efficacyMnem": "여행 로드맵 멀미 용토"
+      "formulas": []
     },
     {
       "id": "herb_1789200796683",
       "type": "herb",
+      "order": 366,
       "name": "유황",
       "hanja": "硫黃",
       "category": "외용약",
-      "efficacy": "外用解毒殺蟲 補火助陽 通便",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "산, 온, 유독 / 신·대장",
+      "efficacyCore": "외용 해독살충·지양, 내복 보화조양·통변. 개선·습창, 신양허·변비",
+      "cautionDiff": "내복은 포제 후 소량. 임산부 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "유황 바르기 / 살충을 지양해서 유황을 몸에 발라 벌레가 안꼬이게 하는걸 선택함, 유황 장을 유하게 함(통변)"
+        }
+      ],
       "poje": [],
-      "rawHtml": "유황 외용약 - 유황 바르기",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-2c6121b8fbb96ccefab3d3db3801f563e9c3961a.jpg"
       ],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 해독살충 보화조양 통변",
-      "efficacyMnem": "장양통편 유황 바르기"
+      "formulas": []
     },
     {
       "id": "herb_1789200796684",
       "type": "herb",
+      "order": 367,
       "name": "비석",
       "hanja": "砒石",
       "category": "외용약",
-      "efficacy": "祛痰平喘 蝕瘡去腐",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 대열, **대독** / 폐·비·위·대장",
+      "efficacyCore": "외용 식창거부·살충, 내복 거담평천·절학. 악창·나력, 한담천해",
+      "cautionDiff": "**비소. 극독·규제, 임의 내복 절대 금지**",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "바깥에 두는 비석 / 묘비 비석이 삼산(비소)에 있다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "비석 외용약 - 바깥에 두는 비석",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-0fe81b8c4cc5d687d57c8899fd7464e16a7734b4.jpg"
       ],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 거담평천 식창거부",
-      "efficacyMnem": "바깥에 두는 비석 외용"
+      "formulas": []
     },
     {
       "id": "herb_1789200796685",
       "type": "herb",
+      "order": 368,
       "name": "웅황",
       "hanja": "雄黃",
       "category": "외용약",
-      "efficacy": "解毒殺蟲 燥濕祛痰 截瘧",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신·고, 온, 유독 / 간·대장·위",
+      "efficacyCore": "해독살충·조습거담·절학. 옹종·개선·습창, 사충교상",
+      "cautionDiff": "황화비소. 가열하면 비소 산화물 생성, 화제(火煅) 금지",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "웅장한 황제를 만나니 몸이 떨리지도않는다 여기는 벌레한마리없넹 / 황황"
+        }
+      ],
       "poje": [],
-      "rawHtml": "웅황 외용약 - 웅장한 황제를 만나니 몸이 떨리지도않는다 여기는 벌레한마리없넹",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-bffa0e23cbfc71acba2c4cffd24333e0d27165dc.jpg"
       ],
@@ -14990,146 +16828,334 @@ window.MASTER_DATA = {
           "hanja": "雄黃",
           "isProcessed": false
         }
-      ],
-      "subcat": "외용약",
-      "efficacyKo": "외용 해독살충 조습거담 절학",
-      "efficacyMnem": "웅장한 황제를 만나니 몸이 떨리지도않는다 여기는 벌레한마리없넹"
+      ]
     },
     {
       "id": "herb_1789200796686",
       "type": "herb",
+      "order": 369,
       "name": "경분",
       "hanja": "輕粉",
-      "category": "본초 분류",
-      "efficacy": "殺蟲攻毒 斂瘡",
-      "indication": "",
-      "mnemonics": [],
+      "category": "외용약",
+      "subcat": "",
+      "propertyMeridian": "신, 한, 유독 / 간·신",
+      "efficacyCore": "외용 공독살충·수습렴창, 내복 거담소적·축수통변. 개선·습창·매독, 수종고창",
+      "cautionDiff": "**수은 화합물. 독성 강함, 내복 엄격 제한, 임산부 금지**",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "(목차 암기법 없음) / 수은 = 경분"
+        }
+      ],
       "poje": [],
-      "rawHtml": "경분 외용약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-82e2250550649ac7187891db8ce2191df2b91f84.jpg"
       ],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 살충공독 렴창",
-      "efficacyMnem": "경분 외용약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796687",
       "type": "herb",
+      "order": 370,
       "name": "연단",
       "hanja": "鉛丹",
       "category": "외용약",
-      "efficacy": "拔毒生肌 清熱止痛",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "신, 미한, 유독 / 심·비·간",
+      "efficacyCore": "외용 발독생기·수습렴창, 내복 추담진경. 창양궤란, 전간·학질",
+      "cautionDiff": "**납 화합물. 납중독 주의, 내복 제한, 임산부 금지**",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "연고 단단히 발라라 / [보완] 연단은 납이라 단단히 바르되 먹으면 납중독"
+        }
+      ],
       "poje": [],
-      "rawHtml": "연단 외용약 - 연고 단단히 발라라",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-2d8314764836c6fe1e0c99db0a6bd89bc569277e.jpg"
       ],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 발독생기 청열지통",
-      "efficacyMnem": "연고 단단히 발라라"
+      "formulas": []
     },
     {
       "id": "herb_1789200796688",
       "type": "herb",
+      "order": 371,
       "name": "노감석",
       "hanja": "爐甘石",
-      "category": "본초 분류",
-      "efficacy": "解毒明目 退翳 潤膚止癢",
-      "indication": "",
-      "mnemonics": [],
+      "category": "외용약",
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 간·위",
+      "efficacyCore": "명목퇴예·수습생기렴창. 목적예장, 창양·습창",
+      "cautionDiff": "안과 외용 대표. 내복하지 않음",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "(목차 암기법 없음) / [보완] 노감석으로 눈의 예(翳)를 감쪽같이 없앤다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "노감석 외용약",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 해독명목 퇴예 윤부지양",
-      "efficacyMnem": "노감석 외용약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796689",
       "type": "herb",
+      "order": 372,
       "name": "붕사",
       "hanja": "硼砂",
       "category": "외용약",
-      "efficacy": "清熱解毒 消腫防腐",
-      "indication": "",
-      "mnemonics": [],
+      "subcat": "",
+      "propertyMeridian": "감·함, 량 / 폐·위",
+      "efficacyCore": "외용 청열해독·소종방부, 내복 청폐화담. 구창·후비·목예, 담열해수",
+      "cautionDiff": "내복 소량만. 과량 독성 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "붕대아래에 바름 / 4붕 붕4"
+        }
+      ],
       "poje": [],
-      "rawHtml": "붕사 외용약 - 붕대아래에 바름",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-fa1459172746e5b652346b297cd9ef2939a7a210.jpg"
       ],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 청열해독 소종방부",
-      "efficacyMnem": "붕대 아래 바름 외용"
+      "formulas": []
     },
     {
       "id": "herb_1789200796690",
       "type": "herb",
+      "order": 373,
       "name": "반묘",
       "hanja": "斑蝥",
-      "category": "본초 분류",
-      "efficacy": "攻毒蝕瘡 破血散結",
-      "indication": "",
-      "mnemonics": [],
+      "category": "외용약",
+      "subcat": "",
+      "propertyMeridian": "신, 열, **대독** / 간·위·신",
+      "efficacyCore": "파혈산결·공독식창. 징가·경폐, 나력·악창·개선",
+      "cautionDiff": "**칸타리딘. 신독성·방광 자극, 내복 엄격 제한, 임산부 금지**",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "(목차 암기법 없음) / 식창 치료, 파혈산결 — 반말모드에 빡쳐 술자리 산걸 파하게 함"
+        }
+      ],
       "poje": [],
-      "rawHtml": "반묘 외용약",
+      "rawHtml": "",
       "images": [
         "extracted_anki/images/본초_국시_18장/paste-9da716fb88d7b92bf0ef0a9c7a1c1ae714f8ffad.jpg"
       ],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 공독식창 파혈산결",
-      "efficacyMnem": "반묘 외용약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796691",
       "type": "herb",
+      "order": 374,
       "name": "노봉방",
       "hanja": "露蜂房",
-      "category": "본초 분류",
-      "efficacy": "攻毒殺蟲 祛風止痛",
-      "indication": "",
-      "mnemonics": [],
+      "category": "외용약",
+      "subcat": "",
+      "propertyMeridian": "감, 평 / 위",
+      "efficacyCore": "공독살충·거풍지통. 옹저·나력·개선, 풍습비통·치통",
+      "cautionDiff": "말벌집. 알레르기 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "(목차 암기법 없음) / [보완] 노봉방은 벌집이라 독을 공격하고 풍통을 잡는다"
+        }
+      ],
       "poje": [],
-      "rawHtml": "노봉방 외용약",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 공독살충 거풍지통",
-      "efficacyMnem": "말벌집 외용약"
+      "formulas": []
     },
     {
       "id": "herb_1789200796692",
       "type": "herb",
+      "order": 375,
       "name": "대풍자",
       "hanja": "大風子",
       "category": "외용약",
-      "efficacy": "祛風燥濕 殺蟲",
-      "indication": "",
+      "subcat": "",
+      "propertyMeridian": "신, 열, 유독 / 간·비·신",
+      "efficacyCore": "거풍조습·공독살충. 나병, 개선·습창",
+      "cautionDiff": "유독. 내복 제한, 간·신 손상 주의",
+      "mnemonics": [
+        {
+          "tag": "암기법",
+          "text": "풍습을 몰아내고 살충해 나병 옴을 다스림"
+        }
+      ],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": []
+    },
+    {
+      "id": "herb_auto_갱미",
+      "type": "herb",
+      "order": 999,
+      "name": "갱미",
+      "hanja": "粳米",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
       "mnemonics": [],
       "poje": [],
-      "rawHtml": "대풍자 외용약 - 풍습을 몰아내고 살충해 나병 옴을 다스림",
+      "rawHtml": "",
       "images": [],
-      "formulas": [],
-      "subcat": "외용약",
-      "efficacyKo": "외용 거풍조습 살충",
-      "efficacyMnem": "풍습 몰아내고 나병 옴 다스림 외용"
+      "formulas": [
+        {
+          "id": "formula_1795324386302",
+          "name": "백호탕",
+          "usedAs": "갱미",
+          "hanja": "粳米",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386315",
+          "name": "청서익기탕",
+          "usedAs": "갱미",
+          "hanja": "粳米",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386399",
+          "name": "맥문동탕",
+          "usedAs": "갱미",
+          "hanja": "粳米",
+          "isProcessed": false
+        }
+      ]
+    },
+    {
+      "id": "herb_auto_교이",
+      "type": "herb",
+      "order": 999,
+      "name": "교이",
+      "hanja": "膠飴",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
+      "mnemonics": [],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386318",
+          "name": "소건중탕",
+          "usedAs": "교이",
+          "hanja": "膠飴",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386319",
+          "name": "대건중탕",
+          "usedAs": "교이",
+          "hanja": "膠飴",
+          "isProcessed": false
+        }
+      ]
+    },
+    {
+      "id": "herb_auto_목과",
+      "type": "herb",
+      "order": 999,
+      "name": "목과",
+      "hanja": "木瓜",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
+      "mnemonics": [],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386412",
+          "name": "실비산",
+          "usedAs": "목과",
+          "hanja": "木瓜",
+          "isProcessed": false
+        }
+      ]
+    },
+    {
+      "id": "herb_auto_몰약",
+      "type": "herb",
+      "order": 999,
+      "name": "몰약",
+      "hanja": "沒藥",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
+      "mnemonics": [],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386394",
+          "name": "소활락단",
+          "usedAs": "몰약",
+          "hanja": "沒藥",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386434",
+          "name": "선방활명음",
+          "usedAs": "몰약",
+          "hanja": "沒藥",
+          "isProcessed": false
+        }
+      ]
+    },
+    {
+      "id": "herb_auto_백밀",
+      "type": "herb",
+      "order": 999,
+      "name": "백밀",
+      "hanja": "白蜜",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
+      "mnemonics": [],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386400",
+          "name": "경옥고",
+          "usedAs": "백밀",
+          "hanja": "白蜜",
+          "isProcessed": true
+        }
+      ]
     },
     {
       "id": "herb_auto_백작약",
       "type": "herb",
+      "order": 999,
       "name": "백작약",
       "hanja": "芍藥",
       "category": "처방 등장 약재",
-      "efficacy": "養血斂陰 平抑肝陽 柔肝止痛",
-      "indication": "",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
       "mnemonics": [],
       "poje": [],
       "rawHtml": "",
@@ -15457,193 +17483,19 @@ window.MASTER_DATA = {
           "hanja": "芍藥",
           "isProcessed": false
         }
-      ],
-      "subcat": "보혈약",
-      "efficacyKo": "양혈렴음 평화간양 유간지통",
-      "efficacyMnem": "백수자기야 지금 이게 평화같냐 너 간지통채로 사라졌어 양손에 피묻히기 싫으면 일하렴 음"
-    },
-    {
-      "id": "herb_auto_신곡",
-      "type": "herb",
-      "name": "신곡",
-      "hanja": "神麴",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386298",
-          "name": "시호억간탕",
-          "usedAs": "신곡",
-          "hanja": "神麴",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386368",
-          "name": "월국환",
-          "usedAs": "신곡",
-          "hanja": "神麴",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386432",
-          "name": "보화환",
-          "usedAs": "신곡",
-          "hanja": "神麴",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386433",
-          "name": "건비환",
-          "usedAs": "신곡",
-          "hanja": "神麴",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_갱미",
-      "type": "herb",
-      "name": "갱미",
-      "hanja": "粳米",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386302",
-          "name": "백호탕",
-          "usedAs": "갱미",
-          "hanja": "粳米",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386315",
-          "name": "청서익기탕",
-          "usedAs": "갱미",
-          "hanja": "粳米",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386399",
-          "name": "맥문동탕",
-          "usedAs": "갱미",
-          "hanja": "粳米",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_서양삼",
-      "type": "herb",
-      "name": "서양삼",
-      "hanja": "西洋參",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386315",
-          "name": "청서익기탕",
-          "usedAs": "서양삼",
-          "hanja": "西洋參",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_하엽",
-      "type": "herb",
-      "name": "하엽",
-      "hanja": "荷葉",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386315",
-          "name": "청서익기탕",
-          "usedAs": "하엽",
-          "hanja": "荷葉",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_서과취의",
-      "type": "herb",
-      "name": "서과취의",
-      "hanja": "西瓜翠衣",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386315",
-          "name": "청서익기탕",
-          "usedAs": "서과취의",
-          "hanja": "西瓜翠衣",
-          "isProcessed": false
-        }
-      ]
-    },
-    {
-      "id": "herb_auto_교이",
-      "type": "herb",
-      "name": "교이",
-      "hanja": "膠飴",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386318",
-          "name": "소건중탕",
-          "usedAs": "교이",
-          "hanja": "膠飴",
-          "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386319",
-          "name": "대건중탕",
-          "usedAs": "교이",
-          "hanja": "膠飴",
-          "isProcessed": false
-        }
       ]
     },
     {
       "id": "herb_auto_산약",
       "type": "herb",
+      "order": 999,
       "name": "산약",
       "hanja": "山藥",
       "category": "처방 등장 약재",
-      "efficacy": "益氣養陰 補脾肺腎 固精止帶",
-      "indication": "",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
       "mnemonics": [],
       "poje": [],
       "rawHtml": "",
@@ -15705,41 +17557,19 @@ window.MASTER_DATA = {
           "hanja": "山藥",
           "isProcessed": false
         }
-      ],
-      "subcat": "보기약",
-      "efficacyKo": "익기양음 보비폐신 고정지대",
-      "efficacyMnem": "산에 약국차리려고 익산가는 기차에서 양손에 음료수 들고 보리밥 비빔밥집 폐업 신고(새로운사업도모) / 수삽 효능, 비위허약 폐허 유정 빈뇨"
-    },
-    {
-      "id": "herb_auto_수우각",
-      "type": "herb",
-      "name": "수우각",
-      "hanja": "水牛角",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386357",
-          "name": "안궁우황환",
-          "usedAs": "수우각",
-          "hanja": "水牛角",
-          "isProcessed": false
-        }
       ]
     },
     {
       "id": "herb_auto_서각",
       "type": "herb",
+      "order": 999,
       "name": "서각",
       "hanja": "犀角",
       "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
       "mnemonics": [],
       "poje": [],
       "rawHtml": "",
@@ -15762,13 +17592,137 @@ window.MASTER_DATA = {
       ]
     },
     {
+      "id": "herb_auto_서과취의",
+      "type": "herb",
+      "order": 999,
+      "name": "서과취의",
+      "hanja": "西瓜翠衣",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
+      "mnemonics": [],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386315",
+          "name": "청서익기탕",
+          "usedAs": "서과취의",
+          "hanja": "西瓜翠衣",
+          "isProcessed": false
+        }
+      ]
+    },
+    {
+      "id": "herb_auto_서양삼",
+      "type": "herb",
+      "order": 999,
+      "name": "서양삼",
+      "hanja": "西洋參",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
+      "mnemonics": [],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386315",
+          "name": "청서익기탕",
+          "usedAs": "서양삼",
+          "hanja": "西洋參",
+          "isProcessed": false
+        }
+      ]
+    },
+    {
+      "id": "herb_auto_수우각",
+      "type": "herb",
+      "order": 999,
+      "name": "수우각",
+      "hanja": "水牛角",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
+      "mnemonics": [],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386357",
+          "name": "안궁우황환",
+          "usedAs": "수우각",
+          "hanja": "水牛角",
+          "isProcessed": false
+        }
+      ]
+    },
+    {
+      "id": "herb_auto_신곡",
+      "type": "herb",
+      "order": 999,
+      "name": "신곡",
+      "hanja": "神麴",
+      "category": "처방 등장 약재",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
+      "mnemonics": [],
+      "poje": [],
+      "rawHtml": "",
+      "images": [],
+      "formulas": [
+        {
+          "id": "formula_1795324386298",
+          "name": "시호억간탕",
+          "usedAs": "신곡",
+          "hanja": "神麴",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386368",
+          "name": "월국환",
+          "usedAs": "신곡",
+          "hanja": "神麴",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386432",
+          "name": "보화환",
+          "usedAs": "신곡",
+          "hanja": "神麴",
+          "isProcessed": false
+        },
+        {
+          "id": "formula_1795324386433",
+          "name": "건비환",
+          "usedAs": "신곡",
+          "hanja": "神麴",
+          "isProcessed": false
+        }
+      ]
+    },
+    {
       "id": "herb_auto_오약",
       "type": "herb",
+      "order": 999,
       "name": "오약",
       "hanja": "烏藥",
       "category": "처방 등장 약재",
-      "efficacy": "行氣止痛 溫腎散寒",
-      "indication": "",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
       "mnemonics": [],
       "poje": [],
       "rawHtml": "",
@@ -15795,41 +17749,19 @@ window.MASTER_DATA = {
           "hanja": "烏藥",
           "isProcessed": false
         }
-      ],
-      "subcat": "이기약",
-      "efficacyKo": "행기지통 온신산한",
-      "efficacyMnem": "썸녀와 오후에 약속으로 행복한 기분에 온신경이 산만한"
-    },
-    {
-      "id": "herb_auto_호마인",
-      "type": "herb",
-      "name": "호마인",
-      "hanja": "胡麻仁",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386390",
-          "name": "소풍산",
-          "usedAs": "호마인",
-          "hanja": "胡麻仁",
-          "isProcessed": false
-        }
       ]
     },
     {
       "id": "herb_auto_천오",
       "type": "herb",
+      "order": 999,
       "name": "천오",
       "hanja": "川烏",
       "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
       "mnemonics": [],
       "poje": [],
       "rawHtml": "",
@@ -15845,77 +17777,51 @@ window.MASTER_DATA = {
       ]
     },
     {
-      "id": "herb_auto_몰약",
+      "id": "herb_auto_하엽",
       "type": "herb",
-      "name": "몰약",
-      "hanja": "沒藥",
+      "order": 999,
+      "name": "하엽",
+      "hanja": "荷葉",
       "category": "처방 등장 약재",
-      "efficacy": "活血止痛 消腫生肌",
-      "indication": "",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
       "mnemonics": [],
       "poje": [],
       "rawHtml": "",
       "images": [],
       "formulas": [
         {
-          "id": "formula_1795324386394",
-          "name": "소활락단",
-          "usedAs": "몰약",
-          "hanja": "沒藥",
+          "id": "formula_1795324386315",
+          "name": "청서익기탕",
+          "usedAs": "하엽",
+          "hanja": "荷葉",
           "isProcessed": false
-        },
-        {
-          "id": "formula_1795324386434",
-          "name": "선방활명음",
-          "usedAs": "몰약",
-          "hanja": "沒藥",
-          "isProcessed": false
-        }
-      ],
-      "subcat": "활혈거어약",
-      "efficacyKo": "활혈지통 소종생기",
-      "efficacyMnem": "몰래 가는 약속 활발히 걸어가기"
-    },
-    {
-      "id": "herb_auto_백밀",
-      "type": "herb",
-      "name": "백밀",
-      "hanja": "白蜜",
-      "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
-      "mnemonics": [],
-      "poje": [],
-      "rawHtml": "",
-      "images": [],
-      "formulas": [
-        {
-          "id": "formula_1795324386400",
-          "name": "경옥고",
-          "usedAs": "백밀",
-          "hanja": "白蜜",
-          "isProcessed": true
         }
       ]
     },
     {
-      "id": "herb_auto_목과",
+      "id": "herb_auto_호마인",
       "type": "herb",
-      "name": "목과",
-      "hanja": "木瓜",
+      "order": 999,
+      "name": "호마인",
+      "hanja": "胡麻仁",
       "category": "처방 등장 약재",
-      "efficacy": "",
-      "indication": "",
+      "subcat": "",
+      "propertyMeridian": "",
+      "efficacyCore": "",
+      "cautionDiff": "",
       "mnemonics": [],
       "poje": [],
       "rawHtml": "",
       "images": [],
       "formulas": [
         {
-          "id": "formula_1795324386412",
-          "name": "실비산",
-          "usedAs": "목과",
-          "hanja": "木瓜",
+          "id": "formula_1795324386390",
+          "name": "소풍산",
+          "usedAs": "호마인",
+          "hanja": "胡麻仁",
           "isProcessed": false
         }
       ]
@@ -29129,635 +31035,172 @@ window.MASTER_DATA = {
   ],
   "theory": [
     {
-      "id": "theory_1767065169908",
+      "id": "bconcept_1",
       "type": "btheory",
-      "title": "川芎 천궁",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>川芎 천궁</div><div><br></div><div>혈중의 기약</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-f88abbdec6b28704df1684d322299c77f4094065.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-481566a680e2423bb4614ee87254241911459d5b.jpg"
-      ]
+      "title": "1. 사기(四氣) — 한·량·온·열, 그리고 평",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<p>약이 몸을 차게 하는지 덥게 하는지다. 한·량약은 청열·사화·양혈·해독에, 온·열약은 산한·온리·조양에 쓴다.</p><p>시험 그림: 열증(고열·번갈·황태·삭맥)에는 한량, 한증(외한·지냉·청태·지맥)에는 온열.</p><p>평성약은 한열 편향이 약해 오래 쓰기 좋다. 복령·감초·산약이 대표적이다.</p><p>주의: 사기만으로 약을 고르지 않는다. 같은 한성이라도 청열사화(석고)와 청열조습(황련)과 청열양혈(생지황)은 가는 곳이 다르다.</p>",
+      "images": []
     },
     {
-      "id": "theory_1767065206378",
+      "id": "bconcept_2",
       "type": "btheory",
-      "title": "乳香 유향",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>乳香 유향</div><div><br></div><div>활혈거어약중</div><div>소중한새끼한테 젖향이 난다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-d044678c8a193a72816860727aacc6ef1712b0c1.jpg"
-      ]
+      "title": "2. 오미(五味) — 신·감·산·고·함",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<ul class=\"md-list\"><li><strong>신(辛)</strong>: 발산·행기·행혈. 해표약, 이기약, 활혈약에 많다. 기를 소모하니 기허·다한에는 주의.</li><li><strong>감(甘)</strong>: 보익·화중·완급. 보익약의 기본 맛. 습을 돕고 중만하게 할 수 있어 습성·중만에는 주의.</li><li><strong>산(酸)</strong>: 수렴·고삽. 수삽약의 맛. 사기가 남아 있을 때 쓰면 사기를 가둔다.</li><li><strong>고(苦)</strong>: 설·조·견. 청열조습, 사하, 강역에 쓴다. 음을 상하게 할 수 있다.</li><li><strong>함(鹹)</strong>: 연견·산결·사하. 해조·곤포·모려처럼 덩어리를 푸는 약.</li><li><strong>담(淡)</strong>: 삼습·이수. 복령·저령·의이인.</li><li><strong>삽(澁)</strong>: 산과 비슷하게 수렴. 오배자·용골.</li></ul><p>암기: <strong>신은 흩고, 감은 보하고, 산은 거두고, 고는 내리고 말리고, 함은 무르게 한다.</strong></p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_3",
+      "type": "btheory",
+      "title": "3. 승강부침(升降浮沈)",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<p>위로 오르고 밖으로 퍼지는 약은 승·부, 아래로 내리고 안으로 거두는 약은 강·침이다.</p><p>승·부: 해표, 승양, 용토, 개규. 강·침: 사하, 이뇨, 평천, 잠양, 안신.</p><p>포제로 방향이 바뀐다. 주자하면 오르고(승마·시호), 염자하면 내려가 신으로 가고(두충·보골지), 강자하면 산하고, 초자하면 수렴한다. 이게 포제학 문제의 핵심 축이다.</p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_4",
+      "type": "btheory",
+      "title": "4. 귀경(歸經)",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<p>약이 어느 장부·경락에 주로 작용하는지다. 네 카드에 있던 대로, 귀경 표기에는 병인·병증과 관련된 장부경락을 적는 방식이 있다.</p><p>귀경을 외울 때는 효능과 묶어라. 예: 황련은 심·위·간·대장으로 가서 심화와 위열과 습열설사를 잡고, 황금은 폐·담·위·대장으로 가서 폐열과 태열을 잡는다. 같은 청열조습인데 가는 곳이 달라 쓰임이 갈린다.</p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_5",
+      "type": "btheory",
+      "title": "5. 독성(毒性)",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<p>독은 약의 세기이기도 하다. 유독약은 용량·포제·배합으로 독을 줄여 쓴다.</p><ul class=\"md-list\"><li><strong>대독·유독으로 꼭 표시할 것</strong>: 부자·천오·초오(오두알칼로이드), 마전자(스트리크닌), 반묘, 비석·웅황(비소), 경분·연단(수은·납), 주사(수은), 섬수, 파두, 감수·대극·원화, 상륙, 천남성·백부자(생용), 행인·백과(과량), 앵속각(규제).</li><li>포제로 독을 줄이는 대표: 부자(수제·선전), 반하(법반하·강반하), 천남성(담남성), 마전자(사탕·유제), 파두(파두상 거유).</li><li>해독 배합: 생강은 반하·천남성 독을, 감초·녹두는 여러 약독을 완화한다.</li></ul>",
+      "images": []
+    },
+    {
+      "id": "bconcept_6",
+      "type": "btheory",
+      "title": "6. 배합 — 칠정(七情)",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<p>단행(혼자), 상수(같은 방향 약끼리 강화), 상사(보조), 상외(한 약이 다른 약 독을 억제), 상살(독을 없앰), 상오(효능을 깎음), 상반(함께 쓰면 독성 증가).</p><p>시험은 상반·상오를 묻는다. 아래 부록의 십팔반·십구외를 봐라.</p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_7",
+      "type": "btheory",
+      "title": "7. 용법 — 선전·후하·포전·별전",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<ul class=\"md-list\"><li><strong>선전(먼저 달임)</strong>: 광물·패각(석고·자석·용골·모려·석결명·대자석), 독성약(부자·천오·초오), 자석 등.</li><li><strong>후하(나중에 넣음)</strong>: 방향성 약(박하·곽향·사인·백두구), 조구등, 대황(사하 목적), 번사엽.</li><li><strong>포전(싸서 달임)</strong>: 활석·선복화·포황·해금사·차전자처럼 가루가 뜨거나 목을 자극하는 약.</li><li><strong>별전·용화</strong>: 인삼(따로 달임), 아교·녹각교(녹여 넣음), 망초(충복), 우황·사향·빙편(환산으로 복용, 달이지 않음).</li></ul>",
+      "images": []
+    },
+    {
+      "id": "bconcept_8",
+      "type": "btheory",
+      "title": "8. 채취·포제 상식",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<p>네 카드에 있던 대로 근·근경류는 이른 봄이나 늦가을, 즉 지상부가 시들고 영양분이 뿌리에 모일 때 캔다.</p><p>엽류는 꽃 피기 전, 화류는 꽃봉오리·개화 초기, 과실은 성숙기, 종자는 완숙 후가 원칙이다.</p><p>포제 목적은 네 가지로 묶어라: <strong>독 줄이기, 효능 바꾸기, 귀경·방향 바꾸기, 보존·조제 편하게 하기.</strong></p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_9",
+      "type": "btheory",
+      "title": "[헷갈림 총정리] 해표약 · 청열약 · 사하약",
+      "category": "본초 헷갈림 총정리",
+      "contentHtml": "<ul class=\"md-list\"><li>강활=상반신·태양두통·해표 / 독활=하반신·거풍습지통.</li><li>마황=표실무한·선폐리수 / 계지=표허유한·온통경맥 / 마황근=지한.</li><li>신이·창이자=코(비규) / 목적·청상자·결명자·밀몽화=눈(명목).</li><li>시호=소양·간울·승양 / 승마=양명·위화두통·투진 / 은시호=청허열이라 해표 아님.</li><li>국화=소산풍열·평간명목 / 야국화=청열해독. 상엽=청폐윤조 / 상백피=사폐평천.</li><li>석고+지모=기분실열 상수. 석고는 폐위 기분, 승마는 양명두통 인경.</li><li>괄루근(천화분)=청열사화·생진 / 괄루=청화열담. 죽엽=제번생진 / 담죽엽=이뇨통림.</li><li>삼황: 황금=폐·상초·안태 / 황련=심·위·중초 / 황백=신·하초·골증. 호황련은 청허열.</li><li>생지황=량혈양음 / 숙지황=보혈. 생지황+현삼=혈분 발반·토뉵, 청호+백미=허열이라 혈분 출혈 아님.</li><li>목단피·자초=량혈하면서 활혈 / 생지황·현삼=양음생진.</li><li>금은화(꽃)·인동등(덩굴·통락), 대청엽(잎)·판람근(뿌리)·청대(가공품).</li><li>포공영=유옹 / 어성초=폐옹·배농 / 패장초=장옹·폐옹 배농 / 연교=창가성약·소종산결.</li><li>백두옹·마치현·위릉채=열독혈리 지리 계열. 사간·산두근=인후종통.</li><li>반변련·백렴 공통=소종. 황달·독사교상·수종은 반변련, 생기렴창·화상은 백렴.</li><li>우황=청열해독+식풍·화담개규 / 웅담=청열해독+명목퇴예.</li><li>청호=청허열·절학·후하 / 백미=량혈·이뇨통림 / 지골피=량혈제증·청폐강화.</li><li>대황 후하=사하, 오래 끓이면 사하 감소. 생대황 사하 / 주대황 활혈 / 대황탄 지혈.</li><li>공하(열적 변비)=대황·망초·노회 / 윤하(장조)=화마인·욱리인 / 준하축수(수음·수종·유독)=감수~속수자.</li><li>감수·대극·원화=감초 상반. 파두·속수자=거유제상. 파두만 신열이라 한적에 쓴다.</li></ul>",
+      "images": []
+    },
+    {
+      "id": "bconcept_10",
+      "type": "btheory",
+      "title": "[헷갈림 총정리] 거풍습약 · 방향화습약 · 이수삼습약",
+      "category": "본초 헷갈림 총정리",
+      "contentHtml": "<ul class=\"md-list\"><li><strong>강활 vs 독활</strong>: 강활은 상체·태양경·해표, 독활은 하체·요슬·소음경. 위아래로 가른다.</li><li><strong>진교 vs 다른 거풍습약</strong>: 진교만 윤하고 평하며 청허열·퇴황이 붙는다. 풍약 중의 윤제, 발산약 중의 보제.</li><li><strong>초오 vs 마전자</strong>: 둘 다 대독·포제 필수. 초오는 온경지통·심장독성, 마전자는 통락산결·경련 독성.</li><li><strong>백화사 vs 오초사</strong>: 백화사는 유독하고 정경지경이 강하며, 오초사는 무독하고 완만하다.</li><li><strong>희렴 vs 취오동</strong>: 둘 다 거풍습·강압이고 상수 배합. 희렴은 한성·해독, 주증하면 강근골.</li><li><strong>상기생·곡기생 vs 오가피</strong>: 기생류는 안태, 오가피는 이수소종·소아행지.</li><li><strong>창출 vs 백출</strong>: 창출은 조습건비·거풍산한·명목으로 조성이 강하고, 백출은 건비익기·조습이수·지한·안태로 보익성이 있다.</li><li><strong>곽향 vs 패란</strong>: 둘 다 방향화습·해표해서. 곽향은 화중지구, 패란은 화습제탁·구중감니.</li><li><strong>백두구 vs 사인 vs 초과</strong>: 백두구는 상·중초·흉민불기, 사인은 온비지사·안태, 초과는 조습온중·절학.</li><li><strong>복령 vs 저령 vs 택사</strong>: 복령은 건비안신, 저령은 순수 이수, 택사는 설열·청신화.</li><li><strong>동과피 vs 동과자</strong>: 껍질은 이수소종·청열해서, 씨는 청폐화담·배농.</li><li><strong>목통 vs 통초</strong>: 목통은 청심사화·통유·구설생창, 통초는 완만한 이뇨·통유. 관목통 독성 구분 주의.</li><li><strong>차전자·활석·해금사</strong>: 포전하는 이뇨약 묶음. 차전자는 명목·거담·지사, 활석은 청열해서·수습렴창, 해금사는 석림·고림 지통.</li><li><strong>석위 vs 비해</strong>: 석위는 청폐지해·량혈지혈, 비해는 이습거탁·고림백탁.</li><li><strong>지부자 vs 편축</strong>: 둘 다 피부 소양. 지부자는 거풍지양·하초습열, 편축은 살충지양.</li><li><strong>구맥 vs 동규자</strong>: 구맥은 활혈통경이라 임신 금기, 동규자는 하유·윤장통변.</li><li><strong>인진호 vs 금전초</strong>: 인진호는 황달 전문, 금전초는 황달에 담석·석림·해독소종까지.</li></ul>",
+      "images": []
+    },
+    {
+      "id": "bconcept_11",
+      "type": "btheory",
+      "title": "[헷갈림 총정리] 온리약 · 이기약 · 지혈약 · 활혈거어약",
+      "category": "본초 헷갈림 총정리",
+      "contentHtml": "<p>1. <strong>온리 방향</strong>: 부자=회양구역(유일), 건강=온중+온폐화음, 육계=인화귀원·하초, 오수유=궐음·소간·지사, 소회향=한산·고환, 정향=위한구토·애역.</p><p>2. <strong>독성·선전</strong>: 부자·천오두 대독·선전·임신 금기. 오수유·촉초 소독. 천련자 소독이라 이기약 중 한성·간손상 주의.</p><p>3. <strong>이기 쌍</strong>: 진피(성숙·화담)↔청피(미성숙·소간파기), 지실(파기소적·화담제비)↔지각(리기관중·행창), 향부자=조경지통, 목향=이급후중, 시체=강기지애 전용, 해백=흉비 통양, 대복피=행수소종.</p><p>4. <strong>지혈 4분류</strong>: 수렴(선학초·백급·종려피·우절) / 양혈(대계·소계·지유·괴화·측백엽·백모근·양제근) / 화어(삼칠·포황) / 온경(애엽·복룡간). 어혈 있으면 화어, 혈열이면 양혈, 허한이면 온경.</p><p>5. <strong>지혈 세부</strong>: 백급=소종생기, 우절=화어 겸, 대계·소계=해독소옹·생용 양혈 초탄 지혈, 지유=하초·렴창·화상, 괴화=청간·치혈, 측백엽=기관지염·탈모, 백모근=이뇨, 포황=생용 행혈·자궁수축 초탄 지혈, 애엽=안태.</p><p>6. <strong>활혈 강도</strong>: 조경(익모초·택란·충울자) &lt; 지통(현호색·유향·몰약·천궁) &lt; 파혈소징(아출·삼릉·수질·자충·건칠). 뒤로 갈수록 임신 금기가 세다.</p><p>7. <strong>활혈 키워드</strong>: 천궁=혈중의 기약, 단삼=량혈·안신, 울금=한·량혈·이담 vs 강황=온·통경·견비, 홍화=소량 활혈 대량 파혈, 우슬=인혈하행, 호장근=리습열·화담지해, 왕불류행·천산갑=하유, 자연동·자충=접골, 혈갈=생기렴창, 계혈등=보혈·서근, 익모초=이뇨 vs 충울자=명목.</p><p>8. <strong>임신·출혈 주의 한 줄</strong>: 활혈거어·파혈약은 임신 금기·신중, 출혈 중에는 활혈약이 출혈을 늘릴 수 있어 화어지혈약과 구분하고, 양혈지혈약은 허한 출혈에, 온경지혈약은 혈열 출혈에 쓰지 않는다.</p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_12",
+      "type": "btheory",
+      "title": "[헷갈림 총정리] 화담지해평천 · 안신 · 평간 · 개규",
+      "category": "본초 헷갈림 총정리",
+      "contentHtml": "<p>1. <strong>담의 온도</strong>: 한담·습담은 온화한담(반하·천남성·백부자), 열담·조담은 청화열담(전호·길경·패모·죽여). 담색이 백희하면 온화, 황점하면 청화다.</p><p>2. <strong>천패모 vs 절패모</strong>: 천패모는 감미·미한해 윤폐화담으로 음허조해에, 절패모는 고한해 청열화담·산결로 실열담·옹종에 쓴다. 둘 다 오두와 상반이다.</p><p>3. <strong>죽여 vs 죽력 vs 천축황</strong>: 죽여는 제번지구, 죽력은 액즙이라 활담정경이 세고, 천축황은 청심정경으로 소아경풍에 쓴다.</p><p>4. <strong>해조 vs 곤포 vs 모려</strong>: 해조·곤포는 소담연견·이수소종(해조는 감초와 상반), 모려는 평간잠양·연견산결·수렴·제산이다.</p><p>5. <strong>윤장 겸용</strong>: 행인·소자는 지해평천에 윤장통변을 겸하고, 소자는 강기화담이 추가된다. 괄루·반대해·결명자·백자인도 윤장하지만 분류가 다르다.</p><p>6. <strong>사폐 vs 렴폐</strong>: 상백피·정력자는 사폐평천·이수소종으로 실증에, 백과는 렴폐정천·수삽으로 허증·대하·유뇨에 쓴다.</p><p>7. <strong>안신 세 갈래</strong>: 허증 불면은 양심안신(산조인·백자인·원지·영지·야교등), 실증·간양은 중진안신(주사·자석·용골·호박), 울결 불면은 해울안신(합환피)이다.</p><p>8. <strong>산조인 vs 백자인</strong>: 둘 다 양심안신이지만 산조인은 렴한생진, 백자인은 윤장통변·지한이다.</p><p>9. <strong>용골 vs 모려</strong>: 용골은 진경안신·수렴고삽, 모려는 평간잠양·연견산결·제산지통이다. 둘 다 선전한다.</p><p>10. <strong>식풍 vs 잠양</strong>: 경련·추축은 평간식풍(영양각·조구등·천마·백강잠·전갈·오공·구인), 현훈·두통 위주는 평간잠양(석결명·모려·진주·대자석·백질려)이다. 천마만 둘을 겸한다.</p><p>11. <strong>전갈 vs 오공</strong>: 둘 다 식풍진경·통락지통·공독산결·유독·임신금기이며 오공이 더 준렬하다.</p><p>12. <strong>결명자 vs 석결명</strong>: 결명자는 청간명목·윤장통변, 석결명은 평간잠양·청간명목·선전이다. 이름만 비슷하다.</p><p>13. <strong>개규 세 축</strong>: 사향은 온개·활혈통경·최산, 빙편은 량개·청열지통, 우황은 청심개담·청열해독·식풍이다. 탈증에는 개규약을 쓰지 않는다.</p><p>14. <strong>독성·포제 한 줄</strong>: 반하·천남성·백부자는 포제 필수, 주사·전갈·오공·섬수·장뇌는 유독, 행인·백과는 소독·과량 금기다.</p><p>15. <strong>전탕법 한 줄</strong>: 조구등 후입, 석결명·모려·용골·자석·영양각·대자석·청몽석 선전, 선복화 포전, 사향·빙편·호박·진주는 환산·충복(전탕 금)이다.</p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_13",
+      "type": "btheory",
+      "title": "[헷갈림 총정리] 보익약",
+      "category": "본초 헷갈림 총정리",
+      "contentHtml": "<ul class=\"md-list\"><li>허증 구분: 기허=피로·자한·숨참, 양허=기허+추위·요슬냉통, 혈허=창백·현훈·월경량 감소, 음허=구건·도한·오심번열.</li><li>보기약은 옹체, 보양약은 조열, 보혈·보음약은 자니가 공통 주의다. 실증·열증·습체에 보익약만 쓰면 막히거나 열이 뜬다.</li><li>인삼 vs 당삼: 인삼 대보원기·안신, 당삼 보기건비·생진으로 약한 대용. 사삼은 보기가 아니라 양음청폐다.</li><li>백출 vs 창출: 백출 보기건비·안태, 창출 조습·거풍. 황기는 승양·고표·탁창이 고유 포인트다.</li><li>녹용·녹각·녹각교·녹각상: 녹용 보양 최강, 녹각 활혈소종, 녹각교 익정양혈·지혈, 녹각상 약한 보신·수렴.</li><li>두충 vs 속단 vs 구척: 두충 보간신·안태, 속단 속근골·안태지루, 구척 강요슬·거풍습.</li><li>윤장통변 보양약: 육종용·쇄양·호도인. 고정축뇨·지사 보양약: 보골지·익지인·토사자·사원질려.</li><li>동충하초·합개·호도인은 폐신 동보라 납기평천·온폐를 놓치면 안 된다.</li><li>숙지황 vs 생지황: 숙지황 보혈자음·미온, 생지황 청열량혈·한. 하수오 제용 보익정혈, 생용 윤장해독. 백수오는 기원이 달라 하수오 대용 주의.</li><li>당귀는 보혈+활혈, 아교는 보혈+지혈·윤폐, 용안육은 보익심비+안신.</li><li>맥문동 vs 천문동: 맥문동 심폐위·청심제번, 천문동 폐신·청폐강화·더 한량하고 자니함.</li><li>귀판 vs 별갑: 귀판 익신강골·양혈보심, 별갑 연견산결. 한련초+여정자=이지환, 자보간신.</li><li>자하거·해구신·해마·합개·양기석은 효능은 시험용으로 외우되, 현대 사용은 감염·윤리·보호종·법적 규제·독성 문제로 임의 사용 금지 수준으로 표시해 둔다.</li></ul>",
+      "images": []
+    },
+    {
+      "id": "bconcept_14",
+      "type": "btheory",
+      "title": "먼저 잡을 큰 그림: 수삽약 공통 원리",
+      "category": "본초 총론 (핵심 원리)",
+      "contentHtml": "<ul class=\"md-list\"><li>수삽약은 산(酸)·삽(澀)한 맛으로 <strong>새는 것을 막는</strong> 약이다. 땀이 새면 지한, 대변이 새면 삽장지사, 정·소변·대하가 새면 삽정축뇨지대다.</li><li>적응증은 모두 <strong>허증으로 인한 활탈(滑脫)</strong>: 자한·도한, 구사·구리, 유정·활정, 유뇨·뇨빈, 붕루·대하가 오래된 경우다.</li><li><strong>금기가 핵심이다.</strong> 실증, 사기(邪氣)가 아직 남아 있을 때 쓰면 사기를 안에 가둬 버린다(폐문유구, 閉門留寇). 표증 미해·습열이질 초기·식적설사·혈열출혈 초기에 함부로 수삽하면 안 된다.</li><li>그래서 시험에서는 \"오래된 허증 활탈인가, 아직 사기가 있는 실증인가\"를 먼저 가르는 문항이 반복된다.</li><li>수삽약 중에도 보익을 겸하는 것(산수유·연자육·검실·복분자·오미자)과 순수하게 막기만 하는 것(앵속각·석류피·금앵자)을 구분하면 헷갈림이 줄어든다.</li><li>광물성 수삽약(적석지·우여량·백반·해표초)은 위장 자극·변비를 일으키기 쉽고, 장기 복용에 주의한다.</li></ul>",
+      "images": []
+    },
+    {
+      "id": "bconcept_15",
+      "type": "btheory",
+      "title": "[헷갈림 총정리] 수삽약·소도약·구충약·용토약·외용약",
+      "category": "본초 헷갈림 총정리",
+      "contentHtml": "<h4 class=\"md-h4\">수삽약 한눈에</h4><ul class=\"md-list\"><li><strong>새는 곳으로 분류한다:</strong> 땀=지한(부소맥·마황근·나도근), 대변=삽장지사(가자~오배자), 정·소변·대하=삽정축뇨지대(오미자~백반).</li><li><strong>금기 한 줄:</strong> 사기 미제거·실증에는 수삽 금지. 습열이질, 표증, 습열 소변불리가 대표 함정이다.</li><li><strong>오매 vs 오배자 vs 오미자:</strong> 오매=삽장+생진+안회, 오배자=삽장+렴폐+지혈+렴창, 오미자=렴폐자음+생진+녕심+삽정. 셋 다 산삽하지만 오미자만 보익·녕심 쪽이다.</li><li><strong>연자육 vs 검실:</strong> 둘 다 보비지사·익신고정. 연자육은 양심안신, 검실은 거습지대.</li><li><strong>상표초 vs 해표초:</strong> 상표초=고정축뇨+보신조양, 해표초=고정지대+제산지통+수렴지혈.</li><li><strong>적석지 vs 우여량:</strong> 둘 다 광물성 삽장·지혈. 적석지는 수습생기렴창까지, 우여량은 삽장·지혈 중심.</li><li><strong>마황 vs 마황근:</strong> 발한 vs 지한, 정반대.</li><li><strong>앵속각</strong>은 삽장지사약이지만 아편 알칼로이드 규제 약재라는 점이 시험 포인트다.</li></ul><h4 class=\"md-h4\">소도·구충</h4><ul class=\"md-list\"><li><strong>소도약 짝짓기:</strong> 산사=육적+활혈, 신국=곡주적, 맥아=미면적+회유, 곡아=곡적+건비, 내복자=강기화담, 계내금=결석+삽정지유.</li><li><strong>곡아 vs 맥아:</strong> 회유는 맥아만.</li><li><strong>구충약 부가 효능:</strong> 비자=윤폐지해, 관중=해독·지혈, 빈랑=행기·이수, 고련피=료선, 학슬=천명정, 사군자·학슬=소아감적.</li></ul><h4 class=\"md-h4\">용토·외용 독성</h4><ul class=\"md-list\"><li><strong>용토약 4개 전부 유독:</strong> 과체=담연·황달, 상산=절학, 담반=해독거부, 여로=풍담·살충.</li><li><strong>외용 독약 묶음:</strong> 비석(비소·대독), 경분(수은), 연단(납), 반묘(칸타리딘·대독), 웅황(황화비소), 대풍자. 내복 제한·임산부 금지가 공통이다.</li><li><strong>상대적으로 안전한 외용:</strong> 유황(보화조양·통변 내복 가능), 노감석(명목퇴예), 붕사(구창·목예), 노봉방(거풍지통).</li><li><strong>노감석 vs 붕사:</strong> 노감석은 눈(명목퇴예), 붕사는 입·목·눈 청열해독.</li></ul>",
+      "images": []
+    },
+    {
+      "id": "bconcept_16",
+      "type": "btheory",
+      "title": "부록 1. 배합 금기 — 십팔반·십구외",
+      "category": "본초 부록 (금기·추가약재)",
+      "contentHtml": "<h4 class=\"md-h4\">십팔반(十八反) — 함께 쓰면 안 되는 짝</h4><ul class=\"md-list\"><li>감초 ↔ 감수·대극·원화·해조</li><li>오두(천오·초오·부자) ↔ 패모·괄루·반하·백렴·백급</li><li>여로 ↔ 인삼·사삼·단삼·현삼·고삼·세신·작약</li></ul><p>암기: <strong>감초는 감대원해, 오두는 패괄반백백, 여로는 삼삼삼삼삼세작.</strong></p><p>네 목차에 여로·백렴·백급이 있으니 이 짝은 꼭 잡아라.</p><h4 class=\"md-h4\">십구외(十九畏) — 서로 효능을 깎는 짝</h4><p>유황↔박초, 수은↔비상, 낭독↔밀타승, 파두↔견우자, 정향↔울금, 천오·초오↔서각, 아초↔삼릉, 관계↔석지, 인삼↔오령지.</p><p>시험 단골은 <strong>정향-울금, 인삼-오령지, 파두-견우자</strong> 세 짝이다.</p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_17",
+      "type": "btheory",
+      "title": "부록 2. 임신 금기·주의",
+      "category": "본초 부록 (금기·추가약재)",
+      "contentHtml": "<ul class=\"md-list\"><li><strong>금기(강한 활혈·준하·독성)</strong>: 파두, 견우자, 감수, 대극, 원화, 상륙, 사향, 삼릉, 아출, 수질, 자충, 반묘, 마전자, 천오·초오, 여로, 과체, 상산, 앵속각, 비석·웅황·경분·연단.</li><li><strong>주의(활혈·행기·온열)</strong>: 도인, 홍화, 우슬, 천궁, 목단피, 대황, 망초, 부자, 육계, 건강, 지실, 후박, 반하, 천남성.</li></ul><p>암기 그림: <strong>똥 빼는 약, 피 돌리는 약, 독한 약은 임신부에 조심.</strong></p>",
+      "images": []
+    },
+    {
+      "id": "bconcept_18",
+      "type": "btheory",
+      "title": "부록 3. 목차 375개에 없지만 시험에 자주 나오는 약재",
+      "category": "본초 부록 (금기·추가약재)",
+      "contentHtml": "<p>네 목차에 없어서 따로 붙였다. 분류와 핵심만 잡아라.</p><table class=\"md-table\"><tr><th>약재</th><th>분류</th><th>핵심</th><th>암기법</th></tr><tr><td>荊芥穗 형개수</td><td>신온해표</td><td>형개보다 지혈·투진 쪽, 초탄하면 지혈</td><td>[보완] 형개 이삭은 피까지 잡는다</td></tr><tr><td>紫蘇梗 자소경</td><td>이기·안태</td><td>자소엽은 해표, 자소경은 행기·관중·안태</td><td>[보완] 잎은 땀, 줄기는 기와 태</td></tr><tr><td>香附子는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>桑白皮는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>葛花 갈화</td><td>해주·건위</td><td>숙취·주독, 갈근은 해표·생진</td><td>[보완] 꽃은 술, 뿌리는 열과 갈증</td></tr><tr><td>紅藤 홍등</td><td>청열해독·활혈</td><td>장옹·복통, 대혈등이라고도 함</td><td>[보완] 붉은 덩굴이 장의 옹을 푼다</td></tr><tr><td>敗醬草는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>千里光 천리광</td><td>청열해독·명목</td><td>목적·결명자와 명목 묶음</td><td>[보완] 천 리를 보는 빛, 눈</td></tr><tr><td>谷精草 곡정초</td><td>소산풍열·명목</td><td>목예·야맹</td><td>[보완] 곡식 정령이 눈을 밝힌다</td></tr><tr><td>密蒙花는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>青葙子는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>番瀉葉 번사엽</td><td>사하</td><td>소량 건위, 다량 사하, 후하·포차</td><td>[보완] 잎차처럼 우려 마시면 설사</td></tr><tr><td>蘆薈는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>威靈仙은 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>海風藤 해풍등</td><td>거풍습·통락</td><td>풍습비통, 경맥구련</td><td>[보완] 바다 바람 덩굴이 경락을 뚫는다</td></tr><tr><td>伸筋草 신근초</td><td>거풍습·서근활락</td><td>근맥구급, 질타손상</td><td>[보완] 힘줄을 펴는 풀</td></tr><tr><td>路路通 노로통</td><td>거풍습·통락·이수</td><td>유즙불통에도 씀</td><td>[보완] 길길이 통한다, 젖길도 통한다</td></tr><tr><td>豨薟草 희렴초</td><td>거풍습·청열해독</td><td>목차 희렴과 동일 계열</td><td>—</td></tr><tr><td>冬瓜子는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>葫蘆 호로</td><td>이수소종</td><td>수종·황달</td><td>[보완] 표주박에 물 담아 빼낸다</td></tr><tr><td>赤小豆 적소두</td><td>이수소종·해독배농</td><td>수종·각기·창양</td><td>[보완] 팥물은 붓기를 뺀다</td></tr><tr><td>澤漆 택칠</td><td>이수소종·화담산결</td><td>유독, 수종·담음</td><td>[보완] 택사보다 독한 칠</td></tr><tr><td>甘松은 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>佛手 불수</td><td>소간이기·화담</td><td>간위불화, 매핵기</td><td>[보완] 부처님 손이 간을 편다</td></tr><tr><td>香櫞 향원</td><td>소간이기</td><td>불수와 짝</td><td>[보완] 향기로운 귤이 기를 편다</td></tr><tr><td>預知子 예지자</td><td>소간이기·활혈</td><td>간위통, 경폐</td><td>[보완] 미리 아는 씨, 간을 안다</td></tr><tr><td>刺蒺藜 자질려</td><td>평간소간·거풍명목</td><td>백질려와 동일, 목차에 있음</td><td>—</td></tr><tr><td>羅布麻葉 나포마엽</td><td>평간안신·청열이수</td><td>간양상항·수종</td><td>[보완] 그물 잎이 간양을 누른다</td></tr><tr><td>赭石은 대자석으로 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>龍齒 용치</td><td>중진안신</td><td>용골보다 안신 강함</td><td>[보완] 용의 이는 마음을 눌러 앉힌다</td></tr><tr><td>酸棗仁은 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>首烏藤 수오등</td><td>양혈안신·거풍통락</td><td>야교등과 동일 약재</td><td>—</td></tr><tr><td>刺五加 자오가</td><td>보기·보신·안신</td><td>비신양허, 실면</td><td>[보완] 가시 오가피는 기와 신과 잠</td></tr><tr><td>紅景天 홍경천</td><td>보기활혈·통맥평천</td><td>기허혈어, 고산증 그림</td><td>[보완] 붉은 경천, 숨과 피</td></tr><tr><td>沙棘 사극</td><td>건비소식·지해거담·활혈</td><td>비허식소, 해수</td><td>[보완] 모래 가시가 비위를 깨운다</td></tr><tr><td>靈芝는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>桑椹은 상심자로 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>楮實子는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>椿皮 춘피</td><td>청열조습·삽장지대</td><td>습열대하·붕루, 수삽 겸함</td><td>[보완] 참죽 껍질이 대하를 거둔다</td></tr><tr><td>刺蝟皮 자위피</td><td>고삽·수렴지혈</td><td>유정·유뇨·장풍하혈</td><td>[보완] 고슴도치 가시가 새는 것을 막는다</td></tr><tr><td>雞冠花 계관화</td><td>수렴지혈·지대</td><td>붕루·대하</td><td>[보완] 닭 볏 꽃이 피와 대하를 거둔다</td></tr><tr><td>白果는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>銀杏葉 은행엽</td><td>활혈화어·통락</td><td>흉비·뇌혈관 그림</td><td>[보완] 은행잎은 피길을 연다</td></tr><tr><td>丹參은 단삼으로 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>三七은 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>茜草 천초</td><td>양혈지혈·활혈통경</td><td>혈열출혈·경폐</td><td>[보완] 꼭두서니 붉은 뿌리, 피를 식히고 돌린다</td></tr><tr><td>仙鶴草는 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>紫珠葉 자주엽</td><td>수렴지혈</td><td>내외 출혈</td><td>[보완] 보라 구슬 잎이 피를 거둔다</td></tr><tr><td>側柏葉은 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>艾葉은 목차에 있음</td><td>—</td><td>—</td><td>—</td></tr><tr><td>炮薑 포강</td><td>온경지혈·온중지사</td><td>건강은 온중회양, 포강은 지혈</td><td>[보완] 구운 생강은 피를 덥혀 멈춘다</td></tr><tr><td>血餘炭 혈여탄</td><td>수렴지혈·화어이뇨</td><td>출혈·소변불리</td><td>[보완] 머리카락 태운 재가 피를 거둔다</td></tr></table>",
+      "images": []
+    },
+    {
+      "id": "bconcept_19",
+      "type": "btheory",
+      "title": "부록 4. 한눈에 보는 분류 지도",
+      "category": "본초 부록 (금기·추가약재)",
+      "contentHtml": "<p>해표(신온/신량) → 청열(사화/조습/양혈/해독/허열) → 사하(공하/윤하/준하축수) → 거풍습(지통/서근활락/강근골) → 방향화습 → 이수삼습(이수소종/이뇨통림/이습퇴황) → 온리 → 이기 → 지혈(수렴/양혈/화어/온경) → 활혈거어 → 화담지해평천(온화한담/청화열담/지해평천) → 안신(양심/중진/해울) → 평간(식풍/잠양) → 개규 → 보익(보기/보양/보혈/보음) → 수삽(지한/삽장지사/삽정축뇨지대) → 소도 → 구충 → 용토 → 외용</p><p>이 순서가 네 목차 375개의 순서다. 분류 이름만 순서대로 외워도 약재가 어디 있는지 찾을 수 있다.</p>",
+      "images": []
     },
     {
       "id": "theory_1767065243545",
       "type": "btheory",
       "title": "沒藥 몰약",
-      "category": "본초_국시_12~17장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<div>沒藥 몰약</div><div><br></div><div>활혈약 중에 소중한새끼 몰래 포경수술예약</div>",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-1fc7b0000a56f6d1d8003f38057588f645385443.jpg"
       ]
     },
     {
-      "id": "theory_1767065403664",
-      "type": "btheory",
-      "title": "玄胡索 현호색",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>玄胡索 현호색</div><div><br></div><div>활발하게 걷는데 자기혼자 이기적으로 화려하게 입음</div><div>임신부는 화려하게 입으면 안됨</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-e9f297d8870fdc33d841d2de729d0ba01def7662.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-2f0e418870254512ed193573879813aba7646c0e.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767065458926",
-      "type": "btheory",
-      "title": "鬱金 울금",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>鬱金 울금</div><div><br></div><div>활혈거어 - 금요일에 울체된거 다 풀자</div><div>청소년 마음을 열고 시원하게 놀기</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-5974ddd5c10fc0a48ebeff75c969456c2d138dc3.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-ea26266838571cc2b53ba3154eb53ee68f0b67eb.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767065570890",
-      "type": "btheory",
-      "title": "효능이 아닌것은? 청열",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>薑黃 강황</div><div><br></div><div>활혈거어 - <span style=\"background-color: rgb(255, 170, 127);\">통경 행기</span></div><div><br></div><div>강한 놈이랑 싸우는데</div><div>팍 피나게하니까 행복한 기분</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-5b88813caffe2f62410da7bfd84044f79d6dc704.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-4fc7cafef550c2ae583360699730573856da3021.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767065638351",
-      "type": "btheory",
-      "title": "丹參 단삼",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>丹參 단삼</div><div><br></div><div>단걸 사러 활혈거어하는데</div><div>량혈 양혈</div><div><br></div><div>단걸 사올테니까 <span style=\"color: rgb(255, 0, 0);\"><u><b>예민한거 안심</b></u></span>좀해봐</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-68f72dec2e270ed59ccd783b62be291f76b6698e.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-98a557bec25094627f209e32d90be50262fd964c.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-c65df28638fd17b2d6be2bd6be2db10025dd2f9f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767065801797",
-      "type": "btheory",
-      "title": "어혈 제거 및 통증 완화 (활혈거어, 활혈지통):효능: 혈액순환을 돕고 뭉친 피(어혈)를 풀어줍니다.\n주치: 무월경(경폐), 산후의 오로 체류,",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>虎杖根 호장근</div><div>활혈거어약 중</div><div>리습열 하고 장군앞에 있으니까 기침하지마라</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767065975897",
-      "type": "btheory",
-      "title": "益母草 익모초활혈거어약 중 이뇨소종 초딩이 오줌 쌈부녀의 어혈증 치료 거어생신걸어서 어머니 생신잔치까지 감",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>益母草 익모초</div><div>활혈거어약 중 이뇨소종 초딩이 오줌 쌈</div><div>부녀의 어혈증 치료 거어생신</div><div>걸어서 어머니 생신잔치까지 감</div><div><br></div><h1><b>충울자(茺蔚子)</b></h1>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-25a6ef310183ba53b10034bf5b85e57186e018cd.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-ca0976a1f000bbb5e08c088f0d00dc5887e06faa.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-1aa2db9c7c93ef267e4c865711edb444c2de343c.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767065992740",
-      "type": "btheory",
-      "title": "桃仁 도인",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>桃仁 도인</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-e84f87e73ddbaa56bd2bb5cb1200870744f96d73.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767066010291",
-      "type": "btheory",
-      "title": "紅花 홍화",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>紅花 홍화</div><div><br></div><div>활혈거어중에 대량 소량 구분</div><div>임산부한테 꽃선물하면 너무 설레서안됨</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-57e7d5874add6727e295b533175d922e4ab124b0.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767066156948",
-      "type": "btheory",
-      "title": "인혈인화하행작용으로 치료할 수 있는 적응증이 아닌 것은?",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>牛膝 우슬</div><div><br></div><div>인혈인화하행</div><div>하체에 힘이 없어 오줌을 지렸더니 웃음거리가 됐다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-ba70c1ce0f50d478789d1302f566c2608466c592.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-16e4f4cf1dd32e7f4ccc9b8db615e5a3a4dd8d24.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767066180971",
-      "type": "btheory",
-      "title": "穿山甲 천산갑활혈거어약중에소중한놈이 배신해도 젖을 내어주는 천사",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>穿山甲 천산갑</div><div>활혈거어약중에</div><div>소중한놈이 배신해도 젖을 내어주는 천사</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-05887532fd1dcaf6bd6f02f81efc2965867f2984.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767066198225",
-      "type": "btheory",
-      "title": "水蛭 수질",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>水蛭 수질</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-b1a87fe631bc9f56347f38edcfcc10f096706b99.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767066285957",
-      "type": "btheory",
-      "title": "행 하므로 정지하지않음\n행혈맥 통유즙\n활혈소옹\n이뇨통림",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>王不留行 왕불류행</div><div><br></div><div>왕이 불륜하러 활발하게 걸어가는 이유는 하유 하러</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-e1c3b8034756d73fc43722e7e1ab342014536662.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-effb9899e2949e0fb604547c720c33ac46a91a52.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-77aecf01d9caeaf7dfc694aafc533bdc437a8673.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767066532826",
-      "type": "btheory",
-      "title": "半夏 반하온화한담 - 조습화담지구에서 가장 강력해서 반함소비 못하게 다 사줌",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>半夏 반하</div><div>온화한담 - 조습화담</div><div>지구에서 가장 강력해서 반함</div><div>소비 못하게 다 사줌</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-f202c626bc1036ae6fa76a365c0bcfdc763c7e00.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-4f6446205643544bce0956c2106b5b000a17330d.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-2a3f4994ecb1abf0ae6fb1d2ad702e6045cec2ef.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-808ca63448fc5b799b20408fee9a364c45708a42.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-1623ebed928e3678d21234e78e967527be4a7496.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767066598774",
-      "type": "btheory",
-      "title": "天南星 천남성유독 천남성이 심해거풍 허풍산걸지도 산결지통",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>天南星 천남성</div><div>유독 천남성이 심해</div><div>거풍 허풍</div><div>산걸지도 산결지통</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-e1d15be8d5c7228362fb76fcfaf3b2e25177cfe0.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-9b46bda913190110538db3f65033b64ae1cfb451.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-82538ef65baa1880c9903e152aca4b316b415c5b.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-89168a8c5114e31549f318f9fb0deca1dfd5170f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074280440",
-      "type": "btheory",
-      "title": "白附子 백부자",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>白附子 백부자</div><div><br></div><div>조습화담 - 온화한담 약 중에</div><div>백억부자도 산게 구리면 해독한다</div><div>산걸해독</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-531576dd31cb23577513cd7ea2d72a88d4690d4e.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074290377",
-      "type": "btheory",
-      "title": "旋覆花 선복화",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>旋覆花 선복화</div><div><br></div><div>온화한담약인데? 소담 - 화담&nbsp;</div><div>강기 지구</div><div>지구에서 가장 강력한 기억 선생님한테 복수</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-e86736b01199b567e0e16c82197324b75718874f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074615804",
-      "type": "btheory",
-      "title": "咳逆喘滿 치료咳喘痰多色黃 치료폐경에 작용하여 하강을 주관",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>前胡 전호</div><div><br></div><div>청화열담 중에</div><div>선산풍열 - 선생님이 담넘어갔다고 전해듣고 열냄</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-dd343eb011948c4b1dec301d2dc4932f63ab049a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074723139",
-      "type": "btheory",
-      "title": "桔梗 길경",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>桔梗 길경</div><div><br></div><div>길가는 경찰 쟤 개패기</div><div>선폐 거담 - 먼저 패 그담에 팰게 내가</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/스크린샷 2025-12-30 오후 3.04.26.png",
-        "extracted_anki/images/본초_국시_12~17장/paste-35074e3c44a3201184b819068a2c97b0c8223b9c.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-5b879829cd735accd91bba87c631db853c237fab.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074748157",
-      "type": "btheory",
-      "title": "栝樓 괄루",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>栝樓 괄루</div><div><br></div><div>괄루괄루 초딩 패모 안대</div><div>청화열담&nbsp;</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-ff2c65624cb886375c26f385dd2e5f2737b35f5a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074815733",
-      "type": "btheory",
-      "title": "왼 패모貝母 오 반하半夏",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "왼 패모貝母 오 반하半夏",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-4e05867e459ebf26d91a59a0bdc80e375f57059a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074871055",
-      "type": "btheory",
-      "title": "대나무 마디 사이에 분비액이 고여 응결된 덩어리",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>天竺黃 천축황</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-9fd985d30ba8b68c33c64852747a89ecd3b3d5af.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074881625",
-      "type": "btheory",
-      "title": "竹茹 죽여",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>竹茹 죽여</div><div><br></div><div>청화열담 약 중에 제번지구는 죽여</div><div>제번지구 - 노근도 있음(청열사화)</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-49ce987ef4d637c0ac67561b68b8dd500f3ce19f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074915514",
-      "type": "btheory",
-      "title": "감초와 배합했을 때 상반 작용 일으킴",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>海藻 해조</div><div>담에서 연경누나 뽀뽀해줘</div><div>리수소종</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-f57a0c8613702517a1766727c72bd86a9e327b6f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074938117",
-      "type": "btheory",
-      "title": "昆布 곤포 (다시마)",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>昆布 곤포 (다시마)</div><div><br></div><div>해조와 상수</div><div><br></div><div>청화열담</div><div>공포스러운 선배 소담선배 연견선배</div><div>무서워서 쌀뻔했다</div><div>소중하지만 무서운 선배</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-b83c64b0eafefe19b279f88ac873099954cad49a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767074956846",
-      "type": "btheory",
-      "title": "冬瓜子 동과자",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>冬瓜子 동과자</div><div><br></div><div>청폐화담 - 청화열담</div><div>리수배농 리습배농 - 이 새끼는 습관적으로 배신하농 전과자라</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-ade401c6449aa4803f1b34903e08dc277809b6eb.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767075415377",
-      "type": "btheory",
-      "title": "폐 대장에 작용",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>杏仁 행인</div><div><br></div><div>화담지해평천약 중에 윤장통편은 소자랑 행인</div><div>근데 소자는 강기화담있음</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-95d68a7746e252edf3d966cdaf57b78221ddaee4.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-78f05d771aa27db64c3d6d7196c53396d685347a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767075615325",
-      "type": "btheory",
-      "title": "百部根 백부근",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>百部根 백부근</div><div><br></div><div>윤폐지해 - 화담지해평천</div><div>백두산 정상 부근에 가니까 벌레들이 많아 살충해야겠어</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-ab43a196e5adf66ff798ab84abd0dd0f28d0c6b7.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767075696060",
-      "type": "btheory",
-      "title": "紫苑 자완",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>紫苑 자완</div><div><br></div><div>외감내상 외내 상관없이</div><div><br></div><div>좌우상관없이 좌완투수를쓴다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-01966ffd25ff0b664d9927dbf5efccd35015e3d5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767075714981",
-      "type": "btheory",
-      "title": "款冬花 관동화",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>款冬花 관동화</div><div><br></div><div>지해화담 - 화담지해평천약이라고</div><div>관동에서는 아직도 윤석열 폐하</div><div><br></div><div><span style=\"background-color: rgb(255, 0, 0);\">윤폐하기 - 관동화</span></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-f1f3bd4e1098d5d845e167623b196a379e60261a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767076077364",
-      "type": "btheory",
-      "title": "桑白皮 상백피",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>桑白皮 상백피</div><div><br></div><div>상대를 백프로 피나게하는 싸패가... 평균 천명</div><div>쌀것같아 무서워서</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-066e829a0ca43af5182fada17d0b77477747ba86.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767076170905",
-      "type": "btheory",
-      "title": "강기(降氣): '기를 아래로 내린다'는 뜻입니다. 소자는 기가 위로 치밀어 올라 발생하는 기침, 가래, 숨 가쁨(천식)을 진정시키기 위해 기운을",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>蘇子 소자</div><div><br></div><div>화담지해평천약?</div><div><br></div><div>기를내려서 지해평천하게해줌</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767076271505",
-      "type": "btheory",
-      "title": "白果 백과",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>白果 백과</div><div><br></div><div>렴폐평천 - 지해평천약중에</div><div>수삽지대</div><div><br></div><div>평천지해약 중에 백개 과일 을 먹으면 속이 콱 막혀서 못싼다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-2728da9557d3008e409310f527a2ebfa551a5c85.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-b14c1d7987eb3f75b6ef1250c922e765dfa713e2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767076341938",
-      "type": "btheory",
-      "title": "朱砂 주사",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>朱砂 주사</div><div><br></div><div>진심안심해라 나 다 해독했다</div><div>주사없어</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-a6013f03638ccb6cb63e1d6f2910c5b98f2670e0.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767076483193",
-      "type": "btheory",
-      "title": "磁石 자석",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>磁石 자석</div><div><br></div><div>잠양약 중</div><div><br></div><div>자석으로 나침반을 만드니</div><div>귀와 눈이 맑은것처럼 어디든지 갈수있다</div><div><br></div><div>인기가 많아져서 납기가 평균 천건</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-1ec5a674c8c2f361ed19ef5d050a21518ff41a08.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767077996776",
-      "type": "btheory",
-      "title": "龍骨 용골",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>龍骨 용골</div><div><br></div><div>용은 골로갔으니 안심하고 쌀거같은거 참아</div><div>용잡으러 평양까지</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-3d777ed47ef31d08874230c5ac76a5f86864e3a3.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767078073491",
-      "type": "btheory",
-      "title": "酸棗仁 산조인안신약중에 땀안나게하는것왜냐면 산에서 등산하다가 만났으니까",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>酸棗仁 산조인</div><div>안신약중에 땀안나게하는것</div><div>왜냐면 산에서 등산하다가 만났으니까</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-e3a26e44a1568781ec795be7cc018135610709b4.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-704af258030d21746c9b2406aded2592276c2515.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-19e86d6460b739e8f634d4da0781e70c6fa210bc.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767078137151",
-      "type": "btheory",
-      "title": "柏子仁 백자인",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>柏子仁 백자인</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-810bb0584937f353b01a6cf2c8c4a2262ac82332.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-146f37b3fad465330bbcf38be14c20dc7d46c915.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767078203714",
-      "type": "btheory",
-      "title": "遠志 원지멀리 시골에 오니까 거대한 개구리",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>遠志 원지</div><div>멀리 시골에 오니까 거대한 개구리&nbsp;</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-c17d4806edb3490764789e02a53f038bec01cfcf.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-40e7655a2c02b9944a794de90c09052a0e9e411a.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-3cbecaca0477a411f02a25cf48eeac47522cc1e2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767078350658",
-      "type": "btheory",
-      "title": "자귀나무의 줄기껍질\n해울안신 (解鬱安神):효능: 가슴속에 뭉쳐 있는 우울한 기운을 풀어주고 정신을 안정시킵니다.\n주치: 정서적인 억압으로 인한 ",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>合歡皮 합환피</div><div><br></div><div>합격한거 환영해</div><div>안신약 중에 속에 뭉친거 합격했으니까 이제 풀어</div><div>같은 개념으로 소종까지</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767083395968",
-      "type": "btheory",
-      "title": "평간식풍 (平肝熄風):효능: 간의 양기가 지나치게 치솟는 것을 누르고, 간의 열로 인해 발생하는 풍(風)을 잠재웁니다.\n주치: 고열로 인한 경련",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>羚羊角 영양각</div><div><br></div><div>평간식풍 중에 청간명목 청열해독</div><div>명목 해독?</div><div><br></div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767083502999",
-      "type": "btheory",
-      "title": "釣鉤藤 조구등",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>釣鉤藤 조구등</div><div><br></div><div>소아 + 고혈압</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-2a82073f5bba7157a28d6d83901b91903d70aa49.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-b9df96f057777a351cb931bad7b5881a4c5ab09c.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-680d9a25fcd3e1ba382f810194b30a5b7152285d.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767083596040",
-      "type": "btheory",
-      "title": "天麻 천마",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>天麻 천마</div><div><br></div><div>식풍 + 평간잠양</div><div>평양의 대장 천마</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-bfff66ccc4e4700ea45a4fa7393e9a80dd2a4221.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-ce5636e96407e2d39f4b04e1d97b0d6603ff9d13.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767083632298",
-      "type": "btheory",
-      "title": "白殭蠶 백강잠",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>白殭蠶 백강잠</div><div><br></div><div>식풍약중에 소아</div><div>소아의 경풍 - 백프로 강한 잠 (애기들)</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-64821e896c3f08bb2205c7df025035733c19d561.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767083675645",
-      "type": "btheory",
-      "title": "全蝎 전갈",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>全蝎 전갈</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>해독+식풍</b></u></span></div><div>식풍약 중에 해독해야하는건 전갈</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-245d3989916585368d9a7106bbc7b65df29c6be2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767083698752",
-      "type": "btheory",
-      "title": "決明子 결명자",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>決明子 결명자</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/스크린샷 2025-12-30 오후 5.34.37.png"
-      ]
-    },
-    {
-      "id": "theory_1767084482225",
-      "type": "btheory",
-      "title": "전복 껍데기",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>石決明 석결명</div><div><br></div><div>잠양약 중에 명목 - 결명</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-15d6f17f195c90886ede2ef23672db2886dd328b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767084502680",
-      "type": "btheory",
-      "title": "牡蠣 모려",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>牡蠣 모려</div><div><br></div><div>평간잠양약 중에</div><div>연견산결</div><div>연견이가 산거야?(연견산결)</div><div>제가 산지도(제산지통)</div><div>누가샀는지 <span style=\"background-color: rgb(255, 0, 0);\">몰라</span></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-61982536d4b3ca8f02c56f71303728393405c40f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767084523690",
-      "type": "btheory",
-      "title": "白蒺藜 백질려",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>白蒺藜 백질려</div><div><br></div><div>잠양약 중에</div><div>백사달라는 말 질려 라는 속안에 뭉쳐있던 말을 풀었다</div><div>무슨 명목으로 사달라는거야 그런말 이제 지양해</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-c2c0236efeea094df52c74228bdb167e9fb77a74.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767097682345",
-      "type": "btheory",
-      "title": "麝香 사향",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>麝香 사향</div><div><br></div><div>개규약 중</div><div>최산 - 출산 촉진</div><div>우린 최선을 다했지만 사향 죽음의 냄새가 온다</div><div>새로운 아기는 나왔지만 엄마는 죽음..ㅜㅜ</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-10c713b233dad35de35c25c3104749bda0c7999b.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-5550917c577390c191d6f0aba40e4383f0cd9c8d.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-ad1ace40dd96a861a0b84e366a8982b45d55f85a.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-e0b35b3521c508374bbd8b26af420ce8173cf3d6.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767098151480",
-      "type": "btheory",
-      "title": "冰片 빙편",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>冰片 빙편</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-9cba4b5b50c8c35e5f8a26266cd4a5824acb5ee9.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767098222685",
-      "type": "btheory",
-      "title": "石菖蒲 석창포",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>石菖蒲 석창포</div><div><br></div><div>개규 + 화습</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-bebe45ddc5b83a9bbde9b395685005d1d94adfd5.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-86768313c3d67c22f28fecbe778de887a093b226.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-668a4cabe3c3848196f75a26cbce45b9f262430b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767098332379",
-      "type": "btheory",
-      "title": "신산온통 (辛散溫通): * 의미: 맛이 맵고(辛) 성질이 따뜻하여(溫), 뭉친 것을 흩어버리고(散) 막힌 곳을 시원하게 소통시킨다(通)는 뜻입니",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "蘇合香 소합향<br><br>개규약 중<br>방향 - 소나무향으로<br>",
-      "images": []
-    },
-    {
-      "id": "theory_1767098388972",
-      "type": "btheory",
-      "title": "樟腦 장뇌",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>樟腦 장뇌</div><div><br></div><div>개규약 중에</div><div>살충온산(청열)지통</div><div>온산(청열)에서 벌레를 뇌에 넣고 왔네</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-4de412381ec5773e85633d42e628dc25aea972aa.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767098651252",
-      "type": "btheory",
-      "title": "人蔘 인삼",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>人蔘 인삼</div><div><br></div><div>대보원기</div><div>비폐 보비익폐</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-af4a0dc0e2aba6d38830ca24e0bbce2d2e1f8664.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767098671618",
-      "type": "btheory",
-      "title": "黨參 당삼",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>黨參 당삼</div><div><br></div><div>보기건비 인삼대체</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-a71c11bbc7577392393d8ca101f0147af25424ad.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767098696937",
-      "type": "btheory",
-      "title": "黃芪 황기",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>黃芪 황기</div><div><br></div><div>보기승양 - 보기</div><div>익산에서 위고비 맞고 이수퇴종 오줌싸는 황당한 기행</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-c99b596e75a052cde37fad5b48236a0d71151d7d.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767098758520",
-      "type": "btheory",
-      "title": "白朮 백출",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>白朮 백출</div><div><br></div><div>보기약 중에 백점 출신은 안태워 버스에</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-b0819ce71a4664029c8a15211c00c67d36882d4b.jpg"
-      ]
-    },
-    {
       "id": "theory_1767098843828",
       "type": "btheory",
       "title": "비폐신 보익",
-      "category": "본초_국시_12~17장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<img src=\"paste-5df1f1dbe4633458c80539d534926ddcfafbee8d.jpg\"><br>산약",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-95b176666d968fdbf5d755d442fb20d6d1fd575f.jpg",
@@ -29766,1113 +31209,40 @@ window.MASTER_DATA = {
       ]
     },
     {
-      "id": "theory_1767098963537",
-      "type": "btheory",
-      "title": "白扁豆 백편두",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>白扁豆 백편두</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-f1d4e3dd22647fce179cb09db08c2c41bcb13ee7.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099003626",
-      "type": "btheory",
-      "title": "甘草 감초",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>甘草 감초</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-defc0766825fd3f692b33c8aa600e536a2b29418.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099079105",
-      "type": "btheory",
-      "title": "보중익기 (補中益氣):의미: '중초(中焦, 소화기관)'를 보하고 '기(氣)'를 더해준다는 뜻입니다.\n작용: 비장과 위장의 기능을 튼튼하게 하여 ",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>大棗 대조</div><div><br></div><div>보기약중에</div><div>안신까지...</div><div>돈대줘 걱정마</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767099097799",
-      "type": "btheory",
-      "title": "蜂蜜 봉밀",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>蜂蜜 봉밀</div><div><br></div><div><span style=\"background-color: rgb(255, 170, 127);\">윤폐&amp;활장통편</span>(미끌미끌)</div><div>해독은 벌독</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-a74b0091e5bab2f4e0b70744ef7e59622f90d954.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099305413",
-      "type": "btheory",
-      "title": "鹿茸 녹용",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>鹿茸 녹용</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-98233f9f3de9cbc18b7cf2acbdcc017b8af4b6f8.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099333063",
-      "type": "btheory",
-      "title": "巴戟天 파극천",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>巴戟天 파극천</div><div><br></div><div>보양 한 부부사이</div><div>너무 뜨거워 제습기틀어야해</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-12c3df3a6a390990d80bf0bfd73c98bb3249a4f2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099372766",
-      "type": "btheory",
-      "title": "肉蓯蓉 육종용",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>肉蓯蓉 육종용</div><div><br></div><div>보신 양들은 정통혈통 들만 종용합니다 양고기집전문</div><div>육종용이니까 윤장통변</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-5309e64a5926f230edd525a40838346003c09858.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099449305",
-      "type": "btheory",
-      "title": "小更淋痙 소경림경 치료",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>淫羊藿 음양곽</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-37ef0e96870bd5d5dc4775e21c6d6154c55a963b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099475442",
-      "type": "btheory",
-      "title": "杜仲 두충",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>杜仲 두충</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-73e7da6c7b01be7ffa9ddbfc341f85d511c324c5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099528268",
-      "type": "btheory",
-      "title": "續斷 속단",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>續斷 속단</div><img src=\"paste-a0b2951696d5cc6ea300f91c4811562ad890f26b.jpg\"><br><br>안태지루<br>속근골 - 속단 속속",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-d356026b0dda31e4fd5fbf8dd40fc8c91406768a.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-6be60c5f1cf9de32bce93823e6fe5c2de7ec4049.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-a0b2951696d5cc6ea300f91c4811562ad890f26b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099572401",
-      "type": "btheory",
-      "title": "평천하는 효능",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>補骨脂 보골지</div><div><br></div><div>보신장양 - 보양</div><div>보고올지 왔다갔다 바쁘다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-02486bbe53c3549aa911a58f938dcd52572fc3dc.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099599911",
-      "type": "btheory",
-      "title": "狗脊 구척보양약중 키가 너무 커서 강요슬해야함너무 커서 간신같다",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>狗脊 구척</div><div>보양약중 키가 너무 커서 강요슬해야함</div><div>너무 커서 간신같다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-eec938ba77ba615ec584e5501ee9a6cb5e4571b2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099672994",
-      "type": "btheory",
-      "title": "益智仁 익지인",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>益智仁 익지인</div><div><br></div><div>지인</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-c67c02c7ff74f25374b6adccaff24fdddb7cc51a.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-802cccc8e92e78ec9c2d24fe0aa7b01843ead664.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099731403",
-      "type": "btheory",
-      "title": "蛤蚧 합개정천수 - 합개",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>蛤蚧 합개</div><div>정천수 - 합개</div><div><br></div><div>익산정통혈통 도마뱀판매자 점천수</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-9c3c549fae67e872ad3f82b714fac3c7d8d8353f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099743076",
-      "type": "btheory",
-      "title": "胡桃仁 호도인",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>胡桃仁 호도인</div><div><br></div><div>보신적 있졍 보신익정 호두같은 불알</div><div>씨 니까 윤장통변</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-691107cd19664f2c961e8a37370850b093b9f90f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099764725",
-      "type": "btheory",
-      "title": "菟絲子 토사자",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>菟絲子 토사자</div><div><br></div><div>보양약 중에</div><div>또싸자 그만 고정축뇨해</div><div>싸고 난 후 현자타임 - 명목</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-18714798190ea3633a436aafebec9048253261c6.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099783842",
-      "type": "btheory",
-      "title": "육두구와 효능 유사",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>鎖陽 쇄양</div><div><br></div><div>보신 저양 쇠로 된 양이에요</div><div>쇠로 된 장이라 윤장</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-a4bede0456592fcc369729d6c06b04222f894158.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099796498",
-      "type": "btheory",
-      "title": "韮子 구자",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>韮子 구자</div><div><br></div><div>보간신 - 보양</div><div>난 요슬 요슬을 따뜻하게</div><div>장양고정 -&nbsp;</div><div><span style=\"background-color: rgb(255, 0, 0);\">장양고정</span></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-cf30252f14ed7c2c026228ce999e1c3dd750b126.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099820137",
-      "type": "btheory",
-      "title": "蛇床子 사상자",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>蛇床子 사상자</div><div><br></div><div>보양약중 살충약</div><div>벌레들을 사상하라</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-1960f1a004c50acee94f7474ab104dc66b16fc19.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099918157",
-      "type": "btheory",
-      "title": "當歸 당귀",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>當歸 당귀</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>윤장?????</b></u></span></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b><br></b></u></span></div><div><font color=\"#ff0000\"><b><u>똥 나오라고 당기니까 윤장</u></b></font></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-bf735651dd8f29c040f57de4fed92ec64b3c64e3.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-2315546be339f9fd4123da12e156f48a8744551b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767099982665",
-      "type": "btheory",
-      "title": "간신경 보익하는 요약",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>熟地黃 숙지황</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-2b7f776871d7ca6868443994c726a0db140f1cc4.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-6a49de8be53465f7e4664e59d66fe43c9f4a26a7.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-ac1f0f35088069389c7abf3c3b43c0c890a11321.jpg"
-      ]
-    },
-    {
       "id": "theory_1767100117550",
       "type": "btheory",
       "title": "藜蘆와 배합금기肝脾不和간비불화로 인한 腹痛에 사용",
-      "category": "본초_국시_12~17장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<div>白芍藥 백작약</div><div><br></div><div>보혈약 중</div><div>자갸 평화같냥</div>",
       "images": [
         "extracted_anki/images/본초_국시_12~17장/paste-aee690d7d610149fc83cfbe46f2a830dab700f93.jpg"
       ]
     },
     {
-      "id": "theory_1767100152516",
-      "type": "btheory",
-      "title": "何首烏 하수오",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>何首烏 하수오</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-3422cb54a34bcf1aad62979c27da882cac76f710.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-329682c7f58ea96092763e61c97c223a31cbdaab.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100230076",
-      "type": "btheory",
-      "title": "阿膠 아교",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>阿膠 아교</div><div><br></div><div>보혈약 중에</div><div>혈이 부족해서 허번실면까지가는...</div><div>애교많은 여친이랑 있으면 보혈이랑 잠도 잘 옴</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-16c4d9239d2d76ef483511763b3fea1b85c5e310.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-e929b58c81f7117fbf1a53d4444b6d833e550012.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-84a2a1fcabc567ffe667745ea31f4826c5792130.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-6b1d75ce81290b2087add6b02e7497c2cddd7581.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100545901",
-      "type": "btheory",
-      "title": "초롱꽃과 잔대의 뿌리이다\n양음청폐 거담의 효능이있다\n익위생진의 효능으로 위음허증을 주치한다\n폐위상음으로 인한 열이 있는 경우에 적당하며 허한에 ",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>沙參 사삼</div><div>사막에서 인삼을 캠 - 생진 (촉촉하게 해줌)</div><div>양음 - 보음</div><div>청폐 거담 (사막이라 목이 캑캑)</div><div><br></div><div>익위생진</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-7cee9718703c68c0ece6ef27dfcd41da9e540c3d.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100635434",
-      "type": "btheory",
-      "title": "麥門冬 맥문동",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>麥門冬 맥문동</div><div><img src=\"paste-6697c58320ce2f4d1f0a057f1c64edb129339279.jpg\"><br></div><div>둘다 폐 보음</div><div><br></div><div>윤폐양음 - 보음</div><div>청소년의 마음으로 제일 열심히 맥주마심</div><div>수겸이 윤성이</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-d778a2451abb92bd61f59498910f617dc3c47328.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-6697c58320ce2f4d1f0a057f1c64edb129339279.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100670898",
-      "type": "btheory",
-      "title": "天門冬 천문동",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>天門冬 천문동</div><div><br></div><div>청화열담 자음윤조</div><div><br></div><div>천하의 문제많은 아이들</div><div>청폐강화 - 담배너무많이펴서 폐 강화됨</div><div>자음윤조 자 음 윤석열조지지모</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-78ba6b9099d5adac7524415ffaccededad86fd2d.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-ab65483934ad7102a604c51cc18820ea71cbff4d.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100686567",
-      "type": "btheory",
-      "title": "玉竹 옥죽",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>玉竹 옥죽</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-951901f5639889fccded4b7d00be352638dabfe1.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100849172",
-      "type": "btheory",
-      "title": "자음윤폐\n폐의 진액을 보충함마른기침, 폐결핵성 기침, 구강 건조\n보비익기\n소화기 기운을 북돋움비위허약, 전신 무력감, 식욕 부진\n윤폐익신\n신장의",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "黃精 황정",
-      "images": []
-    },
-    {
-      "id": "theory_1767100886343",
-      "type": "btheory",
-      "title": "두충과 배합\n자보간신 익정명목 (눈을 뜨게해줌)",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>枸杞子 구기자</div><div>시험지를 구기자 교수가 눈을 뜨게 도와줌</div><div><br></div><div>자음윤폐 - 자음 보음</div><div>생진양위 - 진액을 생성하고 위를 보호</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-f77ed31485b4cecd44b1a36ff6518f27a4480c29.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100898930",
-      "type": "btheory",
-      "title": "桑椹子 상심자",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>桑椹子 상심자</div><div><br></div><div>자음-보음</div><div>윤양을 잃어서 상심</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-d8bc93bdb9bd14c3fa964c65022c864c6d5fef02.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100943873",
-      "type": "btheory",
-      "title": "龜板 귀판",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>龜板 귀판</div><div><br></div><div>잠양약 중에 거북이 껍질 정도면 익산 신축 건물골조를 올릴수있다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-5b627c6adafb74066096aeac7eef59265904a2c5.jpg",
-        "extracted_anki/images/본초_국시_12~17장/paste-7794f0a0055c708a13ed1a7fb86214eca3227b03.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767100956459",
-      "type": "btheory",
-      "title": "鱉甲 별갑",
-      "category": "본초_국시_12~17장",
-      "contentHtml": "<div>鱉甲 별갑</div><div><br></div><div>자음잠양 중에&nbsp;</div><div>연견이가 산거니까 깝치지마</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_12~17장/paste-9fbcae3c48850a95bd787afdc7837c56f56ea605.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101356090",
-      "type": "btheory",
-      "title": "골증노열(骨蒸勞熱)\n\n수렴지한(收斂止汗), 익기(益氣), 청열(淸熱)",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>浮小麥 부소맥</div><div><br></div><div>지한약 + 익기 기운보충 소맥</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-d44c1c02fd24e3e30a212d47e4e511a21c9d2d1f.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101379735",
-      "type": "btheory",
-      "title": "止汗\n수렴 지한",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>麻黃根 마황근</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-46615982919848c0e6369507f688bd3ce71fa6dd.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101405732",
-      "type": "btheory",
-      "title": "청허열 작용을 가진 지한약익위생진",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>糯稻根 나도근(벼뿌리)</div><div><br></div><div>허열 + 익위생진</div><div><br></div><div>허열 -&gt; 허언증 자꾸 자기도 그랬다는 구라쟁이</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767101492180",
-      "type": "btheory",
-      "title": "訶子 가자",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>訶子 가자</div><div><br></div><div>자꾸 화장실 가자 하는놈한테 먹여 삽장지사</div><div>두명이서 장난치다 사고내고 렴치없이 폐차 하러 가자고 함</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-a77ecae295454e4fa3cfc614dc314737bd9015ed.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101523598",
-      "type": "btheory",
-      "title": "육두蔲 육두구",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>육두蔲 육두구</div><div><br></div><div>설사가 안멈춰서 육두문자 날리는 놈한테 먹임</div><div>따뜻하고 행복한기분으로 만들어줌</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-46e19d3a5132ab597f9a4f3a5e6dac95048ddc1b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101547196",
-      "type": "btheory",
-      "title": "烏梅 오매",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>烏梅 오매</div><div><br></div><div>오늘 매운거 먹자</div><div><br></div><div>삽장 - 삽장 지사약 중</div><div>생진 - 땀나고 (매운거먹어서)</div><div>오늘 매운거 먹자 - 안해 안회</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-27c2bd2609a5a6cef9a654eb9732e73bba1cb1d5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101584854",
-      "type": "btheory",
-      "title": "수렴지혈",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>赤石脂 적석지</div><div><br></div><div>삽장지사도 하면서 지혈까지?</div><div>똥 막기 - 피도 나서 빨간색 똥 돌로 막기</div><div><br></div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-9369d5db1c66ae54e5728e934f008372dd9f8b57.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101603965",
-      "type": "btheory",
-      "title": "지사약 중 살충작용",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>石榴皮 석류피</div><div><br></div><div>석류먹고 피똥싸는거 막자</div><div>석류에는 벌레가 안꼬인다</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1767101715220",
-      "type": "btheory",
-      "title": "五味子 오미자",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>五味子 오미자</div><div><br></div><div>삽정지사약 중에 자신을 패는 렴폐자신</div><div><br></div><div>오미친자식이라 자책</div><div>반성할테니까 안심해</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-9452ec1eb52d1df8d4fd95e873a8dbfbb63c26bd.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101765786",
-      "type": "btheory",
-      "title": "유정에 익신고정 - 성욕이 없음에도 정액이 저절로 나옴",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>蓮子肉 연자육</div><div><br></div><div>보비지사 익신고정 거습지대면 검실인데</div><div>보비지사 익신고정 양심안신이면 연자육?</div><div><br>고기가 연하니까 안심해?<br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-2dbc6bf22f8077ecc42451e4728e429fec72c9b6.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101789278",
-      "type": "btheory",
-      "title": "芡實 검실",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>芡實 검실</div><div><br></div><div>보비거습 보비지사 거습지대 익신고정</div><div><br></div><div>익신 고정 = 새는걸 막는거니 삽정지대축뇨약</div><div>보비</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-21ae5e950760ef208a3b5d263d42287837b78937.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101822912",
-      "type": "btheory",
-      "title": "습열로 인한 소변불리에는 사용금지",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>山茱萸 산수유</div><div><br></div><div>수렴 고삽 - 삽장</div><div>보익간신 - 양위 유정 활정 유뇨 허한 치료</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-6da75e59ef2e35fc307dc9ee527b2e8740e29fad.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101840738",
-      "type": "btheory",
-      "title": "金櫻子 금앵자",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>金櫻子 금앵자</div><div><br></div><div>삽장지사 - 고정축뇨 고정으로 축구하는 요일 금요일 엥</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-d4091b245a964244fa7510360b656865115973c1.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101902775",
-      "type": "btheory",
-      "title": "해표초 (海螵蛸)",
-      "category": "본초_국시_18장",
-      "contentHtml": "해표초 (海螵蛸)<br><br>해표초 상표초 - 삽정지대축뇨약<br><br>고정지대 - 삽정지대축뇨약<br><u><b>제산지통<br></b></u>수렴지혈 수습렴창<br>해운대 대표 초등학생 피나게한거 지혈하고 수습해야돼",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-a3775fdc830a224530c9c4d91ba9550a0e0d88e7.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101921979",
-      "type": "btheory",
-      "title": "白礬 백반",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>白礬 백반</div><div><br></div><div>조식으로 백반 먹는 습관은 지양해라</div><div>상처에 백반바르고 설사에 똥꾸멍에 백반 박아 넣어 멈추게 하기</div><div><br></div><div>청소년열명에게 백반 주니 담소나누는것도 줄이고 밥 처머그ㅡㅁ</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-a49d03bac2312501ee427bc797f69649cfd61a50.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101983751",
-      "type": "btheory",
-      "title": "瓜蒂 과체",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>瓜蒂 과체</div><div><br></div><div>용토약 중 취해서 해서 내는걸 깜빡한 과제 거 쓰벌~ 못냈네~</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-f1c279073b44c341b931b6787067697b93cd8700.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767101997704",
-      "type": "btheory",
-      "title": "常山 상산",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>常山 상산</div><div><br></div><div>영토가 산 정상까지 가서 절함</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-611119193fa56ed7e87666e42b8c420a6fe5a1e3.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102115944",
-      "type": "btheory",
-      "title": "解毒殺蟲 補火助陽 通便보화조양 통변",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>硫黃 유황</div><div><br></div><div>살충을 지양해서 유황을 몸에 발라 벌레가 안꼬이게 하는걸 선택함</div><div><br></div><div>유황 장을 유하게 함</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-2c6121b8fbb96ccefab3d3db3801f563e9c3961a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102135646",
-      "type": "btheory",
-      "title": "砒石 비석",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>砒石 비석</div><div><br></div><div>묘비 비석이 삼산에 있다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-0fe81b8c4cc5d687d57c8899fd7464e16a7734b4.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102144865",
-      "type": "btheory",
-      "title": "雄黃 웅황",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>雄黃 웅황</div><div><br></div><div>황황</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-bffa0e23cbfc71acba2c4cffd24333e0d27165dc.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102154008",
-      "type": "btheory",
-      "title": "輕粉 경분",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>輕粉 경분</div><div><br></div><div>수은 = 경분</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-82e2250550649ac7187891db8ce2191df2b91f84.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102165969",
-      "type": "btheory",
-      "title": "鉛丹 연단",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>鉛丹 연단</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-2d8314764836c6fe1e0c99db0a6bd89bc569277e.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102178189",
-      "type": "btheory",
-      "title": "硼砂 붕사",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>硼砂 붕사</div><div><br></div><div>4붕 붕4</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-fa1459172746e5b652346b297cd9ef2939a7a210.jpg"
-      ]
-    },
-    {
-      "id": "theory_1767102202365",
-      "type": "btheory",
-      "title": "蝕瘡을 치료",
-      "category": "본초_국시_18장",
-      "contentHtml": "<div>斑猫 반묘</div><div><br></div><div>파혈산결 - 반말모드에 빡쳐 술자리 산걸 파하게 함</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_18장/paste-9da716fb88d7b92bf0ef0a9c7a1c1ae714f8ffad.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766584055391",
-      "type": "btheory",
-      "title": "茯苓복령 효능 주치",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>茯苓</div><div>복령 효능 주치</div><div><br></div><div>이수소종 중에 안신 건비</div><div>보고싶은데 이건 비밀로 해줄테니까 안심하고 보고와</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-ba0b2657a0295b3792441a4dd04d13036fff409e.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-e1337c1e41994308f197742be98624e913f71922.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766584107715",
-      "type": "btheory",
-      "title": "猪苓 저령 주치 효능",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<br>猪苓 저령 주치 효능<br><br>이수소종약 중에 수습 수종<br>수습정체증을 해결해주지만 너무 많이 나오게 해서 <span style=\"color: rgb(255, 0, 0);\"><u><b>저수지만들급</b></u></span>으로 빼기 때문에 조심",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-b7d0ac9539a08064b9a9b89b8fd1399aadf5f48b.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-144c6c2f2b28d767513028867f955a3cf15a6ae3.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766584233393",
-      "type": "btheory",
-      "title": "腎火를 瀉한다. 腎火를 淸泄한다.相火偏旺으로 발생하는 遺精 치료",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div><br></div><div>澤瀉 택사 효능 주치<br></div><div><br></div><div>이수소종약 중</div><div>이수 삼습 청신화</div><div>삼습억(30억) 택스로 냈다는 신화</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-f3465701e5ed635611f85ce95b2697ad979d42ca.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766584298289",
-      "type": "btheory",
-      "title": "止瀉",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<br><div>의이인</div><div>이수소종 - 이습</div><div>의인 중 청소년의 비율이 열배농</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-1752c0410f9528d248c5b65eef52a27fa738a6a2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766584719815",
-      "type": "btheory",
-      "title": "車前子 차전자 효능 주치",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "車前子 차전자 효능 주치<br><br>이뇨통림약 중 청간명목 전기차는 빨라서 멀리 봐야돼<br>명목 , 거담<br>삼십키로 제한은 지사정이고",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-093bd0994f23f5832af8641c1268c3ca7f78c667.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766585161051",
-      "type": "btheory",
-      "title": "목통",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "목통<br><br>이뇨통림약 중<br>사심을 가지고 통유<br>키스를 너무 많이 해서 구설생창에 목통<br>심장이 뜨거웠던거 쌌다(청심사화)",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-73ced1362d52b4d1d022516f8947d84b451fe322.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-23f87ea4c4a7c6830a78df0dcae7ca9b3fa2dfd4.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766585186799",
-      "type": "btheory",
-      "title": "滑石 활석",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>滑石 활석</div><div><br></div><div>이뇨통림이라 결석 없애고 습 없앰</div><div><br></div><div>청열해서(더운거) 청서습(습한거)</div><div><br></div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-3804db1eb62e5036c38064e6df52023f003f0e72.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766585293708",
-      "type": "btheory",
-      "title": "비해",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>비해</div><div><img src=\"paste-62bc8b33a7894e8a2356e68e97161bda929bdecb.jpg\"><br></div><div>비오는 해변에서 오줌싸니까 바다가 탁한게 사라졌다 - 거탁</div><div>이런 허풍이 많은</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-d4fd57d128afa31a2b6588c01f92c3023ca13461.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-7a815a23f9baa9f9e6da70de76913aa914992348.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-62bc8b33a7894e8a2356e68e97161bda929bdecb.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766585317593",
-      "type": "btheory",
-      "title": "이소변, 하초로 들어가 습열을 청리",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "지부자<br><br>이뇨통림약 중 청열<br>하초로 들어가 - 바닥부터 시작한<br>청소년부터 열심히 하면 땅부자가 될 수 있다",
-      "images": []
-    },
-    {
-      "id": "theory_1766585339569",
-      "type": "btheory",
-      "title": "燈心草 등심초",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>燈心草 등심초</div><div><br></div><div>이뇨통림약 중에 청소년의 마음을 강화해주기 위해 등신이라고 놀리지마</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-ad2a7b170f74b62ee1f75978304cb7bafd1d5465.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766585449027",
-      "type": "btheory",
-      "title": "茵蔯蒿 인진호",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>茵蔯蒿 인진호</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-89b818467dfa46a2abe87ee44eea35c370f72d58.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766586198092",
-      "type": "btheory",
-      "title": "2번빼고 이 약물의 특징\n거한의 요약\n회양구역의 약효가 강하여 오직 하초에 작용하며 겸하여 온중하는 효능\n비신양허라서 비는 가능하지만 폐는 아님",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "부자附子<br><br>회양구역 - 온리약에서 부자 뿐<br>회양구역 자체가 온리약 효능 - 이 구역을 꽉 잡고 있는 부자<br>보화조양 - 조화보양 - 좋아보여",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-e26a2e5485ae5b68db057557cc07e2ab95e069fc.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-29e7a6c4b84f215d1612253c9ec8e50c1e427bd9.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766586224911",
-      "type": "btheory",
-      "title": "온리약 중 거풍, 산풍습, 습음이 상역한 두통이나 구토",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "천오두川烏頭<br><br>온리약 중 - 온경지통<br>천국의 오두막은 습해선 절대 안돼<br><br>",
-      "images": []
-    },
-    {
-      "id": "theory_1766586377789",
-      "type": "btheory",
-      "title": "건강",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "건강<br>온리약 (온중) 중에 건강해서 온 폐와 장기가 화음을 쌓는다<br><br>건강해야 능수능란하게 운동을한다",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.25.30.png",
-        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.24.13.png"
-      ]
-    },
-    {
-      "id": "theory_1766586847654",
-      "type": "btheory",
-      "title": "아이스크림 설사 치료",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "오수유 吳茱萸<br><br><br>온리약 중 소간하기 온중지사<br>추운 겨울에 수능치느라 <span style=\"color: rgb(85, 170, 255);\">한사</span> 온거 <span style=\"color: rgb(85, 170, 255);\">산한</span><br>오수하느라<span style=\"background-color: rgb(255, 170, 127);\"> 속안</span>이 시꺼멓게 고생했다",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-24 오후 11.33.39.png"
-      ]
-    },
-    {
-      "id": "theory_1766586909862",
-      "type": "btheory",
-      "title": "위한구토애역",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>丁香 정향</div><div><br></div><div>온중지통 - 온리약</div><div><br></div><div>강력한 선배의 중지 뻐큐</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-77eda0e244bdf56b26ce851bc7f5ec0735f4e053.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-a212af769b6fcbef40459a6f0f52f9ba61a21c20.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766587652802",
-      "type": "btheory",
-      "title": "溫中散寒 止痛\n脾胃虛寒으로 인한 증상\n\n\n위완냉통, 복통\n\n\n\n구토, 설사\n\n\n\n식욕부진\n\n\n\n\n\n\n寒凝氣滯로 인한 통증\n\n\n냉한성 위통\n\n\n\n",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>高良薑 고량강</div><div><br></div><div>온중 - 온리약</div><div>비위허한</div><div>한@기체</div><div><br></div><div>고량주를 잘마시는게 비위가 좋다</div><div>고량주마시고 지통</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766587783496",
-      "type": "btheory",
-      "title": "小茴香 소회향",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>小茴香 소회향</div><div><br></div><div>온리약 중 - 난간 한산</div><div>난간 고환편타 한산</div><div>소의 고환이 안좋아서 회향함</div><div><br></div><div>그 우직한 소가 회향할 정도면 <span style=\"color: rgb(255, 0, 0);\"><u><b>이거는 개 위기인</b></u></span> 상황이다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-fcb14054bc83c814e809e2353dd9aecfbcb42bb6.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-f94452c401aa4866ec102f66f1a21c29307cbc2b.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766588630696",
-      "type": "btheory",
-      "title": "陳皮 진피",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>陳皮 진피</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-f5dd2216055b98ae7c42ba5fd489d427fee7fbb1.jpg"
-      ]
-    },
-    {
       "id": "theory_1766588717657",
       "type": "btheory",
       "title": "진피 vs 청피",
-      "category": "본초_국시_6~11장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "성숙과실의 과피 vs 미성국 과실의 과피",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/paste-725c46a4863f39b33e5660583bf79a6f7e158351.jpg"
       ]
     },
     {
-      "id": "theory_1766589035864",
-      "type": "btheory",
-      "title": "운향과 탱자나무의 유과",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>枳實 지실</div><div><br></div><div>이기약 중 화담제비</div><div><br></div><div>제비였던 지 실체를 파기함</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오전 12.09.53.png",
-        "extracted_anki/images/본초_국시_6~11장/paste-fe529bb25e5fa4d98b4a16f0f56d24a6135c38e5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766589113200",
-      "type": "btheory",
-      "title": "理氣寬中, 行痰, 消積리기관중 행담 소적",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>枳殼 지각</div><div><br></div><div>이기약 중</div><div>이기적으로 관중도 무시하고 지각</div><div>행창</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오전 12.11.20.png"
-      ]
-    },
-    {
-      "id": "theory_1766670170948",
-      "type": "btheory",
-      "title": "木香 목향",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>木香 목향</div><div><br></div><div>이기약 중 이급후중</div><div><br></div><div>목에 향수를 이걸 급할때 뿌려 소개팅 후나 소개팅 중에</div><div><li><div><div><div>이급(裏急): 뱃속이 당기고 급박하며, 변을 참기 어려운 느낌</div></div></div></li><li><div><div><div>후중(後重): 변을 본 뒤에도 항문과 직장 쪽이 묵직하고, 변이 남아 있는 듯한 느낌</div></div></div></li></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-e8b421419dc9a55b64a11b8ac53e03439445c1c1.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-845c083bf104b3c9b91410e0c95b6bdb063ec26c.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766670322463",
-      "type": "btheory",
-      "title": "기병 - 기가 막혀서 생긴 병",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>香附子 향부자</div><div><br></div><div>이기약의 대표격</div><div><br></div><div>조경지통 - 1조원 1경원이 지통장에 있는 향 부자</div><div>향부자한테 향수뭐쓰냐 물어도 이기적으로 말안해줌</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 10.43.07.png",
-        "extracted_anki/images/본초_국시_6~11장/paste-4b66e6dd9b5ce2015060e4fe15d80b82af21434c.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-0e94d3730eef1488f5f0bd471b918c18090005e8.jpg"
-      ]
-    },
-    {
       "id": "theory_1766670393402",
       "type": "btheory",
       "title": "성은 온하고 미는 신하다.",
-      "category": "본초_국시_6~11장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<div>烏藥 오약</div><div>행기 - 이기</div><div>오늘 약속이 있어서 <span style=\"color: rgb(85, 170, 255);\">온 신</span>경이 산만한</div>",
       "images": [
         "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 10.46.12.png"
       ]
     },
     {
-      "id": "theory_1766670429859",
-      "type": "btheory",
-      "title": "川楝子 천련자",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>川楝子 천련자</div><div><br></div><div>행기지통 - 행기이기</div><div>이기약 중에 충적복통 살충요선</div><div>천하의 이기적인 벌레같은련 때문에 배아파 죽겠다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-f74a8923c89b11ee8aae03aee45a534aa057629e.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766670500922",
-      "type": "btheory",
-      "title": "降氣止呃 이기약 중 강기지애 하는 약 •  • 降氣止呃",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>柿蒂 시체</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766670533792",
-      "type": "btheory",
-      "title": "大腹皮 대복피",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>大腹皮 대복피</div><div><br></div><div>하기관중 - 하기 이기</div><div>행수소종 - 이기?</div><div>대놓고 복근 노출 <span style=\"background-color: rgb(255, 170, 127);\">하기 관중</span>앞에서</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-dbbe49d3f17aa44a75b3beeeae31b864c735c28a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766671012615",
-      "type": "btheory",
-      "title": "조비건위하고 소화를 촉진한다",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>山楂子 산사자</div><div><br></div><div>산사는 소도약중에 고기때문에 막힌거</div><div>활발하게 고기</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>활발한 산에 사는 어린이</b></u></span></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>고기를 너무 오랜만에 먹어서 육적</b></u></span></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>소식화적</b></u></span></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-7bdab565b1067b3f895b184f1b2ed0658939425d.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-1987915020391c01c3ad6d0ca41eb03b3a6e5aba.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-e4cce8dd76d402b6e9ea43cd3dbf32e0d103aab6.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766671241134",
-      "type": "btheory",
-      "title": "神麯 신국",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>神麯 신국</div><div><br></div><div>신곡발표하는 가수라서 새로운 소식 하이~</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-3302273091f9a7017b8159bede101801607e970c.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-65f627a30682d9479c5f2f37b62f70c0996f4be2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766671352060",
-      "type": "btheory",
-      "title": "麥芽 맥아",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>麥芽 맥아</div><div><br></div><div>소식화중 - 소도약</div><div>회유하는 맥아더 장군</div><div><br></div><div>회유 - 유즙분비감소</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-0e1520441f61655114cb8b5c7aede3a93654c759.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-8d723cad3415f67285bc9b98c263685e0d2847f8.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-d2c2b12f6f6cfb6f77f40f30f648942a3d94a774.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766672177100",
-      "type": "btheory",
-      "title": "穀芽 곡아",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>穀芽 곡아</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-938bd1a055e021ce3c4dd2a03a64781ecf82b78e.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766672201956",
-      "type": "btheory",
-      "title": "萊菔子 내복자",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>萊菔子 내복자</div><div><br></div><div>소도약중 강기화담</div><div>내복입은 아이가 강가로 지어가 꽃이담!</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-012f29c3f28786d4ad42ade3b2ac139be16e8dc5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766672314478",
-      "type": "btheory",
-      "title": "鷄內金 계내금",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>鷄內金 계내금</div><div><br></div><div>걔 내가 금요일에 만나자 했는데 비소식있네</div><div>소도약이라 요로결석 담낭결석 내려줌</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-6315b9cddeb98735ad07e3a3e3b8c1f71250c4e0.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-8e671c89dddbdda73059698b501958d2e7105ebf.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-590184095626d5ebc1bae1d36313ded1c0ddfeaa.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766672693356",
-      "type": "btheory",
-      "title": "使君子 사군자",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>使君子 사군자</div><div><br></div><div>사군자가 작은 애기들 잘 놀아줌</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-cd372a2e1f764ff1710270886110c7d4e3f719c9.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-9f4ae98a41b995545f209ea32f05e56620b510d2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766672726318",
-      "type": "btheory",
-      "title": "苦楝皮 고련피",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>苦楝皮 고련피</div><div><br></div><div>요게 먼저다 요선 고려시대니까</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-4b3dbda6a5f6418df9a485c2a3bdcd5412a6e8a7.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766672830127",
-      "type": "btheory",
-      "title": "檳榔子 빈랑자",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>檳榔子 빈랑자</div><div><br></div><div>구충약 중에 소적행기 배가 꽉찬</div><div>빈대있는 낭자 길거리에서 아무거나 주워먹다가 배아파</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-66a784ab19d9e98050285925daa0f0a73afee349.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-7a1ba5367bac238fe5a3ca8b00109de93305703c.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766672947304",
-      "type": "btheory",
-      "title": "鶴虱 학슬",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>鶴虱 학슬</div><div><br></div><div>구충약중 소아감적은 사군자 학슬인데</div><div>천명정이라면 학슬</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/스크린샷 2025-12-25 오후 11.28.38.png",
-        "extracted_anki/images/본초_국시_6~11장/paste-09fc1f2e0b2c8154112735ae34ee8a49db177316.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766673160326",
-      "type": "btheory",
-      "title": "驅蟲消積(구충소적)하여 충적복통·소아감적을 치료하고, 潤肺止咳(윤폐지해)하여 폐조해수에 쓴다.",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "榧子(비자)<br><br><span style=\"color: rgb(255, 0, 0);\"><u><b>구충약 중에 윤폐지해 </b></u></span>비자안나옴<br>윤폐지해 - 윤석열 탄핵 시위 전과 있는 사람들",
-      "images": []
-    },
-    {
-      "id": "theory_1766673210275",
-      "type": "btheory",
-      "title": "구충작용을 하고 清熱解毒(청열해독)·涼血止血(량혈지혈)하여 혈열로 인한 토혈·뉵혈·붕루와 온병·역독에 쓴다.",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "貫衆(관중)<br><br>구충약 중 해독 지혈<br>콘서트 보던 관중 벌레물린거 해독 하고 지혈",
-      "images": []
-    },
-    {
-      "id": "theory_1766673446890",
-      "type": "btheory",
-      "title": "광범위하게 적용되는 수렴지혈약은?",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>仙鶴草 선학초</div><div><br></div><div>선생님이 학생의 다양한 출혈을 지혈</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-b2f8b72dd97a79e55bf969a623f658a9ceb89bac.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766673539476",
-      "type": "btheory",
-      "title": "白芨 백급",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>白芨 백급</div><div><br></div><div>수렴지혈약 중 소종생기</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-9a99eb45880ecf266c757f6a65ce3329fc4ffbc2.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766673587458",
-      "type": "btheory",
-      "title": "收斂止血(수렴지혈)하여 토혈·뉵혈·혈변·붕루 등 각종 출혈증에 쓴다.",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<strong>棕櫚皮(종려피)<br></strong><br>수렴지혈 약 중 각종 출혈증<br>출혈 종료 지혈 완료 종려피",
-      "images": []
-    },
-    {
-      "id": "theory_1766673629674",
-      "type": "btheory",
-      "title": "연꽃의 뿌리",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>藕節 우절</div><div><br></div><div>수렴지혈이 메인이면서 화어도 하는</div><div>수렴지혈약 중 <span style=\"color: rgb(255, 0, 0);\"><u><b>화이어(fire)</b></u></span>로 지혈 오른팔 절단</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-15688a2ce710af6a86ee9acc15344a0b58468dc4.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766675150783",
-      "type": "btheory",
-      "title": "性凉 味甘苦로 心·肝經에 들어가 혈열로 인한 각종 출혈을 凉血止血하고, 양혈지혈\n\n解毒消癰하여 옹종창독을 치료하며 생용은 양혈, 초탄하면 지혈력",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>大薊 대계</div><div><br></div><div>양혈지혈에 황달</div><div><span style=\"background-color: rgb(0, 170, 0);\">대</span><span style=\"background-color: rgb(255, 0, 0);\">황</span>제&nbsp;</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-c506e2b407a884bde863c6942d5d857a099649cc.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766675241287",
-      "type": "btheory",
-      "title": "性凉 味甘으로 心·肝經에 들어가 혈열로 인한 소량·만성 출혈을 凉血止血하고,\n\n解毒消癰하여 혈뇨·비출혈 등에 쓰이며 생용은 양혈, 초탄하면 지혈",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "小薊 소계<br><br>양혈지혈 중 <span style=\"background-color: rgb(0, 170, 0);\">소</span>옹 <span style=\"background-color: rgb(0, 170, 0);\">소</span>종 뭉친거 푸는거<br>",
-      "images": []
-    },
-    {
-      "id": "theory_1766675393830",
-      "type": "btheory",
-      "title": "地楡 지유",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>地楡 지유</div><div><br></div><div>량혈지혈 중 렴창은 지유</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-c08666552c4a22bcb5ced625b4e710f270905d58.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-51c61351cca8337a80d40f9a9dfbdbf62aebaa6c.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766675456530",
-      "type": "btheory",
-      "title": "槐花 괴화",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>槐花 괴화</div><div><br></div><div>양혈지혈약 중 청간사화</div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>청소년의 간을 사오라는 괴담....ㅜㅜ</b></u></span></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-53356496a86366455fbb4c3bb71c63ce75f80c82.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766675480505",
-      "type": "btheory",
-      "title": "側柏葉 측백엽",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>側柏葉 측백엽</div><div><br></div><div>양혈지혈약 중</div><div>노인의 만성기관지염</div><div>측두부에 흰머리 (측백) 치료</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-4a81dbdcfad5edde0ca3c1d1ca2ade18d2ee2230.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766675616310",
-      "type": "btheory",
-      "title": "三七 삼칠",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>三七 삼칠</div><div><br></div><div>화어지혈약 중 질박종통 창양종독</div><div>여드름이 삼주나 가네</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-0ed08bd739f18de49c94241d997ac0e0263f2e54.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-a557fbe1661b175e512e8e0e74a3a678c9f78f03.jpg",
-        "extracted_anki/images/본초_국시_6~11장/paste-5c03268e3006819fe9ec023270eaae4670291a44.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766675685697",
-      "type": "btheory",
-      "title": "생용시 자궁 수축\n性平味甘으로 心·肝經에 들어가 化瘀止血하여 각종 출혈을 치료하고,\n\n行血止痛하여 어혈로 인한 복통·흉복통·산후통을 치료하며 생",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>蒲黃 포황</div><div><br></div><div>화어지혈 + 복통 흉복통 산후통 등 배아픈거 치료</div><div><br></div><div>포황 뿌황 뿡 - 방귀 뿡 시원하게 껴서 배안아파</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766675840924",
-      "type": "btheory",
-      "title": "艾葉 애엽",
-      "category": "본초_국시_6~11장",
-      "contentHtml": "<div>艾葉 애엽</div><div><br></div><div>온경지혈약 중에 (애가 있으니까 제습기는 지양해)</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_6~11장/paste-63c69cfaa13e9345db16c09a45786f054de6020b.jpg"
-      ]
-    },
-    {
       "id": "theory_1766458873371",
       "type": "btheory",
       "title": "귀경법의 종류 중\n병증 치료 위한 병인과 상관된 장부경락을 표기",
-      "category": "본초_국시_이론~5장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 12.00.53.png\">",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.00.53.png"
@@ -30881,8 +31251,8 @@ window.MASTER_DATA = {
     {
       "id": "theory_1766458944032",
       "type": "btheory",
-      "title": "이미지 카드_1766458944032",
-      "category": "본초_국시_이론~5장",
+      "title": "총론 카드_1766458944032",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 12.02.18.png\">",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.02.04.png",
@@ -30892,8 +31262,8 @@ window.MASTER_DATA = {
     {
       "id": "theory_1766459168940",
       "type": "btheory",
-      "title": "이미지 카드_1766459168940",
-      "category": "본초_국시_이론~5장",
+      "title": "총론 카드_1766459168940",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 12.06.05.png\">",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 12.05.56.png",
@@ -30904,884 +31274,99 @@ window.MASTER_DATA = {
       "id": "theory_1766477169864",
       "type": "btheory",
       "title": "약물 채취 계절\n- 근 근경류",
-      "category": "본초_국시_이론~5장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "이른 봄이나 늦가을에 캐는 것이 적당",
       "images": []
-    },
-    {
-      "id": "theory_1766478212075",
-      "type": "btheory",
-      "title": "선폐평천 리수소종",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "마황 효능<br><br>발한해표 + 선폐 +리수소종",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.23.27.png"
-      ]
-    },
-    {
-      "id": "theory_1766478235862",
-      "type": "btheory",
-      "title": "마황 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "마황 주치",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.23.51.png"
-      ]
-    },
-    {
-      "id": "theory_1766478255759",
-      "type": "btheory",
-      "title": "계지",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "계지<br><br>발기 온신경통이 그 A양에게",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.11.png"
-      ]
-    },
-    {
-      "id": "theory_1766478268481",
-      "type": "btheory",
-      "title": "계지 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "계지 주치<br><br>걔지? 발한해기<br>온신경통이 A양한테",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.24.png"
-      ]
-    },
-    {
-      "id": "theory_1766478299690",
-      "type": "btheory",
-      "title": "자소엽 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "자소엽 주치<br><br>발산풍한 약 중에 하기관중 하기관중<br>안태",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.24.51.png"
-      ]
     },
     {
       "id": "theory_1766478343288",
       "type": "btheory",
       "title": "형개 효능",
-      "category": "본초_국시_이론~5장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.25.36.png\">",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.25.36.png"
       ]
     },
     {
-      "id": "theory_1766478363514",
-      "type": "btheory",
-      "title": "강활 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "강활 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.25.59.png"
-      ]
-    },
-    {
       "id": "theory_1766478524147",
       "type": "btheory",
       "title": "강활 vs 독활",
-      "category": "본초_국시_이론~5장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<br><img src=\"스크린샷 2025-12-23 오후 5.27.32.png\"><br>",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.27.32.png"
       ]
     },
     {
-      "id": "theory_1766478548755",
-      "type": "btheory",
-      "title": "미릉골통",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "백지 효능<br><br>꼴통이라 머릿속이 백지다<br><br>백지 만드는 법<br>1. 산에서 제습<br>2. 구멍뚫리나 테스트<br>3. 소중한 백지 완성",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.29.04.png"
-      ]
-    },
-    {
-      "id": "theory_1766478561065",
-      "type": "btheory",
-      "title": "백지 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "백지 주치",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.29.16.png"
-      ]
-    },
-    {
-      "id": "theory_1766478711987",
-      "type": "btheory",
-      "title": "방풍 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "방풍 효능<br><br>거풍거풍승습",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.31.48.png"
-      ]
-    },
-    {
       "id": "theory_1766478787086",
       "type": "btheory",
       "title": "방풍 주치",
-      "category": "본초_국시_이론~5장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.32.02.png\"><br><br>외감풍한으로 인해 야기되는 오한 발열 무한 두통 치료<br><br>풍약 중에 윤제라 칭하게 된 약제",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.32.02.png"
       ]
     },
     {
-      "id": "theory_1766478833985",
-      "type": "btheory",
-      "title": "전정두통(정수리 부근 통증) 치료 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "고본<br><br>발표를 산 한가운데 정상에서 한다 (높을 고)<br>발표 산한 고본밖에 없음<br><br>승습 - 높은곳은 습기도 없음",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.33.21.png"
-      ]
-    },
-    {
-      "id": "theory_1766478853967",
-      "type": "btheory",
-      "title": "신이 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<br>신이 효능<br><br>답답했는데 신나게 뛰어노니 뻥 뚫린다",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.08.png"
-      ]
-    },
-    {
-      "id": "theory_1766478870760",
-      "type": "btheory",
-      "title": "세신",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "세신",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.22.png"
-      ]
-    },
-    {
-      "id": "theory_1766478884474",
-      "type": "btheory",
-      "title": "구가의 성약",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "생강 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.41.png"
-      ]
-    },
-    {
-      "id": "theory_1766478894503",
-      "type": "btheory",
-      "title": "생강 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "생강 주치<br><br>온통 지구 <span style=\"background-color: rgb(255, 0, 0);\">생각</span>만해<br>지구온난화 폐지해<br><br>어해독 반하독",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.34.51.png"
-      ]
-    },
-    {
-      "id": "theory_1766479738795",
-      "type": "btheory",
-      "title": "향유 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<img src=\"스크린샷 2025-12-23 오후 5.48.00.png\"><br>하계에 이것을 응용하는 것은 동계에 마황을 사용하는 것과 같다고 하였다.<br><br>방향성이 있고 중초에 습열을 제거함.",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.48.00.png"
-      ]
-    },
-    {
-      "id": "theory_1766479770842",
-      "type": "btheory",
-      "title": "이명. 서하유: 西河柳",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "정류 효능",
-      "images": []
-    },
-    {
-      "id": "theory_1766479843508",
-      "type": "btheory",
-      "title": "창이자 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "창이자 효능<br><br>발산풍한약 중 창으로 구멍뚫기",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.50.05.png",
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 5.50.38.png"
-      ]
-    },
-    {
-      "id": "theory_1766487542699",
-      "type": "btheory",
-      "title": "박하 효능 벽예기",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "박하 효능 벽예기<br>두명이서 벽에 기대서<br><br>시원하게해서두통없앰<br>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 7.58.44.png"
-      ]
-    },
-    {
-      "id": "theory_1766487607278",
-      "type": "btheory",
-      "title": "우방자 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "우방자 효능<br><br>이인삼조로 소풍가서<br>선폐거담 (선배 담배) 해독투진",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.00.01.png"
-      ]
-    },
-    {
-      "id": "theory_1766487634247",
-      "type": "btheory",
-      "title": "상엽 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "상엽 효능<br><br>소산풍열 - 발산풍열<br>명목 - 맨위에있는 잎이니 멀리 보니까 명목<br>청폐윤조 - 맨위에 있는 잎이니 맑은 공기 마시고 촉촉한 비도 맞음",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.00.28.png"
-      ]
-    },
-    {
-      "id": "theory_1766487746184",
-      "type": "btheory",
-      "title": "發熱(발열) : 열이 난다.\n微惡風寒(미오풍한) : 바람과 추위를 약간 싫어한다.\n咽乾口渴(인건구갈) : 목이 건조하고 갈증이 난다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "국화 주치",
-      "images": []
-    },
-    {
-      "id": "theory_1766487793652",
-      "type": "btheory",
-      "title": "갈근 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "갈근 효능 주치<br><br>발표해기 - 발산풍열<br>해열<br>항배강통&nbsp;",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.02.42.png",
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.08.png"
-      ]
-    },
-    {
-      "id": "theory_1766487816061",
-      "type": "btheory",
-      "title": "시호 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "시호 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.03.30.png"
-      ]
-    },
-    {
-      "id": "theory_1766487831035",
-      "type": "btheory",
-      "title": "시호 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "시호 주치<br><br>반표반리 반반 나눠서 싸움 - 화해하시호",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-04 오후 2.25.22.png"
-      ]
-    },
-    {
-      "id": "theory_1766487989206",
-      "type": "btheory",
-      "title": "이것을 시호와 배합하면 昇提(승제)하고 갈근과 배합하면 透疹(투진)하는 효능이 증강된다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "승마 효능<br><br>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-23 오후 8.05.19.png"
-      ]
-    },
-    {
-      "id": "theory_1766488022043",
-      "type": "btheory",
-      "title": "만형자 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "만형자 효능 주치<br><br>오랜만에 만난 두목형님과 시원하게 드라이브",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 7.38.24.png"
-      ]
-    },
-    {
-      "id": "theory_1766541949623",
-      "type": "btheory",
-      "title": "석고 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "석고 효능 주치<br><br>청열 사화 중 제번지갈 쟤 번지 갈기기전에 석고로 보호좀 해라<br><br>폐위기분 실열증<br>공사현장 석고때문에 폐 안좋아짐",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.05.31.png"
-      ]
-    },
-    {
-      "id": "theory_1766542067274",
-      "type": "btheory",
-      "title": "氣分實熱로 인한 고열번갈에 석고와 배합시 상수작용을 한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "지모<br><br>지모 - 쿨한느낌<br>기분실열 기분이 열받아도 쿨한걸 유지<br>청열사화약 중 자음 - 음의 기운 보충 - 쿨한걸 유지&nbsp;",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.06.56.png"
-      ]
-    },
-    {
-      "id": "theory_1766542170811",
-      "type": "btheory",
-      "title": "노근蘆根 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "노근蘆根 효능 주치<br><br>노가다 근육맨 청열사화약<br>한여름에 노가다 해서 열병얻음<br>지구에서 제일 많이 버는 노가다 근육맨",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.09.25.png"
-      ]
-    },
-    {
-      "id": "theory_1766542311286",
-      "type": "btheory",
-      "title": "괄루근 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "괄루근 효능 주치<br><br>청열생진 청소년 생일자 열명 중에<br>진짜 소중한놈에 괄호 쳐놓음<br><br>치갈의 요약 - 치괄의 요약<br><span style=\"color: rgb(255, 0, 0);\"><u><b>청열생진 - 노근 죽엽 괄루근</b></u></span>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.27.png",
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.11.43.png"
-      ]
-    },
-    {
-      "id": "theory_1766542355352",
-      "type": "btheory",
-      "title": "죽엽 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "죽엽 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.12.31.png"
-      ]
-    },
-    {
-      "id": "theory_1766542444277",
-      "type": "btheory",
-      "title": "번열구갈, 구설생창, 소편부리, 림삽동통 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>담죽엽 효능 주치<br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.12.47.png",
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.13.52.png"
-      ]
-    },
-    {
-      "id": "theory_1766542621590",
-      "type": "btheory",
-      "title": "苦寒한 성미로 淸降하여 삼초의 화 제거 - 량혈지혈 고열황달 혈열출혈을 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>梔子치자 효능 주치</div><div><br></div><div>사와라는 쟤 뻔뻔한 습관을 해독해주자</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.16.23.png"
-      ]
-    },
-    {
-      "id": "theory_1766542702260",
-      "type": "btheory",
-      "title": "夏枯草 하고초 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<br><div>夏枯草 하고초 효능 주치</div><div><br></div><div>청간화- 노회&amp;하고초</div><div>노해? 하이고 이 종간나새끼를....</div><div><br></div><div>걔 지금 울걸? 하이고....</div><div><br></div><div>하... 고혈압</div><div>하 ... 또 빵사오라네(사화) 울고싶네</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.17.31.png"
-      ]
-    },
-    {
-      "id": "theory_1766542766658",
-      "type": "btheory",
-      "title": "淸肝瀉火청간사화, 明目退翳명목퇴예\n거풍열, 청간명목의 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>靑葙子 청상자 효능 주치</div><div>저 상자만 치우면 명목상 퇴근 예</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766542870583",
-      "type": "btheory",
-      "title": "淸熱燥濕 瀉火解毒, 지혈 안태",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>黃芩황금 효능 주치<br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.21.00.png"
-      ]
-    },
-    {
-      "id": "theory_1766542955394",
-      "type": "btheory",
-      "title": "황금 황련 황백 비교",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "황금 황련 황백 비교",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.22.31.png"
-      ]
-    },
-    {
-      "id": "theory_1766543021908",
-      "type": "btheory",
-      "title": "淸熱燥濕 瀉火解毒",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>黃連황련 효능<br></div><div>오늘 수유했는데 탄산구토하는 황당한련</div><div><br></div><div>너무 황당한 련때문에 심장이 뜨겁다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.23.37.png"
-      ]
-    },
-    {
-      "id": "theory_1766543074318",
-      "type": "btheory",
-      "title": "知母와 相須상수 하는 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "黃柏황백 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.37.41.png",
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.37.52.png"
-      ]
-    },
-    {
-      "id": "theory_1766543149795",
-      "type": "btheory",
-      "title": "肝經의 熱盛 ,下焦濕熱 을 치료하는 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "용담초<br>용감한 초딩 싹안정형",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.25.13.png"
-      ]
-    },
-    {
-      "id": "theory_1766543196645",
-      "type": "btheory",
-      "title": "청열조습, 거풍살충, 이뇨",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "苦參 고삼의 효능&nbsp;<br>조급한 고삼이 독서실 벌레보고 오줌쌈",
-      "images": []
-    },
-    {
-      "id": "theory_1766543302097",
-      "type": "btheory",
-      "title": "우황청심환에 가하여眩暈煩鬱 현훈번울, 痰涎壅塞 담연옹색 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "大豆黃卷 대두황권 효능<br><br>청열이습 - 청열조습",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.26.57.png"
-      ]
-    },
-    {
-      "id": "theory_1766543950461",
-      "type": "btheory",
-      "title": "현삼과 조합할 때\n열사가 혈분에 들어가 생긴 발반, 발진, 토혈뉵을 치료한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "生地黃 생지황 乾地黃 건지황 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-178ebe32940e0fa07ea7edbc8647757c2bb9de4c.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766543989288",
-      "type": "btheory",
-      "title": "玄參현삼 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "玄參현삼 효능<br><br>청열양혈약 중&nbsp;<br>청열양음 자음강화 (음) (까만)<br>연견산결 ... (삼)",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-532aa17d7c0f00a31980df3d91c8d80a0427dacf.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766544017560",
-      "type": "btheory",
-      "title": "목단피牡丹皮 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "목단피牡丹皮 효능<br><br>활발하게 살아 있는 물고기(활혈산어)를 목매달아 피를 빼서 차갑게 함(량혈)",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-958d6405787b4e07cdebcd623e3dd563e5b7ea11.jpg"
-      ]
-    },
-    {
       "id": "theory_1766544110537",
       "type": "btheory",
       "title": "血滯經閉, 痛經 치료熱入血分열입혈분, 發斑疹발반진,  吐衄토뉵,  熱淋 열림 치료목단피와 상수치료",
-      "category": "본초_국시_이론~5장",
+      "category": "본초 국시 총론 (원본)",
       "contentHtml": "赤芍藥 적작약 효능",
       "images": [
         "extracted_anki/images/본초_국시_이론~5장/paste-22d609992045ea83083ad316941b6648f5a39488.jpg"
       ]
-    },
-    {
-      "id": "theory_1766544195275",
-      "type": "btheory",
-      "title": "량혈활혈(凉血活血), 청열량혈(淸熱凉血), 해독투진(解毒透疹)",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>紫草 자초 효능</div><div><br></div><div>노동조합 투쟁은 자기들이 자초한것이야</div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766544802451",
-      "type": "btheory",
-      "title": "성미는 감 한 하고 청열하여 위를 상하지않게함.\n맑은 향기가 있어 폐경풍열을 선산하고\n심위의 열독을 풀어 산열해독의 요약으로 쓰임.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "金銀花 금은화 효능 주치<br><br>차가운 피 지리는 실력으로<br>소풍가서 청소년끼리 돈땀<br>도박 중독은 해독",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-01 오후 8.53.29.png"
-      ]
-    },
-    {
-      "id": "theory_1766544880576",
-      "type": "btheory",
-      "title": "瘡家의 聖藥이라 불림.외상내옹, 라력을 치료.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div><div>連翹 연교 효능 주치</div><div>창가의 성약 창문을 연교</div><div>소옹산결 소 오늘 산걸 배를 연교 해독하려</div></div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>외상내옹 왜 샀냐옹</b></u></span></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오전 11.53.42.png"
-      ]
-    },
-    {
-      "id": "theory_1766544952341",
-      "type": "btheory",
-      "title": "乳癰의 초기에 적합한 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "포공영 의 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-630d132e7da91120ab4074cc698ba86acfbc7fe4.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766544978250",
-      "type": "btheory",
-      "title": "紫花地丁 자화지정 효능 특징",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "紫花地丁 자화지정 효능 특징",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-4496c197bff6e9190c0c5f89f93f39daf7dfe5db.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766545052589",
-      "type": "btheory",
-      "title": "이것과 백렴의 공통된 효능 - 소종\n열증과 부종의 증상 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "반변련 半邊蓮<br><br>청열해독인데 병신련이 돼 퉁퉁부은 퉁퉁이",
-      "images": []
-    },
-    {
-      "id": "theory_1766545121023",
-      "type": "btheory",
-      "title": "魚腥草 어성초 효능해독했으니까 어서 싸배농 & 이뇨",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>魚腥草 어성초 효능</div><div>해독했으니까&nbsp;<span style=\"background-color: rgb(255, 0, 0);\">어서</span>&nbsp;싸</div><div>배농 &amp; 이뇨</div><br>폐 - 배신한놈(배농) 패자<br>폐옹",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2026-10-04 오후 3.19.55.png"
-      ]
-    },
-    {
-      "id": "theory_1766545149004",
-      "type": "btheory",
-      "title": "白頭翁 백두옹 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "白頭翁 백두옹 효능 주치<br><br>청열해독 중 - 차가운피 (늙은 지혜로운 노인)",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-9f651e6011242b8389553f9c853bb910183a97f4.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766553903394",
-      "type": "btheory",
-      "title": "화어배농(化瘀排膿)\n장옹(腸癰) → 급·만성 충수염, 복강 농양\n폐옹(肺癰) → 폐농양, 화농성 폐질환\n\n\n •  •  • 排膿祛瘀 清熱解毒",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "패장초<br><br>폐옹 장옹 폐장옹 패장초",
-      "images": []
-    },
-    {
-      "id": "theory_1766554015680",
-      "type": "btheory",
-      "title": "熊膽 웅담 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "熊膽 웅담 효능 주치<br><br>청열해독약 중에<br>명목퇴예<br><br>명목상 퇴근 예~ ㅡ 웅 담에봐",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-fedcf727ec6e8a6e7ad4b9bf7897841e21d34512.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766554061421",
-      "type": "btheory",
-      "title": "蘞 백렴 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "蘞 백렴 효능 주치",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-d1a8767c19b11dc29b75c5c043e9de25f6bc1bb0.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766554157114",
-      "type": "btheory",
-      "title": "靑蒿 청호 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "靑蒿 청호 효능<br><br>해서 양혈 퇴허열 청열절학<br>죄다 덥고 뜨거운거 빼는 청허열제의 대표 청호",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-d91be91d4994cf7a9a0a012485f64c51c320f377.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766554290222",
-      "type": "btheory",
-      "title": "肝腎虛熱을 淸退하는 退熱除蒸에 상용하는 약물",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "地骨皮 지골피<br>량혈퇴증 청설폐열 - 청허열약<br><br>땅에 뼈랑 피가 있는지 청소년들이 살펴요(설폐열)",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.29.34.png"
-      ]
-    },
-    {
-      "id": "theory_1766554506254",
-      "type": "btheory",
-      "title": "성미는 고 한 무독하다.\n오래 끓이면 사하력이 감소한다.\n우리나라에서는 장군풀을 사용한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "大黃 대황 효능 주치",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-6d706ba19010af2088fd6afacfbd6dc5c16c6d15.jpg",
-        "extracted_anki/images/본초_국시_이론~5장/paste-bd820c5d0891c0021165ad3f22893f81f01baa82.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766554597580",
-      "type": "btheory",
-      "title": "芒硝 망초 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<br>芒硝 망초 효능 주치",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-6a0c6d664b1ac9891d666266554904f74217b9be.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766554624777",
-      "type": "btheory",
-      "title": "蘆薈 노회 알로에 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "蘆薈 노회 알로에 효능 주치<br><br>사하약<br>청간화 - 종간나 새끼가 노(no) 해?<br><br>살충",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-4f1d8859b631a2e5f678548f110ce3f852c91f0c.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766554744218",
-      "type": "btheory",
-      "title": "성미가 감 평 하고 기름기가 많아 장을 윤활한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "火麻仁 화마인 효능<br><br>윤하약 먹고 똥 쌀 준비하고 있는데<br>노인이와서 자네가 양보좀 혀 (자양보허) 해서 화 마이 난다",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.37.49.png",
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.38.28.png"
-      ]
-    },
-    {
-      "id": "theory_1766554888234",
-      "type": "btheory",
-      "title": "윤장통변 하기행기 이수소종",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<h3><span style=\"font-weight: 400;\">郁李仁 욱리인 효능</span><br></h3><div><u><b>오줌싸개라 놀리니까 욱했어</b></u></div>",
-      "images": []
-    },
-    {
-      "id": "theory_1766555028906",
-      "type": "btheory",
-      "title": "기원식물은 팥꽃나뭇과에 속한다.\n감초와 상반하므로 같이 쓰지않는다.\n(사하작용이 억제되나 독성이 증가한다.)",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "芫花 원화 효능<br><br>푸른주스 원샷 화장실 직행<br><br>사와줄수있어? 살충해도 안시드는 꽃으로 -&gt; 원화",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-3f4972b283c972eb078f327cdcbb298e8fcb9d05.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766555142713",
-      "type": "btheory",
-      "title": "성미는 신 열 유독 하고 한사로 인한 장도 폐새 - 완복창통에 사용.\n장원소가 참관탈문斬關奪門의 효능이 있다고 함.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "巴豆 파두 효능<br><br>사한적 - 차갑게 막힌것을 싸게함<br>+ 거담<br>파도파도 이야기(담)가 나온다&nbsp;",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-93cbff7b4ac89d56ae7a8025cbab01387eb78770.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766555209025",
-      "type": "btheory",
-      "title": "續隨子 속수자 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "續隨子 속수자 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-7abd2e878c0ad1cf04faa0148f5d204eefb4fc3e.jpg",
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.46.34.png"
-      ]
-    },
-    {
-      "id": "theory_1766555357871",
-      "type": "btheory",
-      "title": "두릅나무과 땅두릅의 뿌리",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>獨活 독활 효능</div><div>독하게 싸운뒤 거풍습지비통</div><div>독하기론 해군 대표</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/스크린샷 2025-12-24 오후 2.49.06.png"
-      ]
-    },
-    {
-      "id": "theory_1766555501553",
-      "type": "btheory",
-      "title": "족소음경에 작용하여 복풍두통 치료\n요부이하의 비통 치료",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "독활 주치",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-95dc73c6e9a412e34afe2c5b79e62d032c9e987c.jpg",
-        "extracted_anki/images/본초_국시_이론~5장/paste-800bd54b3ca31a57d7ba4f4b31fd895952889b8a.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766555625395",
-      "type": "btheory",
-      "title": "走竄性(약효가 머물지 않고 돌아다님)이 강하여 기혈을 모상하는 부작용이 있어 과다하게 사용하지않음.통락락 x 통경락 o",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "威靈仙 위령선<br>&nbsp;소담축음 소 담와서 죽음 (유령선보고깜짝놀래서)<br><br>위령선 (배타고)<br>치골경 (골프 치고올경)",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-c3dd04f114eb23475f39ec75407f2f22045a9b84.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766556138036",
-      "type": "btheory",
-      "title": "풍습을 제거하는 약물들은 대개 신 조 하여 상음傷陰하는데 오직 이 약물은 질 윤 하여 조 하지 않음.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "秦艽 진교 효능 주치<br><br>거풍습서근활락약 인듯하지만 거풍습지비통약<br>청허열약인듯하지만 거풍습지비통약<br>너 싸움 진교?<br><span style=\"background-color: rgb(255, 170, 127);\">열빼고 황제 퇴출</span>이다<br><br>풍약중의 윤제",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-5801ffb68c102e37f622f3263ba70ae1b6a499ff.jpg",
-        "extracted_anki/images/본초_국시_이론~5장/paste-5d0408c157dd65f7c455274f45d7f257f360731d.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766556233046",
-      "type": "btheory",
-      "title": "風濕痒痛 (가렵고 아픈 풍습)\n四肢拘攣 (사지 구련)\n腰膝疼痛 요슬동통\n濕疹 치료\n두릅나무과 엄나무 수피이고 외용불가하다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "海桐皮 해동피 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-66aa4e3452ba19940806175c975170cc37fbbd39.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766556296720",
-      "type": "btheory",
-      "title": "독성이 강하여 사용 시 주의해야함.\n놋젓가락나물_괴근이 기원.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "草烏 초오 효능 주치<br><br>거풍습지비통약 중 아프다고 초딩 5학년이<br>온거야 지통장들고 온경지통",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-fe4281e723334e5021e25859d7b75216e8c0deac.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766556941305",
-      "type": "btheory",
-      "title": "中焦濕邪로 인해 식사가 힘들 때 사용.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "木瓜 모과 효능 주치<br><br>모과 뭐가 문젤까 화살이 습 위로가네",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-ca966a00a06587ce8de2430b61aaac91576a73a3.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766557029650",
-      "type": "btheory",
-      "title": "烏梢蛇 오초사 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>烏梢蛇 오초사 효능 주치</div><div><br></div><div>관절굴신불리 - 거풍습서근활락약</div><div>정경휵 - 훅에 오초만에 사망</div><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-5fd025ea5f4da5435b099c9963724c925e68cdf8.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766557846129",
-      "type": "btheory",
-      "title": "豨薟 희렴 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>豨薟 희렴 효능 주치</div><div><br></div><div>희렴초 주증</div><div><br></div><div>희희거리는 마약중독자 해독</div><div>고혈압 중풍으로 인해 몸이 삐그덕 거리는거 치료하니 희희 웃음이 나온다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-b1bab629efa2e262420a606f33e80ced364f3618.jpg",
-        "extracted_anki/images/본초_국시_이론~5장/paste-76808d8deae11a1b08d9ad30cd0f60fd1a393e90.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766557892524",
-      "type": "btheory",
-      "title": "희렴과 배합하면 상수작용을 한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>臭梧桐 취오등 효능 주치</div><div><br></div><div><div>취해서 떨어져 반신불수됨 / 취했을땐 진통제먹는걸 지양해라</div></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-ea14a43521724b8b660541f91855b35d30a30c0e.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766558036998",
-      "type": "btheory",
-      "title": "五加皮 오가피 효능 주치",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>五加皮 오가피 효능 주치<br></div><div><br></div><div>거풍습강근골 중 리수소종</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-6b495ca87cb27bba348b0b8a9a959444588bd9b8.jpg",
-        "extracted_anki/images/본초_국시_이론~5장/paste-57b1fc5d82dfe0f973c8210f88b820d116364c68.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766558106000",
-      "type": "btheory",
-      "title": "간 신에 작용.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>桑寄生 상기생 효능</div><div><br></div><div>기생 임신 시킴</div><div><br></div><div><span style=\"color: rgb(255, 0, 0);\"><u><b>거풍습강근골약 중 안태</b></u></span></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-9775b8dc6618281e679c97a7eabb7b1c15666ca5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766582651924",
-      "type": "btheory",
-      "title": "방향화습하면서 안과질환 치료\n음액을 모손 耗損 하기 쉬우므로 음허내열, 다한 인 경우에는 복용을 금한다.",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "蒼朮 창출 효능",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-681d54221f5a0cda6311d92eefd2bcc127b9cdf0.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766582825645",
-      "type": "btheory",
-      "title": "瀉實滿, 降逆平喘, 平胃調中, 消痰化食行氣, 導滯, 燥濕",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "厚朴 후박 효능 주치<br><br>행기조습 - 방향화습<br>하기(기를 내리는게 밖으로 나와서 환기하는)",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-0a0f92288330339b3709f0f6b60b1cbb53537f59.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766583004976",
-      "type": "btheory",
-      "title": "化濕醒脾, 醒脾開胃 화습성비, 성비개위",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "藿香 곽향 효능 주치<br><div><br></div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-ccb21d8730115a983a510e0c9148f43924683114.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766583050838",
-      "type": "btheory",
-      "title": "砂仁행기 화습 건비 - 방향화습",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "<div>砂仁</div><div>행기 화습 건비 - 방향화습</div><div><br></div><div>니가 안태운게 사인이다</div><div>방향화습약 중에 안태는 사인밖에 없다</div>",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-82e61eb2db330b03a4cff4f629440ae93e9ddf1e.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766583125993",
-      "type": "btheory",
-      "title": "백두구 효능",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "백두구 효능<br><br>방향화습 - 백두산은 지구꼭대기 온 위 지구<br><br>상 중 이초 (상반신) &lt;- 백두산 정상",
-      "images": [
-        "extracted_anki/images/본초_국시_이론~5장/paste-e26850b9e73b0d3f6adc2ab17d016ae0599a0026.jpg",
-        "extracted_anki/images/본초_국시_이론~5장/paste-4c1e443a52413401b12531c9b98e59007d078eb5.jpg"
-      ]
-    },
-    {
-      "id": "theory_1766583154743",
-      "type": "btheory",
-      "title": "조습행기 온중지구",
-      "category": "본초_국시_이론~5장",
-      "contentHtml": "초두구<br><br>조습행기 - 방향화습<br><br>온 지구에서 가장 행복한 기분 인 초딩 두마리",
-      "images": []
     }
-  ]
+  ],
+  "categoryGuides": {
+    "신온해표약": "<ul class=\"md-list\"><li>신미·온성으로 주리를 열어 발한시키고 풍한사를 표에서 몰아낸다. 그림은 오한&gt;발열, 무한 또는 한출, 두통·신통, 코막힘·콧물, 부맥, 박백태의 풍한표증이다.</li><li>땀을 내는 약이라 표허자한·음허도한·진액부족에는 조심하고, 과량 발한은 양기와 진액을 상한다.</li><li>시험 포인트는 약재마다 붙은 부가 효능이다. 마황=선폐평천·리수, 계지=온통경맥, 자소엽=행기관중·안태, 백지=통규·양명두통, 강활=상반신·태양두통, 고본=전정두통, 신이·창이자=비규, 세신=온폐화음, 향유=여름철 마황, 생강=온중지구·해독.</li><li>헷갈림: 강활(상반신·해표) vs 독활(하반신·거풍습), 마황(표실무한) vs 계지(표허유한에도 배합), 신이·창이자(코) vs 목적·결명자(눈).</li></ul>",
+    "신량해표약": "<ul class=\"md-list\"><li>신미·량성으로 풍열사를 소산한다. 그림은 발열&gt;오한, 인후종통, 목적, 구갈, 부삭맥의 풍열표증·온병초기다.</li><li>발한력은 신온해표보다 약하고, 청열·이인·명목·투진이 함께 붙는 약이 많다.</li><li>시험 포인트: 박하=소간·후하, 국화·상엽·만형자·목적=명목, 갈근=항배강통·생진·승양지사, 시호=소양·화해·소간·승양, 승마=양명·투진·승양, 우방자·선퇴=이인투진, 담두시=제번.</li><li>헷갈림: 시호(소양·간울) vs 승마(양명·위화두통), 국화(평간명목) vs 야국화(청열해독), 상엽(청폐윤조) vs 상백피(사폐평천).</li></ul>",
+    "청열사화약": "<ul class=\"md-list\"><li>고한·대한으로 기분의 실열, 폐위·간담의 화를 끈다. 그림은 고열, 번갈, 한출, 맥홍대, 황태의 기분실열증과 장기화증이다.</li><li>비위허한·음허내열에는 조심한다. 실열이 아닌 허열에 쓰면 비위를 상한다.</li><li>시험 포인트: 석고+지모=기분실열 상수, 지모=자음윤조, 괄루근·노근·죽엽=청열생진, 치자=삼초·이습퇴황·량혈, 담죽엽=이뇨통림, 하고초·밀몽화·청상자=간화·명목.</li><li>헷갈림: 석고(폐위 기분) vs 승마(양명두통 인경), 죽엽(제번생진) vs 담죽엽(소변), 괄루근(청열사화) vs 괄루(청화열담).</li></ul>",
+    "청열조습약": "<ul class=\"md-list\"><li>고한으로 습열을 말린다. 그림은 설사·이질, 황달, 대하, 음양, 습진, 소변황삽, 황니태의 습열증이다.</li><li>고한조습이라 음을 상하고 비위를 상하기 쉬워 비위허한·음허진휴에는 조심한다.</li><li>시험 포인트는 삼황의 귀경이다. 황금=폐·상초·안태, 황련=심·위·중초, 황백=신·하초·골증. 용담초=간담, 고삼=거풍살충·이뇨, 백선피=습진·개선, 대두황권=서습·해표.</li><li>헷갈림: 황금·황련·황백은 모두 청열조습·사화해독이지만 작용 부위가 다르다.</li></ul>",
+    "청열양혈약": "<ul class=\"md-list\"><li>열이 영혈분에 들어간 그림, 즉 발반·발진, 토혈·육혈, 신혼, 설강홍, 맥세삭을 다룬다. 량혈에 양음생진이 붙는다.</li><li>시험 포인트: 생지황+현삼=혈분 발반·토뉵의 대표 조합, 현삼=자음강화·연견산결, 목단피=량혈+활혈산어, 자초=량혈활혈·해독투진.</li><li>헷갈림: 생지황(량혈) vs 숙지황(보혈), 목단피·자초(량혈하면서 활혈) vs 생지황·현삼(양음), 청호·백미는 허열이라 혈분 출혈에 쓰지 않는다.</li></ul>",
+    "청열해독약": "<ul class=\"md-list\"><li>열독으로 생긴 옹종·정창, 인후종통, 열독혈리, 단독, 이하선염, 독사교상을 다룬다. 소종산결·이인·지리·배농 중 무엇이 붙는지가 약재 구분점이다.</li><li>고한한 약이 많아 비위허한·기허창양에는 조심하고, 산자고·조휴·산두근은 유독이라 용량 주의.</li><li>시험 포인트: 금은화·연교=온병·옹종 대표쌍, 연교=창가성약, 포공영=유옹, 어성초=폐옹·배농, 백두옹=열독혈리, 패장초=장옹·폐옹 배농, 사간·산두근=인후, 반변련·백렴 공통=소종, 우황=식풍·화담개규, 웅담=명목퇴예.</li><li>헷갈림: 국화(소산풍열·평간명목) vs 야국화(청열해독), 금은화(꽃) vs 인동등(덩굴·통락), 대청엽(잎)·판람근(뿌리)·청대(가공품)는 같은 식물 계열.</li></ul>",
+    "청허열약": "<ul class=\"md-list\"><li>음허내열, 골증조열, 야열조량, 도한의 허열을 청한다. 실열을 끄는 사화약과 구분하는 게 핵심이다.</li><li>시험 포인트: 청호=해열·절학·후하, 백미=량혈·이뇨통림·해독요창, 지골피=량혈제증·청폐강화, 은시호=소아감열·해표 아님, 호황련=소아감열·습열사리.</li><li>헷갈림: 시호(해표·소양) vs 은시호(청허열), 황련(청열조습) vs 호황련(청허열), 생지황·현삼(혈분) vs 청호·백미(허열).</li></ul>",
+    "공하약": "<ul class=\"md-list\"><li>고한으로 실열적체를 강하게 내린다. 그림은 변비, 복만거안, 조열, 황태의 양명부실증이다.</li><li>임신·월경·수유·비위허약에는 금하거나 신중하고, 오래 쓰면 정기를 상한다.</li><li>시험 포인트: 대황=후하하면 사하 유지, 오래 끓이면 사하 감소·활혈 쪽, 주대황=활혈, 대황탄=지혈. 망초=윤조연견·충복, 노회=청간·살충.</li><li>헷갈림: 대황(공하+청열+활혈) vs 망초(연견), 노회(공하) vs 하고초(청간사화) 둘 다 청간화가 붙는다.</li></ul>",
+    "윤하약": "<ul class=\"md-list\"><li>기름기가 많아 장을 윤활해 변을 내보낸다. 노인·산후·허약자의 장조변비가 그림이다.</li><li>공하약처럼 세게 치지 않으므로 허증 변비에 맞고, 욱리인은 하기·이수가 함께 붙는다.</li><li>헷갈림: 화마인=자양보허, 욱리인=하기행기·이수소종.</li></ul>",
+    "준하축수약": "<ul class=\"md-list\"><li>수음을 강하게 사하시켜 수종고창, 흉협정음, 담음적취를 치는 약이다. 대부분 유독하고 작용이 준맹하다.</li><li>임신금기, 체허·비위허약 금, 초제·거유제상으로 독성을 줄이고, 감수·대극·원화는 감초와 상반이다.</li><li>시험 포인트: 감수·대극·원화=십조탕 계열·감초 상반, 원화=거담지해, 견우자=거적살충, 파두=신열·한적·거유제상, 속수자=파혈소징·거유제상.</li><li>헷갈림: 공하약(열적 변비) vs 준하축수약(수음·수종), 파두만 신열이라 한적에 쓴다.</li></ul>",
+    "거풍습약": "<p>풍습사(風濕邪)가 경락·근골·관절에 머물러 비통(痹痛), 구련, 마목, 요슬동통을 일으킨 병증에 쓰는 약물군이다.</p><p>대부분 신미(辛味)로 산행하고 고미로 조습하며, 성질은 온한 것이 많아 풍한습비를 기본 그림으로 잡는다.</p><p>다만 진교·방기·희렴처럼 한·평한 약은 풍습열비에도 쓸 수 있어 성질을 반드시 구분해야 한다.</p><p>신조(辛燥)한 약이 많아 음혈을 상하게 하기 쉬우므로 음허·혈허·진액 부족에는 신중하다.</p><p>시험에서는 하체·요슬(독활), 통경락·골경(위령선), 이수소종(방기), 풍약 중 윤제(진교) 같은 대표 구분을 묻는다.</p><p>독성약인 초오·마전자, 뱀 약재인 백화사·오초사는 독성과 적응증을 함께 외워야 한다.</p>",
+    "거풍습지통약": "<p>풍습을 제거하고 경락을 통하게 해 관절·근육의 통증을 멎게 하는 데 초점이 있다.</p><p>풍한습비가 기본 적응증이지만 방기·진교는 열이 섞인 비통에도 배합할 수 있다.</p><p>통증이 심하고 완고할수록 위령선·초오·마전자처럼 주산성이 강한 약이 등장하는데, 그만큼 기혈모상과 독성 위험이 커진다.</p><p>금기는 대체로 음허화왕, 혈허, 진액 부족이며 임신부에게는 주산·독성약을 피한다.</p><p>헷갈리는 쌍은 강활(상체·태양경, 해표) 대 독활(하체·소음경), 진교(윤하고 허열을 청함) 대 독활·위령선(조하고 주산함)이다.</p><p>시험 포인트는 각 약의 부가 효능이다. 위령선은 골경, 방기는 이수소종, 진교는 청허열·퇴황, 잠사는 화위화탁이다.</p>",
+    "거풍습서근활락약": "<p>근맥이 구련하고 관절 굴신이 불리한 상태, 즉 뻣뻣하게 굳은 것을 펴고 경락을 소통시키는 데 초점이 있다.</p><p>모과·낙석등·사과락·상지는 비교적 완만하고, 백화사·오초사는 완비·마목·경풍까지 다루는 강한 약이다.</p><p>희렴·취오동은 거풍습에 강압이 붙어 고혈압·중풍 후유증 문항으로 자주 연결된다.</p><p>온조한 약은 음허내열·혈허생풍에 신중하고, 뱀 약재는 임신과 허증에 주의한다.</p><p>헷갈리는 쌍은 백화사(유독, 정경지경 강함) 대 오초사(무독, 완만함), 희렴(한성, 해독·강압) 대 취오동(량성, 강압)이며 둘은 상수 배합이다.</p><p>시험 포인트는 모과의 화위화습, 상지의 견비통, 희렴의 주증, 취오동과의 상수 관계다.</p>",
+    "거풍습강근골약": "<p>풍습을 제거하면서 간신을 보해 근골을 강하게 하는 약물군으로, 비통과 요슬연약이 함께 있는 허실협잡에 맞는다.</p><p>오가피는 이수소종이 붙고, 상기생·곡기생은 안태가 붙는 것이 핵심 구분이다.</p><p>보익성이 있어 실열·음허화왕에는 신중하지만, 다른 거풍습약보다 조성이 덜하다.</p><p>적응증은 풍습비통, 요슬산통·연약, 소아 행지, 태동불안이다.</p><p>헷갈리는 쌍은 상기생 대 곡기생으로 효능이 거의 같아 안태·강근골 공통점으로 묶고, 오가피만 이수소종으로 떼어낸다.</p><p>시험 포인트는 오가피의 소아 행지·수종, 상기생의 안태다.</p>",
+    "방향화습약": "<p>방향성으로 습탁을 화하고 비위를 깨워, 습이 중초를 막아 생긴 완복창만·불기·구역·설사를 치료하는 약물군이다.</p><p>대부분 신온하고 조성이 있어 음허내열·진액 부족·다한에는 금하거나 신중하다.</p><p>방향 성분이 날아가기 쉬워 후하하거나 오래 달이지 않는 약이 많다.</p><p>창출은 조습건비와 거풍산한·명목, 후박은 하기제만, 곽향·패란은 해표해서, 사인은 안태가 각각 구분점이다.</p><p>백두구는 상·중초, 사인은 중·하초와 안태, 초과는 조습온중·절학으로 갈라 외운다.</p><p>시험에서는 안태는 사인뿐이라는 점, 창출의 야맹·안과질환, 후박의 평천·제만을 자주 묻는다.</p>",
+    "이수삼습약": "<p>수습을 소변으로 내보내 수종·임증·황달·설사를 치료하는 약물군이다.</p><p>이수소종약은 전신 수종, 이뇨통림약은 하초 습열로 인한 임삽동통, 이습퇴황약은 습열황달에 초점이 있다.</p><p>한성이 많은 이뇨통림약은 비신양허·유정·뇨빈에는 신중하고, 임신부에게는 활혈·통경이 붙은 약을 피한다.</p><p>복령·저령·택사는 이수삼습 공통점에 건비안신, 강한 이수, 설열로 구분한다.</p><p>차전자·활석·해금사처럼 포전·선전하는 약과, 목통의 관목통 독성 구분이 시험 포인트다.</p><p>헷갈리는 쌍은 동과피(이수소종) 대 동과자(청폐화담·배농), 목통(청심사화·통유) 대 통초(통유, 완만함)이다.</p>",
+    "이수소종약": "<p>수습정체로 인한 수종·소변불리·설사·담음을 치료하며, 대부분 감담평한 성질이다.</p><p>복령은 건비·안신, 저령은 순수 이수, 택사는 설열, 의이인은 건비지사·제비배농이 부가 효능이다.</p><p>동과피와 옥미수는 비교적 완만해 수종·서열·황달 보조로 쓴다.</p><p>무습·신허·유정활설에는 이수 과다로 진액을 상하게 할 수 있어 신중하다.</p><p>시험에서는 복령의 안신, 택사의 청신화·유정, 의이인의 폐옹·장옹 배농을 묻는다.</p><p>의이인은 생용 청열, 초용 건비로 포제 구분까지 함께 외운다.</p>",
+    "이뇨통림약": "<p>하초 습열이 방광을 막아 생긴 열림·석림·혈림·고림의 임삽동통을 치료하는 약물군이다.</p><p>대부분 한성이며 청열이습을 겸하고, 차전자는 명목·거담, 목통은 청심사화·통유, 비해는 거탁이 구분점이다.</p><p>구맥은 활혈통경이 있어 임신 금기이고, 활석·해금사·차전자는 포전한다.</p><p>비신양허·기허하함·유정뇨빈에는 한성 이뇨약을 신중히 쓴다.</p><p>헷갈리는 쌍은 목통 대 통초, 지부자(피부 소양) 대 편축(살충지양), 석위(청폐지해·량혈지혈) 대 해금사(석림·고림 지통)이다.</p><p>시험에서는 각 약의 부가 효능 하나씩을 붙여 묻는 방식이 반복된다.</p>",
+    "이습퇴황약": "<p>습열이 간담을 울체시켜 생긴 황달을, 습을 소변으로 내보내고 담즙 배출을 도와 치료하는 약물군이다.</p><p>인진호는 황달의 대표약으로 양황에는 청열이습약과, 음황에는 온리약과 배합한다.</p><p>금전초는 퇴황에 이뇨통림·해독소종이 붙어 담석·석림·창독까지 범위가 넓다.</p><p>혈허로 인한 위황에는 인진호를 쓰지 않는다.</p><p>헷갈리는 쌍은 인진호(황달 전문) 대 금전초(황달+석림+해독)이다.</p><p>시험에서는 인진호의 양황·음황 배합과 금전초의 담석·요로결석을 묻는다.</p>",
+    "온리약": "<ul class=\"md-list\"><li><strong>원리</strong>: 신열(辛熱)한 성질로 리한(裏寒)을 흩고 양기를 북돋는다. 크게 ① 회양구역(망양) ② 온중산한(비위허한) ③ 온경산한·난간(궐음 한산) ④ 온신조양으로 나눠 본다.</li><li><strong>적응증</strong>: 사지궐냉·맥미욕절의 망양, 완복냉통·구토·설사·식욕부진의 비위허한, 한산복통·고환편추, 신양허의 요슬냉통·양위·뇨빈.</li><li><strong>금기</strong>: 음허화왕·실열·혈열 출혈에는 쓰지 않는다. 부자·천오두는 대독이라 임신 금기, 생용 금지, 선전(先煎) 필수.</li><li><strong>시험 포인트</strong>: \"회양구역은 부자뿐\", 건강=온중+온폐화음, 오수유=소간하기+온중지사+궐음두통, 소회향=난간·한산·고환, 정향=위한구토·애역, 육계=인화귀원(하초).</li><li><strong>헷갈리는 쌍</strong>: 부자(회양·보화조양) vs 건강(온중·수삽), 육계(하초·인화귀원) vs 계지(해표·상초), 오수유(궐음·간) vs 소회향(한산·고환), 호초(위) vs 촉초(비위신·살충).</li></ul>",
+    "이기약": "<ul class=\"md-list\"><li><strong>원리</strong>: 신향(辛香)한 성질로 기체(氣滯)를 풀고 기역(氣逆)을 내린다. 행기·소간·화중·강역으로 방향을 구분한다.</li><li><strong>적응증</strong>: 흉협창통, 완복창만, 애역·구토, 월경불조·통경, 산기동통, 매핵기, 이급후중.</li><li><strong>금기</strong>: 대부분 신온조산이라 기허·음허·혈허에는 신중하고, 임신 중에는 파기력이 강한 약을 피한다. 오래 쓰면 기를 소모한다.</li><li><strong>시험 포인트</strong>: 진피(성숙 과피·화담) vs 청피(미성숙·소간파기), 지실(파기소적·화담제비) vs 지각(리기관중·행창), 향부자=이기약 대표·조경지통, 목향=이급후중, 시체=강기지애 전용, 해백=통양산결·흉비.</li><li><strong>헷갈리는 쌍</strong>: 진피/청피, 지실/지각, 목향/향부자(중초 vs 간·조경), 침향/단향(강기·신 vs 흉격), 대복피(행수소종) vs 복령피.</li></ul>",
+    "지혈약": "<p>지혈약은 출혈의 원인을 먼저 가른다. <strong>수렴</strong>(거두어 막음) / <strong>양혈</strong>(혈열을 식힘) / <strong>화어</strong>(어혈을 풀며 막음) / <strong>온경</strong>(허한을 덥히며 막음). 어혈이 있는데 수렴만 하면 어혈이 남고, 혈열인데 온경하면 출혈이 는다.</p>",
+    "수렴지혈약": "<ul class=\"md-list\"><li><strong>원리</strong>: 삽미(澁味)로 수렴해 출혈을 막는다. 각종 출혈에 광범위하게 쓰나, 어혈·실열이 뚜렷하면 원인 치료 약과 배합한다.</li><li><strong>금기</strong>: 어혈이 심한 출혈 단독 사용 신중. 백급은 오두류와 상반.</li><li><strong>포인트</strong>: 선학초=광범위 수렴지혈, 백급=소종생기(폐위 출혈·창양), 종려피=각종 출혈(초탄), 우절=수렴+화어.</li><li><strong>쌍</strong>: 선학초(범용) vs 백급(생기), 우절(화어 겸) vs 종려피(순수 수렴).</li></ul>",
+    "양혈지혈약": "<ul class=\"md-list\"><li><strong>원리</strong>: 한량한 성질로 혈분의 열을 식혀 지혈한다. 혈열망행의 토혈·육혈·혈뇨·붕루에 쓴다.</li><li><strong>금기</strong>: 허한 출혈·비위허한·양허에는 신중. 생용은 양혈, 초탄하면 지혈력 강화(대계·소계).</li><li><strong>포인트</strong>: 대계·소계=해독소옹 겸함, 지유=하초·렴창(혈변·치혈·화상), 괴화=청간사화·치혈, 측백엽=만성기관지염·탈모, 백모근=청열이뇨·생진.</li><li><strong>쌍</strong>: 대계(각종 혈열 출혈·황달) vs 소계(소량·만성·혈뇨), 지유(하초) vs 괴화(치혈·간화).</li></ul>",
+    "화어지혈약": "<ul class=\"md-list\"><li><strong>원리</strong>: 어혈을 풀면서 지혈해 \"지혈하되 어혈을 남기지 않는다\". 타박·산후어혈 출혈에 좋다.</li><li><strong>금기</strong>: 임신 신중(포황 생용은 자궁수축). 출혈이 많을 때 단독 과량 주의.</li><li><strong>포인트</strong>: 삼칠=질박종통·창양종독, 포황=생용 행혈/초탄 지혈·산후통.</li><li><strong>쌍</strong>: 삼칠(지통·소종 강) vs 포황(행혈지통·이뇨).</li></ul>",
+    "온경지혈약": "<ul class=\"md-list\"><li><strong>원리</strong>: 온열한 성질로 경맥을 덥혀 허한성 출혈을 막는다. 비불통혈·충임허한의 붕루·변혈에 쓴다.</li><li><strong>금기</strong>: 음허화왕·혈열 출혈 금기.</li><li><strong>포인트</strong>: 애엽=온경지혈+산한지통+안태, 복룡간=온중지혈+지구지사.</li><li><strong>쌍</strong>: 애엽(부인과·안태) vs 복룡간(비위·구토설사).</li></ul>",
+    "활혈거어약": "<ul class=\"md-list\"><li><strong>원리</strong>: 혈행 불창·어혈 정체를 풀어 통경·지통·소종·소징한다. 강도에 따라 활혈조경 &lt; 활혈지통 &lt; 파혈소징(삼릉·아출·수질·자충·건칠)으로 나눈다.</li><li><strong>적응증</strong>: 경폐·통경·산후어혈, 흉협·완복 자통, 징가적취, 타박종통, 옹종, 비통, 중풍 편마비.</li><li><strong>금기</strong>: <strong>임신 금기·신중이 원칙</strong>(특히 파혈약·도인·홍화·우슬·천산갑·수질·자충). 월경과다·출혈 경향, 혈허 무어혈에는 신중. 출혈 중에는 화어지혈약과 구분해 쓴다.</li><li><strong>시험 포인트</strong>: 천궁=혈중의 기약·두통, 단삼=량혈·안신, 현호색=행기·지통 대표, 울금=이기해울+량혈+이담, 강황=통경+행기(견비), 익모초=이뇨소종+거어생신, 홍화=소량 활혈/대량 파혈, 우슬=인혈하행+보간신, 호장근=리습열·화담지해, 왕불류행=하유·통림, 자연동=접골, 혈갈=지혈생기, 계혈등=보혈활혈·서근.</li><li><strong>헷갈리는 쌍</strong>: 유향(행기·신근) vs 몰약(산어·지통), 아출(파혈·행기소적) vs 삼릉(파혈 강), 도인(윤장·지해) vs 홍화(통경), 익모초(전초·이뇨) vs 충울자(종자·명목), 울금(한·량혈) vs 강황(온·통경), 택란(행수소종) vs 익모초.</li></ul>",
+    "온화한담약": "<ul class=\"md-list\"><li><strong>원리</strong>: 성미가 신온(辛溫)해 차고 축축한 한담(寒痰)·습담(濕痰)을 따뜻하게 말리고 흩는다. 담이 폐에 있으면 해수·담다·흉민, 위에 있으면 구토·완비, 경락·피부에 있으면 담핵·나력, 머리에 있으면 현훈·중풍담궐로 나타난다.</li><li><strong>적응증</strong>: 담백희·이활, 설태백니, 맥활한 한담·습담증. 반하는 구토, 천남성·백부자는 풍담, 백개자는 피리막외지담, 조협은 완고한 담탁·개규, 선복화는 강역, 백전은 강기화담이 축이다.</li><li><strong>금기</strong>: 음허조해·열담·해혈에는 조습성이 해롭다. 반하·천남성·백부자·조협은 유독하므로 생용·과량을 피하고 포제품을 쓴다.</li><li><strong>시험 포인트</strong>: 반하·천남성·백부자의 독성과 포제, 반하와 오두의 상반(十八反), 선복화 포전(包煎), 백개자 외용 발포.</li><li><strong>헷갈리는 쌍</strong>: 반하(조습화담·강역지구) vs 천남성(조습화담·거풍해경·산결), 백부자(거풍담·산결해독, 부자 아님) vs 부자(회양구역), 선복화(강기) vs 길경(선폐·승제).</li></ul>",
+    "청화열담약": "<ul class=\"md-list\"><li><strong>원리</strong>: 성미가 고한(苦寒)하거나 감한해 열담(熱痰)을 식히고 삭인다. 담황점조, 해수, 흉민, 인후종통, 담열신혼·전간, 나력·영류가 전형이다.</li><li><strong>적응증</strong>: 열담·조담. 전호·길경은 선폐, 괄루는 관흉·윤장, 패모는 산결, 죽여·죽력·천축황은 담열번조·구토, 해조·곤포는 연견산결, 반대해·비파엽은 이인, 동과자는 배농이 축이다.</li><li><strong>금기</strong>: 비위허한·한담·설사에는 한성이 해롭다. 괄루·패모는 오두와 상반, 해조는 감초와 상반이다.</li><li><strong>시험 포인트</strong>: 천패모 vs 절패모, 죽여 제번지구, 해조-감초 상반, 곤포·해조 연견, 반대해 이인개음, 동과자 배농.</li><li><strong>헷갈리는 쌍</strong>: <strong>천패모</strong>(감미·미한, 윤폐화담·산결, 음허조해·허증) vs <strong>절패모</strong>(고한, 청열화담·산결, 실열담·옹종), 죽여(제번지구) vs 죽력(활담정경, 액체), 해조·곤포(연견산결) vs 모려(평간잠양·연견).</li></ul>",
+    "지해평천약": "<ul class=\"md-list\"><li><strong>원리</strong>: 폐기 상역(上逆)을 내리고 폐를 윤택하게 해 해수·천식을 멈춘다. 화담이 주목적이 아니라 <strong>강기·윤폐·렴폐·사폐</strong>로 기침·천식 자체를 잡는 약들이다.</li><li><strong>적응증</strong>: 해수·천식 전반. 행인·소자는 윤장 겸용, 백과는 렴폐, 백부근은 살충, 자완·관동화는 윤폐하기, 상백피·정력자는 사폐이수(瀉肺利水)로 수종 겸 천식에 쓴다.</li><li><strong>금기</strong>: 사폐약(상백피·정력자)은 폐허해수에 금하고, 렴폐약(백과)은 실사담옹에 부적합하다. 행인·백과는 소독이라 과량을 피한다.</li><li><strong>시험 포인트</strong>: 윤장통편 행인·소자, 백과 렴폐·수삽, 백부근 살충, 자완·관동화 윤폐하기, 상백피·정력자 사폐평천·이수소종.</li><li><strong>헷갈리는 쌍</strong>: 행인(지해평천·윤장, 소독) vs 소자(강기화담·윤장), 자완 vs 관동화(둘 다 윤폐하기, 관동화는 밀자), 상백피 vs 정력자(둘 다 사폐이수, 정력자가 더 준렬).</li></ul>",
+    "안신약": "<h4 class=\"md-h4\">양심안신약</h4><ul class=\"md-list\"><li><strong>원리</strong>: 심혈·심음을 길러(養) 신(神)이 머물 곳을 만들어 불면·심계·건망을 다스린다. 허증 불면이 대상이라 보기·보혈·자음약과 배합한다.</li><li><strong>적응증</strong>: 심혈허·심음허 불면, 심계, 건망, 도한. 산조인은 렴한, 백자인은 윤장, 원지는 거담개규, 영지는 보익, 야교등은 통락이 겸효다.</li><li><strong>금기</strong>: 실사울화·담열 불면에는 단독으로 부족하다. 백자인·야교등은 설사·변당에 신중하다.</li><li><strong>시험 포인트</strong>: 산조인 렴한생진·초용, 원지 거담개규·소옹, 백자인 윤장통변.</li><li><strong>헷갈리는 쌍</strong>: 산조인(양심안신·렴한) vs 백자인(양심안신·윤장), 원지(안신익지·거담개규) vs 석창포(개규활담·화습개위).</li></ul><h4 class=\"md-h4\">중진안신약</h4><ul class=\"md-list\"><li><strong>원리</strong>: 광물·화석·패각처럼 무거운 약재로 치솟는 심신·간양을 눌러(重鎭) 진경·안신한다. 실증·간양상항·경계·전간에 쓴다.</li><li><strong>적응증</strong>: 심신불녕, 경계, 실면, 전간, 간양현훈. 주사는 청심해독, 자석은 총이명목·납기평천, 용골은 수렴고삽, 호박은 활혈이뇨가 겸효다.</li><li><strong>금기</strong>: 비위허약자는 광물약이 소화를 해쳐 신중하고, 장기·대량 사용을 피한다. 주사는 수은 독성이 핵심 금기다.</li><li><strong>시험 포인트</strong>: 주사 독성·화제 금지·수비법, 자석 총이명목·납기평천, 용골 선전·수렴, 호박 전탕 불가·연말 충복.</li><li><strong>헷갈리는 쌍</strong>: 용골(진경안신·수렴고삽) vs 모려(평간잠양·연견산결·제산), 주사(청심진경·해독) vs 자석(잠양안신·총이명목).</li></ul><h4 class=\"md-h4\">해울안신약</h4><ul class=\"md-list\"><li><strong>원리</strong>: 간기울결을 풀어(解鬱) 심신을 안정시킨다. 정서 억압으로 생긴 불면·우울·흉민이 대상이다.</li><li><strong>적응증</strong>: 심간해울 불면, 우울, 정충. 합환피가 대표이며 활혈소종을 겸해 타박·옹종에도 쓴다.</li><li><strong>금기</strong>: 임신부는 활혈 작용 때문에 신중하다.</li><li><strong>시험 포인트</strong>: 합환피 해울안신·화혈소종, 자귀나무 껍질.</li><li><strong>헷갈리는 쌍</strong>: 합환피(해울안신·활혈소종) vs 합환화(해울안신·이기화위, 꽃), 원지·산조인(허증 양심) vs 합환피(울결 해울).</li></ul>",
+    "양심안신약": "<ul class=\"md-list\"><li><strong>원리</strong>: 심혈·심음을 길러(養) 신(神)이 머물 곳을 만들어 불면·심계·건망을 다스린다. 허증 불면이 대상이라 보기·보혈·자음약과 배합한다.</li><li><strong>적응증</strong>: 심혈허·심음허 불면, 심계, 건망, 도한. 산조인은 렴한, 백자인은 윤장, 원지는 거담개규, 영지는 보익, 야교등은 통락이 겸효다.</li><li><strong>금기</strong>: 실사울화·담열 불면에는 단독으로 부족하다. 백자인·야교등은 설사·변당에 신중하다.</li><li><strong>시험 포인트</strong>: 산조인 렴한생진·초용, 원지 거담개규·소옹, 백자인 윤장통변.</li><li><strong>헷갈리는 쌍</strong>: 산조인(양심안신·렴한) vs 백자인(양심안신·윤장), 원지(안신익지·거담개규) vs 석창포(개규활담·화습개위).</li></ul>",
+    "중진안신약": "<ul class=\"md-list\"><li><strong>원리</strong>: 광물·화석·패각처럼 무거운 약재로 치솟는 심신·간양을 눌러(重鎭) 진경·안신한다. 실증·간양상항·경계·전간에 쓴다.</li><li><strong>적응증</strong>: 심신불녕, 경계, 실면, 전간, 간양현훈. 주사는 청심해독, 자석은 총이명목·납기평천, 용골은 수렴고삽, 호박은 활혈이뇨가 겸효다.</li><li><strong>금기</strong>: 비위허약자는 광물약이 소화를 해쳐 신중하고, 장기·대량 사용을 피한다. 주사는 수은 독성이 핵심 금기다.</li><li><strong>시험 포인트</strong>: 주사 독성·화제 금지·수비법, 자석 총이명목·납기평천, 용골 선전·수렴, 호박 전탕 불가·연말 충복.</li><li><strong>헷갈리는 쌍</strong>: 용골(진경안신·수렴고삽) vs 모려(평간잠양·연견산결·제산), 주사(청심진경·해독) vs 자석(잠양안신·총이명목).</li></ul>",
+    "해울안신약": "<ul class=\"md-list\"><li><strong>원리</strong>: 간기울결을 풀어(解鬱) 심신을 안정시킨다. 정서 억압으로 생긴 불면·우울·흉민이 대상이다.</li><li><strong>적응증</strong>: 심간해울 불면, 우울, 정충. 합환피가 대표이며 활혈소종을 겸해 타박·옹종에도 쓴다.</li><li><strong>금기</strong>: 임신부는 활혈 작용 때문에 신중하다.</li><li><strong>시험 포인트</strong>: 합환피 해울안신·화혈소종, 자귀나무 껍질.</li><li><strong>헷갈리는 쌍</strong>: 합환피(해울안신·활혈소종) vs 합환화(해울안신·이기화위, 꽃), 원지·산조인(허증 양심) vs 합환피(울결 해울).</li></ul>",
+    "평간식풍약": "<ul class=\"md-list\"><li><strong>원리</strong>: 간풍내동(肝風內動)을 잠재운다. 열극생풍(고열경련), 간양화풍(현훈·졸중), 음허풍동(수족진전)이 대상이다.</li><li><strong>적응증</strong>: 경련·추축, 소아경풍, 현훈, 두통, 구안와사·반신불수. 영양각은 청열해독, 조구등은 청열평간, 천마는 거풍통락, 백강잠은 화담산결, 전갈·오공은 통락지통·공독, 구인은 청열·통락·평천이 겸효다.</li><li><strong>금기</strong>: 전갈·오공은 유독하고 임신 금기다. 한량한 약은 비위허한·만경풍에 신중하다.</li><li><strong>시험 포인트</strong>: 조구등 후입, 전갈·오공 독성, 천마 식풍+잠양 겸용, 백강잠 소아경풍·화담산결, 구인 청열정경·통락평천.</li><li><strong>헷갈리는 쌍</strong>: 전갈 vs 오공(둘 다 식풍진경·통락지통·공독산결, 오공이 더 준렬), 천마(식풍+잠양, 한열 모두) vs 조구등(청열평간, 후입), 영양각(청간명목·청열해독) vs 석결명(잠양·명목).</li></ul>",
+    "평간잠양약": "<ul class=\"md-list\"><li><strong>원리</strong>: 치솟은 간양(肝陽)을 눌러 내린다. 간양상항의 두통·현훈·이명·목적, 음허양항의 조열·도한이 대상이며, 경련 자체를 끄는 식풍약보다 한 단계 가볍다.</li><li><strong>적응증</strong>: 간양상항 현훈·두통. 석결명은 명목, 모려는 연견·수렴·제산, 진주는 안신·명목·생기, 대자석은 강역·양혈, 백질려는 소간·거풍명목이 겸효다.</li><li><strong>금기</strong>: 패각·광물은 비위허한·식욕부진에 신중하고 선전한다. 대자석·백질려는 임신 신중이다.</li><li><strong>시험 포인트</strong>: 석결명·모려 선전, 모려 생용 vs 단용, 대자석 강역지구·양혈지혈, 백질려 평간소간·거풍명목.</li><li><strong>헷갈리는 쌍</strong>: 석결명(잠양·청간명목) vs 결명자(청간명목·윤장통변), 모려(잠양·연견·수렴·제산) vs 용골(안신·수렴), 진주(안신·명목·생기) vs 석결명(잠양·명목).</li></ul>",
+    "개규약": "<ul class=\"md-list\"><li><strong>원리</strong>: 방향성(芳香性)이 강해 심규(心竅)를 열고 신혼(神昏)을 깨운다. 담·열·한·예탁이 심규를 막은 폐증(閉證)이 대상이다.</li><li><strong>적응증</strong>: 중풍담궐, 열병신혼, 전간, 경궐 등 의식장애. 온개(溫開)는 한폐·담폐에 사향·소합향·안식향·석창포, 량개(凉開)는 열폐에 빙편을 쓰고 우황(청열해독약)과 배합한다.</li><li><strong>금기</strong>: 탈증(脫證, 땀·사지궐냉·맥미욕절)에는 개규약을 쓰지 않는다. 방향성이 기를 소모하므로 장기 사용을 피하고, 임신부는 사향·빙편·섬수·장뇌를 금한다.</li><li><strong>시험 포인트</strong>: 사향 최산·활혈통경, 빙편 청열지통, 석창포 화습개위·성신익지, 섬수·장뇌 독성, 개규약 환산·충복(전탕 금).</li><li><strong>헷갈리는 쌍</strong>: <strong>사향</strong>(신온, 개규성신·활혈통경·소종지통·최산, 온개 최강) vs <strong>빙편</strong>(신고미한, 개규성신·청열지통, 량개) vs <strong>우황</strong>(고량, 청심개담·청열해독·식풍진경, 열폐·경련), 소합향(온개·벽예) vs 안식향(개규청신·행기활혈).</li></ul>",
+    "보기약": "<ul class=\"md-list\"><li>기허의 그림: 피로·무력, 숨참·말하기 싫음, 자한, 식욕부진·묽은 변, 맥이 약함. 비기허는 소화·설사, 폐기허는 기침·숨참·자한이 중심이다.</li><li>보기약은 주로 비·폐를 보한다. 인삼은 대보원기, 황기는 승양·고표, 백출은 건비·조습, 당삼은 인삼 대용으로 약하게 오래 쓰는 쪽이다.</li><li>감초·대조·봉밀·백편두는 보중하면서 조화·완화·윤조를 겸한다. 감초는 조화약성이 시험 포인트다.</li><li>주의: 보기약은 달고 끈적해 <strong>옹체(壅滯)</strong>되기 쉽다. 복부창만·습담이 있으면 행기·화습약을 배합하고, 실증·열증에 단독으로 쓰지 않는다.</li><li>인삼은 실열·음허화왕에 주의하고 여로와 배합금기, 감초는 감수·대극·원화·해조와 배합금기이며 장기 복용 시 부종·혈압상승에 주의한다.</li><li>헷갈림: 인삼(대보원기·안신) vs 당삼(보기건비·생진, 약함), 백출(조습·안태) vs 창출(조습·거풍, 보기 아님), 황기 생용(고표·탁창) vs 자황기(보기승양).</li></ul>",
+    "보양약": "<ul class=\"md-list\"><li>양허의 그림: 기허 증상에 추위·수족냉, 요슬산연·냉통, 성기능 저하·유정·뇨빈, 설사·오경설, 맥침지가 붙는다. 중심은 신양허이고 비양허·심양허로 번진다.</li><li>보양약은 신을 중심으로 장양·익정·강근골한다. 녹용은 보양의 대표, 두충·속단·구척·골쇄보는 요슬·근골, 보골지·익지인·토사자는 고정·축뇨·지사, 육종용·쇄양·호도인은 윤장통변을 겸한다.</li><li>동충하초·합개는 폐신 양쪽을 보해 납기평천이 포인트라 단순 정력약으로 외우면 틀린다.</li><li>주의: 보양약은 성질이 온열해 <strong>조열(燥熱)</strong>하기 쉽다. 음허화왕·실열·상화망동에 쓰면 구건·번조·출혈이 악화된다. 선모·사상자는 독성이 있어 용량·포제에 주의한다.</li><li>자하거·해구신·해마·합개 등은 감염·윤리·보호종·법적 규제 문제가 있어 현대 사용에는 각별한 주의가 필요하고, 시험에서는 효능만 묻는 경우가 많다.</li><li>헷갈림: 두충(보간신·안태) vs 속단(속근골·안태지루·조혈맥), 육종용·쇄양(윤장) vs 보골지(온비지사·납기평천), 토사자(음양 모두 보, 조하지 않음) vs 사원질려(보신조양·고정축뇨).</li></ul>",
+    "보혈약": "<ul class=\"md-list\"><li>혈허의 그림: 안면창백·입술·손톱 빛 없음, 현훈·심계·실면, 수족마목, 월경량 감소·색 담, 맥세. 심혈허는 심계실면, 간혈허는 현훈·목혼·근맥구급이 중심이다.</li><li>보혈약은 간·심을 보한다. 당귀는 보혈하면서 활혈해 조경의 대표, 숙지황은 자음보혈·익정, 아교는 보혈지혈·자음윤폐, 용안육은 보익심비·양혈안신이다.</li><li>하수오는 포제가 핵심이다. 제용은 보익정혈, 생용은 윤장통변·해독으로 방향이 갈린다.</li><li>주의: 보혈약은 자니해 비위허약·습체·복창설사를 악화시킬 수 있다. 행기·건비약을 배합하는 이유다. 하수오는 간손상 보고가 있어 장기·과량 복용에 주의한다.</li><li>헷갈림: 숙지황(보혈·자음, 미온) vs 생지황(청열량혈·양음생진, 한), 당귀(보혈활혈) vs 백작약(양혈렴음·유간지통, 이 목록 밖), 하수오 vs 백수오(기원 다름, 대용 주의).</li></ul>",
+    "보음약": "<ul class=\"md-list\"><li>음허의 그림: 구건·인건, 오심번열·조열·도한, 현훈·이명·요슬산연, 마른기침·소갈, 혀 붉고 태 적음, 맥세삭. 폐음허는 건해, 위음허는 구건·식욕부진, 간신음허는 현훈·목혼·요슬산연이 중심이다.</li><li>보음약은 자음·생진·윤조한다. 사삼·옥죽·맥문동·천문동·백합은 폐위, 구기자·여정자·한련초·상심자는 간신, 귀판·별갑은 자음잠양이 포인트다.</li><li>황정은 자음하면서 보비익기까지 해 보기·보음을 겸하고, 석곡은 익위생진·자음청열로 위음허에 강하다.</li><li>주의: 보음약은 자니(滋膩)해 비위허약·습담·설사를 악화시킨다. 한량한 약은 양허·한증에 주의한다.</li><li>헷갈림: 맥문동(심폐위, 청심제번) vs 천문동(폐신, 청폐강화·자음윤조 강함), 사삼(양음청폐·익위생진) vs 인삼(보기), 귀판(익신강골·양혈보심) vs 별갑(연견산결), 한련초·여정자는 이지환으로 묶어 외운다.</li></ul>",
+    "지한약": "<ul class=\"md-list\"><li>원리: 표를 수렴해 땀구멍을 조이고, 기·음이 새는 것을 막는다.</li><li>적응증: 기허 자한, 음허 도한, 병후·산후 허한(虛汗).</li><li>금기: 외감 표실증의 발열·무한, 습열로 인한 한출에는 쓰지 않는다. 땀을 막으면 사기가 갇힌다.</li><li>시험 포인트: 세 약재 모두 지한이지만 <strong>부소맥=익기·청열(골증노열), 마황근=순수 수렴지한, 나도근=청허열·익위생진</strong>으로 갈린다.</li><li>헷갈리는 쌍: 마황(발한해표) vs 마황근(지한) — 같은 식물, 정반대 작용이 대표 함정이다.</li><li>부소맥·나도근은 허열을 끄는 쪽, 마황근은 열과 무관하게 막는 쪽으로 외운다.</li></ul>",
+    "삽장지사약": "<ul class=\"md-list\"><li>원리: 장을 수렴해 구사·구리·탈항을 멈춘다. 산삽한 맛이 대장 기능을 조인다.</li><li>적응증: 비신양허·기허로 인한 만성 설사, 구리, 탈항.</li><li>금기: <strong>습열이질·식적·급성 감염성 설사 초기에는 금지.</strong> 사기를 가두면 이질이 오래가고 복통이 심해진다.</li><li>시험 포인트: 약재별 부가 효능이 갈림길이다. 가자=렴폐·이인, 육두구=온중행기, 적석지·우여량=수렴지혈(광물), 오매=생진·안회, 석류피=살충, 오배자=렴폐·지혈·수습렴창, 앵속각=렴폐·지통(마약성분).</li><li>헷갈리는 쌍: 적석지 vs 우여량(둘 다 광물성 삽장·지혈, 적석지는 붕루·대하·창양수습까지), 오매 vs 오배자 vs 오미자(아래 총정리).</li><li><strong>앵속각은 모르핀 등 아편 알칼로이드를 함유한 규제 약재다.</strong> 의존성·호흡억제 위험이 있어 임의 사용 금지, 시험에서는 \"유독·규제\"로 표시해 둔다.</li></ul>",
+    "삽정축뇨지대약": "<ul class=\"md-list\"><li>원리: 신을 수렴해 정·소변이 새는 것을 막고, 대하를 멈춘다. 간신을 보하는 약이 많다.</li><li>적응증: 신허 유정·활정, 유뇨·뇨빈, 비신허 대하, 붕루.</li><li>금기: 습열로 인한 소변불리·임탁, 실열 유정에는 쓰지 않는다. 산수유 카드의 \"습열 소변불리 사용금지\"가 대표 예다.</li><li>시험 포인트: 연자육(양심안신) vs 검실(거습지대)은 사용자 카드에도 있는 대표 헷갈림 쌍이다. 해표초는 제산지통·수렴지혈, 백반은 외용 수습렴창·해독살충까지 간다.</li><li>헷갈리는 쌍: 상표초(삽정축뇨·보신조양) vs 해표초(고정지대·제산·지혈) — 이름은 비슷해도 해표초가 지혈·제산 쪽이다.</li><li>오미자는 이 분류에 있지만 렴폐자음·생진·녕심까지 있어 출제 범위가 넓다.</li></ul>",
+    "소도약": "<ul class=\"md-list\"><li>원리: 음식 적체를 소화시켜 비위 운화를 돕는다(소식화적·건비개위). 대부분 감미이고 작용이 완만하다.</li><li>적응증: 식적정체로 인한 완복창만, 애기탄산, 오심구토, 대변불조, 비위허약 소화불량.</li><li>금기: 큰 금기는 없으나, 기허·음허 환자에게 과량·장기 사용하면 기를 소모할 수 있다. 맥아는 수유 중 회유 목적이 아니면 주의한다.</li><li>시험 포인트: <strong>산사=육적, 신국=곡주적(술·음식), 맥아=미면적(전분)+회유, 곡아=곡적·건비, 내복자=강기화담, 계내금=소식+삽정지유·화견소석(결석)</strong>으로 갈린다.</li><li>헷갈리는 쌍: 곡아 vs 맥아(둘 다 소식건위, 회유는 맥아만), 산사 vs 내복자(산사는 활혈거어, 내복자는 강기화담·평천).</li><li>산사는 활혈거어 작용이 있어 산후어조복통·통경에도 쓰고, 임신 중 과량은 주의한다.</li></ul>",
+    "구충약": "<ul class=\"md-list\"><li>원리: 기생충을 죽이거나 마비시켜 배출한다. 대부분 비위·대장에 작용하고, 사하약과 배합해 충체를 내보낸다.</li><li>적응증: 회충·요충·조충·구충 등 장내 기생충으로 인한 복통, 소아감적.</li><li>금기·주의: 유독한 약이 많아(고련피·뇌환·학슬) 용량을 엄수하고, 임산부·노약자·비위허약자는 주의한다. 보통 공복에 복용한다.</li><li>시험 포인트: 사군자·학슬=소아감적, 빈랑=소적행기·이수, 비자=윤폐지해, 관중=청열해독·량혈지혈, 무이=소적·살충지양, 고련피=살충+료선(피부), 뇌환=조충.</li><li>헷갈리는 쌍: 사군자 vs 학슬(둘 다 소아감적, 학슬 이명이 천명정), 관중은 구충약이지만 청열해독·지혈로 더 자주 묻는다.</li><li>빈랑은 행기·이수 작용이 있어 식적기체·수종·각기에도 쓰이고, 장기 저작은 구강 건강에 해롭다.</li></ul>",
+    "용토약": "<ul class=\"md-list\"><li>원리: 위를 강하게 자극해 구토를 일으켜, 상초·흉격에 머문 담음·식적·독물을 토해 낸다(용토, 涌吐).</li><li>적응증: 담옹흉격, 식적위완, 독물 섭취 초기, 전간·후비 등 응급 상황. 현대 임상에서는 거의 쓰지 않고 시험 개념으로 남는다.</li><li><strong>금기·독성: 전부 유독하다.</strong> 임산부, 노약자, 기혈허약, 심장질환, 위궤양·출혈 경향, 고혈압 환자에게 금지. 과량 시 위장 손상·탈수·전해질 이상을 일으킨다.</li><li>시험 포인트: 과체=담열·습열황달, 상산=절학(학질), 담반=담옹+해독·거부, 여로=풍담전간+살충. 부가 효능으로 갈린다.</li><li>헷갈리는 쌍: 상산은 용토약이면서 절학약이라 학질 문항에 반복 등장한다.</li><li>용토 후에는 미음으로 위를 보호하는 등 후처치 개념도 함께 외운다.</li></ul>",
+    "외용약": "<ul class=\"md-list\"><li>원리: 피부에 직접 작용해 해독살충·수습렴창·거부식창(腐蝕瘡)한다. 광물성·동물성 독약이 많다.</li><li>적응증: 개선·습진·옹저·창양, 나력·영류, 목예·구창 등 외과·피부·안과 질환.</li><li><strong>독성·규제 주의가 이 분류의 핵심이다.</strong> 비석(비소), 경분(수은), 연단(납), 반묘(칸타리딘), 웅황(황화비소), 대풍자는 강한 독성이 있어 내복을 엄격히 제한하고, 장기·광범위 외용도 흡수 중독을 일으킨다. 임산부 금지 약이 많다.</li><li>시험 포인트: 유황=해독살충+보화조양·통변(내복 가능), 노감석=명목퇴예, 붕사=청열해독(구창·목예), 노봉방=공독살충·거풍지통, 반묘=파혈산결·식창, 대풍자=거풍조습·공독살충(나병·개선).</li><li>헷갈리는 쌍: 비석 vs 웅황(둘 다 비소 계열, 비석이 더 독함), 경분 vs 연단(수은 vs 납), 노감석 vs 붕사(둘 다 안과·구강 외용, 노감석은 명목퇴예 전문).</li><li>유황·노감석·붕사·노봉방은 상대적으로 안전해 내복·외용을 오가고, 나머지는 \"독약\"으로 묶어 외운다.</li></ul>"
+  }
 };
