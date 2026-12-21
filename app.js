@@ -2,6 +2,7 @@
   const RAW_MASTER = window.MASTER_DATA || {};
   const DATA = {
     herbs: Array.isArray(RAW_MASTER.herbs) ? RAW_MASTER.herbs : [],
+    hdiff: Array.isArray(window.HERB_DIFF_GROUPS) ? window.HERB_DIFF_GROUPS : [],
     formulas: Array.isArray(RAW_MASTER.formulas) ? RAW_MASTER.formulas : [],
     fmnem: Array.isArray(window.FORMULA_MNEMONICS) ? window.FORMULA_MNEMONICS : [],
     poje: Array.isArray(RAW_MASTER.poje) ? RAW_MASTER.poje : [],
@@ -108,7 +109,7 @@
   }
 
   function getAllItems() {
-    return [...DATA.herbs, ...DATA.formulas, ...DATA.fmnem, ...DATA.poje, ...DATA.theory];
+    return [...DATA.herbs, ...DATA.hdiff, ...DATA.formulas, ...DATA.fmnem, ...DATA.poje, ...DATA.theory];
   }
 
   function findItemById(id) {
@@ -142,6 +143,7 @@
 
   function updateCounts() {
     if ($("countHerbs")) $("countHerbs").textContent = DATA.herbs.length;
+    if ($("countHdiff")) $("countHdiff").textContent = DATA.hdiff.length;
     if ($("countFormulas")) $("countFormulas").textContent = DATA.formulas.length;
     if ($("countFmnem")) $("countFmnem").textContent = DATA.fmnem.length;
     if ($("countTheory")) $("countTheory").textContent = DATA.poje.length + DATA.theory.length;
@@ -195,6 +197,7 @@
 
   function getBaseList() {
     if (currentTab === "herbs") return DATA.herbs;
+    if (currentTab === "hdiff") return DATA.hdiff;
     if (currentTab === "formulas") return DATA.formulas;
     if (currentTab === "fmnem") return DATA.fmnem;
     if (currentTab === "theory") return [...DATA.poje, ...DATA.theory];
@@ -264,6 +267,9 @@
           item.propertyMeridian || "",
           item.efficacyCore || "",
           item.cautionDiff || "",
+          item.common || "",
+          item.axis || "",
+          (item.rows || []).map((r) => `${r.trigger} ${r.herb} ${r.tip || ""}`).join(" "),
           item.efficacy || "",
           item.efficacyKo || "",
           item.efficacyMnem || "",
@@ -474,6 +480,47 @@
           </details>
         `;
       }
+    } else if (item.type === "hdiff") {
+      bodyHtml += `
+        <div class="hdiff-banner">
+          ${item.common ? `<div class="hdiff-common">${escapeHtml(item.common)}</div>` : ""}
+          ${item.axis ? `<div class="hdiff-axis">🧭 ${escapeHtml(item.axis)}</div>` : ""}
+        </div>
+        <div class="hdiff-table-wrap">
+          <table class="hdiff-table">
+            <thead>
+              <tr>
+                <th>이게 있으면 (결정적 특징 · 주치)</th>
+                <th class="hdiff-arrow-th"></th>
+                <th>약재</th>
+                <th>감별 · 함정 팁</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${(item.rows || [])
+                .map((r) => {
+                  const hObj = findHerbByName(r.herb);
+                  const hj = hObj && hObj.hanja ? hObj.hanja : "";
+                  return `
+                    <tr>
+                      <td class="hdiff-trigger blindable-efficacy">${escapeHtml(r.trigger)}</td>
+                      <td class="hdiff-arrow">→</td>
+                      <td class="hdiff-herb-cell">
+                        <button class="entity-chip chip-herb blindable-title"
+                          data-peek-herb="${escapeHtml(r.herb)}"
+                          data-used-as="${escapeHtml(r.herb)} (${escapeHtml(item.title)})">
+                          ${escapeHtml(r.herb)}${hj ? ` <span class="chip-sub">${escapeHtml(hj)}</span>` : ""}
+                        </button>
+                      </td>
+                      <td class="hdiff-tip blindable-efficacy">${escapeHtml(r.tip || "")}</td>
+                    </tr>
+                  `;
+                })
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
     } else if (item.type === "fmnem") {
       if (item.ingredients && item.ingredients.length) {
         bodyHtml += `
