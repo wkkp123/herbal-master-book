@@ -31035,6 +31035,54 @@ window.MASTER_DATA = {
   ],
   "theory": [
     {
+      "id": "ftheory_01",
+      "type": "btheory",
+      "title": "방제 총론 ① — 팔법(八法) · 전탕법(煎湯法)",
+      "category": "방제 총론 (제형·전탕·복약)",
+      "contentHtml": "<p><strong>팔법(八法):</strong> 한 · 토 · 하 · 화 · 온 · 청 · 소 · 보 (汗吐下和 溫淸消補)</p><table class=\"md-table\"><tr><th>구분 / 조건</th><th>핵심 내용</th></tr><tr><td><strong>사인, 육두구</strong></td><td><strong>후하(後下)</strong></td></tr><tr><td><strong>무화(武火)로 급히 달여</strong><br>휘발성 성분 손실·약효 저하·약성 변화 방지하는 약재</td><td><strong>해표약, 청열약, 방향화습약, 온리약</strong><br>(아닌 것: <strong>자보약</strong>)</td></tr><tr><td><strong>신산해표제 전법</strong></td><td><strong>무화급전(武火急煎)</strong></td></tr><tr><td><strong>광석류 약물</strong></td><td><strong>타쇄선전(打碎先煎)</strong></td></tr></table>",
+      "images": []
+    },
+    {
+      "id": "ftheory_02",
+      "type": "btheory",
+      "title": "방제 총론 ② — 군신좌사(君臣佐使) 의미",
+      "category": "방제 총론 (제형·전탕·복약)",
+      "contentHtml": "<table class=\"md-table\"><tr><th>구분</th><th>세부</th><th>역할 및 의미</th></tr><tr><td><strong>군(君)</strong></td><td>—</td><td>주요 치료 작용, 방중의 핵심</td></tr><tr><td><strong>신(臣)</strong></td><td>—</td><td>군약을 보조하여 치료작용 증강</td></tr><tr><td rowspan=\"3\"><strong>좌(佐)</strong></td><td><strong>좌조</strong></td><td>군약·신약 협조하여 치료효과 증강 / 직접 겸증이나 차요증상 치료</td></tr><tr><td><strong>좌제</strong></td><td>군약의 독성과 열성, 편성을 제약하거나 없앰</td></tr><tr><td><strong>반좌</strong></td><td>군약의 성미와 상반되면서 같이 치료작용 (격거부납하여 복약 즉시 토하는 경우에 적용)</td></tr><tr><td><strong>사(使)</strong></td><td>—</td><td><strong>인경약</strong>(=약이 병소에 도달할 수 있게 함) / 다른 약물의 편성 조화</td></tr></table>",
+      "images": []
+    },
+    {
+      "id": "ftheory_03",
+      "type": "btheory",
+      "title": "방제 총론 ③ — 환제(丸劑: 밀환·수환·호환·농축환) · 고제(膏劑)",
+      "category": "방제 총론 (제형·전탕·복약)",
+      "contentHtml": "<h4 class=\"md-h4\">환제 (밀 · 수 · 호 · 농축)</h4><p>흡수가 느리고 오래 지속 · 가열하면 휘발되는 방제에 적합 (ex. 소합향환)</p><table class=\"md-table\"><tr><th>종류</th><th>특징 및 제법</th></tr><tr><td><strong>밀환</strong></td><td>꿀(방부작용), 유윤, 보익</td></tr><tr><td><strong>수환</strong></td><td>물·술·식초, 붕해 good (ex. <strong>보화환</strong>)</td></tr><tr><td><strong>호환</strong></td><td>약재 분말 + 멥쌀·찹쌀·밀가루 · 점성이 높아 붕해 시간 오래 걸림 → <strong>위장에 대한 약물자극 적음</strong></td></tr><tr><td><strong>농축환</strong></td><td>몇 개 약물을 전즙 농축하여 고로 만들기 → 나머지 약물 분말과 혼합하여 말림 → 빻음 → 물·술·약물 전액으로 환 빚기</td></tr></table><h4 class=\"md-h4\">고제 (류침고·침고·전고 / 연고·경고)</h4><p>물, 식물성 기름에 전오하여 농축</p><table class=\"md-table\"><tr><th>구분</th><th>종류 및 특징</th></tr><tr><td><strong>내복</strong></td><td><strong>류침고</strong>(유동엑스)<br><strong>침고</strong>(저온에서 용매 모두 증발 — 연침고: 환제 / 건침고: 교낭[캡슐])<br><strong>전고</strong>(전오)</td></tr><tr><td><strong>외용</strong></td><td><strong>연고</strong>(기질+약물 반고체성)<br><strong>경고</strong>(전오한 약물 + 연단, 백납)</td></tr></table>",
+      "images": []
+    },
+    {
+      "id": "ftheory_04",
+      "type": "btheory",
+      "title": "방제 총론 ④ — 전통적 제형 (단제·다제·약로·정/병제·조제·선제·구제)",
+      "category": "방제 총론 (제형·전탕·복약)",
+      "contentHtml": "<p><strong>전통적 제형 목록:</strong> 탕제, 산제, 환제, 고제, 단제, 주제, 다제, 약로, 정제/병제, 조제, 선제, 구제</p><table class=\"md-table\"><tr><th>제형</th><th>정의 및 특징</th></tr><tr><td><strong>단제(丹劑)</strong></td><td>수은, 유황 등 함유한 광물성 약물을 가열·승화시켜 만든 것</td></tr><tr><td><strong>다제(茶劑)</strong></td><td>차</td></tr><tr><td><strong>약로(藥露)</strong></td><td>신선한 휘발성 성분을 함유한 약물을 수중에서 가열하여 증류한 증류액</td></tr><tr><td><strong>정제(錠) · 병제(餠)</strong></td><td>가루약물 단독 또는 부형제 혼합하여 뭉친 고르지 않은 고체제형 (덩어리 정, 떡 병)</td></tr><tr><td><strong>조제(條劑) = 지념(紙拈)</strong></td><td>약가루를 끈 모양으로 가늘고 길게 빚어 만든 외용제 · 상처부위에 쏙 넣어서 씀</td></tr><tr><td><strong>선제(線劑)</strong></td><td>실에 약액을 적시거나 약가루를 묻혀 만든 외용제 · 사마귀나 치질 치료할 때 병변을 묶음</td></tr><tr><td><strong>구제(灸劑)</strong></td><td>약물을 원기둥으로 말거나 빚어, 불을 붙여 뜸을 뜨는 외용제</td></tr></table>",
+      "images": []
+    },
+    {
+      "id": "ftheory_05",
+      "type": "btheory",
+      "title": "방제 총론 ⑤ — 현대적 제형 (침제·편제·당장제·충복제·교낭제·기로제)",
+      "category": "방제 총론 (제형·전탕·복약)",
+      "contentHtml": "<table class=\"md-table\"><tr><th>제형</th><th>대응 제형 및 특징</th></tr><tr><td><strong>침제</strong></td><td><strong>주사제</strong></td></tr><tr><td><strong>편제</strong></td><td>한약재 가공추출 → 보료와 혼합 → 압력 → 원편상</td></tr><tr><td><strong>당장제</strong></td><td><strong>시럽제</strong> (자당을 포화)</td></tr><tr><td><strong>충복제</strong></td><td><strong>엑스과립</strong> · 환제/편제에 비해 작용 신속 · 탕제/당장제에 비해 가벼워서 휴대 용이</td></tr><tr><td><strong>교낭제</strong></td><td><strong>캡슐제</strong> · 습도 영향 받기 쉬움</td></tr><tr><td><strong>기로제</strong></td><td><strong>에어로솔제</strong> · 환부에 직접 도달 (=치료효과 빠름)</td></tr></table>",
+      "images": []
+    },
+    {
+      "id": "ftheory_06",
+      "type": "btheory",
+      "title": "방제 총론 ⑥ — 칠정(七情) · 복약방법",
+      "category": "방제 총론 (제형·전탕·복약)",
+      "contentHtml": "<h4 class=\"md-h4\">칠정(七情) 배합 핵심</h4><table class=\"md-table\"><tr><th>배합</th><th>의미</th></tr><tr><td><strong>상사(相使)</strong></td><td>보좌약이 주약 보완 (두 약물 약효 다름)</td></tr><tr><td><strong>상외(相畏)</strong></td><td>독성 감소</td></tr><tr><td><strong>상쇄(相殺)</strong></td><td>독성 없앰</td></tr><tr><td><strong>상오(相惡)</strong></td><td>효능 감소</td></tr><tr><td><strong>상반(相反)</strong></td><td>부작용</td></tr></table><h4 class=\"md-h4\">복약방법 (일반적으로 식전·공복)</h4><table class=\"md-table\"><tr><th>복약 시점</th><th>적용 방제 / 질환</th></tr><tr><td><strong>식전(공복)</strong></td><td>보익, 고삽, 활혈거어, 치풍</td></tr><tr><td><strong>식후</strong></td><td>사하제, 청열제, 금속류 (위장자극, 안과질병)</td></tr><tr><td><strong>취침 전</strong></td><td>안신제</td></tr><tr><td><strong>시간에 구애받지 않고</strong></td><td>이기제, 급성병</td></tr><tr><td><strong>2시간 전</strong></td><td>학질 치료</td></tr><tr><td><strong>일정한 시간</strong></td><td>만성병</td></tr></table>",
+      "images": []
+    },
+    {
       "id": "bconcept_1",
       "type": "btheory",
       "title": "1. 사기(四氣) — 한·량·온·열, 그리고 평",
