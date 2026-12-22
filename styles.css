@@ -1723,3 +1723,21 @@ mark.hl-3 { background: #bae6fd; }
   justify-content: flex-end;
   margin-top: 10px;
 }
+
+/* 방제 주치·효능 강화 Accent */
+.card-type-fdiff {
+  border-left: 5px solid #1d4ed8;
+}
+
+.fdiff-banner {
+  background: linear-gradient(90deg, #eff6ff, #f8fafc);
+  border-color: #bfdbfe;
+}
+
+.fdiff-common {
+  color: #1e3a8a;
+}
+
+.fdiff-arrow {
+  color: #1d4ed8;
+}

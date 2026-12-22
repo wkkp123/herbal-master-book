@@ -5,6 +5,7 @@
     hdiff: Array.isArray(window.HERB_DIFF_GROUPS) ? window.HERB_DIFF_GROUPS : [],
     formulas: Array.isArray(RAW_MASTER.formulas) ? RAW_MASTER.formulas : [],
     yeogu: Array.isArray(window.YEOGU_FORMULAS) ? window.YEOGU_FORMULAS : [],
+    fdiff: Array.isArray(window.FORMULA_DIFF_GROUPS) ? window.FORMULA_DIFF_GROUPS : [],
     fmnem: Array.isArray(window.FORMULA_MNEMONICS) ? window.FORMULA_MNEMONICS : [],
     poje: Array.isArray(RAW_MASTER.poje) ? RAW_MASTER.poje : [],
     theory: Array.isArray(RAW_MASTER.theory) ? RAW_MASTER.theory : [],
@@ -110,7 +111,7 @@
   }
 
   function getAllItems() {
-    return [...DATA.herbs, ...DATA.hdiff, ...DATA.formulas, ...DATA.yeogu, ...DATA.fmnem, ...DATA.poje, ...DATA.theory];
+    return [...DATA.herbs, ...DATA.hdiff, ...DATA.formulas, ...DATA.yeogu, ...DATA.fdiff, ...DATA.fmnem, ...DATA.poje, ...DATA.theory];
   }
 
   function findItemById(id) {
@@ -124,6 +125,26 @@
       DATA.herbs.find((h) => h.name && name.endsWith(h.name)) ||
       null
     );
+  }
+
+  function findFormulaByName(name) {
+    if (!name) return null;
+    const norm = (s) =>
+      String(s || "")
+        .replace(/\[[^\]]*\]|\([^)]*\)/g, "")
+        .replace(/\s+/g, "")
+        .replace(/룡/g, "용")
+        .replace(/령/g, "영")
+        .replace(/모단/g, "목단");
+    const target = norm(name);
+    const alias = target === "향소산" ? "향유산" : target;
+    const matchIn = (arr) =>
+      arr.find((f) => {
+        if (norm(f.name) === target || norm(f.name) === alias) return true;
+        if (Array.isArray(f.altNames) && f.altNames.some((a) => norm(a) === target)) return true;
+        return false;
+      });
+    return matchIn(DATA.yeogu) || matchIn(DATA.formulas) || matchIn(DATA.fmnem) || null;
   }
 
   function getChecks(id) {
@@ -147,6 +168,7 @@
     if ($("countHdiff")) $("countHdiff").textContent = DATA.hdiff.length;
     if ($("countFormulas")) $("countFormulas").textContent = DATA.formulas.length;
     if ($("countYeogu")) $("countYeogu").textContent = DATA.yeogu.length;
+    if ($("countFdiff")) $("countFdiff").textContent = DATA.fdiff.length;
     if ($("countFmnem")) $("countFmnem").textContent = DATA.fmnem.length;
     if ($("countTheory")) $("countTheory").textContent = DATA.poje.length + DATA.theory.length;
 
@@ -202,6 +224,7 @@
     if (currentTab === "hdiff") return DATA.hdiff;
     if (currentTab === "formulas") return DATA.formulas;
     if (currentTab === "yeogu") return DATA.yeogu;
+    if (currentTab === "fdiff") return DATA.fdiff;
     if (currentTab === "fmnem") return DATA.fmnem;
     if (currentTab === "theory") return [...DATA.poje, ...DATA.theory];
     if (currentTab === "checked") {
@@ -272,7 +295,7 @@
           item.cautionDiff || "",
           item.common || "",
           item.axis || "",
-          (item.rows || []).map((r) => `${r.trigger} ${r.herb} ${r.tip || ""}`).join(" "),
+          (item.rows || []).map((r) => `${r.trigger} ${r.herb || ""} ${r.formula || ""} ${r.tip || ""}`).join(" "),
           item.efficacy || "",
           item.efficacyKo || "",
           item.efficacyMnem || "",
@@ -528,6 +551,52 @@
           </table>
         </div>
       `;
+    } else if (item.type === "fdiff") {
+      bodyHtml += `
+        <div class="hdiff-banner fdiff-banner">
+          ${item.common ? `<div class="hdiff-common fdiff-common">${escapeHtml(item.common)}</div>` : ""}
+          ${item.axis ? `<div class="hdiff-axis">🧭 ${escapeHtml(item.axis)}</div>` : ""}
+        </div>
+        <div class="hdiff-table-wrap">
+          <table class="hdiff-table">
+            <thead>
+              <tr>
+                <th>이게 있으면 (결정적 주치 · 병기 · 특징)</th>
+                <th class="hdiff-arrow-th"></th>
+                <th>처방</th>
+                <th>감별 · 함정 팁</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${(item.rows || [])
+                .map((r) => {
+                  const fObj = findFormulaByName(r.formula);
+                  const hj = fObj && fObj.hanja ? fObj.hanja : "";
+                  return `
+                    <tr>
+                      <td class="hdiff-trigger blindable-efficacy">${escapeHtml(r.trigger)}</td>
+                      <td class="hdiff-arrow fdiff-arrow">→</td>
+                      <td class="hdiff-herb-cell">
+                        ${
+                          fObj
+                            ? `<button class="entity-chip chip-formula blindable-title"
+                                data-peek-formula="${escapeHtml(r.formula)}">
+                                ${escapeHtml(r.formula)}${hj ? ` <span class="chip-sub">${escapeHtml(hj)}</span>` : ""}
+                              </button>`
+                            : `<span class="entity-chip chip-formula blindable-title" style="cursor:default;opacity:0.85;" title="참고 핵심 처방">
+                                ${escapeHtml(r.formula)}
+                              </span>`
+                        }
+                      </td>
+                      <td class="hdiff-tip blindable-efficacy">${escapeHtml(r.tip || "")}</td>
+                    </tr>
+                  `;
+                })
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
     } else if (item.type === "yeogu") {
       if (item.sectionNote) {
         bodyHtml += `<div class="yeogu-sec-note">📌 ${escapeHtml(item.sectionNote)}</div>`;
@@ -694,6 +763,13 @@
       btn.addEventListener("click", () => {
         const h = findHerbByName(btn.dataset.peekHerb);
         if (h) openPeek(h, `처방 내 사용 형태: ${btn.dataset.usedAs}`);
+      });
+    });
+
+    rootEl.querySelectorAll("[data-peek-formula]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const f = findFormulaByName(btn.dataset.peekFormula);
+        if (f) openPeek(f, `방제 감별 연결: ${btn.dataset.peekFormula}`);
       });
     });
 
