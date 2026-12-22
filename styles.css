@@ -1639,3 +1639,87 @@ mark.hl-3 { background: #bae6fd; }
   color: var(--text-secondary);
   line-height: 1.45;
 }
+
+/* 방제여구필기 Tab */
+.card-type-yeogu {
+  border-left: 5px solid #4338ca;
+}
+
+.badge-attached {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: #e0e7ff;
+  color: #3730a3;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+
+.yeogu-sec-note {
+  font-size: 12.8px;
+  font-weight: 600;
+  color: #4338ca;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 7px;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+}
+
+.yeogu-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  margin-top: 8px;
+  border: 1px solid var(--border);
+  background: #fcfcfd;
+}
+
+.yeogu-eff {
+  background: #f5f8ff;
+  border-color: #c7d7f7;
+}
+
+.yeogu-feat {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.yeogu-exp {
+  background: #f4faf7;
+  border-color: #bce0d2;
+}
+
+.yeogu-pill {
+  flex-shrink: 0;
+  min-width: 64px;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 5px;
+  margin-top: 2px;
+}
+
+.pill-comp { background: #e2e8f0; color: #334155; }
+.pill-eff  { background: #dbeafe; color: #1e40af; }
+.pill-feat { background: #fef3c7; color: #92400e; }
+.pill-exp  { background: #dcfce7; color: #166534; }
+
+.yeogu-text {
+  font-size: 14px;
+  line-height: 1.58;
+  color: var(--text-main);
+}
+
+.yeogu-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}

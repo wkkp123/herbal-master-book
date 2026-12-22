@@ -4,6 +4,7 @@
     herbs: Array.isArray(RAW_MASTER.herbs) ? RAW_MASTER.herbs : [],
     hdiff: Array.isArray(window.HERB_DIFF_GROUPS) ? window.HERB_DIFF_GROUPS : [],
     formulas: Array.isArray(RAW_MASTER.formulas) ? RAW_MASTER.formulas : [],
+    yeogu: Array.isArray(window.YEOGU_FORMULAS) ? window.YEOGU_FORMULAS : [],
     fmnem: Array.isArray(window.FORMULA_MNEMONICS) ? window.FORMULA_MNEMONICS : [],
     poje: Array.isArray(RAW_MASTER.poje) ? RAW_MASTER.poje : [],
     theory: Array.isArray(RAW_MASTER.theory) ? RAW_MASTER.theory : [],
@@ -87,7 +88,7 @@
     const raw = String(src || "").trim();
     if (!raw) return "";
     if (/^(https?:|data:|\/)/i.test(raw)) return raw;
-    if (/^extracted_anki\//i.test(raw)) {
+    if (/^(extracted_anki|assets)\//i.test(raw)) {
       return raw
         .split("/")
         .map((seg) => encodeURIComponent(seg))
@@ -109,7 +110,7 @@
   }
 
   function getAllItems() {
-    return [...DATA.herbs, ...DATA.hdiff, ...DATA.formulas, ...DATA.fmnem, ...DATA.poje, ...DATA.theory];
+    return [...DATA.herbs, ...DATA.hdiff, ...DATA.formulas, ...DATA.yeogu, ...DATA.fmnem, ...DATA.poje, ...DATA.theory];
   }
 
   function findItemById(id) {
@@ -145,6 +146,7 @@
     if ($("countHerbs")) $("countHerbs").textContent = DATA.herbs.length;
     if ($("countHdiff")) $("countHdiff").textContent = DATA.hdiff.length;
     if ($("countFormulas")) $("countFormulas").textContent = DATA.formulas.length;
+    if ($("countYeogu")) $("countYeogu").textContent = DATA.yeogu.length;
     if ($("countFmnem")) $("countFmnem").textContent = DATA.fmnem.length;
     if ($("countTheory")) $("countTheory").textContent = DATA.poje.length + DATA.theory.length;
 
@@ -199,6 +201,7 @@
     if (currentTab === "herbs") return DATA.herbs;
     if (currentTab === "hdiff") return DATA.hdiff;
     if (currentTab === "formulas") return DATA.formulas;
+    if (currentTab === "yeogu") return DATA.yeogu;
     if (currentTab === "fmnem") return DATA.fmnem;
     if (currentTab === "theory") return [...DATA.poje, ...DATA.theory];
     if (currentTab === "checked") {
@@ -273,6 +276,10 @@
           item.efficacy || "",
           item.efficacyKo || "",
           item.efficacyMnem || "",
+          item.composition || "",
+          item.features || "",
+          item.explanation || "",
+          (item.altNames || []).join(" "),
           (item.herbs || []).map((h) => `${h.name} ${h.baseName} ${h.hanja || ""}`).join(" "),
           (item.mnemonics || []).map((m) => m.text).join(" "),
           stripTags(item.contentHtml || ""),
@@ -521,6 +528,58 @@
           </table>
         </div>
       `;
+    } else if (item.type === "yeogu") {
+      if (item.sectionNote) {
+        bodyHtml += `<div class="yeogu-sec-note">📌 ${escapeHtml(item.sectionNote)}</div>`;
+      }
+      if (item.herbs && item.herbs.length) {
+        bodyHtml += `<div class="section-block">
+          <div class="section-label">🌿 구성약재 (클릭하면 본초 미니 카드 열림)</div>
+          <div class="chip-grid">
+            ${item.herbs
+              .map(
+                (h) => `
+              <button class="entity-chip chip-herb ${h.isProcessed ? "is-processed" : ""}"
+                data-peek-herb="${escapeHtml(h.baseName)}"
+                data-used-as="${escapeHtml(h.name)}">
+                ${escapeHtml(h.name)} <span class="chip-sub">${escapeHtml(h.hanja || "")}</span>
+              </button>
+            `
+              )
+              .join("")}
+          </div>
+        </div>`;
+      }
+      if (item.composition) {
+        bodyHtml += `<div class="yeogu-block yeogu-comp blindable-efficacy">
+          <span class="yeogu-pill pill-comp">구성</span>
+          <div class="yeogu-text">${escapeHtml(item.composition)}</div>
+        </div>`;
+      }
+      if (item.efficacy) {
+        bodyHtml += `<div class="yeogu-block yeogu-eff blindable-efficacy">
+          <span class="yeogu-pill pill-eff">효능·주치</span>
+          <div class="yeogu-text">${escapeHtml(item.efficacy)}</div>
+        </div>`;
+      }
+      if (item.features) {
+        bodyHtml += `<div class="yeogu-block yeogu-feat blindable-efficacy">
+          <span class="yeogu-pill pill-feat">특징·용법</span>
+          <div class="yeogu-text">${escapeHtml(item.features)}</div>
+        </div>`;
+      }
+      if (item.explanation) {
+        bodyHtml += `<div class="yeogu-block yeogu-exp blindable-efficacy">
+          <span class="yeogu-pill pill-exp">방해</span>
+          <div class="yeogu-text">${escapeHtml(item.explanation)}</div>
+        </div>`;
+      }
+      if (item.fmnemId || item.formulaId) {
+        bodyHtml += `<div class="yeogu-links-row">
+          ${item.fmnemId ? `<button class="fmnem-detail-btn" data-peek-id="${escapeHtml(item.fmnemId)}">💡 구성 암기법 보기 ↗</button>` : ""}
+          ${item.formulaId ? `<button class="fmnem-detail-btn" data-peek-id="${escapeHtml(item.formulaId)}">📜 방제 통합카드 보기 ↗</button>` : ""}
+        </div>`;
+      }
     } else if (item.type === "fmnem") {
       if (item.ingredients && item.ingredients.length) {
         bodyHtml += `
@@ -564,8 +623,9 @@
       <article class="concept-card ${typeClass}" id="card-${escapeHtml(item.id)}" data-item-id="${escapeHtml(item.id)}">
         <div class="card-header">
           <div class="card-title-group">
-            <h2 class="card-title blindable-title">${escapeHtml(title)}</h2>
+            <h2 class="card-title blindable-title">${item.isAttached ? `<span class="badge-attached">附</span> ` : ""}${escapeHtml(title)}</h2>
             ${item.hanja ? `<span class="card-hanja blindable-title">${escapeHtml(item.hanja)}</span>` : ""}
+            ${item.is100 ? `<span class="badge badge-100">100처방</span>` : ""}
             <span class="badge ${badgeClass}">
               ${escapeHtml(item.category || "")}${item.subcat ? " · " + escapeHtml(item.subcat) : ""}
             </span>
