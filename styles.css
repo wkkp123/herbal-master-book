@@ -1741,3 +1741,93 @@ mark.hl-3 { background: #bae6fd; }
 .fdiff-arrow {
   color: #1d4ed8;
 }
+
+/* Per-row Mini Memo in hdiff / fdiff */
+.hdiff-memo-th,
+.hdiff-memo-cell {
+  width: 44px;
+  text-align: center !important;
+  white-space: nowrap;
+}
+
+.row-memo-btn {
+  width: 28px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  cursor: pointer;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.65;
+  transition: all 0.12s ease;
+}
+
+.row-memo-btn:hover {
+  opacity: 1;
+  border-color: var(--border-strong);
+  background: #ffffff;
+}
+
+.row-memo-btn.has-memo {
+  opacity: 1;
+  background: #eef2ff;
+  border-color: #818cf8;
+  box-shadow: 0 1px 3px rgba(79, 70, 229, 0.18);
+}
+
+.row-memo-preview {
+  margin-top: 5px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  color: #3730a3;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: pre-wrap;
+  line-height: 1.4;
+}
+
+.row-memo-preview:hover {
+  background: #e0e7ff;
+}
+
+.row-memo-tr td {
+  background: #f5f7ff !important;
+  padding: 8px 12px !important;
+  border-bottom: 1.5px solid #c7d2fe !important;
+}
+
+.row-memo-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.row-memo-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #3730a3;
+}
+
+.row-memo-textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 6px 9px;
+  border: 1px solid #a5b4fc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  background: #ffffff;
+  resize: vertical;
+  outline: none;
+}
+
+.row-memo-textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.15);
+}

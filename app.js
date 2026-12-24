@@ -295,7 +295,7 @@
           item.cautionDiff || "",
           item.common || "",
           item.axis || "",
-          (item.rows || []).map((r) => `${r.trigger} ${r.herb || ""} ${r.formula || ""} ${r.tip || ""}`).join(" "),
+          (item.rows || []).map((r, idx) => `${r.trigger} ${r.herb || ""} ${r.formula || ""} ${r.tip || ""} ${saved.memos[`${item.id}__r${idx}`] || ""}`).join(" "),
           item.efficacy || "",
           item.efficacyKo || "",
           item.efficacyMnem || "",
@@ -524,13 +524,16 @@
                 <th class="hdiff-arrow-th"></th>
                 <th>약재</th>
                 <th>감별 · 함정 팁</th>
+                <th class="hdiff-memo-th">메모</th>
               </tr>
             </thead>
             <tbody>
               ${(item.rows || [])
-                .map((r) => {
+                .map((r, idx) => {
                   const hObj = findHerbByName(r.herb);
                   const hj = hObj && hObj.hanja ? hObj.hanja : "";
+                  const rKey = `${item.id}__r${idx}`;
+                  const rMemo = saved.memos[rKey] || "";
                   return `
                     <tr>
                       <td class="hdiff-trigger blindable-efficacy">${escapeHtml(r.trigger)}</td>
@@ -542,7 +545,21 @@
                           ${escapeHtml(r.herb)}${hj ? ` <span class="chip-sub">${escapeHtml(hj)}</span>` : ""}
                         </button>
                       </td>
-                      <td class="hdiff-tip blindable-efficacy">${escapeHtml(r.tip || "")}</td>
+                      <td class="hdiff-tip blindable-efficacy">
+                        <div>${escapeHtml(r.tip || "")}</div>
+                        <div class="row-memo-preview ${rMemo ? "" : "hidden"}" data-row-memo-preview="${escapeHtml(rKey)}" data-row-memo-toggle="${escapeHtml(rKey)}" title="클릭해서 미니메모 수정">📝 ${escapeHtml(rMemo)}</div>
+                      </td>
+                      <td class="hdiff-memo-cell">
+                        <button class="row-memo-btn ${rMemo ? "has-memo" : ""}" data-row-memo-toggle="${escapeHtml(rKey)}" title="${escapeHtml(r.herb)} 미니메모">📝</button>
+                      </td>
+                    </tr>
+                    <tr class="row-memo-tr hidden" data-row-memo-box="${escapeHtml(rKey)}">
+                      <td colspan="5">
+                        <div class="row-memo-editor">
+                          <span class="row-memo-label">📝 ${escapeHtml(r.herb)} 미니메모</span>
+                          <textarea class="row-memo-textarea" data-row-memo-input="${escapeHtml(rKey)}" placeholder="${escapeHtml(r.herb)}에 대한 한줄 메모·헷갈리는 포인트를 적어두세요...">${escapeHtml(rMemo)}</textarea>
+                        </div>
+                      </td>
                     </tr>
                   `;
                 })
@@ -565,13 +582,16 @@
                 <th class="hdiff-arrow-th"></th>
                 <th>처방</th>
                 <th>감별 · 함정 팁</th>
+                <th class="hdiff-memo-th">메모</th>
               </tr>
             </thead>
             <tbody>
               ${(item.rows || [])
-                .map((r) => {
+                .map((r, idx) => {
                   const fObj = findFormulaByName(r.formula);
                   const hj = fObj && fObj.hanja ? fObj.hanja : "";
+                  const rKey = `${item.id}__r${idx}`;
+                  const rMemo = saved.memos[rKey] || "";
                   return `
                     <tr>
                       <td class="hdiff-trigger blindable-efficacy">${escapeHtml(r.trigger)}</td>
@@ -588,7 +608,21 @@
                               </span>`
                         }
                       </td>
-                      <td class="hdiff-tip blindable-efficacy">${escapeHtml(r.tip || "")}</td>
+                      <td class="hdiff-tip blindable-efficacy">
+                        <div>${escapeHtml(r.tip || "")}</div>
+                        <div class="row-memo-preview ${rMemo ? "" : "hidden"}" data-row-memo-preview="${escapeHtml(rKey)}" data-row-memo-toggle="${escapeHtml(rKey)}" title="클릭해서 미니메모 수정">📝 ${escapeHtml(rMemo)}</div>
+                      </td>
+                      <td class="hdiff-memo-cell">
+                        <button class="row-memo-btn ${rMemo ? "has-memo" : ""}" data-row-memo-toggle="${escapeHtml(rKey)}" title="${escapeHtml(r.formula)} 미니메모">📝</button>
+                      </td>
+                    </tr>
+                    <tr class="row-memo-tr hidden" data-row-memo-box="${escapeHtml(rKey)}">
+                      <td colspan="5">
+                        <div class="row-memo-editor">
+                          <span class="row-memo-label">📝 ${escapeHtml(r.formula)} 미니메모</span>
+                          <textarea class="row-memo-textarea" data-row-memo-input="${escapeHtml(rKey)}" placeholder="${escapeHtml(r.formula)}에 대한 한줄 메모·헷갈리는 포인트를 적어두세요...">${escapeHtml(rMemo)}</textarea>
+                        </div>
+                      </td>
                     </tr>
                   `;
                 })
@@ -749,6 +783,39 @@
         if (val) saved.memos[id] = val;
         else delete saved.memos[id];
         saveState();
+      });
+    });
+
+    rootEl.querySelectorAll("[data-row-memo-toggle]").forEach((el) => {
+      el.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const key = el.dataset.rowMemoToggle;
+        const rowTr = rootEl.querySelector(`[data-row-memo-box="${key}"]`);
+        if (rowTr) {
+          const isOpening = rowTr.classList.contains("hidden");
+          rowTr.classList.toggle("hidden");
+          if (isOpening) {
+            const ta = rowTr.querySelector("textarea");
+            if (ta) ta.focus();
+          }
+        }
+      });
+    });
+
+    rootEl.querySelectorAll("[data-row-memo-input]").forEach((ta) => {
+      ta.addEventListener("input", () => {
+        const key = ta.dataset.rowMemoInput;
+        const val = ta.value.trim();
+        if (val) saved.memos[key] = val;
+        else delete saved.memos[key];
+        saveState();
+        const btn = rootEl.querySelector(`.row-memo-btn[data-row-memo-toggle="${key}"]`);
+        if (btn) btn.classList.toggle("has-memo", !!val);
+        const prev = rootEl.querySelector(`[data-row-memo-preview="${key}"]`);
+        if (prev) {
+          prev.textContent = val ? `📝 ${val}` : "";
+          prev.classList.toggle("hidden", !val);
+        }
       });
     });
 
