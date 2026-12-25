@@ -524,7 +524,6 @@
                 <th class="hdiff-arrow-th"></th>
                 <th>약재</th>
                 <th>감별 · 함정 팁</th>
-                <th class="hdiff-memo-th">메모</th>
               </tr>
             </thead>
             <tbody>
@@ -545,22 +544,8 @@
                           ${escapeHtml(r.herb)}${hj ? ` <span class="chip-sub">${escapeHtml(hj)}</span>` : ""}
                         </button>
                       </td>
-                      <td class="hdiff-tip blindable-efficacy">
-                        <div>${escapeHtml(r.tip || "")}</div>
-                        <div class="row-memo-preview ${rMemo ? "" : "hidden"}" data-row-memo-preview="${escapeHtml(rKey)}" data-row-memo-toggle="${escapeHtml(rKey)}" title="클릭해서 미니메모 수정">📝 ${escapeHtml(rMemo)}</div>
-                      </td>
-                      <td class="hdiff-memo-cell">
-                        <button class="row-memo-btn ${rMemo ? "has-memo" : ""}" data-row-memo-toggle="${escapeHtml(rKey)}" title="${escapeHtml(r.herb)} 미니메모">📝</button>
-                      </td>
-                    </tr>
-                    <tr class="row-memo-tr hidden" data-row-memo-box="${escapeHtml(rKey)}">
-                      <td colspan="5">
-                        <div class="row-memo-editor">
-                          <span class="row-memo-label">📝 ${escapeHtml(r.herb)} 미니메모</span>
-                          <textarea class="row-memo-textarea" data-row-memo-input="${escapeHtml(rKey)}" placeholder="${escapeHtml(r.herb)}에 대한 한줄 메모·헷갈리는 포인트를 적어두세요...">${escapeHtml(rMemo)}</textarea>
-                        </div>
-                      </td>
-                    </tr>
+                      <td class="hdiff-tip blindable-efficacy">${escapeHtml(r.tip || "")}<button class="row-memo-btn ${rMemo ? "has-memo" : ""}" data-row-memo-toggle="${escapeHtml(rKey)}" title="${escapeHtml(r.herb)} 미니메모">📝</button><div class="row-memo-preview ${rMemo ? "" : "hidden"}" data-row-memo-preview="${escapeHtml(rKey)}" data-row-memo-toggle="${escapeHtml(rKey)}" title="클릭해서 미니메모 수정">📝 ${escapeHtml(rMemo)}</div></td>
+                    </tr><tr class="row-memo-tr hidden" data-row-memo-box="${escapeHtml(rKey)}"><td colspan="4"><div class="row-memo-editor"><span class="row-memo-label">📝 ${escapeHtml(r.herb)} 미니메모</span><textarea class="row-memo-textarea" data-row-memo-input="${escapeHtml(rKey)}" placeholder="${escapeHtml(r.herb)}에 대한 한줄 메모·헷갈리는 포인트를 적어두세요...">${escapeHtml(rMemo)}</textarea></div></td></tr>
                   `;
                 })
                 .join("")}
@@ -582,7 +567,6 @@
                 <th class="hdiff-arrow-th"></th>
                 <th>처방</th>
                 <th>감별 · 함정 팁</th>
-                <th class="hdiff-memo-th">메모</th>
               </tr>
             </thead>
             <tbody>
@@ -608,22 +592,8 @@
                               </span>`
                         }
                       </td>
-                      <td class="hdiff-tip blindable-efficacy">
-                        <div>${escapeHtml(r.tip || "")}</div>
-                        <div class="row-memo-preview ${rMemo ? "" : "hidden"}" data-row-memo-preview="${escapeHtml(rKey)}" data-row-memo-toggle="${escapeHtml(rKey)}" title="클릭해서 미니메모 수정">📝 ${escapeHtml(rMemo)}</div>
-                      </td>
-                      <td class="hdiff-memo-cell">
-                        <button class="row-memo-btn ${rMemo ? "has-memo" : ""}" data-row-memo-toggle="${escapeHtml(rKey)}" title="${escapeHtml(r.formula)} 미니메모">📝</button>
-                      </td>
-                    </tr>
-                    <tr class="row-memo-tr hidden" data-row-memo-box="${escapeHtml(rKey)}">
-                      <td colspan="5">
-                        <div class="row-memo-editor">
-                          <span class="row-memo-label">📝 ${escapeHtml(r.formula)} 미니메모</span>
-                          <textarea class="row-memo-textarea" data-row-memo-input="${escapeHtml(rKey)}" placeholder="${escapeHtml(r.formula)}에 대한 한줄 메모·헷갈리는 포인트를 적어두세요...">${escapeHtml(rMemo)}</textarea>
-                        </div>
-                      </td>
-                    </tr>
+                      <td class="hdiff-tip blindable-efficacy">${escapeHtml(r.tip || "")}<button class="row-memo-btn ${rMemo ? "has-memo" : ""}" data-row-memo-toggle="${escapeHtml(rKey)}" title="${escapeHtml(r.formula)} 미니메모">📝</button><div class="row-memo-preview ${rMemo ? "" : "hidden"}" data-row-memo-preview="${escapeHtml(rKey)}" data-row-memo-toggle="${escapeHtml(rKey)}" title="클릭해서 미니메모 수정">📝 ${escapeHtml(rMemo)}</div></td>
+                    </tr><tr class="row-memo-tr hidden" data-row-memo-box="${escapeHtml(rKey)}"><td colspan="4"><div class="row-memo-editor"><span class="row-memo-label">📝 ${escapeHtml(r.formula)} 미니메모</span><textarea class="row-memo-textarea" data-row-memo-input="${escapeHtml(rKey)}" placeholder="${escapeHtml(r.formula)}에 대한 한줄 메모·헷갈리는 포인트를 적어두세요...">${escapeHtml(rMemo)}</textarea></div></td></tr>
                   `;
                 })
                 .join("")}
@@ -868,7 +838,7 @@
         if (!node.nodeValue || !node.nodeValue.length) return NodeFilter.FILTER_REJECT;
         const p = node.parentElement;
         if (!p) return NodeFilter.FILTER_REJECT;
-        if (p.closest("button, textarea, input, select, .card-check-group, .chip-grid")) {
+        if (p.closest("button, textarea, input, select, .card-check-group, .chip-grid, .row-memo-tr, .row-memo-preview, .memo-box")) {
           return NodeFilter.FILTER_REJECT;
         }
         return NodeFilter.FILTER_ACCEPT;
