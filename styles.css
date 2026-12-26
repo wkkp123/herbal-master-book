@@ -1826,3 +1826,88 @@ mark.hl-3 { background: #bae6fd; }
   border-color: #4f46e5;
   box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.15);
 }
+
+/* Slimmer Topbar + Independent Card-Only Font Scaling (No Chrome Zoom Needed) */
+:root {
+  --card-scale: 1.15;
+}
+
+.topbar {
+  padding: 7px 16px;
+}
+.brand-sub {
+  display: none;
+}
+.subtoolbar {
+  padding: 5px 16px;
+}
+
+.font-size-ctrl {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  background: var(--bg-surface);
+  overflow: hidden;
+}
+.fs-btn,
+.fs-val {
+  border: none;
+  background: transparent;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+.fs-btn:hover,
+.fs-val:hover {
+  background: var(--bg-subtle);
+  color: var(--text-main);
+}
+.fs-val {
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  min-width: 44px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Scale ONLY Card Reading Content */
+.card-title {
+  font-size: calc(19px * var(--card-scale)) !important;
+}
+.card-hanja {
+  font-size: calc(16px * var(--card-scale)) !important;
+}
+.eff-core-text,
+.mnemonic-content,
+.yeogu-text,
+.rich-html,
+.cat-guide-body {
+  font-size: calc(14.5px * var(--card-scale)) !important;
+  line-height: 1.66 !important;
+}
+.caution-text,
+.poje-inline-detail,
+.extra-exam-body {
+  font-size: calc(13.8px * var(--card-scale)) !important;
+  line-height: 1.62 !important;
+}
+.hdiff-table,
+.md-table {
+  font-size: calc(13.8px * var(--card-scale)) !important;
+}
+.hdiff-tip,
+.hdiff-common,
+.hdiff-axis {
+  font-size: calc(13.2px * var(--card-scale)) !important;
+  line-height: 1.55 !important;
+}
+.entity-chip {
+  font-size: calc(13.2px * var(--card-scale)) !important;
+}
+.memo-textarea,
+.row-memo-textarea {
+  font-size: calc(13.5px * var(--card-scale)) !important;
+}

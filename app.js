@@ -1340,6 +1340,28 @@
     }
   });
 
+  // Card-Only Font Scale Control (leaves topbar/subtoolbar slim)
+  const FONT_SCALE_KEY = "herbal_card_scale_v1";
+  let cardScale = 1.15;
+  try {
+    const savedScale = parseFloat(localStorage.getItem(FONT_SCALE_KEY));
+    if (!isNaN(savedScale) && savedScale >= 0.85 && savedScale <= 1.65) {
+      cardScale = savedScale;
+    }
+  } catch (e) {}
+
+  function applyCardScale(next) {
+    cardScale = Math.round(Math.max(0.85, Math.min(1.6, next)) * 100) / 100;
+    document.documentElement.style.setProperty("--card-scale", String(cardScale));
+    if ($("fontResetBtn")) $("fontResetBtn").textContent = `${Math.round(cardScale * 100)}%`;
+    try { localStorage.setItem(FONT_SCALE_KEY, String(cardScale)); } catch (e) {}
+  }
+
+  applyCardScale(cardScale);
+  if ($("fontDecBtn")) $("fontDecBtn").addEventListener("click", () => applyCardScale(cardScale - 0.1));
+  if ($("fontIncBtn")) $("fontIncBtn").addEventListener("click", () => applyCardScale(cardScale + 0.1));
+  if ($("fontResetBtn")) $("fontResetBtn").addEventListener("click", () => applyCardScale(1.15));
+
   updateCounts();
   render();
 })();
