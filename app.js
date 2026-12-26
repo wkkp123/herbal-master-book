@@ -727,8 +727,8 @@
         </div>
         ${mnemHtml}
         ${bodyHtml}
-        <div class="memo-box hidden" id="memo-box-${escapeHtml(item.id)}">
-          <textarea class="memo-textarea" data-memo-input="${escapeHtml(item.id)}" placeholder="나만의 메모를 입력하세요...">${escapeHtml(memo)}</textarea>
+        <div class="memo-box" id="memo-box-${escapeHtml(item.id)}">
+          <textarea class="memo-textarea" data-memo-input="${escapeHtml(item.id)}" placeholder="📝 나만의 메모를 입력하세요...">${escapeHtml(memo)}</textarea>
         </div>
       </article>
     `;
@@ -741,8 +741,15 @@
 
     rootEl.querySelectorAll("[data-memo-toggle]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const box = document.getElementById(`memo-box-${btn.dataset.memoToggle}`);
-        if (box) box.classList.toggle("hidden");
+        const box = rootEl.querySelector(`#memo-box-${CSS.escape(btn.dataset.memoToggle)}`);
+        if (box) {
+          box.classList.remove("hidden");
+          const ta = box.querySelector("textarea");
+          if (ta) {
+            ta.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            ta.focus();
+          }
+        }
       });
     });
 
@@ -752,6 +759,8 @@
         const val = ta.value.trim();
         if (val) saved.memos[id] = val;
         else delete saved.memos[id];
+        const btn = rootEl.querySelector(`[data-memo-toggle="${CSS.escape(id)}"]`);
+        if (btn) btn.classList.toggle("has-memo", !!val);
         saveState();
       });
     });
